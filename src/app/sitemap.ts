@@ -1,41 +1,43 @@
 import type { MetadataRoute } from 'next'
-import articles from '../../public/data/articles.json'
+import { getAllArticles, ARTICLES_PAGE_SIZE as PAGE_SIZE } from '@/lib/content'
 
 // Canonical production domain (Cloudflare → Vercel). Keep in sync with robots.txt.
 const BASE = 'https://gyrussulcus.com'
 
-type Article = { slug?: string; is_published?: boolean; created_at?: string }
+// Rebuilt every 10 minutes so newly approved daily articles are listed.
+export const revalidate = 600
 
-// Static, indexable pages. (We deliberately omit /admin, /login and /store —
-// admin is private, login is not useful to searchers, store is not launched yet.)
-// Content-rich, indexable pages only. We deliberately exclude 'ras-english'
-// (a "Coming Soon" placeholder) so search engines / AdSense don't judge the
-// site on an under-construction page.
+// Content-rich, indexable pages only. We deliberately exclude /admin, /login,
+// /store and 'ras-english' (a "Coming Soon" placeholder).
 const STATIC_PATHS = [
-  '', 'tests', 'articles', 'courses', 'resources',
-  'about', 'contact', 'privacy', 'disclaimer',
+  '', 'tests', 'articles', 'current-affairs', 'courses', 'resources',
+  'about', 'contact', 'privacy', 'disclaimer', 'terms',
 ]
 
-export default function sitemap(): MetadataRoute.Sitemap {
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const now = new Date()
+  const articles = await getAllArticles()
 
   const staticEntries: MetadataRoute.Sitemap = STATIC_PATHS.map((p) => ({
     url: p ? `${BASE}/${p}` : BASE,
-    lastModified: now,
-    changeFrequency: p === '' || p === 'tests' || p === 'articles' ? 'daily' : 'weekly',
-    priority: p === '' ? 1 : p === 'tests' || p === 'articles' ? 0.9 : 0.6,
+    lastModified: p === '' || p === 'articles' || p === 'current-affairs' ? (articles[0] ? new Date(articles[0].created_at) : now) : now,
+    changeFrequency: p === '' || p === 'tests' || p === 'articles' || p === 'current-affairs' ? 'daily' : 'monthly',
+    priority: p === '' ? 1 : p === 'tests' || p === 'articles' || p === 'current-affairs' ? 0.9 : 0.5,
   }))
 
-  // Published, non-future articles only (matches how the site lists them).
-  const articleEntries: MetadataRoute.Sitemap = (articles as Article[])
-    .filter((a) => a?.slug && a.is_published !== false)
-    .filter((a) => !a.created_at || new Date(a.created_at) <= now)
-    .map((a) => ({
-      url: `${BASE}/articles/${a.slug}`,
-      lastModified: a.created_at ? new Date(a.created_at) : now,
-      changeFrequency: 'monthly' as const,
-      priority: 0.7,
-    }))
+  const totalPages = Math.max(1, Math.ceil(articles.length / PAGE_SIZE))
+  const listPages: MetadataRoute.Sitemap = Array.from({ length: totalPages - 1 }, (_, i) => ({
+    url: `${BASE}/articles/archive/${i + 2}`,
+    changeFrequency: 'daily' as const,
+    priority: 0.4,
+  }))
 
-  return [...staticEntries, ...articleEntries]
+  const articleEntries: MetadataRoute.Sitemap = articles.map((a) => ({
+    url: `${BASE}/articles/${a.slug}`,
+    lastModified: a.created_at ? new Date(a.created_at) : now,
+    changeFrequency: 'monthly' as const,
+    priority: 0.7,
+  }))
+
+  return [...staticEntries, ...listPages, ...articleEntries]
 }
