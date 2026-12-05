@@ -1,21 +1,13 @@
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
-import { promises as fs } from 'fs'
-import path from 'path'
 import CAArticleView, { CAArticle } from './CAArticle'
+import { getAllArticles, AUTHOR_NAME } from '@/lib/content'
 
+export const revalidate = 600
 export const dynamicParams = true
 
 async function getAll(): Promise<CAArticle[]> {
-  try {
-    const raw = await fs.readFile(path.join(process.cwd(), 'public', 'data', 'articles.json'), 'utf-8')
-    const all = JSON.parse(raw) as CAArticle[]
-    return all
-      .filter((a) => a.is_published !== false)
-      .sort((a, b) => (b.created_at || '').localeCompare(a.created_at || ''))
-  } catch {
-    return []
-  }
+  return (await getAllArticles()) as CAArticle[]
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
@@ -27,7 +19,10 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   return {
     title,
     description,
-    openGraph: { title: `${title} | Gyrus Sulcus`, description, type: 'article', url: `/current-affairs/${slug}` },
+    authors: [{ name: AUTHOR_NAME }],
+    // The same story is also published at /articles/<slug>; point search engines there.
+    alternates: { canonical: `/articles/${slug}` },
+    openGraph: { title: `${title} | Gyrus Sulcus`, description, type: 'article', url: `/articles/${slug}`, publishedTime: article.created_at },
   }
 }
 
@@ -58,6 +53,7 @@ export default async function CurrentAffairsArticlePage({
   const related = all
     .filter((a) => a.slug !== article!.slug && a.category === article!.category)
     .slice(0, 3)
+    .map((a) => ({ ...a, content: '', content_en: '' }))
 
   return (
     <CAArticleView
