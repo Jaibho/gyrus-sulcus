@@ -6,7 +6,7 @@ import AdSlot from '@/components/AdSlot'
 import { AD_SLOTS } from '@/lib/ads'
 import ArticleThumb from '@/components/ArticleThumb'
 import { renderMarkdown } from '@/lib/articleMarkdown'
-import { ArrowLeft, ArrowRight, Calendar, Tag, Link2, Check } from 'lucide-react'
+import { ArrowLeft, ArrowRight, Calendar, Tag, Link2, Check, User } from 'lucide-react'
 
 export interface CAArticle {
   id: string
@@ -39,7 +39,7 @@ export default function CAArticleView({
   next: Neighbour
   related: CAArticle[]
 }) {
-  const { t } = useLanguage()
+  const { t, lang } = useLanguage()
   const [copied, setCopied] = useState(false)
 
   const title = t(article.title, article.title_en || article.title)
@@ -88,13 +88,23 @@ export default function CAArticleView({
             <Tag size={12} /> {article.category}
           </span>
         )}
-        <span className="inline-flex items-center gap-1">
-          <Calendar size={12} />
-          {new Date(article.created_at).toLocaleDateString('hi-IN', { day: 'numeric', month: 'long', year: 'numeric' })}
-        </span>
       </div>
 
-      <h1 className="text-3xl font-bold text-gray-900 leading-tight mb-6">{title}</h1>
+      <h1 className="text-3xl font-bold text-gray-900 leading-tight mb-3">{title}</h1>
+
+      {/* Byline: author + publish date */}
+      <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-gray-500 mb-6">
+        <span className="inline-flex items-center gap-1.5">
+          <User size={14} /> {t('लेखक', 'By')}:{' '}
+          <Link href="/about" rel="author" className="font-medium text-gray-700 hover:text-brand-500">Dharmendra Sir</Link>
+        </span>
+        <span className="inline-flex items-center gap-1.5">
+          <Calendar size={14} /> {t('प्रकाशित', 'Published')}:{' '}
+          <time dateTime={article.created_at}>
+            {new Date(article.created_at).toLocaleDateString(lang === 'hi' ? 'hi-IN' : 'en-IN', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Kolkata' })}
+          </time>
+        </span>
+      </div>
 
       <article className="bg-white rounded-2xl border border-gray-100 p-6 md:p-8">
         {renderMarkdown(body)}
