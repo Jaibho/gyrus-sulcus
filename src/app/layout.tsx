@@ -14,12 +14,12 @@ export const metadata: Metadata = {
     default: 'Gyrus Sulcus | UPSC/IAS/RAS Preparation - Daily MCQs & Articles',
     template: '%s | Gyrus Sulcus',
   },
-  description: 'UPSC, IAS, RAS और State PCS की तैयारी के लिए रोज़ 100+ MCQs, लेख, हस्तलिखित नोट्स। हिंदी और English दोनों में। Daily MCQs, articles, handwritten notes for UPSC, IAS, RAS, LDC preparation.',
+  description: 'UPSC, IAS, RAS और State PCS की तैयारी के लिए रोज़ 25 नए MCQs, विस्तृत लेख और हस्तलिखित नोट्स। हिंदी और English दोनों में। Daily MCQs, articles, handwritten notes for UPSC, IAS, RAS, LDC preparation.',
   keywords: ['UPSC', 'IAS', 'RAS', 'MCQ', 'Gyrus Sulcus', 'LDC', 'competitive exam', 'Hindi preparation'],
   authors: [{ name: 'Dharmendra Sir - Gyrus Sulcus' }],
   openGraph: {
     title: 'Gyrus Sulcus | UPSC/IAS/RAS Preparation',
-    description: 'रोज़ 100+ MCQs, लेख, और नोट्स — UPSC, IAS, RAS, LDC की तैयारी के लिए',
+    description: 'रोज़ 25 नए MCQs, लेख और नोट्स — UPSC, IAS, RAS, LDC की तैयारी के लिए',
     url: 'https://gyrussulcus.com',
     siteName: 'Gyrus Sulcus',
     images: [
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Gyrus Sulcus | UPSC/IAS/RAS Preparation',
-    description: 'रोज़ 100+ MCQs, लेख, और नोट्स',
+    description: 'रोज़ 25 नए MCQs, लेख और नोट्स',
     images: ['/banner.jpg'],
   },
   manifest: '/manifest.webmanifest',
@@ -98,11 +98,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           }}
         />
 
-        {/* noscript fallback */}
+        {/* noscript note — articles and pages are server-rendered and readable
+            without JavaScript; only the interactive quiz needs it. */}
         <noscript>
-          <div style={{ position: 'fixed', top: 0, left: 0, right: 0, background: '#1e3a8a', color: 'white', padding: '12px', textAlign: 'center', zIndex: 99999, fontSize: '14px' }}>
-            This site requires JavaScript to function properly. Please enable JavaScript in your browser.
-          </div>
+          <p style={{ textAlign: 'center', fontSize: '12px', color: '#6b7280', padding: '8px' }}>
+            इंटरैक्टिव क्विज़ के लिए JavaScript आवश्यक है। Interactive quizzes need JavaScript; all articles can be read without it.
+          </p>
         </noscript>
       </body>
     </html>

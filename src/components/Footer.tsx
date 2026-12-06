@@ -34,6 +34,7 @@ export default function Footer() {
               <Link href="/contact" className="hover:text-white transition-colors">{t('संपर्क करें', 'Contact')}</Link>
               <Link href="/privacy" className="hover:text-white transition-colors">{t('गोपनीयता नीति', 'Privacy Policy')}</Link>
               <Link href="/disclaimer" className="hover:text-white transition-colors">{t('अस्वीकरण', 'Disclaimer')}</Link>
+              <Link href="/terms" className="hover:text-white transition-colors">{t('उपयोग की शर्तें', 'Terms of Service')}</Link>
             </div>
           </div>
 

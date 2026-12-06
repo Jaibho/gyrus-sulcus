@@ -283,13 +283,57 @@ function toDateStr(d: Date) {
 
 // File-based MCQs (public/data/mcqs.json) merged with any admin-added MCQs in
 // Supabase. Supabase errors (e.g. table absent) are ignored, so the JSON always works.
+// MCQs approved on the owner's daily review page are stored in Supabase with
+// `correct_option` (A–D) and an upload time, but no quiz `date`. Each upload run
+// also uploads that day's articles, whose slug ends with the batch date
+// (…-2026-12-03), so the run's articles tell us which quiz day its MCQs belong to.
+const PIPELINE_START = '2026-10-26T00:00:00Z'
+
+type DbMcq = Partial<MCQRow> & { correct_option?: string; publish_at?: string | null; created_at?: string; review_status?: string }
+
+function istDate(iso: string): string {
+  const d = new Date(new Date(iso).getTime() + 330 * 60 * 1000)
+  return d.toISOString().slice(0, 10)
+}
+
 async function loadMcqRows(): Promise<MCQRow[]> {
   let json: MCQRow[] = []
   try { const r = await fetch('/data/mcqs.json'); if (r.ok) json = await r.json() } catch { /* ignore */ }
   let db: MCQRow[] = []
   try {
-    const { data, error } = await supabase.from('mcqs').select('*')
-    if (!error && Array.isArray(data)) db = data as MCQRow[]
+    // Supabase returns at most 1000 rows per request, so read in pages.
+    const fetchAllMcqs = async () => {
+      const rows: DbMcq[] = []
+      for (let from = 0; from < 50000; from += 1000) {
+        const { data, error } = await supabase.from('mcqs').select('*')
+          .eq('review_status', 'approved').gte('publish_at', PIPELINE_START)
+          .order('publish_at', { ascending: true }).range(from, from + 999)
+        if (error) return { data: rows.length ? rows : null, error: rows.length ? null : error }
+        rows.push(...((data || []) as DbMcq[]))
+        if (!data || data.length < 1000) break
+      }
+      return { data: rows, error: null }
+    }
+    const [{ data: mcqs, error }, { data: arts }] = await Promise.all([
+      fetchAllMcqs(),
+      supabase.from('articles').select('slug,publish_at').gte('publish_at', PIPELINE_START).range(0, 999),
+    ])
+    if (!error && Array.isArray(mcqs)) {
+      const runDate = new Map<string, string>()
+      for (const a of (arts || []) as { slug: string; publish_at: string | null }[]) {
+        const m = /(\d{4}-\d{2}-\d{2})$/.exec(a.slug || '')
+        if (m && a.publish_at) runDate.set(a.publish_at.slice(0, 19), m[1])
+      }
+      const seen = new Set(json.map((r) => (r.question_en || '').slice(0, 80)))
+      db = (mcqs as DbMcq[])
+        .map((r) => {
+          const when = r.publish_at || r.created_at || ''
+          const date = r.date || runDate.get(when.slice(0, 19)) || (when ? istDate(when) : '')
+          const correct = (r.correct_answer || r.correct_option || '').toLowerCase()
+          return { ...r, date, correct_answer: correct } as MCQRow
+        })
+        .filter((r) => r.date && /^[abcd]$/.test(r.correct_answer) && !seen.has((r.question_en || '').slice(0, 80)))
+    }
   } catch { /* ignore */ }
   return [...json, ...db]
 }
