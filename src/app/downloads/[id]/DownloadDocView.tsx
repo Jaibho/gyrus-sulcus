@@ -3,7 +3,7 @@ import Link from 'next/link'
 import { Download } from 'lucide-react'
 import { useLanguage } from '@/lib/LanguageContext'
 import type { Cell, DownloadDoc } from '@/lib/downloads'
-import { pdfHref, pdfSize } from '@/lib/downloadUtils'
+import { monthHi, pdfHref, pdfSize } from '@/lib/downloadUtils'
 
 export default function DownloadDocView({ doc }: { doc: DownloadDoc }) {
   const { t } = useLanguage()
@@ -20,7 +20,7 @@ export default function DownloadDocView({ doc }: { doc: DownloadDoc }) {
             <span className="font-normal text-sm">({doc.files[l].pages} {t('पेज', 'pages')}, {pdfSize(doc.files[l].bytes)})</span>
           </a>
         ))}
-        <span className="text-sm text-gray-500">{t('जानकारी की तिथि', 'Information as of')}: {doc.as_of}</span>
+        <span className="text-sm text-gray-500">{t('जानकारी की तिथि', 'Information as of')}: {t(monthHi(doc.as_of), doc.as_of)}</span>
       </div>
 
       {doc.sections.map((s, i) => (

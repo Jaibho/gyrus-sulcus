@@ -7,13 +7,16 @@ import React from 'react'
 
 export function renderInline(text: string, keyBase: string): React.ReactNode[] {
   const parts: React.ReactNode[] = []
-  const regex = /\*\*(.+?)\*\*/g
+  // **bold** (may contain *italic*) or *italic*; a lone asterisk such as 5 * 3 stays as text
+  const regex = /\*\*(.+?)\*\*|\*(?=\S)([^*]*[^*\s])\*/g
   let last = 0
   let m: RegExpExecArray | null
   let i = 0
   while ((m = regex.exec(text)) !== null) {
     if (m.index > last) parts.push(text.slice(last, m.index))
-    parts.push(<strong key={`${keyBase}-b${i++}`}>{m[1]}</strong>)
+    parts.push(m[1] !== undefined
+      ? <strong key={`${keyBase}-b${i++}`}>{renderInline(m[1], `${keyBase}-n${i}`)}</strong>
+      : <em key={`${keyBase}-i${i++}`}>{m[2]}</em>)
     last = m.index + m[0].length
   }
   if (last < text.length) parts.push(text.slice(last))

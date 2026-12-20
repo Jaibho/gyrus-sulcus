@@ -1,5 +1,4 @@
 'use client'
-import Image from 'next/image'
 import Link from 'next/link'
 import { Download } from 'lucide-react'
 import { useLanguage } from '@/lib/LanguageContext'
@@ -24,7 +23,7 @@ export default function DownloadsList({ cards }: { cards: DownloadCard[] }) {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               {list.map((c) => (
                 <div key={c.id} className="bg-white rounded-xl border border-gray-200 p-4 flex gap-4">
-                  <Image src="/logo.jpg" alt="Gyrus Sulcus" width={56} height={56} className="w-14 h-14 rounded-lg shrink-0" />
+                  <img src="/logo.jpg" alt="Gyrus Sulcus" width={56} height={56} className="w-14 h-14 rounded-lg shrink-0" />
                   <div className="min-w-0 flex-1">
                     <h3 className="font-semibold text-gray-900 leading-snug">
                       <Link href={`/downloads/${c.id}`} className="hover:text-brand-600">{t(c.title_hi, c.title_en)}</Link>
