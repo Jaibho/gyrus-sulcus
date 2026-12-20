@@ -11,8 +11,8 @@ export default function DownloadsList({ cards }: { cards: DownloadCard[] }) {
     <div className="max-w-5xl mx-auto px-4 py-10">
       <h1 className="text-3xl font-bold text-gray-900 mb-2">{t('मुफ़्त PDF डाउनलोड', 'Free PDF Downloads')}</h1>
       <p className="text-gray-600 mb-8">
-        {t(`परीक्षा में बार-बार पूछे जाने वाले ${cards.length} विषय, हर एक की हिंदी और English में अलग PDF। लॉगिन की ज़रूरत नहीं।`,
-           `${cards.length} topics that exams keep asking, each as a separate Hindi and English PDF. No login needed.`)}
+        {t('परीक्षा में बार-बार पूछे जाने वाले टॉपिक्स। हिंदी और English में अलग-अलग PDF, लॉगिन की ज़रूरत नहीं।',
+           'Topics that exams keep asking. Separate Hindi and English PDFs, no login needed.')}
       </p>
       {DOWNLOAD_SUBJECTS.map((s) => {
         const list = cards.filter((c) => c.subject === s.key)
