@@ -2,7 +2,7 @@ import type { MetadataRoute } from 'next'
 import { getAllArticles, ARTICLES_PAGE_SIZE as PAGE_SIZE } from '@/lib/content'
 import { getQuizDays } from '@/lib/mcqs'
 import { getDownloads } from '@/lib/downloads'
-import { getTopicSets } from '@/lib/practice'
+import { BANKS, getTopicSets } from '@/lib/practice'
 
 // Canonical production domain (Cloudflare → Vercel). Keep in sync with robots.txt.
 const BASE = 'https://gyrussulcus.com'
@@ -13,7 +13,7 @@ export const revalidate = 600
 // Content-rich, indexable pages only. We deliberately exclude /admin, /login,
 // /store and 'ras-english' (a "Coming Soon" placeholder).
 const STATIC_PATHS = [
-  '', 'tests', 'tests/archive', 'articles', 'current-affairs', 'courses', 'resources', 'downloads', 'practice/human-body',
+  '', 'tests', 'tests/archive', 'articles', 'current-affairs', 'courses', 'resources', 'downloads', 
   'about', 'contact', 'privacy', 'disclaimer', 'terms',
 ]
 
@@ -55,11 +55,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.7,
   }))
 
-  const practiceEntries: MetadataRoute.Sitemap = getTopicSets().flatMap((t) => Array.from({ length: t.sets }, (_, i) => ({
-    url: `${BASE}/practice/human-body/${t.key}/${i + 1}`,
-    changeFrequency: 'monthly' as const,
-    priority: 0.6,
-  })))
+  const practiceEntries: MetadataRoute.Sitemap = BANKS.flatMap((b) => [
+    `${BASE}/practice/${b.key}`,
+    ...getTopicSets(b.key).flatMap((t) => Array.from({ length: t.sets }, (_, i) => `${BASE}/practice/${b.key}/${t.key}/${i + 1}`)),
+  ]).map((url) => ({ url, changeFrequency: 'monthly' as const, priority: 0.6 }))
 
   return [...staticEntries, ...downloadEntries, ...practiceEntries, ...testEntries, ...listPages, ...articleEntries]
 }

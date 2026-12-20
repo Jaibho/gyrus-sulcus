@@ -6,8 +6,8 @@ import { useLanguage } from '@/lib/LanguageContext'
 import type { PracticeQ, PracticeTopic } from '@/lib/practice'
 import { saveScore } from '../../scores'
 
-export default function PracticeSet({ topic, setNo, next, questions }: {
-  topic: PracticeTopic; setNo: number; next: string | null; questions: PracticeQ[]
+export default function PracticeSet({ bank, topic, setNo, next, questions }: {
+  bank: string; topic: PracticeTopic; setNo: number; next: string | null; questions: PracticeQ[]
 }) {
   const { t } = useLanguage()
   const [picked, setPicked] = useState<(number | null)[]>(() => questions.map(() => null))
@@ -16,12 +16,12 @@ export default function PracticeSet({ topic, setNo, next, questions }: {
   const done = answered === questions.length
 
   useEffect(() => {
-    if (done) saveScore(`${topic.key}/${setNo}`, score, questions.length)
-  }, [done, score, topic.key, setNo, questions.length])
+    if (done) saveScore(bank, `${topic.key}/${setNo}`, score, questions.length)
+  }, [done, score, bank, topic.key, setNo, questions.length])
 
   return (
     <div className="max-w-3xl mx-auto px-4 py-8">
-      <Link href="/practice/human-body" className="inline-flex items-center gap-1 text-sm text-brand-600 font-semibold hover:underline">
+      <Link href={`/practice/${bank}`} className="inline-flex items-center gap-1 text-sm text-brand-600 font-semibold hover:underline">
         <ArrowLeft size={15} /> {t('सभी टॉपिक', 'All topics')}
       </Link>
       <h1 className="text-2xl sm:text-3xl font-bold text-gray-900 mt-3 mb-5">{t(topic.hi, topic.en)} <span className="text-gray-500 font-semibold">{t('सेट', 'Set')} {setNo}</span></h1>
@@ -74,7 +74,7 @@ export default function PracticeSet({ topic, setNo, next, questions }: {
           </button>
         )}
         {next && (
-          <Link href={`/practice/human-body/${next}`} className="inline-flex items-center gap-2 px-4 py-2.5 bg-brand-500 text-white font-semibold rounded-lg hover:bg-brand-600">
+          <Link href={`/practice/${bank}/${next}`} className="inline-flex items-center gap-2 px-4 py-2.5 bg-brand-500 text-white font-semibold rounded-lg hover:bg-brand-600">
             {t('अगला सेट', 'Next set')} <ArrowRight size={16} />
           </Link>
         )}

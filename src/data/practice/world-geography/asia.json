@@ -1,0 +1,1502 @@
+[
+ {
+  "id": "WG-01-001",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. एशिया की मुख्य भूमि का सबसे उत्तरी बिंदु केप चेल्युस्किन (Cape Chelyuskin) रूस में स्थित है।\n2. एशिया की मुख्य भूमि का सबसे दक्षिणी बिंदु तानजुंग पियाई (Tanjung Piai) मलेशिया में स्थित है।\n3. एशिया की मुख्य भूमि का सबसे पूर्वी बिंदु केप देझनेव (Cape Dezhnev) रूस में स्थित है।\n4. एशिया की मुख्य भूमि का सबसे पश्चिमी बिंदु केप बाबा (Cape Baba) सऊदी अरब में स्थित है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The northernmost point of mainland Asia, Cape Chelyuskin, lies in Russia.\n2. The southernmost point of mainland Asia, Tanjung Piai, lies in Malaysia.\n3. The easternmost point of mainland Asia, Cape Dezhnev, lies in Russia.\n4. The westernmost point of mainland Asia, Cape Baba, lies in Saudi Arabia.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 सही है: केप चेल्युस्किन उत्तरी रूस के तैमिर प्रायद्वीप पर है। कथन 2 सही है: तानजुंग पियाई मलेशिया के जोहोर राज्य में मलय प्रायद्वीप के दक्षिणी सिरे पर है। कथन 3 सही है: केप देझनेव रूस के सुदूर पूर्व में बेरिंग जलडमरूमध्य के सामने है। कथन 4 गलत है: केप बाबा सऊदी अरब में नहीं, बल्कि तुर्किये के एजियन तट पर है।",
+   "en": "Statement 1 is correct: Cape Chelyuskin is on the Taymyr Peninsula of northern Russia. Statement 2 is correct: Tanjung Piai is at the southern tip of the Malay Peninsula, in Johor, Malaysia. Statement 3 is correct: Cape Dezhnev faces the Bering Strait in the Russian Far East. Statement 4 is incorrect: Cape Baba is in Turkiye, on its Aegean coast, not in Saudi Arabia."
+  }
+ },
+ {
+  "id": "WG-01-002",
+  "q": {
+   "hi": "कर्क रेखा निम्नलिखित में से किस देश से होकर नहीं गुजरती है?",
+   "en": "The Tropic of Cancer does NOT pass through which one of the following countries?"
+  },
+  "o": [
+   {
+    "hi": "ओमान",
+    "en": "Oman"
+   },
+   {
+    "hi": "कतर",
+    "en": "Qatar"
+   },
+   {
+    "hi": "बांग्लादेश",
+    "en": "Bangladesh"
+   },
+   {
+    "hi": "संयुक्त अरब अमीरात",
+    "en": "United Arab Emirates"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "अरब प्रायद्वीप का देश कतर पूरी तरह कर्क रेखा (लगभग 23.5° उ.) के उत्तर में है; इसका दक्षिणी सिरा भी 24° उ. से उत्तर में है। एशिया में कर्क रेखा पश्चिम में सऊदी अरब, संयुक्त अरब अमीरात और ओमान से तथा पूर्व की ओर भारत, बांग्लादेश, म्यांमार और चीन से गुजरती है।",
+   "en": "Qatar, on the Arabian Peninsula, lies wholly north of the Tropic of Cancer (about 23.5° N); even its southern end is north of 24° N. In Asia the Tropic of Cancer crosses Saudi Arabia, the United Arab Emirates and Oman in the west, and India, Bangladesh, Myanmar and China farther east."
+  }
+ },
+ {
+  "id": "WG-01-003",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n1. कजाकिस्तान : अस्ताना\n2. किर्गिस्तान : ओश\n3. ताजिकिस्तान : दुशांबे\n4. तुर्कमेनिस्तान : समरकंद\n5. उज्बेकिस्तान : ताशकंद\nदेश और राजधानी के उपर्युक्त युग्मों में से कितने सही सुमेलित हैं?",
+   "en": "Consider the following pairs:\n1. Kazakhstan : Astana\n2. Kyrgyzstan : Osh\n3. Tajikistan : Dushanbe\n4. Turkmenistan : Samarkand\n5. Uzbekistan : Tashkent\nHow many of the above pairs of country and capital are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल चार",
+    "en": "Only four"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "युग्म 1, 3 और 5 सही हैं: अस्ताना, दुशांबे और ताशकंद क्रमशः मध्य एशिया के कजाकिस्तान, ताजिकिस्तान और उज्बेकिस्तान की राजधानियाँ हैं। युग्म 2 गलत है: किर्गिस्तान की राजधानी बिश्केक है; ओश उसी देश का एक अन्य नगर है। युग्म 4 गलत है: तुर्कमेनिस्तान की राजधानी अश्गाबात है; समरकंद उज्बेकिस्तान का ऐतिहासिक नगर है। अतः तीन युग्म सही हैं।",
+   "en": "Pairs 1, 3 and 5 are correct: Astana, Dushanbe and Tashkent are the capitals of Kazakhstan, Tajikistan and Uzbekistan in Central Asia. Pair 2 is incorrect: the capital of Kyrgyzstan is Bishkek; Osh is another city of that country. Pair 4 is incorrect: the capital of Turkmenistan is Ashgabat; Samarkand is a historic city of Uzbekistan. So three pairs are correct."
+  }
+ },
+ {
+  "id": "WG-01-004",
+  "q": {
+   "hi": "निम्नलिखित देशों पर विचार कीजिए:\n1. कंबोडिया\n2. नेपाल\n3. जॉर्डन\n4. ताजिकिस्तान\n5. भूटान\nउपर्युक्त में से कौन-से देश स्थलरुद्ध (Landlocked) हैं?",
+   "en": "Consider the following countries:\n1. Cambodia\n2. Nepal\n3. Jordan\n4. Tajikistan\n5. Bhutan\nWhich of the countries given above are landlocked?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 3, 4 और 5",
+    "en": "1, 3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 5",
+    "en": "1, 2 and 5 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "दक्षिण एशिया के नेपाल और भूटान तथा मध्य एशिया के ताजिकिस्तान का कोई समुद्र तट नहीं है, इसलिए 2, 4 और 5 स्थलरुद्ध हैं। दक्षिण-पूर्व एशिया का कंबोडिया स्थलरुद्ध नहीं है: इसका तट थाईलैंड की खाड़ी पर है। पश्चिम एशिया का जॉर्डन भी स्थलरुद्ध नहीं है: इसका छोटा-सा तट अकाबा की खाड़ी पर है।",
+   "en": "Nepal and Bhutan in South Asia and Tajikistan in Central Asia have no sea coast, so 2, 4 and 5 are landlocked. Cambodia in South-East Asia is not landlocked: it has a coast on the Gulf of Thailand. Jordan in West Asia is not landlocked: it has a short coast on the Gulf of Aqaba."
+  }
+ },
+ {
+  "id": "WG-01-005",
+  "q": {
+   "hi": "निम्नलिखित देशों पर विचार कीजिए:\n1. किर्गिस्तान\n2. ईरान\n3. उज्बेकिस्तान\n4. कजाकिस्तान\n5. ताजिकिस्तान\nउपर्युक्त में से किन देशों की स्थलीय सीमा अफगानिस्तान से नहीं लगती है?",
+   "en": "Consider the following countries:\n1. Kyrgyzstan\n2. Iran\n3. Uzbekistan\n4. Kazakhstan\n5. Tajikistan\nWhich of the countries given above do NOT share a land border with Afghanistan?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 4 और 5",
+    "en": "4 and 5 only"
+   },
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 5",
+    "en": "2, 3 and 5 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "अफगानिस्तान के पड़ोसी हैं: पश्चिम में ईरान; उत्तर में तुर्कमेनिस्तान, उज्बेकिस्तान और ताजिकिस्तान; उत्तर-पूर्व में चीन; तथा पूर्व और दक्षिण में पाकिस्तान और भारत (भारत सरकार की आधिकारिक स्थिति के अनुसार भारत की यह सीमा लद्दाख में है)। अतः ईरान, उज्बेकिस्तान और ताजिकिस्तान की सीमा इससे लगती है। किर्गिस्तान और कजाकिस्तान मध्य एशियाई देश होते हुए भी इससे नहीं लगते: बीच में ताजिकिस्तान और उज्बेकिस्तान हैं।",
+   "en": "Afghanistan's neighbours are Iran in the west; Turkmenistan, Uzbekistan and Tajikistan in the north; China in the north-east; and Pakistan and India on the east and south (India's boundary is in Ladakh, as per the official position of the Government of India). So Iran, Uzbekistan and Tajikistan touch it. Kyrgyzstan and Kazakhstan, though Central Asian countries, do not: Tajikistan and Uzbekistan lie in between."
+  }
+ },
+ {
+  "id": "WG-01-006",
+  "q": {
+   "hi": "निम्नलिखित देशों पर विचार कीजिए:\n1. ओमान\n2. इराक\n3. बहरीन\n4. यमन\n5. कुवैत\nउपर्युक्त में से कौन-से देश खाड़ी सहयोग परिषद (GCC) के सदस्य हैं?",
+   "en": "Consider the following countries:\n1. Oman\n2. Iraq\n3. Bahrain\n4. Yemen\n5. Kuwait\nWhich of the countries given above are members of the Gulf Cooperation Council (GCC)?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3 और 5",
+    "en": "1, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 3, 4 और 5",
+    "en": "1, 3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "GCC के छह सदस्य सऊदी अरब, संयुक्त अरब अमीरात, कतर, बहरीन, कुवैत और ओमान हैं, इसलिए 1, 3 और 5 सदस्य हैं। इराक का छोटा तट फारस की खाड़ी पर है, पर वह सदस्य नहीं है। यमन अरब प्रायद्वीप पर है, पर वह भी सदस्य नहीं है। ये सभी देश पश्चिम एशिया में हैं।",
+   "en": "The six GCC members are Saudi Arabia, the United Arab Emirates, Qatar, Bahrain, Kuwait and Oman, so 1, 3 and 5 are members. Iraq has a short Persian Gulf coast but is not a member. Yemen lies on the Arabian Peninsula but is also not a member. All these countries are in West Asia."
+  }
+ },
+ {
+  "id": "WG-01-007",
+  "q": {
+   "hi": "साइबेरिया के आर्कटिक तट से दक्षिण की ओर मध्य एशिया के आंतरिक भाग तक जाने पर वनस्पति पेटियों का सही क्रम निम्नलिखित में से कौन-सा है?",
+   "en": "Moving from the Arctic coast of Siberia southwards to the interior of Central Asia, which one of the following is the correct order of vegetation belts?"
+  },
+  "o": [
+   {
+    "hi": "स्टेपी – टुंड्रा – मरुस्थल – टैगा",
+    "en": "Steppe – Tundra – Desert – Taiga"
+   },
+   {
+    "hi": "टैगा – टुंड्रा – स्टेपी – मरुस्थल",
+    "en": "Taiga – Tundra – Steppe – Desert"
+   },
+   {
+    "hi": "टुंड्रा – टैगा – स्टेपी – मरुस्थल",
+    "en": "Tundra – Taiga – Steppe – Desert"
+   },
+   {
+    "hi": "टुंड्रा – स्टेपी – टैगा – मरुस्थल",
+    "en": "Tundra – Steppe – Taiga – Desert"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "रूस के आर्कटिक तट पर केवल काई, लाइकेन और बौनी झाड़ियाँ उगती हैं (टुंड्रा)। इसके दक्षिण में साइबेरिया का शंकुधारी वन अर्थात टैगा है। और दक्षिण में वर्षा घटने पर वन की जगह दक्षिणी साइबेरिया और उत्तरी कजाकिस्तान की स्टेपी घासभूमि तथा अंत में उज्बेकिस्तान और तुर्कमेनिस्तान के मरुस्थल आते हैं।",
+   "en": "Along the Arctic coast of Russia only mosses, lichens and dwarf shrubs grow (tundra). South of it lies the coniferous forest or taiga of Siberia. As rainfall falls farther south, forest gives way to the steppe grassland of southern Siberia and northern Kazakhstan, and finally to the deserts of Uzbekistan and Turkmenistan."
+  }
+ },
+ {
+  "id": "WG-01-008",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. बोर्नियो द्वीप इंडोनेशिया, मलेशिया और ब्रुनेई में बँटा हुआ है।\n2. मलेशिया एकमात्र देश है जिसके साथ ब्रुनेई की स्थलीय सीमा लगती है।\n3. ब्रुनेई की अर्थव्यवस्था मुख्यतः पेट्रोलियम और प्राकृतिक गैस पर निर्भर है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The island of Borneo is shared by Indonesia, Malaysia and Brunei.\n2. Malaysia is the only country with which Brunei shares a land border.\n3. The economy of Brunei depends mainly on petroleum and natural gas.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "तीनों कथन सही हैं। दक्षिण-पूर्व एशिया का बोर्नियो द्वीप इंडोनेशिया (कालीमंतन), मलेशिया (सबा और सरावाक) और ब्रुनेई में बँटा है। द्वीप के उत्तरी तट पर स्थित ब्रुनेई स्थल की ओर से मलेशिया के सरावाक राज्य से घिरा है। ब्रुनेई के निर्यात का अधिकांश भाग तेल और प्राकृतिक गैस से आता है।",
+   "en": "All three statements are correct. Borneo in South-East Asia is divided among Indonesia (Kalimantan), Malaysia (Sabah and Sarawak) and Brunei. Brunei, on the northern coast of the island, is surrounded on its land side by the Malaysian state of Sarawak. Oil and natural gas provide most of Brunei's exports."
+  }
+ },
+ {
+  "id": "WG-01-009",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n1. म्यांमार : नेपीडॉ (Naypyidaw)\n2. कंबोडिया : नोम पेन्ह (Phnom Penh)\n3. लाओस : लुआंग प्रबांग (Luang Prabang)\n4. फिलीपींस : सेबू सिटी (Cebu City)\n5. वियतनाम : हनोई\nदेश और राजधानी के उपर्युक्त युग्मों में से कौन-से सही सुमेलित हैं?",
+   "en": "Consider the following pairs:\n1. Myanmar : Naypyidaw\n2. Cambodia : Phnom Penh\n3. Laos : Luang Prabang\n4. Philippines : Cebu City\n5. Vietnam : Hanoi\nWhich of the pairs of country and capital given above are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 5",
+    "en": "1, 2 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2, 4 और 5",
+    "en": "1, 2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 5",
+    "en": "2, 3 and 5 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "युग्म 1, 2 और 5 सही हैं: नेपीडॉ, नोम पेन्ह और हनोई क्रमशः दक्षिण-पूर्व एशिया के म्यांमार, कंबोडिया और वियतनाम की राजधानियाँ हैं। युग्म 3 गलत है: लाओस की राजधानी वियनतियाने (Vientiane) है; लुआंग प्रबांग उसका पुराना राजसी नगर है। युग्म 4 गलत है: फिलीपींस की राजधानी मनीला है।",
+   "en": "Pairs 1, 2 and 5 are correct: Naypyidaw, Phnom Penh and Hanoi are the capitals of Myanmar, Cambodia and Vietnam in South-East Asia. Pair 3 is incorrect: the capital of Laos is Vientiane; Luang Prabang is its former royal city. Pair 4 is incorrect: the capital of the Philippines is Manila."
+  }
+ },
+ {
+  "id": "WG-01-010",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. साइबेरिया के आंतरिक भाग में वार्षिक तापांतर बहुत अधिक होता है।\n2. साइबेरिया के आंतरिक भाग में अधिकांश वर्षण शीत ऋतु के महीनों में होता है।\n3. पूर्वी साइबेरिया के बड़े भाग के नीचे स्थायी रूप से जमी हुई भूमि (Permafrost) पाई जाती है।\n4. शीत ऋतु में अत्यंत निम्न तापमान के लिए प्रसिद्ध वर्खोयान्स्क (Verkhoyansk) पूर्वी साइबेरिया में है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The interior of Siberia has a very large annual range of temperature.\n2. Most of the precipitation in the interior of Siberia falls in the winter months.\n3. Large parts of eastern Siberia are underlain by permanently frozen ground.\n4. Verkhoyansk, known for its extremely low winter temperatures, lies in eastern Siberia.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 सही है: समुद्र के समकारी प्रभाव से दूर होने के कारण रूस के साइबेरिया के आंतरिक भाग में शीत ऋतु बहुत ठंडी और ग्रीष्म ऋतु अपेक्षाकृत गर्म होती है। कथन 2 गलत है: अधिकांश वर्षण ग्रीष्म ऋतु में होता है; शीत ऋतु उच्च वायुदाब के कारण शुष्क रहती है। कथन 3 सही है: पूर्वी साइबेरिया के बड़े भाग में स्थायी तुषार भूमि है। कथन 4 सही है: वर्खोयान्स्क रूस के साखा (याकुतिया) क्षेत्र में है।",
+   "en": "Statement 1 is correct: being far from the moderating sea, the interior of Siberia in Russia has very cold winters and fairly warm summers. Statement 2 is incorrect: most precipitation comes in summer; winter is dry under high pressure. Statement 3 is correct: permafrost covers much of eastern Siberia. Statement 4 is correct: Verkhoyansk is in the Sakha (Yakutia) region of Russia."
+  }
+ },
+ {
+  "id": "WG-01-011",
+  "q": {
+   "hi": "जापान के चार मुख्य द्वीपों का उत्तर से दक्षिण की ओर सही क्रम निम्नलिखित में से कौन-सा है?",
+   "en": "Which one of the following is the correct north-to-south order of the four main islands of Japan?"
+  },
+  "o": [
+   {
+    "hi": "होन्शू – होक्काइडो – क्यूशू – शिकोकू",
+    "en": "Honshu – Hokkaido – Kyushu – Shikoku"
+   },
+   {
+    "hi": "होक्काइडो – होन्शू – शिकोकू – क्यूशू",
+    "en": "Hokkaido – Honshu – Shikoku – Kyushu"
+   },
+   {
+    "hi": "होक्काइडो – शिकोकू – होन्शू – क्यूशू",
+    "en": "Hokkaido – Shikoku – Honshu – Kyushu"
+   },
+   {
+    "hi": "क्यूशू – शिकोकू – होन्शू – होक्काइडो",
+    "en": "Kyushu – Shikoku – Honshu – Hokkaido"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "जापान पूर्वी एशिया का एक द्वीपसमूह देश है। इसका सबसे उत्तरी मुख्य द्वीप होक्काइडो है, इसके बाद सबसे बड़ा द्वीप होन्शू है जिस पर राजधानी टोक्यो स्थित है। शिकोकू पश्चिमी होन्शू के दक्षिण में है और क्यूशू चारों में सबसे दक्षिणी है।",
+   "en": "Japan is an archipelago country of East Asia. Its northernmost main island is Hokkaido, followed by Honshu, the largest, on which the capital Tokyo stands. Shikoku lies south of western Honshu, and Kyushu is the southernmost of the four."
+  }
+ },
+ {
+  "id": "WG-01-012",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. कजाकिस्तान क्षेत्रफल की दृष्टि से विश्व का सबसे बड़ा स्थलरुद्ध देश है।\n2. कजाकिस्तान की राजधानी अल्माटी से उस नगर में स्थानांतरित की गई जिसे अब अस्ताना कहते हैं।\n3. कजाकिस्तान की स्थलीय सीमा ईरान से लगती है।\n4. कजाकिस्तान का तट काला सागर पर है।\nउपर्युक्त में से कौन-से कथन सही नहीं हैं?",
+   "en": "Consider the following statements:\n1. Kazakhstan is the largest landlocked country in the world by area.\n2. The capital of Kazakhstan was shifted from Almaty to the city now called Astana.\n3. Kazakhstan shares a land border with Iran.\n4. Kazakhstan has a coastline on the Black Sea.\nWhich of the statements given above are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 और 2 सही हैं: मध्य एशिया का कजाकिस्तान विश्व का सबसे बड़ा स्थलरुद्ध देश है और इसकी राजधानी 1997 में अल्माटी से हटाई गई। कथन 3 गलत है: इसके स्थलीय पड़ोसी रूस, चीन, किर्गिस्तान, उज्बेकिस्तान और तुर्कमेनिस्तान हैं; ईरान और इसके बीच तुर्कमेनिस्तान है। कथन 4 गलत है: इसका तट काला सागर पर नहीं, बल्कि आंतरिक जलराशि कैस्पियन सागर पर है।",
+   "en": "Statements 1 and 2 are correct: Kazakhstan in Central Asia is the world's largest landlocked country, and its capital was moved from Almaty in 1997. Statement 3 is incorrect: its land neighbours are Russia, China, Kyrgyzstan, Uzbekistan and Turkmenistan; Turkmenistan lies between it and Iran. Statement 4 is incorrect: its coast is on the Caspian Sea, an inland water body, not on the Black Sea."
+  }
+ },
+ {
+  "id": "WG-01-013",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. आर्मेनिया एक स्थलरुद्ध देश है।\n2. अजरबैजान का तट काला सागर पर है।\n3. त्बिलिसी (Tbilisi) आर्मेनिया की राजधानी है।\nउपर्युक्त में से कौन-से कथन सही नहीं हैं?",
+   "en": "Consider the following statements:\n1. Armenia is a landlocked country.\n2. Azerbaijan has a coastline on the Black Sea.\n3. Tbilisi is the capital of Armenia.\nWhich of the statements given above are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: दक्षिण काकेशस क्षेत्र के आर्मेनिया का कोई समुद्र तट नहीं है। कथन 2 गलत है: अजरबैजान कैस्पियन सागर पर है, जहाँ उसकी राजधानी बाकू स्थित है; काला सागर पर तट जॉर्जिया का है। कथन 3 गलत है: त्बिलिसी जॉर्जिया की राजधानी है, जबकि आर्मेनिया की राजधानी येरेवन है।",
+   "en": "Statement 1 is correct: Armenia, in the South Caucasus region, has no sea coast. Statement 2 is incorrect: Azerbaijan lies on the Caspian Sea, where its capital Baku stands; it is Georgia that has a Black Sea coast. Statement 3 is incorrect: Tbilisi is the capital of Georgia, while the capital of Armenia is Yerevan."
+  }
+ },
+ {
+  "id": "WG-01-014",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. नेपाल और भूटान की स्थलीय सीमा आपस में लगती है।\n2. बांग्लादेश की स्थलीय सीमा केवल भारत और म्यांमार से लगती है।\n3. भूटान की स्थलीय सीमा केवल भारत और चीन से लगती है।\n4. अफगानिस्तान एक स्थलरुद्ध देश है और सार्क (SAARC) का सदस्य है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Nepal and Bhutan share a common land border.\n2. Bangladesh has land borders only with India and Myanmar.\n3. Bhutan has land borders only with India and China.\n4. Afghanistan is a landlocked country and a member of SAARC.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "सभी चार",
+    "en": "All four"
+   },
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 गलत है: नेपाल और भूटान के बीच भारत का सिक्किम राज्य है, इसलिए दोनों की सीमा नहीं मिलती। कथन 2 सही है: बांग्लादेश तीन ओर से भारत से और दक्षिण-पूर्व में म्यांमार से घिरा है। कथन 3 सही है: भूटान भारत और चीन के बीच स्थित है। कथन 4 सही है: अफगानिस्तान का कोई समुद्र तट नहीं है और वह 2007 में सार्क का आठवाँ सदस्य बना। अतः तीन कथन सही हैं।",
+   "en": "Statement 1 is incorrect: the Indian state of Sikkim lies between Nepal and Bhutan, so they do not touch. Statement 2 is correct: Bangladesh is bordered by India on three sides and by Myanmar in the south-east. Statement 3 is correct: Bhutan lies between India and China. Statement 4 is correct: Afghanistan has no coast and joined SAARC in 2007 as its eighth member. So three statements are correct."
+  }
+ },
+ {
+  "id": "WG-01-015",
+  "q": {
+   "hi": "निम्नलिखित में से देशों के किस युग्म की स्थलीय सीमा इराक और सऊदी अरब दोनों से लगती है?",
+   "en": "Which one of the following pairs of countries shares land borders with both Iraq and Saudi Arabia?"
+  },
+  "o": [
+   {
+    "hi": "कतर और यमन",
+    "en": "Qatar and Yemen"
+   },
+   {
+    "hi": "सीरिया और जॉर्डन",
+    "en": "Syria and Jordan"
+   },
+   {
+    "hi": "ईरान और कुवैत",
+    "en": "Iran and Kuwait"
+   },
+   {
+    "hi": "जॉर्डन और कुवैत",
+    "en": "Jordan and Kuwait"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "पश्चिम एशिया के जॉर्डन और कुवैत, दोनों की सीमा इराक और सऊदी अरब दोनों से लगती है। सीरिया और ईरान की सीमा इराक से लगती है, पर सऊदी अरब से नहीं। कतर और यमन की सीमा सऊदी अरब से लगती है, पर इराक से नहीं।",
+   "en": "Jordan and Kuwait in West Asia each touch both Iraq and Saudi Arabia. Syria and Iran border Iraq but not Saudi Arabia. Qatar and Yemen border Saudi Arabia but not Iraq."
+  }
+ },
+ {
+  "id": "WG-01-016",
+  "q": {
+   "hi": "निम्नलिखित देशों पर विचार कीजिए:\n1. बांग्लादेश\n2. कंबोडिया\n3. लाओस\n4. वियतनाम\nउपर्युक्त में से किन देशों की स्थलीय सीमा म्यांमार से नहीं लगती है?",
+   "en": "Consider the following countries:\n1. Bangladesh\n2. Cambodia\n3. Laos\n4. Vietnam\nWhich of the countries given above do NOT share a land border with Myanmar?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "दक्षिण-पूर्व एशिया के म्यांमार की सीमा भारत, बांग्लादेश, चीन, लाओस और थाईलैंड से लगती है, इसलिए बांग्लादेश और लाओस इसके पड़ोसी हैं। कंबोडिया और वियतनाम की सीमा म्यांमार से नहीं लगती: बीच में थाईलैंड और लाओस हैं।",
+   "en": "Myanmar in South-East Asia is bordered by India, Bangladesh, China, Laos and Thailand, so Bangladesh and Laos are its neighbours. Cambodia and Vietnam do not touch Myanmar: Thailand and Laos lie in between."
+  }
+ },
+ {
+  "id": "WG-01-017",
+  "q": {
+   "hi": "देश और उसकी अर्थव्यवस्था की एक प्रमुख विशेषता के निम्नलिखित युग्मों पर विचार कीजिए:\n1. भूटान : जलविद्युत का निर्यात\n2. बांग्लादेश : सिले-सिलाए वस्त्रों का निर्यात\n3. मालदीव : पर्यटन और मत्स्यन\n4. सिंगापुर : पुनर्निर्यात (Entrepot) व्यापार\nउपर्युक्त में से कौन-से युग्म सही सुमेलित हैं?",
+   "en": "Consider the following pairs of country and a main feature of its economy:\n1. Bhutan : Export of hydroelectricity\n2. Bangladesh : Export of ready-made garments\n3. Maldives : Tourism and fishing\n4. Singapore : Entrepot (re-export) trade\nWhich of the pairs given above are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "चारों युग्म सही हैं। दक्षिण एशिया का भूटान मुख्यतः भारत को जलविद्युत बेचता है। सिले-सिलाए वस्त्र दक्षिण एशिया के बांग्लादेश का मुख्य निर्यात हैं। दक्षिण एशिया का द्वीपीय देश मालदीव मुख्यतः पर्यटन और मत्स्यन पर निर्भर है। प्रमुख समुद्री मार्ग पर स्थित दक्षिण-पूर्व एशिया का सिंगापुर वस्तुओं का आयात कर उनका पुनर्निर्यात करता है।",
+   "en": "All four pairs are correct. Bhutan in South Asia sells hydroelectricity mainly to India. Ready-made garments are the main export of Bangladesh in South Asia. The Maldives, an island country of South Asia, lives mainly on tourism and fishing. Singapore in South-East Asia, located on a major sea route, imports goods and re-exports them."
+  }
+ },
+ {
+  "id": "WG-01-018",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. उत्तर कोरिया एकमात्र देश है जिसके साथ दक्षिण कोरिया की स्थलीय सीमा लगती है।\n2. उत्तर कोरिया की स्थलीय सीमा चीन और रूस दोनों से लगती है।\n3. प्योंगयांग (Pyongyang) दक्षिण कोरिया की राजधानी है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. North Korea is the only country with which South Korea shares a land border.\n2. North Korea shares land borders with both China and Russia.\n3. Pyongyang is the capital of South Korea.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: दक्षिण कोरिया पूर्वी एशिया के कोरिया प्रायद्वीप के दक्षिणी भाग में है और इसकी अन्य दिशाओं में समुद्र है। कथन 2 सही है: उत्तर कोरिया की चीन के साथ लंबी और रूस के साथ बहुत छोटी सीमा है। कथन 3 गलत है: प्योंगयांग उत्तर कोरिया की राजधानी है; दक्षिण कोरिया की राजधानी सियोल (Seoul) है।",
+   "en": "Statement 1 is correct: South Korea occupies the southern part of the Korean Peninsula in East Asia and has sea on its other sides. Statement 2 is correct: North Korea has a long border with China and a very short one with Russia. Statement 3 is incorrect: Pyongyang is the capital of North Korea; the capital of South Korea is Seoul."
+  }
+ },
+ {
+  "id": "WG-01-019",
+  "q": {
+   "hi": "पुराने नाम और वर्तमान देश के निम्नलिखित युग्मों पर विचार कीजिए:\n1. स्याम (Siam) : थाईलैंड\n2. फारस (Persia) : इराक\n3. सीलोन (Ceylon) : श्रीलंका\n4. बर्मा : म्यांमार\n5. डच ईस्ट इंडीज : फिलीपींस\nउपर्युक्त में से कौन-से युग्म सही सुमेलित नहीं हैं?",
+   "en": "Consider the following pairs of old name and present country:\n1. Siam : Thailand\n2. Persia : Iraq\n3. Ceylon : Sri Lanka\n4. Burma : Myanmar\n5. Dutch East Indies : Philippines\nWhich of the pairs given above are NOT correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 5",
+    "en": "2 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 3 और 5",
+    "en": "3 and 5 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "युग्म 1, 3 और 4 सही हैं: स्याम, सीलोन और बर्मा क्रमशः थाईलैंड, श्रीलंका और म्यांमार के पुराने नाम हैं। युग्म 2 गलत है: फारस ईरान का पुराना नाम है; इराक का प्राचीन क्षेत्र मेसोपोटामिया कहलाता है। युग्म 5 गलत है: डच ईस्ट इंडीज आज का इंडोनेशिया है, जबकि फिलीपींस पहले स्पेन और फिर संयुक्त राज्य अमेरिका के अधीन था। ये सभी देश एशिया में हैं।",
+   "en": "Pairs 1, 3 and 4 are correct: Siam, Ceylon and Burma are the old names of Thailand, Sri Lanka and Myanmar. Pair 2 is incorrect: Persia is the old name of Iran; the old region of Iraq is called Mesopotamia. Pair 5 is incorrect: the Dutch East Indies became Indonesia, while the Philippines was under Spain and then the United States. All these countries are in Asia."
+  }
+ },
+ {
+  "id": "WG-01-020",
+  "q": {
+   "hi": "शीत ऋतु में एशिया के आंतरिक भाग से ठंडी और शुष्क पवनें चारों ओर के समुद्रों की ओर मुख्यतः किस कारण चलती हैं?",
+   "en": "In winter, cold and dry winds blow outwards from the interior of Asia towards the surrounding seas mainly because"
+  },
+  "o": [
+   {
+    "hi": "दक्षिण-पूर्वी व्यापारिक पवनों के विषुवत रेखा पार कर एशिया में आने के कारण",
+    "en": "the South-East Trade winds cross the Equator into Asia"
+   },
+   {
+    "hi": "साइबेरिया और मंगोलिया के ऊपर प्रबल उच्च वायुदाब क्षेत्र बनने के कारण",
+    "en": "a strong high-pressure area develops over Siberia and Mongolia"
+   },
+   {
+    "hi": "साइबेरिया और मंगोलिया के ऊपर गहरा निम्न वायुदाब क्षेत्र बनने के कारण",
+    "en": "a deep low-pressure area develops over Siberia and Mongolia"
+   },
+   {
+    "hi": "एशिया के चारों ओर के समुद्रों के स्थल से अधिक ठंडे हो जाने के कारण",
+    "en": "the seas around Asia become colder than the land"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "शीत ऋतु में एशिया का आंतरिक भाग महासागरों की तुलना में बहुत तेजी से ठंडा होता है। ठंडी और सघन वायु से साइबेरिया (रूस) और मंगोलिया के ऊपर प्रबल उच्च वायुदाब बनता है और वायु वहाँ से अपेक्षाकृत गर्म समुद्रों के निम्न वायुदाब की ओर बहती है। स्थल से चलने वाली यही पवनें शुष्क शीतकालीन मानसून हैं। स्थल पर निम्न वायुदाब और विषुवत रेखा पार करने वाली पवनें ग्रीष्म ऋतु की विशेषता हैं।",
+   "en": "In winter the interior of Asia cools much faster than the oceans. Cold, dense air builds a strong high-pressure cell over Siberia (Russia) and Mongolia, and air flows out from it towards lower pressure over the warmer seas. These land winds are the dry winter monsoon. Low pressure over land and the cross-Equator flow belong to the summer season."
+  }
+ },
+ {
+  "id": "WG-01-021",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. एशिया क्षेत्रफल और जनसंख्या दोनों की दृष्टि से सबसे बड़ा महाद्वीप है।\n2. एशिया के सभी देश पूर्णतः उत्तरी गोलार्ध में स्थित हैं।\n3. बेरिंग जलडमरूमध्य एशिया को उत्तर अमेरिका से अलग करता है।\n4. स्वेज स्थलसंधि (Isthmus of Suez) एशिया को अफ्रीका से जोड़ती है।\n5. लाल सागर एशिया को यूरोप से अलग करता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Asia is the largest continent both in area and in population.\n2. All the countries of Asia lie wholly in the Northern Hemisphere.\n3. The Bering Strait separates Asia from North America.\n4. The Isthmus of Suez joins Asia with Africa.\n5. The Red Sea separates Asia from Europe.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 3, 4 और 5",
+    "en": "1, 3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 3, 4 और 5",
+    "en": "3, 4 and 5 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: एशिया क्षेत्रफल और जनसंख्या दोनों में प्रथम है। कथन 2 गलत है: इंडोनेशिया का एक भाग और संपूर्ण तिमोर-लेस्ते विषुवत रेखा के दक्षिण में हैं। कथन 3 सही है: बेरिंग जलडमरूमध्य रूस और अलास्का (संयुक्त राज्य अमेरिका) के बीच है। कथन 4 सही है: मिस्र में स्थित यह स्थलसंधि एशिया और अफ्रीका के बीच स्थलीय कड़ी है। कथन 5 गलत है: लाल सागर एशिया के अरब प्रायद्वीप को यूरोप से नहीं, बल्कि अफ्रीका से अलग करता है।",
+   "en": "Statement 1 is correct: Asia ranks first in both area and population. Statement 2 is incorrect: part of Indonesia and the whole of Timor-Leste lie south of the Equator. Statement 3 is correct: the Bering Strait lies between Russia and Alaska (USA). Statement 4 is correct: the isthmus, in Egypt, is the land link between Asia and Africa. Statement 5 is incorrect: the Red Sea separates the Arabian Peninsula of Asia from Africa, not from Europe."
+  }
+ },
+ {
+  "id": "WG-01-022",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. इस्तांबुल तुर्किये की राजधानी है।\n2. अनातोलिया तुर्किये का एशियाई भाग है।\n3. तुर्किये की स्थलीय सीमा सीरिया और इराक दोनों से लगती है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Istanbul is the capital of Turkiye.\n2. Anatolia forms the Asian part of Turkiye.\n3. Turkiye shares land borders with both Syria and Iraq.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 गलत है: तुर्किये की राजधानी अंकारा है; इस्तांबुल इसका सबसे बड़ा नगर है जो आंशिक रूप से यूरोप में और आंशिक रूप से एशिया में है। कथन 2 सही है: अनातोलिया, जिसे एशिया माइनर भी कहते हैं, देश का विशाल एशियाई भाग है। कथन 3 सही है: पश्चिम एशिया में सीरिया और इराक इसकी दक्षिणी सीमा पर स्थित हैं।",
+   "en": "Statement 1 is incorrect: the capital of Turkiye is Ankara; Istanbul is its largest city and lies partly in Europe and partly in Asia. Statement 2 is correct: Anatolia, also called Asia Minor, is the large Asian part of the country. Statement 3 is correct: Syria and Iraq lie along its southern border in West Asia."
+  }
+ },
+ {
+  "id": "WG-01-023",
+  "q": {
+   "hi": "निम्नलिखित देशों पर विचार कीजिए:\n1. श्रीलंका\n2. तिमोर-लेस्ते\n3. मालदीव\n4. फिलीपींस\n5. जापान\nउपर्युक्त में से कितने देशों की किसी भी अन्य देश के साथ स्थलीय सीमा नहीं है?",
+   "en": "Consider the following countries:\n1. Sri Lanka\n2. Timor-Leste\n3. Maldives\n4. Philippines\n5. Japan\nHow many of the above countries have NO land border with any other country?"
+  },
+  "o": [
+   {
+    "hi": "केवल चार",
+    "en": "Only four"
+   },
+   {
+    "hi": "सभी पाँच",
+    "en": "All five"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "दक्षिण एशिया के श्रीलंका और मालदीव, दक्षिण-पूर्व एशिया का फिलीपींस तथा पूर्वी एशिया का जापान ऐसे द्वीपीय देश हैं जिनका कोई स्थलीय पड़ोसी नहीं है। तिमोर-लेस्ते तिमोर द्वीप के केवल पूर्वी भाग में है और इसकी स्थलीय सीमा इंडोनेशिया से लगती है, जिसके पास द्वीप का पश्चिमी भाग है। अतः चार देशों की कोई स्थलीय सीमा नहीं है।",
+   "en": "Sri Lanka and the Maldives in South Asia, the Philippines in South-East Asia and Japan in East Asia are island countries with no land neighbour. Timor-Leste occupies only the eastern part of Timor Island and shares a land border with Indonesia, which holds the western part. So four of the countries have no land border."
+  }
+ },
+ {
+  "id": "WG-01-024",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. साइबेरिया का टैगा मुख्यतः चीड़, स्प्रूस और लार्च जैसे शंकुधारी वृक्षों से बना है।\n2. म्यांमार के सागौन (Teak) वन उष्णकटिबंधीय सदाबहार वन हैं।\n3. पूर्वी साइबेरिया के लार्च वृक्षों की पत्तियाँ पूरी शीत ऋतु में बनी रहती हैं।\nउपर्युक्त में से कौन-से कथन सही नहीं हैं?",
+   "en": "Consider the following statements:\n1. The taiga of Siberia is made up mainly of coniferous trees such as pine, spruce and larch.\n2. The teak forests of Myanmar are tropical evergreen forests.\n3. The larch trees of eastern Siberia keep their needles throughout the winter.\nWhich of the statements given above are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 सही है: रूस का टैगा मुलायम लकड़ी वाले शंकुधारी वनों की पेटी है। कथन 2 गलत है: सागौन उष्णकटिबंधीय पर्णपाती (मानसूनी) वनों का वृक्ष है; दक्षिण-पूर्व एशिया के म्यांमार में यह शुष्क ऋतु में अपनी पत्तियाँ गिरा देता है। कथन 3 गलत है: लार्च एक पर्णपाती शंकुधारी वृक्ष है; यह शीत ऋतु से पहले अपनी सुई जैसी पत्तियाँ गिरा देता है, जिससे वह पूर्वी साइबेरिया की कठोर ठंड और शुष्कता सह पाता है।",
+   "en": "Statement 1 is correct: the taiga of Russia is a belt of softwood coniferous forest. Statement 2 is incorrect: teak is a tree of the tropical deciduous (monsoon) forests; in Myanmar, in South-East Asia, it sheds its leaves in the dry season. Statement 3 is incorrect: larch is a deciduous conifer; it sheds its needles before winter, which helps it survive the severe cold and dryness of eastern Siberia."
+  }
+ },
+ {
+  "id": "WG-01-025",
+  "q": {
+   "hi": "निम्नलिखित में से कौन-सा दक्षिण-पूर्व एशिया का एकमात्र स्थलरुद्ध देश है?",
+   "en": "Which one of the following is the only landlocked country of South-East Asia?"
+  },
+  "o": [
+   {
+    "hi": "कंबोडिया",
+    "en": "Cambodia"
+   },
+   {
+    "hi": "म्यांमार",
+    "en": "Myanmar"
+   },
+   {
+    "hi": "लाओस",
+    "en": "Laos"
+   },
+   {
+    "hi": "थाईलैंड",
+    "en": "Thailand"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "लाओस का कोई समुद्र तट नहीं है; यह चीन, वियतनाम, कंबोडिया, थाईलैंड और म्यांमार से घिरा है। कंबोडिया और थाईलैंड के तट थाईलैंड की खाड़ी पर हैं, तथा म्यांमार का तट बंगाल की खाड़ी और अंडमान सागर पर है।",
+   "en": "Laos has no sea coast; it is enclosed by China, Vietnam, Cambodia, Thailand and Myanmar. Cambodia and Thailand have coasts on the Gulf of Thailand, and Myanmar has a coast on the Bay of Bengal and the Andaman Sea."
+  }
+ },
+ {
+  "id": "WG-01-026",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. विषुवत रेखा इंडोनेशिया के भूभाग से होकर गुजरती है।\n2. सिंगापुर विषुवत रेखा के दक्षिण में स्थित है।\n3. मालदीव के द्वीप विषुवत रेखा के दोनों ओर स्थित हैं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The Equator passes through the territory of Indonesia.\n2. Singapore lies to the south of the Equator.\n3. The islands of the Maldives lie on both sides of the Equator.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: विषुवत रेखा दक्षिण-पूर्व एशिया के इंडोनेशिया में सुमात्रा, बोर्नियो और सुलावेसी से गुजरती है। कथन 2 गलत है: सिंगापुर विषुवत रेखा से 1° से कुछ अधिक उत्तर में है। कथन 3 सही है: दक्षिण एशिया के मालदीव के अधिकांश प्रवाल द्वीप उत्तरी गोलार्ध में हैं, पर सुदूर दक्षिण का अड्डू एटॉल (Addu Atoll) दक्षिणी गोलार्ध में है।",
+   "en": "Statement 1 is correct: the Equator crosses Sumatra, Borneo and Sulawesi in Indonesia, in South-East Asia. Statement 2 is incorrect: Singapore lies a little more than 1° north of the Equator. Statement 3 is correct: most atolls of the Maldives in South Asia are in the Northern Hemisphere, but Addu Atoll in the far south is in the Southern Hemisphere."
+  }
+ },
+ {
+  "id": "WG-01-027",
+  "q": {
+   "hi": "निम्नलिखित देशों पर विचार कीजिए:\n1. लाओस\n2. थाईलैंड\n3. किर्गिस्तान\n4. उज्बेकिस्तान\nउपर्युक्त में से किन देशों की स्थलीय सीमा चीन से लगती है?",
+   "en": "Consider the following countries:\n1. Laos\n2. Thailand\n3. Kyrgyzstan\n4. Uzbekistan\nWhich of the countries given above share a land border with China?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "दक्षिण-पूर्व एशिया के लाओस और मध्य एशिया के किर्गिस्तान की स्थलीय सीमा चीन से लगती है। थाईलैंड की नहीं लगती: चीन और इसके बीच लाओस और म्यांमार हैं। उज्बेकिस्तान की भी नहीं लगती: मध्य एशिया के कजाकिस्तान, किर्गिस्तान और ताजिकिस्तान ही चीन से लगते हैं।",
+   "en": "Laos in South-East Asia and Kyrgyzstan in Central Asia share land borders with China. Thailand does not: Laos and Myanmar lie between it and China. Uzbekistan does not: Kazakhstan, Kyrgyzstan and Tajikistan are the Central Asian countries that touch China."
+  }
+ },
+ {
+  "id": "WG-01-028",
+  "q": {
+   "hi": "निम्नलिखित में से कौन-सा एशियाई देश पूर्णतः दक्षिणी गोलार्ध में स्थित है?",
+   "en": "Which one of the following Asian countries lies wholly in the Southern Hemisphere?"
+  },
+  "o": [
+   {
+    "hi": "इंडोनेशिया",
+    "en": "Indonesia"
+   },
+   {
+    "hi": "फिलीपींस",
+    "en": "Philippines"
+   },
+   {
+    "hi": "तिमोर-लेस्ते",
+    "en": "Timor-Leste"
+   },
+   {
+    "hi": "ब्रुनेई",
+    "en": "Brunei"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "दक्षिण-पूर्व एशिया का तिमोर-लेस्ते, जिसकी राजधानी दिली है, लगभग 8° से 9.5° दक्षिणी अक्षांश पर, पूर्णतः विषुवत रेखा के दक्षिण में है। इंडोनेशिया विषुवत रेखा के दोनों ओर फैला है। ब्रुनेई और फिलीपींस पूर्णतः उत्तरी गोलार्ध में हैं।",
+   "en": "Timor-Leste in South-East Asia, with its capital at Dili, lies at about 8° to 9.5° south latitude, wholly south of the Equator. Indonesia lies on both sides of the Equator. Brunei and the Philippines lie wholly in the Northern Hemisphere."
+  }
+ },
+ {
+  "id": "WG-01-029",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. मंगोलिया की स्थलीय सीमा केवल दो देशों, रूस और चीन, से लगती है।\n2. उलानबटोर (Ulaanbaatar) मंगोलिया की राजधानी है।\n3. मंगोलिया एक स्थलरुद्ध देश है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Mongolia has land borders with only two countries, Russia and China.\n2. Ulaanbaatar is the capital of Mongolia.\n3. Mongolia is a landlocked country.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "तीनों कथन सही हैं। मंगोलिया पूर्वी एशिया का स्थलरुद्ध देश है जिसके उत्तर में रूस और दक्षिण में चीन है; इसकी सीमा कजाकिस्तान से नहीं लगती। इसकी राजधानी और सबसे बड़ा नगर उलानबटोर है। इसका कोई समुद्र तट नहीं है: पीला सागर और इसके बीच चीन का भूभाग है।",
+   "en": "All three statements are correct. Mongolia is a landlocked country of East Asia with Russia to the north and China to the south; it does not touch Kazakhstan. Its capital and largest city is Ulaanbaatar. It has no sea coast: Chinese territory separates it from the Yellow Sea."
+  }
+ },
+ {
+  "id": "WG-01-030",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n1. ओमान : मस्कट\n2. संयुक्त अरब अमीरात : दुबई\n3. बहरीन : मनामा\n4. कतर : दोहा\nदेश और राजधानी के उपर्युक्त युग्मों में से कौन-से सही सुमेलित हैं?",
+   "en": "Consider the following pairs:\n1. Oman : Muscat\n2. United Arab Emirates : Dubai\n3. Bahrain : Manama\n4. Qatar : Doha\nWhich of the pairs of country and capital given above are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "युग्म 1, 3 और 4 सही हैं: मस्कट, मनामा और दोहा क्रमशः पश्चिम एशिया के ओमान, बहरीन और कतर की राजधानियाँ हैं। युग्म 2 गलत है: संयुक्त अरब अमीरात की राजधानी अबू धाबी है; दुबई इसका सबसे बड़ा नगर तथा व्यापार और हवाई परिवहन का प्रमुख केंद्र है।",
+   "en": "Pairs 1, 3 and 4 are correct: Muscat, Manama and Doha are the capitals of Oman, Bahrain and Qatar in West Asia. Pair 2 is incorrect: the capital of the United Arab Emirates is Abu Dhabi; Dubai is its largest city and a major trade and air-transport centre."
+  }
+ },
+ {
+  "id": "WG-01-031",
+  "q": {
+   "hi": "निम्नलिखित देशों पर विचार कीजिए:\n1. सीरिया\n2. आर्मेनिया\n3. तुर्कमेनिस्तान\n4. जॉर्जिया\n5. अजरबैजान\nउपर्युक्त में से किन देशों की स्थलीय सीमा ईरान से लगती है?",
+   "en": "Consider the following countries:\n1. Syria\n2. Armenia\n3. Turkmenistan\n4. Georgia\n5. Azerbaijan\nWhich of the countries given above share a land border with Iran?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 3, 4 और 5",
+    "en": "2, 3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 3, 4 और 5",
+    "en": "3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 5",
+    "en": "1, 2 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 5",
+    "en": "2, 3 and 5 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "पश्चिम एशिया के ईरान की स्थलीय सीमा पश्चिम में तुर्किये और इराक, उत्तर-पश्चिम में आर्मेनिया और अजरबैजान, उत्तर-पूर्व में तुर्कमेनिस्तान तथा पूर्व में अफगानिस्तान और पाकिस्तान से लगती है। अतः 2, 3 और 5 इसके पड़ोसी हैं। सीरिया की सीमा इससे नहीं लगती: बीच में इराक और तुर्किये हैं। जॉर्जिया की भी नहीं लगती: बीच में आर्मेनिया और अजरबैजान हैं।",
+   "en": "Iran in West Asia has land borders with Turkiye and Iraq in the west, Armenia and Azerbaijan in the north-west, Turkmenistan in the north-east, and Afghanistan and Pakistan in the east. So 2, 3 and 5 are its neighbours. Syria does not touch it: Iraq and Turkiye lie in between. Georgia does not touch it: Armenia and Azerbaijan lie in between."
+  }
+ },
+ {
+  "id": "WG-01-032",
+  "q": {
+   "hi": "म्यांमार के मध्यवर्ती मैदान में स्थित मांडले में म्यांमार के तट की तुलना में बहुत कम वर्षा होती है। इसका मुख्य कारण क्या है?",
+   "en": "Mandalay, in the central plain of Myanmar, receives much less rainfall than the Myanmar coast. The main reason is that"
+  },
+  "o": [
+   {
+    "hi": "म्यांमार के तट के साथ ठंडी महासागरीय धारा बहती है",
+    "en": "a cold ocean current flows along the Myanmar coast"
+   },
+   {
+    "hi": "दक्षिण-पश्चिम मानसून म्यांमार तक नहीं पहुँचता है",
+    "en": "the South-West Monsoon does not reach Myanmar"
+   },
+   {
+    "hi": "यह वर्ष भर पछुआ पवनों की पेटी में रहता है",
+    "en": "it lies in the belt of the westerlies throughout the year"
+   },
+   {
+    "hi": "यह अराकान योमा श्रेणी के वृष्टि छाया क्षेत्र में स्थित है",
+    "en": "it lies in the rain shadow of the Arakan Yoma range"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "बंगाल की खाड़ी से आने वाला दक्षिण-पश्चिम मानसून म्यांमार में अराकान योमा के पश्चिमी, पवनाभिमुख ढाल पर बहुत भारी वर्षा करता है। श्रेणी पार करने के बाद वायु नीचे उतरकर शुष्क हो जाती है, इसलिए मांडले के आसपास का मध्यवर्ती मैदान देश का 'शुष्क क्षेत्र' (Dry Zone) बनता है। दक्षिण-पूर्व एशिया के म्यांमार की जलवायु उष्णकटिबंधीय मानसूनी है; यह पछुआ पवनों की पेटी में नहीं है और इसके तट पर कोई ठंडी धारा नहीं है।",
+   "en": "The South-West Monsoon from the Bay of Bengal gives very heavy rain on the western, windward side of the Arakan Yoma in Myanmar. After crossing the range the air descends and dries, so the central plain around Mandalay forms the 'Dry Zone' of the country. Myanmar, in South-East Asia, has a tropical monsoon climate; it is not in the westerly belt and has no cold current on its coast."
+  }
+ },
+ {
+  "id": "WG-01-033",
+  "q": {
+   "hi": "पश्चिम एशिया के निम्नलिखित देशों पर विचार कीजिए:\n1. लेबनान\n2. सीरिया\n3. जॉर्डन\n4. इजराइल\n5. इराक\nउपर्युक्त में से किन देशों का तट भूमध्य सागर पर है?",
+   "en": "Consider the following countries of West Asia:\n1. Lebanon\n2. Syria\n3. Jordan\n4. Israel\n5. Iraq\nWhich of the countries given above have a coastline on the Mediterranean Sea?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2, 4 और 5",
+    "en": "1, 2, 4 and 5 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "पश्चिम एशिया के लेबनान, सीरिया और इजराइल भूमध्य सागर के पूर्वी तट पर हैं, इसलिए 1, 2 और 4 सही हैं। जॉर्डन का एकमात्र समुद्र तट लाल सागर की शाखा अकाबा की खाड़ी पर है। इराक का एकमात्र समुद्र तट फारस की खाड़ी पर एक छोटा-सा भाग है।",
+   "en": "Lebanon, Syria and Israel in West Asia lie on the eastern shore of the Mediterranean Sea, so 1, 2 and 4 are right. Jordan's only sea coast is on the Gulf of Aqaba, an arm of the Red Sea. Iraq's only sea coast is a short stretch on the Persian Gulf."
+  }
+ },
+ {
+  "id": "WG-01-034",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. सऊदी अरब का तट लाल सागर और फारस की खाड़ी दोनों पर है।\n2. सऊदी अरब एकमात्र देश है जिसके साथ कतर की स्थलीय सीमा लगती है।\n3. द्वीपीय देश बहरीन एक सेतुमार्ग (Causeway) द्वारा सऊदी अरब से जुड़ा है।\n4. सऊदी अरब की स्थलीय सीमा सीरिया से लगती है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Saudi Arabia has coastlines on both the Red Sea and the Persian Gulf.\n2. Saudi Arabia is the only country with which Qatar shares a land border.\n3. The island country of Bahrain is connected with Saudi Arabia by a causeway.\n4. Saudi Arabia shares a land border with Syria.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: पश्चिम एशिया का सऊदी अरब पश्चिम में लाल सागर से पूर्व में फारस की खाड़ी तक फैला है। कथन 2 सही है: कतर प्रायद्वीप मुख्य भूमि से केवल सऊदी अरब पर जुड़ता है। कथन 3 सही है: किंग फहद सेतुमार्ग बहरीन को सऊदी अरब से जोड़ता है। कथन 4 गलत है: इसके स्थलीय पड़ोसी जॉर्डन, इराक, कुवैत, कतर, संयुक्त अरब अमीरात, ओमान और यमन हैं; सीरिया और इसके बीच जॉर्डन और इराक हैं।",
+   "en": "Statement 1 is correct: Saudi Arabia, in West Asia, stretches from the Red Sea in the west to the Persian Gulf in the east. Statement 2 is correct: the Qatar peninsula joins the mainland only at Saudi Arabia. Statement 3 is correct: the King Fahd Causeway links Bahrain with Saudi Arabia. Statement 4 is incorrect: its land neighbours are Jordan, Iraq, Kuwait, Qatar, the United Arab Emirates, Oman and Yemen; Jordan and Iraq separate it from Syria."
+  }
+ },
+ {
+  "id": "WG-01-035",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. थाईलैंड कभी किसी यूरोपीय शक्ति का उपनिवेश नहीं बना।\n2. थाईलैंड की स्थलीय सीमा वियतनाम से लगती है।\n3. थाईलैंड की दक्षिणी स्थलीय सीमा मलेशिया से लगती है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Thailand was never made a colony by any European power.\n2. Thailand shares a land border with Vietnam.\n3. Thailand shares its southern land border with Malaysia.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 सही है: थाईलैंड (पूर्व नाम स्याम) पश्चिम और दक्षिण के ब्रिटिश क्षेत्रों तथा पूर्व के फ्रांसीसी क्षेत्र के बीच स्वतंत्र बना रहा। कथन 2 गलत है: थाईलैंड के पड़ोसी म्यांमार, लाओस, कंबोडिया और मलेशिया हैं; वियतनाम और इसके बीच लाओस और कंबोडिया हैं। कथन 3 सही है: थाईलैंड और मलेशिया मलय प्रायद्वीप पर मिलते हैं। ये सभी देश दक्षिण-पूर्व एशिया में हैं।",
+   "en": "Statement 1 is correct: Thailand (formerly Siam) stayed independent between British territory on the west and south and French territory on the east. Statement 2 is incorrect: Thailand's neighbours are Myanmar, Laos, Cambodia and Malaysia; Laos and Cambodia separate it from Vietnam. Statement 3 is correct: Thailand and Malaysia meet on the Malay Peninsula. All these countries are in South-East Asia."
+  }
+ },
+ {
+  "id": "WG-01-036",
+  "q": {
+   "hi": "राजधानी नगरों का पश्चिम से पूर्व की ओर सही क्रम निम्नलिखित में से कौन-सा है?",
+   "en": "Which one of the following is the correct west-to-east order of capital cities?"
+  },
+  "o": [
+   {
+    "hi": "काबुल – तेहरान – बगदाद – अंकारा",
+    "en": "Kabul – Tehran – Baghdad – Ankara"
+   },
+   {
+    "hi": "अंकारा – बगदाद – तेहरान – काबुल",
+    "en": "Ankara – Baghdad – Tehran – Kabul"
+   },
+   {
+    "hi": "बगदाद – अंकारा – तेहरान – काबुल",
+    "en": "Baghdad – Ankara – Tehran – Kabul"
+   },
+   {
+    "hi": "अंकारा – तेहरान – बगदाद – काबुल",
+    "en": "Ankara – Tehran – Baghdad – Kabul"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "तुर्किये की राजधानी अंकारा लगभग 33° पू., इराक की राजधानी बगदाद लगभग 44° पू., ईरान की राजधानी तेहरान लगभग 51° पू. और अफगानिस्तान की राजधानी काबुल लगभग 69° पू. पर है। अतः यह क्रम एशिया में इन चारों देशों की पश्चिम से पूर्व की स्थिति के अनुसार है।",
+   "en": "Ankara, the capital of Turkiye, lies at about 33° E; Baghdad, the capital of Iraq, at about 44° E; Tehran, the capital of Iran, at about 51° E; and Kabul, the capital of Afghanistan, at about 69° E. So the order follows the position of the four countries from west to east in Asia."
+  }
+ },
+ {
+  "id": "WG-01-037",
+  "q": {
+   "hi": "निम्नलिखित देशों पर विचार कीजिए:\n1. वियतनाम\n2. लाओस\n3. म्यांमार\n4. कंबोडिया\nउपर्युक्त में से कौन-से देश पूर्ववर्ती फ्रांसीसी हिंदचीन (French Indochina) के भाग थे?",
+   "en": "Consider the following countries:\n1. Vietnam\n2. Laos\n3. Myanmar\n4. Cambodia\nWhich of the countries given above were parts of the former French Indochina?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "फ्रांसीसी हिंदचीन में मुख्यभूमि दक्षिण-पूर्व एशिया के पूर्वी भाग के वर्तमान वियतनाम, लाओस और कंबोडिया शामिल थे। अतः 1, 2 और 4 सही हैं। म्यांमार (बर्मा) इसका भाग नहीं था: वह ब्रिटिश शासन के अधीन था।",
+   "en": "French Indochina covered the present Vietnam, Laos and Cambodia in the eastern part of mainland South-East Asia. So 1, 2 and 4 are right. Myanmar (Burma) was not a part of it: it was under British rule."
+  }
+ },
+ {
+  "id": "WG-01-038",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. दक्षिण चीन सागर प्रायद्वीपीय मलेशिया को पूर्वी मलेशिया से अलग करता है।\n2. मलेशिया के सबा और सरावाक राज्य सुमात्रा द्वीप पर स्थित हैं।\n3. पुत्रजया (Putrajaya) मलेशिया का संघीय प्रशासनिक केंद्र है।\n4. मलेशिया की स्थलीय सीमा थाईलैंड और इंडोनेशिया दोनों से लगती है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements:\n1. The South China Sea separates Peninsular Malaysia from East Malaysia.\n2. The Malaysian states of Sabah and Sarawak are on the island of Sumatra.\n3. Putrajaya is the federal administrative centre of Malaysia.\n4. Malaysia shares land borders with both Thailand and Indonesia.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 4",
+    "en": "4 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: दक्षिण-पूर्व एशिया के मलेशिया के दोनों भाग दक्षिण चीन सागर के दो ओर स्थित हैं। कथन 2 गलत है: सबा और सरावाक बोर्नियो द्वीप के उत्तरी भाग में हैं; सुमात्रा इंडोनेशिया का द्वीप है। कथन 3 सही है: पुत्रजया में संघीय सरकार के कार्यालय हैं, जबकि राजधानी कुआलालंपुर है। कथन 4 सही है: मलेशिया की सीमा मलय प्रायद्वीप पर थाईलैंड से और बोर्नियो पर इंडोनेशिया से लगती है।",
+   "en": "Statement 1 is correct: the two parts of Malaysia, in South-East Asia, lie on opposite sides of the South China Sea. Statement 2 is incorrect: Sabah and Sarawak are in the north of Borneo; Sumatra belongs to Indonesia. Statement 3 is correct: Putrajaya houses the federal government offices, while Kuala Lumpur is the capital. Statement 4 is correct: Malaysia meets Thailand on the Malay Peninsula and Indonesia on Borneo."
+  }
+ },
+ {
+  "id": "WG-01-039",
+  "q": {
+   "hi": "क्षेत्र और जलवायु प्रकार के निम्नलिखित युग्मों पर विचार कीजिए:\n1. मलय प्रायद्वीप : विषुवतीय\n2. लेबनान का तट : भूमध्यसागरीय\n3. मध्य थाईलैंड : शीत शीतोष्ण महाद्वीपीय\n4. दक्षिण-पूर्वी चीन : उष्ण शीतोष्ण पूर्वी सीमांत (चीन तुल्य)\nउपर्युक्त में से कौन-से युग्म सही सुमेलित हैं?",
+   "en": "Consider the following pairs of region and type of climate:\n1. Malay Peninsula : Equatorial\n2. Coast of Lebanon : Mediterranean\n3. Central Thailand : Cool temperate continental\n4. South-eastern China : Warm temperate eastern margin (China type)\nWhich of the pairs given above are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "युग्म 1 सही है: दक्षिण-पूर्व एशिया का मलय प्रायद्वीप लगभग वर्ष भर गर्म और वर्षायुक्त रहता है और यहाँ प्रायः संवहनीय वर्षा होती है। युग्म 2 सही है: पश्चिम एशिया के लेबनान के तट पर शीत ऋतु मृदु और आर्द्र तथा ग्रीष्म ऋतु शुष्क होती है। युग्म 3 गलत है: मध्य थाईलैंड की जलवायु उष्णकटिबंधीय मानसूनी है, जिसमें ग्रीष्म आर्द्र और शीत ऋतु शुष्क होती है। युग्म 4 सही है: पूर्वी एशिया के दक्षिण-पूर्वी चीन में ग्रीष्म ऋतु गर्म और आर्द्र तथा शीत ऋतु मृदु होती है।",
+   "en": "Pair 1 is correct: the Malay Peninsula in South-East Asia is hot and rainy almost all the year, often with convectional rain. Pair 2 is correct: the coast of Lebanon in West Asia has mild, wet winters and dry summers. Pair 3 is incorrect: central Thailand has a tropical monsoon climate with a wet summer and dry winter. Pair 4 is correct: south-eastern China, in East Asia, has hot, wet summers and mild winters."
+  }
+ },
+ {
+  "id": "WG-01-040",
+  "q": {
+   "hi": "जापान के होन्शू द्वीप के पश्चिमी तट पर शीत ऋतु में भारी हिमपात मुख्यतः किस कारण होता है?",
+   "en": "The western coast of Honshu Island in Japan receives heavy snowfall in winter mainly because"
+  },
+  "o": [
+   {
+    "hi": "दक्षिण-पूर्वी मानसून शीत ऋतु में प्रशांत महासागर से नमी लाता है",
+    "en": "the South-East Monsoon brings moisture from the Pacific Ocean in winter"
+   },
+   {
+    "hi": "इस तट के साथ ठंडी ओयाशियो धारा बहती है",
+    "en": "the cold Oyashio Current flows along this coast"
+   },
+   {
+    "hi": "एशिया की मुख्य भूमि से आने वाली उत्तर-पश्चिमी पवनें जापान सागर से नमी ग्रहण कर लेती हैं",
+    "en": "north-west winds from the Asian mainland pick up moisture over the Sea of Japan"
+   },
+   {
+    "hi": "फिलीपीन सागर से आने वाले टाइफून हर शीत ऋतु में इस तट से टकराते हैं",
+    "en": "typhoons from the Philippine Sea strike this coast every winter"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "शीत ऋतु में साइबेरिया के उच्च वायुदाब क्षेत्र से ठंडी और शुष्क पवनें जापान की ओर चलती हैं। अपेक्षाकृत गर्म जापान सागर को पार करते समय ये नमी ग्रहण करती हैं और होन्शू के पर्वतों पर ऊपर उठकर पश्चिमी भाग में भारी हिमपात करती हैं। टोक्यो वाला पूर्वी भाग उस समय शुष्क और धूप वाला रहता है। दक्षिण-पूर्वी मानसून ग्रीष्म ऋतु में आता है और ओयाशियो धारा उत्तरी जापान के प्रशांत तट के साथ बहती है।",
+   "en": "In winter cold, dry winds blow from the Siberian high-pressure area towards Japan. While crossing the relatively warm Sea of Japan they pick up moisture, and on rising over the mountains of Honshu they drop it as heavy snow on the western side. The eastern side, around Tokyo, then stays dry and sunny. The South-East Monsoon belongs to summer, and the Oyashio flows along the Pacific coast of northern Japan."
+  }
+ },
+ {
+  "id": "WG-01-041",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. उज्बेकिस्तान दोहरा स्थलरुद्ध (Doubly landlocked) देश है।\n2. उज्बेकिस्तान की स्थलीय सीमा मध्य एशिया के अन्य चारों गणराज्यों से लगती है।\n3. उज्बेकिस्तान की स्थलीय सीमा रूस से लगती है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Uzbekistan is a doubly landlocked country.\n2. Uzbekistan shares land borders with all the other four Central Asian republics.\n3. Uzbekistan shares a land border with Russia.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 सही है: उज्बेकिस्तान के सभी पड़ोसी देश स्वयं स्थलरुद्ध हैं, इसलिए खुले समुद्र तक पहुँचने के लिए कम-से-कम दो देश पार करने पड़ते हैं। कथन 2 सही है: इसकी सीमा कजाकिस्तान, किर्गिस्तान, ताजिकिस्तान और तुर्कमेनिस्तान से तथा अफगानिस्तान से भी लगती है। कथन 3 गलत है: उज्बेकिस्तान और रूस के बीच कजाकिस्तान स्थित है।",
+   "en": "Statement 1 is correct: all the neighbours of Uzbekistan are themselves landlocked, so one must cross at least two countries to reach the open sea. Statement 2 is correct: it touches Kazakhstan, Kyrgyzstan, Tajikistan and Turkmenistan, and also Afghanistan. Statement 3 is incorrect: Kazakhstan lies between Uzbekistan and Russia."
+  }
+ },
+ {
+  "id": "WG-01-042",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. संयुक्त राष्ट्र के अनुमानों के अनुसार भारत 2023 में चीन को पीछे छोड़कर सर्वाधिक जनसंख्या वाला देश बना।\n2. इंडोनेशिया में जावा का जनघनत्व कालीमंतन से बहुत अधिक है।\n3. मंगोलिया विश्व के सबसे विरल जनसंख्या वाले देशों में से एक है।\n4. चीन की अधिकांश जनसंख्या देश के पश्चिमी भाग में रहती है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements:\n1. According to United Nations estimates, India overtook China in 2023 to become the most populous country.\n2. In Indonesia, Java is far more densely populated than Kalimantan.\n3. Mongolia is one of the most sparsely populated countries of the world.\n4. Most of the population of China lives in the western part of the country.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 4",
+    "en": "4 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: संयुक्त राष्ट्र के अनुमानों के अनुसार दक्षिण एशिया का भारत 2023 में चीन से आगे निकला। कथन 2 सही है: जावा में उपजाऊ ज्वालामुखी मिट्टी, बड़े नगर और उद्योग हैं, जबकि कालीमंतन (इंडोनेशियाई बोर्नियो) का बड़ा भाग वनाच्छादित है। कथन 3 सही है: पूर्वी एशिया का मंगोलिया विशाल, शुष्क और ठंडा देश है, जहाँ जनसंख्या कम है। कथन 4 गलत है: चीन के अधिकांश लोग पूर्व के आर्द्र मैदानों, नदी घाटियों और तट पर रहते हैं; पश्चिमी भाग शुष्क और पर्वतीय है।",
+   "en": "Statement 1 is correct: India, in South Asia, passed China in 2023 by United Nations estimates. Statement 2 is correct: Java has fertile volcanic soil, big cities and industry, while Kalimantan (Indonesian Borneo) is largely forested. Statement 3 is correct: Mongolia in East Asia is large, dry and cold, with few people. Statement 4 is incorrect: most people of China live in the humid eastern plains, river valleys and coast; the west is dry and mountainous."
+  }
+ },
+ {
+  "id": "WG-01-043",
+  "q": {
+   "hi": "बंदरगाह नगर और देश के निम्नलिखित युग्मों पर विचार कीजिए:\n1. बसरा : ईरान\n2. बुसान : दक्षिण कोरिया\n3. सुराबाया : इंडोनेशिया\n4. अदन : ओमान\n5. इजमिर (Izmir) : सीरिया\nउपर्युक्त युग्मों में से कितने सही सुमेलित हैं?",
+   "en": "Consider the following pairs of port city and country:\n1. Basra : Iran\n2. Busan : South Korea\n3. Surabaya : Indonesia\n4. Aden : Oman\n5. Izmir : Syria\nHow many of the above pairs are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल चार",
+    "en": "Only four"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "युग्म 2 और 3 सही हैं: बुसान पूर्वी एशिया के दक्षिण कोरिया का और सुराबाया दक्षिण-पूर्व एशिया के इंडोनेशिया में जावा द्वीप का बंदरगाह है। युग्म 1 गलत है: बसरा दक्षिणी इराक में है। युग्म 4 गलत है: अदन यमन में, लाल सागर के दक्षिणी सिरे के निकट है। युग्म 5 गलत है: इजमिर तुर्किये के एजियन तट पर है। अतः केवल दो युग्म सही हैं।",
+   "en": "Pairs 2 and 3 are correct: Busan is a port of South Korea in East Asia and Surabaya is a port on Java in Indonesia, in South-East Asia. Pair 1 is incorrect: Basra is in southern Iraq. Pair 4 is incorrect: Aden is in Yemen, near the southern end of the Red Sea. Pair 5 is incorrect: Izmir is on the Aegean coast of Turkiye. So only two pairs are correct."
+  }
+ },
+ {
+  "id": "WG-01-044",
+  "q": {
+   "hi": "निम्नलिखित में से कौन-सी श्रीलंका की विधायी राजधानी है, जहाँ उसकी संसद स्थित है?",
+   "en": "Which one of the following is the legislative capital of Sri Lanka, where its Parliament is located?"
+  },
+  "o": [
+   {
+    "hi": "कैंडी",
+    "en": "Kandy"
+   },
+   {
+    "hi": "गॉल (Galle)",
+    "en": "Galle"
+   },
+   {
+    "hi": "श्री जयवर्धनेपुरा कोट्टे",
+    "en": "Sri Jayawardenepura Kotte"
+   },
+   {
+    "hi": "जाफना",
+    "en": "Jaffna"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "दक्षिण एशिया के द्वीपीय देश श्रीलंका की संसद कोलंबो के निकट श्री जयवर्धनेपुरा कोट्टे में है। कोलंबो वाणिज्यिक राजधानी और सबसे बड़ा नगर है। कैंडी मध्य भाग का पहाड़ी नगर है, गॉल (Galle) दक्षिण-पश्चिमी तट पर और जाफना उत्तर में है।",
+   "en": "The Parliament of Sri Lanka, an island country of South Asia, is at Sri Jayawardenepura Kotte, close to Colombo. Colombo is the commercial capital and largest city. Kandy is a hill city in the centre, Galle is on the south-west coast and Jaffna is in the north."
+  }
+ },
+ {
+  "id": "WG-01-045",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. ईरान का भूभाग एशिया और यूरोप दोनों में है।\n2. यूराल नदी के पश्चिम में कजाकिस्तान का एक छोटा भूभाग यूरोप में है।\n3. सिनाई प्रायद्वीप के रूप में मिस्र का भूभाग एशिया में भी है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Iran has territory in both Asia and Europe.\n2. Kazakhstan has a small part of its territory in Europe, west of the Ural River.\n3. Egypt has territory in Asia in the form of the Sinai Peninsula.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 गलत है: ईरान पूर्णतः पश्चिम एशिया में है; एशिया और यूरोप दोनों में भूभाग वाले देश का उदाहरण तुर्किये है। कथन 2 सही है: कजाकिस्तान का अधिकांश भाग मध्य एशिया में है, पर यूराल नदी को सामान्यतः एशिया-यूरोप सीमा का भाग माना जाता है, इसलिए इसके पश्चिम का छोटा क्षेत्र यूरोप में गिना जाता है। कथन 3 सही है: मिस्र मुख्यतः अफ्रीका में है, पर स्वेज नहर के पूर्व का सिनाई एशिया में है।",
+   "en": "Statement 1 is incorrect: Iran lies wholly in West Asia; Turkiye is an example of a country with land in both Asia and Europe. Statement 2 is correct: most of Kazakhstan is in Central Asia, but the Ural River is commonly taken as a part of the Asia-Europe boundary, so the small area west of it is counted in Europe. Statement 3 is correct: Egypt is mainly in Africa, but Sinai, east of the Suez Canal, is in Asia."
+  }
+ },
+ {
+  "id": "WG-01-046",
+  "q": {
+   "hi": "निम्नलिखित देशों पर विचार कीजिए:\n1. वियतनाम\n2. थाईलैंड\n3. सिंगापुर\n4. फिलीपींस\n5. कंबोडिया\nउपर्युक्त में से कौन-से देश 1967 में आसियान (ASEAN) के संस्थापक सदस्य थे?",
+   "en": "Consider the following countries:\n1. Vietnam\n2. Thailand\n3. Singapore\n4. Philippines\n5. Cambodia\nWhich of the countries given above were founding members of ASEAN in 1967?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3, 4 और 5",
+    "en": "3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "दक्षिण-पूर्व एशियाई देशों के संगठन आसियान की स्थापना 1967 में इंडोनेशिया, मलेशिया, फिलीपींस, सिंगापुर और थाईलैंड ने की थी। अतः 2, 3 और 4 संस्थापक सदस्य हैं। वियतनाम बाद में 1995 में और कंबोडिया 1999 में सदस्य बना।",
+   "en": "ASEAN, the association of South-East Asian countries, was founded in 1967 by Indonesia, Malaysia, the Philippines, Singapore and Thailand. So 2, 3 and 4 are founding members. Vietnam joined later, in 1995, and Cambodia in 1999."
+  }
+ },
+ {
+  "id": "WG-01-047",
+  "q": {
+   "hi": "क्षेत्र और उसकी स्थिति के निम्नलिखित युग्मों पर विचार कीजिए:\n1. आचे (Aceh) : मलेशिया\n2. हिजाज (Hejaz) : पश्चिमी सऊदी अरब\n3. मंचूरिया : उत्तर-पूर्वी चीन\n4. खुरासान : उत्तर-पूर्वी ईरान\n5. शिनजियांग (Xinjiang) : दक्षिण-पूर्वी चीन\nउपर्युक्त में से कौन-से युग्म सही सुमेलित नहीं हैं?",
+   "en": "Consider the following pairs of region and its location:\n1. Aceh : Malaysia\n2. Hejaz : Western Saudi Arabia\n3. Manchuria : North-eastern China\n4. Khorasan : North-eastern Iran\n5. Xinjiang : South-eastern China\nWhich of the pairs given above are NOT correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1 और 5",
+    "en": "1 and 5 only"
+   },
+   {
+    "hi": "केवल 3 और 5",
+    "en": "3 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 4 और 5",
+    "en": "1, 4 and 5 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "युग्म 2, 3 और 4 सही हैं: मक्का और मदीना वाला हिजाज पश्चिमी सऊदी अरब (पश्चिम एशिया) में है; मंचूरिया उत्तर-पूर्वी चीन (पूर्वी एशिया) में है; और मशहद नगर वाला खुरासान उत्तर-पूर्वी ईरान (पश्चिम एशिया) में है। युग्म 1 गलत है: आचे दक्षिण-पूर्व एशिया में सुमात्रा के उत्तरी सिरे पर स्थित इंडोनेशिया का एक प्रांत है। युग्म 5 गलत है: शिनजियांग उत्तर-पश्चिमी चीन में है और मध्य एशिया से लगता है।",
+   "en": "Pairs 2, 3 and 4 are correct: Hejaz, with Mecca and Medina, is in western Saudi Arabia (West Asia); Manchuria is in north-eastern China (East Asia); and Khorasan, with the city of Mashhad, is in north-eastern Iran (West Asia). Pair 1 is incorrect: Aceh is a province of Indonesia, at the northern end of Sumatra in South-East Asia. Pair 5 is incorrect: Xinjiang is in north-western China and borders Central Asia."
+  }
+ },
+ {
+  "id": "WG-01-048",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. एशिया की ग्रीष्मकालीन मानसून पवनें स्थल से समुद्र की ओर चलती हैं।\n2. श्रीलंका के उत्तर-पूर्वी भाग में अधिकांश वर्षा उत्तर-पूर्व मानसून की ऋतु में होती है।\n3. दक्षिणी ओमान के धोफार (Dhofar) तट पर ग्रीष्मकालीन मानसून से वर्षा होती है।\n4. फिलीपींस में पश्चिमी प्रशांत महासागर पर बनने वाले टाइफून बार-बार आते हैं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The summer monsoon winds of Asia blow from the land towards the sea.\n2. The north-eastern part of Sri Lanka gets most of its rain during the North-East Monsoon season.\n3. The Dhofar coast of southern Oman receives rain from the summer monsoon.\n4. The Philippines is frequently struck by typhoons formed over the western Pacific Ocean.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 गलत है: ग्रीष्म ऋतु में गर्म स्थल पर निम्न वायुदाब होता है, इसलिए मानसून समुद्र से स्थल की ओर चलता है; स्थल से समुद्र की ओर यह शीत ऋतु में चलता है। कथन 2 सही है: बंगाल की खाड़ी पार करने वाली पवनें लगभग अक्टूबर से जनवरी के बीच उत्तर-पूर्वी श्रीलंका (दक्षिण एशिया) में वर्षा करती हैं। कथन 3 सही है: सलालाह के आसपास का धोफार अरब (पश्चिम एशिया) का वह विरल भाग है जहाँ ग्रीष्मकालीन मानसून की फुहारें पड़ती हैं। कथन 4 सही है: दक्षिण-पूर्व एशिया का फिलीपींस टाइफूनों के सामान्य मार्ग पर स्थित है।",
+   "en": "Statement 1 is incorrect: in summer the heated land has low pressure, so the monsoon blows from sea to land; it blows from land to sea in winter. Statement 2 is correct: winds crossing the Bay of Bengal bring rain to north-eastern Sri Lanka (South Asia) around October to January. Statement 3 is correct: Dhofar, around Salalah, is a rare part of Arabia (West Asia) that gets summer monsoon drizzle. Statement 4 is correct: the Philippines in South-East Asia lies on the usual path of typhoons."
+  }
+ },
+ {
+  "id": "WG-01-049",
+  "q": {
+   "hi": "मुख्य भूभाग से अलग क्षेत्र (Exclave) और उससे संबंधित देश के निम्नलिखित युग्मों पर विचार कीजिए:\n1. नखचिवान (Nakhchivan) : अजरबैजान\n2. मुसंदम (Musandam) : ओमान\n3. ओकुसी (Oecusse) : तिमोर-लेस्ते\nउपर्युक्त में से कौन-से युग्म सही सुमेलित हैं?",
+   "en": "Consider the following pairs of detached territory (exclave) and the country to which it belongs:\n1. Nakhchivan : Azerbaijan\n2. Musandam : Oman\n3. Oecusse : Timor-Leste\nWhich of the pairs given above are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "तीनों युग्म सही हैं। नखचिवान अजरबैजान का भाग है, पर आर्मेनिया उसे मुख्य भूभाग से अलग करता है। होर्मुज जलडमरूमध्य के पास स्थित मुसंदम ओमान का भाग है, पर संयुक्त अरब अमीरात उसे शेष ओमान से अलग करता है। ओकुसी तिमोर-लेस्ते का भाग है, पर वह तिमोर द्वीप के पश्चिमी, इंडोनेशियाई भाग के उत्तरी तट पर स्थित है। ये सभी एशिया में हैं।",
+   "en": "All three pairs are correct. Nakhchivan belongs to Azerbaijan but is cut off from it by Armenia. Musandam, beside the Strait of Hormuz, belongs to Oman but is separated from the rest of it by the United Arab Emirates. Oecusse belongs to Timor-Leste but lies on the north coast of the western, Indonesian part of Timor Island. All are in Asia."
+  }
+ },
+ {
+  "id": "WG-01-050",
+  "q": {
+   "hi": "उज्बेकिस्तान और तुर्कमेनिस्तान जैसे मध्य एशियाई देशों में कम वर्षा का सबसे उपयुक्त कारण निम्नलिखित में से कौन-सा है?",
+   "en": "Which one of the following best explains the low rainfall of Central Asian countries such as Uzbekistan and Turkmenistan?"
+  },
+  "o": [
+   {
+    "hi": "विषुवतीय निम्न वायुदाब पेटी में स्थिति",
+    "en": "Location in the equatorial low-pressure belt"
+   },
+   {
+    "hi": "इनके तटों के साथ ठंडी महासागरीय धाराओं की उपस्थिति",
+    "en": "Presence of cold ocean currents along their coasts"
+   },
+   {
+    "hi": "वर्ष भर स्थायी हिमावरण",
+    "en": "Permanent snow cover throughout the year"
+   },
+   {
+    "hi": "महासागरों से अधिक दूरी तथा दक्षिण से आने वाली आर्द्र पवनों को रोकने वाले ऊँचे पर्वत",
+    "en": "Great distance from the oceans, and high mountains that block moist winds from the south"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "मध्य एशिया के उज्बेकिस्तान और तुर्कमेनिस्तान सबसे बड़े स्थलखंड के बहुत भीतर हैं, इसलिए महासागरीय नमी यहाँ बहुत कम पहुँचती है। दक्षिण और दक्षिण-पूर्व के ऊँचे पर्वत हिंद महासागर की आर्द्र वायु को रोकते हैं। ये देश विषुवतीय पेटी में नहीं, बल्कि शीतोष्ण कटिबंध में हैं, इनका कोई महासागरीय तट नहीं है और इनके निम्न मैदानों में गर्मियाँ तेज होती हैं, स्थायी हिम नहीं होता।",
+   "en": "Uzbekistan and Turkmenistan in Central Asia lie deep inside the largest landmass, so little oceanic moisture reaches them. The high mountains to the south and south-east keep out moist air from the Indian Ocean. They are in the temperate zone, not the equatorial belt, have no ocean coast, and their lowlands have hot summers without permanent snow."
+  }
+ }
+]

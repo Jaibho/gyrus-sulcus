@@ -359,6 +359,13 @@ export default function HomePage({
               <p className="text-sm text-gray-500">{t('अभ्यास प्रश्न बैंक', 'Practice question bank')}</p>
             </div>
           </Link>
+          <Link href="/practice/world-geography" className="flex items-center gap-4 p-4 rounded-xl border bg-white hover:shadow-md transition-all group">
+            <div className="w-12 h-12 rounded-lg flex items-center justify-center text-sky-700 bg-sky-50"><Globe size={22} /></div>
+            <div className="flex-1">
+              <h3 className="font-semibold text-gray-900">{t('विश्व भूगोल', 'World Geography')}</h3>
+              <p className="text-sm text-gray-500">{t('अभ्यास प्रश्न बैंक', 'Practice question bank')}</p>
+            </div>
+          </Link>
         </div>
       </section>
 

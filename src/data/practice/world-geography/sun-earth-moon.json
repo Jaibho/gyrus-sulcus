@@ -1,0 +1,1502 @@
+[
+ {
+  "id": "ST-77-001",
+  "q": {
+   "hi": "सूर्य के आंतरिक भाग के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. केंद्र से बाहर की ओर इसके भागों का क्रम है — क्रोड (Core), विकिरण क्षेत्र (Radiative zone) और संवहन क्षेत्र (Convective zone)।\n2. विकिरण क्षेत्र में ऊर्जा मुख्यतः विकिरण के रूप में बाहर की ओर जाती है, जो बार-बार अवशोषित और पुनः उत्सर्जित होता रहता है।\n3. संवहन क्षेत्र में ऊर्जा गरम गैस के ऊपर उठने और अपेक्षाकृत ठंडी गैस के नीचे जाने से ऊपर पहुँचती है।\n4. सूर्य के केंद्र का तापमान लगभग 15,000 K है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about the interior of the Sun:\n1. Going outward from the centre, the order of its regions is core, radiative zone and convective zone.\n2. In the radiative zone, energy travels outward mainly as radiation that is absorbed and re-emitted again and again.\n3. In the convective zone, energy is carried upward by the rising of hot gas and the sinking of cooler gas.\n4. The temperature at the centre of the Sun is about 15,000 K.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1, 2 और 3 सही हैं: सूर्य के आंतरिक भाग में पहले क्रोड, फिर विकिरण क्षेत्र (जहाँ ऊर्जा विकिरण के बार-बार अवशोषण और पुनः उत्सर्जन से आगे बढ़ती है) और फिर संवहन क्षेत्र (जहाँ गरम गैस ऊपर उठती और ठंडी गैस नीचे जाती है) होता है। कथन 4 गलत है: सूर्य के केंद्र का तापमान लगभग 1.5 करोड़ K है, 15,000 K नहीं।",
+   "en": "Statements 1, 2 and 3 are correct: the Sun's interior consists of the core, then the radiative zone where energy moves by repeated absorption and re-emission of radiation, and then the convective zone where hot gas rises and cooler gas sinks. Statement 4 is incorrect: the temperature at the Sun's centre is about 15 million K, not 15,000 K."
+  }
+ },
+ {
+  "id": "ST-77-002",
+  "q": {
+   "hi": "सूर्य के वायुमंडल के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. वर्णमंडल (Chromosphere) किरीट (Corona) के ऊपर स्थित होता है।\n2. प्रकाशमंडल (Photosphere) पर दिखने वाली दानेदार रचना (Granulation) संवहन कोशिकाओं के ऊपरी सिरों के कारण बनती है।\n3. पूर्ण सूर्य ग्रहण के समय वर्णमंडल हाइड्रोजन द्वारा उत्सर्जित प्रकाश के कारण लालिमा लिए किनारे के रूप में दिखाई देता है।\nउपर्युक्त में से कौन-सा/कौन-से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about the atmosphere of the Sun:\n1. The chromosphere lies above the corona.\n2. The grainy pattern (granulation) seen on the photosphere is produced by the tops of convection cells.\n3. The chromosphere appears as a reddish rim during a total solar eclipse because of light emitted by hydrogen.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 गलत है: वर्णमंडल प्रकाशमंडल के ठीक ऊपर और किरीट के नीचे होता है; किरीट सबसे बाहरी परत है। कथन 2 सही है: कणिकाएँ संवहन कोशिकाओं के ऊपरी सिरे हैं, जिनके बीच में गरम गैस ऊपर उठती और किनारों पर ठंडी गैस नीचे जाती है। कथन 3 सही है: वर्णमंडल की लाल आभा मुख्यतः हाइड्रोजन-अल्फा उत्सर्जन रेखा के कारण होती है।",
+   "en": "Statement 1 is incorrect: the chromosphere lies just above the photosphere and below the corona, which is the outermost layer. Statement 2 is correct: granules are the tops of convection cells in which hot gas rises at the centre and cooler gas sinks at the edges. Statement 3 is correct: the red glow of the chromosphere comes mainly from the hydrogen-alpha emission line."
+  }
+ },
+ {
+  "id": "ST-77-003",
+  "q": {
+   "hi": "सूर्य के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. द्रव्यमान के अनुसार सूर्य का लगभग तीन-चौथाई भाग हाइड्रोजन है और शेष का अधिकांश भाग हीलियम है।\n2. सूर्य अपने ध्रुवों के निकट की तुलना में विषुवत रेखा पर अधिक तेज़ी से घूर्णन करता है।\n3. अपनी विषुवत रेखा पर सूर्य लगभग 25 दिन में एक घूर्णन पूरा करता है।\n4. सूर्य का व्यास पृथ्वी के व्यास का लगभग 10 गुना है।\n5. सूर्य का द्रव्यमान पृथ्वी के द्रव्यमान का लगभग 3,33,000 गुना है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements about the Sun:\n1. By mass, about three-fourths of the Sun is hydrogen and most of the remainder is helium.\n2. The Sun rotates faster at its equator than near its poles.\n3. At its equator the Sun completes one rotation in about 25 days.\n4. The diameter of the Sun is about 10 times the diameter of the Earth.\n5. The mass of the Sun is about 333,000 times the mass of the Earth.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "केवल चार",
+    "en": "Only four"
+   },
+   {
+    "hi": "सभी पाँच",
+    "en": "All five"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "चार कथन सही हैं। कथन 1 सही है: द्रव्यमान के अनुसार सूर्य में लगभग 71–73 प्रतिशत हाइड्रोजन और लगभग 25–27 प्रतिशत हीलियम है। कथन 2 और 3 सही हैं: गैस का गोला होने के कारण सूर्य में विभेदी घूर्णन होता है — विषुवत रेखा पर लगभग 25 दिन और ध्रुवों के निकट लगभग 35 दिन लगते हैं। कथन 4 गलत है: सूर्य का व्यास पृथ्वी के व्यास का लगभग 109 गुना है। कथन 5 सही है: सूर्य का द्रव्यमान, लगभग 2 × 10³⁰ kg, पृथ्वी के द्रव्यमान का लगभग 3,33,000 गुना है।",
+   "en": "Four statements are correct. Statement 1 is correct: the Sun is roughly 71–73 per cent hydrogen and about 25–27 per cent helium by mass. Statements 2 and 3 are correct: being a ball of gas, the Sun shows differential rotation, taking about 25 days at the equator and about 35 days near the poles. Statement 4 is incorrect: the Sun's diameter is about 109 times that of the Earth. Statement 5 is correct: the Sun's mass, about 2 × 10³⁰ kg, is roughly 333,000 times the mass of the Earth."
+  }
+ },
+ {
+  "id": "ST-77-004",
+  "q": {
+   "hi": "सूर्य के वायुमंडल की वह पतली परत, जो वर्णमंडल और किरीट के बीच स्थित है तथा जिसमें तापमान अचानक कुछ हज़ार केल्विन से बढ़कर लगभग दस लाख केल्विन हो जाता है, क्या कहलाती है?",
+   "en": "The thin layer of the Sun's atmosphere lying between the chromosphere and the corona, across which the temperature rises abruptly from thousands to about a million kelvin, is called the:"
+  },
+  "o": [
+   {
+    "hi": "टैकोक्लाइन (Tachocline)",
+    "en": "Tachocline"
+   },
+   {
+    "hi": "हीलियोपॉज़ (Heliopause)",
+    "en": "Heliopause"
+   },
+   {
+    "hi": "संक्रमण क्षेत्र (Transition region)",
+    "en": "Transition region"
+   },
+   {
+    "hi": "विकिरण क्षेत्र (Radiative zone)",
+    "en": "Radiative zone"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "संक्रमण क्षेत्र वर्णमंडल और किरीट के बीच की वह पतली परत है जिसमें तापमान तेज़ी से बढ़कर लगभग दस लाख केल्विन तक पहुँच जाता है। टैकोक्लाइन सूर्य के भीतर विकिरण क्षेत्र और संवहन क्षेत्र के बीच की सीमा है, विकिरण क्षेत्र आंतरिक भाग है, और हीलियोपॉज़ सौर पवन के प्रभाव वाले क्षेत्र की बाहरी सीमा है।",
+   "en": "The transition region is the thin layer between the chromosphere and the corona in which the temperature climbs steeply to about a million kelvin. The tachocline is the boundary between the radiative and convective zones inside the Sun, the radiative zone is an interior region, and the heliopause is the outer boundary of the region dominated by the solar wind."
+  }
+ },
+ {
+  "id": "ST-77-005",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. कोरोनाग्राफ (Coronagraph) ऐसा उपकरण है जो सूर्य के चमकीले बिंब को ढक देता है ताकि उसके धुँधले किरीट का अध्ययन किया जा सके।\n2. सूर्य के क्रोड में बने न्यूट्रिनो को सूर्य से बाहर निकलने में हज़ारों वर्ष लगते हैं।\n3. बिना उपकरण के किरीट केवल पूर्ण सूर्य ग्रहण के समय देखा जा सकता है, क्योंकि प्रकाशमंडल किरीट से बहुत अधिक चमकीला होता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. A coronagraph is an instrument that blocks the bright disc of the Sun so that its faint corona can be studied.\n2. Neutrinos produced in the core of the Sun take thousands of years to come out of the Sun.\n3. Without instruments, the corona can be seen only during a total solar eclipse, because the photosphere is far brighter than the corona.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: कोरोनाग्राफ सूर्य के बिंब को ढककर कृत्रिम ग्रहण जैसी स्थिति बनाता है। कथन 2 गलत है: न्यूट्रिनो पदार्थ से लगभग कोई क्रिया नहीं करते और लगभग दो सेकंड में सूर्य से बाहर निकल जाते हैं; बहुत लंबा समय — अनुमानतः दसियों हज़ार वर्ष या उससे भी अधिक — तो विकिरण के रूप में चलने वाली ऊर्जा को बाहर आने में लगता है। कथन 3 सही है: किरीट प्रकाशमंडल से लगभग दस लाख गुना धुँधला है, इसलिए वह नंगी आँखों से तभी दिखता है जब चंद्रमा प्रकाशमंडल को पूरी तरह ढक ले।",
+   "en": "Statement 1 is correct: a coronagraph creates an artificial eclipse by hiding the Sun's disc. Statement 2 is incorrect: neutrinos hardly interact with matter and leave the Sun in about two seconds; it is the energy carried by radiation that takes a very long time, estimated at tens of thousands of years or more, to work its way out. Statement 3 is correct: the corona is about a million times fainter than the photosphere, so it is seen with the unaided eye only when the Moon covers the photosphere completely."
+  }
+ },
+ {
+  "id": "ST-77-006",
+  "q": {
+   "hi": "सौर कलंकों (Sunspots) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. ये सूर्य की सतह पर अत्यंत प्रबल चुंबकीय क्षेत्र वाले भाग होते हैं।\n2. सौर कलंक सूर्य के ध्रुवों के निकट सबसे अधिक संख्या में पाए जाते हैं।\n3. सौर कलंक के गहरे केंद्रीय भाग को प्रच्छाया (Umbra) और उसके चारों ओर के हलके भाग को उपच्छाया (Penumbra) कहते हैं।\n4. प्रत्येक चक्र में पहले सौर कलंक लगभग 30° से 35° अक्षांश पर प्रकट होते हैं और बाद के कलंक धीरे-धीरे सूर्य की विषुवत रेखा के निकट बनते जाते हैं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about sunspots:\n1. They are regions of very strong magnetic field on the Sun's surface.\n2. Sunspots are most numerous close to the poles of the Sun.\n3. The dark central part of a sunspot is called the umbra and the lighter region around it the penumbra.\n4. In each cycle the first sunspots appear at about 30° to 35° latitude, and later spots form progressively closer to the Sun's equator.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: सौर कलंक का प्रबल चुंबकीय क्षेत्र वहाँ संवहन को दबा देता है। कथन 2 गलत है: सौर कलंक निम्न और मध्य अक्षांशों तक सीमित रहते हैं और ध्रुवों के निकट लगभग कभी नहीं दिखते। कथन 3 सही है: सौर कलंक में गहरी प्रच्छाया के चारों ओर हलकी उपच्छाया होती है। कथन 4 सही है: चक्र के आगे बढ़ने के साथ कलंक बनने का क्षेत्र लगभग 30°–35° अक्षांश से विषुवत रेखा की ओर खिसकता जाता है, जिससे प्रसिद्ध तितली आरेख (Butterfly diagram) बनता है।",
+   "en": "Statement 1 is correct: the strong magnetic field in a sunspot suppresses convection. Statement 2 is incorrect: sunspots are confined to low and middle latitudes and are practically never seen near the poles. Statement 3 is correct: a sunspot has a dark umbra surrounded by a lighter penumbra. Statement 4 is correct: as a cycle advances, the zone of spot formation drifts from about 30°–35° latitude towards the equator, which gives the well-known butterfly diagram."
+  }
+ },
+ {
+  "id": "ST-77-007",
+  "q": {
+   "hi": "सौर चक्र (Solar cycle) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. प्रत्येक सौर कलंक चक्र में सूर्य की चुंबकीय ध्रुवता उलट जाती है, इसलिए पूरा चुंबकीय चक्र लगभग 22 वर्ष का होता है।\n2. मॉन्डर न्यूनतम (Maunder Minimum), लगभग 1645 से 1715 तक, ऐसा काल था जिसमें बहुत कम सौर कलंक देखे गए।\n3. सौर प्रज्वाल और कोरोनल मास इजेक्शन सौर कलंक न्यूनतम की तुलना में सौर कलंक अधिकतम के आसपास अधिक होते हैं।\n4. सौर कलंक न्यूनतम और अधिकतम के बीच सूर्य के कुल ऊर्जा उत्पादन में लगभग 10 प्रतिशत का अंतर आ जाता है।\n5. सौर न्यूनतम पर सौर कलंक इसलिए कम हो जाते हैं क्योंकि सूर्य के क्रोड में नाभिकीय संलयन कुछ समय के लिए रुक जाता है।\nउपर्युक्त में से कौन-सा/कौन-से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about the solar cycle:\n1. The magnetic polarity of the Sun reverses in each sunspot cycle, so the complete magnetic cycle lasts about 22 years.\n2. The Maunder Minimum, from about 1645 to 1715, was a period in which very few sunspots were seen.\n3. Solar flares and coronal mass ejections are more frequent around sunspot maximum than around sunspot minimum.\n4. The total energy output of the Sun changes by about 10 per cent between sunspot minimum and sunspot maximum.\n5. Sunspots become rare at solar minimum because nuclear fusion in the Sun's core stops for some time.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3 और 5",
+    "en": "1, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 3 और 5",
+    "en": "3 and 5 only"
+   },
+   {
+    "hi": "केवल 4 और 5",
+    "en": "4 and 5 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1, 2 और 3 सही हैं: सूर्य का चुंबकीय क्षेत्र लगभग हर 11 वर्ष में उलट जाता है, जिससे 22 वर्ष का चुंबकीय चक्र बनता है; लगभग 1645–1715 के मॉन्डर न्यूनतम में बहुत कम कलंक दर्ज हुए; और प्रज्वाल तथा कोरोनल मास इजेक्शन सौर कलंक अधिकतम के निकट सबसे अधिक होते हैं। कथन 4 गलत है: एक चक्र में सूर्य के कुल ऊर्जा उत्पादन में केवल लगभग 0.1 प्रतिशत का अंतर आता है। कथन 5 गलत है: क्रोड में संलयन कभी नहीं रुकता; सौर चक्र सूर्य की बाहरी परतों की चुंबकीय परिघटना है।",
+   "en": "Statements 1, 2 and 3 are correct: the Sun's magnetic field flips about every 11 years, giving a 22-year magnetic cycle; very few spots were recorded during the Maunder Minimum of about 1645–1715; and flares and coronal mass ejections are commonest near sunspot maximum. Statement 4 is incorrect: the Sun's total output varies by only about 0.1 per cent over a cycle. Statement 5 is incorrect: fusion in the core never stops; the cycle is a magnetic phenomenon of the Sun's outer layers."
+  }
+ },
+ {
+  "id": "ST-77-008",
+  "q": {
+   "hi": "अंतरिक्ष मौसम के अध्ययन में 1859 की 'कैरिंगटन घटना' (Carrington Event) का संबंध किससे है?",
+   "en": "In the study of space weather, the 'Carrington Event' of 1859 refers to:"
+  },
+  "o": [
+   {
+    "hi": "अब तक दर्ज सबसे तीव्र भू-चुंबकीय तूफ़ान, जिसने टेलीग्राफ प्रणालियों को बाधित किया",
+    "en": "the most intense geomagnetic storm on record, which disrupted telegraph systems"
+   },
+   {
+    "hi": "पूर्ण सूर्य ग्रहण का सबसे पहला छायाचित्र",
+    "en": "the first photograph ever taken of a total solar eclipse"
+   },
+   {
+    "hi": "सूर्य से आने वाले न्यूट्रिनो की पहली बार पहचान",
+    "en": "the first detection of neutrinos coming from the Sun"
+   },
+   {
+    "hi": "11 वर्षीय सौर कलंक चक्र की खोज",
+    "en": "the discovery of the 11-year sunspot cycle"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "सितंबर 1859 में खगोलविद रिचर्ड कैरिंगटन ने सूर्य पर एक तीव्र श्वेत-प्रकाश प्रज्वाल देखा। इसके बाद अभिलिखित इतिहास का सबसे प्रबल भू-चुंबकीय तूफ़ान आया: टेलीग्राफ की लाइनों में चिंगारियाँ निकलीं और वे ठप हो गईं, तथा ध्रुवीय ज्योति उष्णकटिबंध के निकट तक दिखाई दी। आधुनिक विद्युत और संचार तंत्रों को प्रबल सौर तूफ़ान से हो सकने वाली क्षति का अनुमान लगाने में इस घटना को मानक माना जाता है।",
+   "en": "In September 1859 the astronomer Richard Carrington observed an intense white-light flare on the Sun. It was followed by the strongest geomagnetic storm in recorded history: telegraph lines sparked and failed, and auroras were seen far towards the tropics. The event is used as a benchmark for the damage a severe solar storm could cause to modern power and communication networks."
+  }
+ },
+ {
+  "id": "ST-77-009",
+  "q": {
+   "hi": "सौर प्रज्वाल (Solar flare) और कोरोनल मास इजेक्शन (CME) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. सौर प्रज्वाल विद्युतचुंबकीय विकिरण का अचानक होने वाला विस्फोट है और इसकी एक्स-किरणें लगभग 8 मिनट में पृथ्वी तक पहुँच जाती हैं।\n2. सीएमई किरीट से बाहर फेंका गया चुंबकित प्लाज़्मा का विशाल बादल है, जिसे पृथ्वी तक पहुँचने में सामान्यतः एक दिन से कम से लेकर कुछ दिन तक लगते हैं।\n3. सौर प्रज्वालों को उनकी एक्स-किरण तीव्रता के आधार पर A, B, C, M और X वर्गों में बाँटा जाता है, जिनमें X सबसे प्रबल है।\n4. M वर्ग का प्रज्वाल X वर्ग के प्रज्वाल से दस गुना प्रबल होता है।\n5. प्रत्येक सौर प्रज्वाल के साथ सीएमई अवश्य निकलता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about solar flares and coronal mass ejections (CMEs):\n1. A solar flare is a sudden burst of electromagnetic radiation, and its X-rays reach the Earth in about 8 minutes.\n2. A CME is a huge cloud of magnetised plasma thrown out from the corona, which usually takes from less than a day to a few days to reach the Earth.\n3. Solar flares are graded by their X-ray strength into classes A, B, C, M and X, of which X is the strongest.\n4. An M-class flare is ten times stronger than an X-class flare.\n5. Every solar flare is accompanied by a CME.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2, 4 और 5",
+    "en": "1, 2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 5",
+    "en": "1, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: प्रज्वाल का विकिरण प्रकाश की चाल से चलता है। कथन 2 सही है: सीएमई प्रकाश नहीं, पदार्थ है और बहुत धीमे चलता है, इसलिए सामान्यतः लगभग एक से तीन दिन में पहुँचता है; अब तक दर्ज सबसे तेज़ सीएमई लगभग 15 घंटे में पहुँचे थे। कथन 3 सही है, और प्रत्येक वर्ग अपने से पहले वाले वर्ग से दस गुना प्रबल होता है। इसलिए कथन 4 गलत है: X वर्ग का प्रज्वाल M वर्ग से दस गुना प्रबल होता है। कथन 5 गलत है: अनेक प्रज्वाल बिना सीएमई के होते हैं और कुछ सीएमई बिना किसी उल्लेखनीय प्रज्वाल के भी निकलते हैं।",
+   "en": "Statement 1 is correct: flare radiation travels at the speed of light. Statement 2 is correct: a CME is matter, not light, and travels far more slowly, so it usually arrives in about one to three days, the fastest ones on record having taken about 15 hours. Statement 3 is correct, and each class is ten times stronger than the one before it. Statement 4 is therefore incorrect: an X-class flare is ten times stronger than an M-class flare. Statement 5 is incorrect: many flares occur without any CME, and some CMEs occur without a notable flare."
+  }
+ },
+ {
+  "id": "ST-77-010",
+  "q": {
+   "hi": "प्रौद्योगिकी पर अंतरिक्ष मौसम के प्रभावों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. भू-चुंबकीय तूफ़ान आयनमंडल को अशांत करके उपग्रह नौवहन संकेतों की शुद्धता घटा सकते हैं।\n2. प्रबल सौर प्रज्वाल की एक्स-किरणें पृथ्वी के सूर्य की ओर वाले भाग पर लघु तरंग (HF) रेडियो संचार को ठप कर सकती हैं।\n3. भू-चुंबकीय तूफ़ान के दौरान ऊपरी वायुमंडल सिकुड़ जाता है, जिससे निम्न भू-कक्षा के उपग्रहों पर कर्षण (Drag) घट जाता है।\nउपर्युक्त में से कौन-सा/कौन-से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about the effects of space weather on technology:\n1. By disturbing the ionosphere, geomagnetic storms can reduce the accuracy of satellite navigation signals.\n2. X-rays from a strong solar flare can cause short-wave (HF) radio blackouts on the sunlit side of the Earth.\n3. During a geomagnetic storm the upper atmosphere contracts, so the drag on satellites in low Earth orbit decreases.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 सही है: नौवहन संकेत आयनमंडल से होकर गुज़रते हैं और तूफ़ान के समय वहाँ की अशांति से त्रुटियाँ आ जाती हैं। कथन 2 सही है: प्रज्वाल की एक्स-किरणें दिन वाले भाग के निचले आयनमंडल में आयनन बढ़ा देती हैं, जो उच्च आवृत्ति की रेडियो तरंगों को सोख लेता है। कथन 3 गलत है: भू-चुंबकीय तूफ़ान ऊपरी वायुमंडल को गरम करके फैला देता है, इसलिए निम्न कक्षा के उपग्रहों पर कर्षण बढ़ जाता है और उनकी कक्षा तेज़ी से नीची होती है।",
+   "en": "Statement 1 is correct: navigation signals pass through the ionosphere, and storm-time disturbances there introduce errors. Statement 2 is correct: flare X-rays increase ionisation in the lower ionosphere on the day side, which absorbs high-frequency radio waves. Statement 3 is incorrect: a geomagnetic storm heats the upper atmosphere and makes it expand, so the drag on satellites in low orbits increases and their orbits decay faster."
+  }
+ },
+ {
+  "id": "ST-77-011",
+  "q": {
+   "hi": "सौर पवन (Solar wind) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. सौर पवन केवल सौर कलंक अधिकतम के आसपास बहती है और सौर कलंक न्यूनतम पर पूरी तरह रुक जाती है।\n2. इसकी उत्पत्ति किरीट से होती है, जहाँ गैस इतनी गरम होती है कि सूर्य के गुरुत्व से बाहर निकल जाती है।\n3. पृथ्वी के निकट इसकी चाल सामान्यतः कुछ सौ किलोमीटर प्रति सेकंड होती है।\n4. पृथ्वी के सामने की वह सतह, जहाँ सौर पवन अचानक धीमी पड़ जाती है, बो शॉक (Bow shock) कहलाती है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about the solar wind:\n1. The solar wind blows only around sunspot maximum and stops completely at sunspot minimum.\n2. It originates in the corona, where the gas is hot enough to escape the Sun's gravity.\n3. Near the Earth its speed is typically a few hundred kilometres per second.\n4. The surface ahead of the Earth at which the solar wind is abruptly slowed down is called the bow shock.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 गलत है: सौर पवन पूरे सौर चक्र में लगातार बहती रहती है; केवल उसकी चाल और घनत्व बदलते हैं। कथन 2 सही है: लगभग दस लाख केल्विन ताप वाला किरीट सौर पवन के रूप में निरंतर अंतरिक्ष में फैलता रहता है। कथन 3 सही है: पृथ्वी के निकट इसकी चाल प्रायः लगभग 300 से 800 किमी/से होती है। कथन 4 सही है: पराध्वनिक सौर पवन पृथ्वी के चुंबकीय क्षेत्र से मिलने से पहले बो शॉक पर धीमी होकर मुड़ जाती है।",
+   "en": "Statement 1 is incorrect: the solar wind blows all the time, throughout the solar cycle; only its speed and density vary. Statement 2 is correct: the corona, at about a million kelvin, expands continuously into space as the solar wind. Statement 3 is correct: its speed near the Earth is usually about 300 to 800 km/s. Statement 4 is correct: the supersonic solar wind is slowed and deflected at the bow shock before it meets the Earth's magnetic field."
+  }
+ },
+ {
+  "id": "ST-77-012",
+  "q": {
+   "hi": "ध्रुवीय ज्योति (Aurora) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. ध्रुवीय ज्योति का क्षेत्र प्रत्येक भू-चुंबकीय ध्रुव के चारों ओर वलय के आकार की पट्टी है, न कि ठीक भौगोलिक ध्रुव के ऊपर स्थित कोई क्षेत्र।\n2. ध्रुवीय ज्योति की सबसे अधिक ऊँचाई पर दिखने वाली लाल आभा ऑक्सीजन परमाणुओं से आती है।\n3. ध्रुवीय ज्योति में नीला और बैंगनी रंग मुख्यतः नाइट्रोजन के कारण होता है।\n4. ध्रुवीय ज्योति केवल शीत ऋतु के महीनों में उत्पन्न होती है और ग्रीष्म ऋतु में बिलकुल नहीं होती।\n5. दक्षिणी ध्रुवीय ज्योति सामान्यतः अंटार्कटिका से और कभी-कभी तस्मानिया तथा दक्षिणी न्यूज़ीलैंड से दिखाई देती है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about auroras:\n1. The auroral zone is a ring-shaped belt around each geomagnetic pole, not a patch lying exactly over the geographic pole.\n2. The red glow seen at the greatest heights of an aurora comes from oxygen atoms.\n3. Blue and violet colours in an aurora come mainly from nitrogen.\n4. Auroras are produced only in the winter months and do not occur at all in summer.\n5. The southern aurora is commonly seen from Antarctica and, at times, from Tasmania and southern New Zealand.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2, 3 और 5",
+    "en": "1, 2, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 3, 4 और 5",
+    "en": "1, 3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: ध्रुवीय ज्योति सबसे अधिक भू-चुंबकीय ध्रुवों के चारों ओर की अंडाकार पट्टियों में होती है। कथन 2 सही है: लगभग 200 किमी से अधिक ऊँचाई पर ऑक्सीजन परमाणु लाल आभा देते हैं। कथन 3 सही है: नाइट्रोजन नीला और बैंगनी प्रकाश देती है। कथन 4 गलत है: ध्रुवीय ज्योति सभी ऋतुओं में होती है; उच्च अक्षांशों की ग्रीष्म ऋतु में वह केवल इसलिए नहीं दिखती कि वहाँ आकाश पर्याप्त अँधेरा नहीं होता, इसी कारण उसे अधिकतर शीत ऋतु की लंबी रातों में देखा जाता है। कथन 5 सही है: दक्षिणी ज्योति-पट्टी अधिकांशतः अंटार्कटिका और उसके आसपास के महासागर के ऊपर है।",
+   "en": "Statement 1 is correct: auroras occur most often in oval belts centred on the geomagnetic poles. Statement 2 is correct: at heights above about 200 km, oxygen atoms give a red glow. Statement 3 is correct: nitrogen gives blue and violet light. Statement 4 is incorrect: auroras occur in all seasons; in the high-latitude summer they simply cannot be seen because the sky there never becomes dark enough, which is why they are watched mostly on long winter nights. Statement 5 is correct: the southern auroral belt lies mostly over Antarctica and the surrounding ocean."
+  }
+ },
+ {
+  "id": "ST-77-013",
+  "q": {
+   "hi": "पृथ्वी के चुंबकमंडल की वह बाहरी सीमा, जहाँ सौर पवन का दाब पृथ्वी के चुंबकीय क्षेत्र के दाब से संतुलित हो जाता है, क्या कहलाती है?",
+   "en": "The outer boundary of the Earth's magnetosphere, where the pressure of the solar wind is balanced by the pressure of the Earth's magnetic field, is called the:"
+  },
+  "o": [
+   {
+    "hi": "मैग्नेटोटेल (Magnetotail)",
+    "en": "Magnetotail"
+   },
+   {
+    "hi": "समतापसीमा (Stratopause)",
+    "en": "Stratopause"
+   },
+   {
+    "hi": "क्षोभसीमा (Tropopause)",
+    "en": "Tropopause"
+   },
+   {
+    "hi": "मैग्नेटोपॉज़ (Magnetopause)",
+    "en": "Magnetopause"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "मैग्नेटोपॉज़ वह सीमा है जहाँ पृथ्वी के चुंबकीय क्षेत्र का बाहर की ओर लगने वाला दाब सौर पवन के दाब को संतुलित करता है; सूर्य की ओर वाले भाग में यह पृथ्वी की लगभग दस त्रिज्याओं की दूरी पर होती है। क्षोभसीमा और समतापसीमा वायुमंडल की परतों के बीच की सीमाएँ हैं, जबकि मैग्नेटोटेल रात वाले भाग में चुंबकमंडल का लंबा खिंचा हुआ हिस्सा है।",
+   "en": "The magnetopause is the boundary at which the outward pressure of the Earth's magnetic field balances the pressure of the solar wind; on the Sun-facing side it lies at roughly ten Earth radii. The tropopause and stratopause are boundaries between layers of the atmosphere, while the magnetotail is the long extension of the magnetosphere on the night side."
+  }
+ },
+ {
+  "id": "ST-77-014",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. निरंतर बहने वाली सौर पवन के अस्तित्व की सैद्धांतिक भविष्यवाणी यूजीन पार्कर ने 1958 में की थी।\n2. सौर पवन के माध्यम से सूर्य का द्रव्यमान निरंतर घटता रहता है।\n3. चंद्रमा पर न तो वैश्विक चुंबकीय क्षेत्र है और न ही वायुमंडल, इसलिए सौर पवन उसकी सतह से सीधे टकराती है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The existence of a continuous solar wind was predicted theoretically by Eugene Parker in 1958.\n2. The Sun continuously loses mass through the solar wind.\n3. The Moon, having neither a global magnetic field nor an atmosphere, is directly struck by the solar wind.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "तीनों",
+    "en": "All three"
+   },
+   {
+    "hi": "कोई नहीं",
+    "en": "None"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "तीनों कथन सही हैं। कथन 1: यूजीन पार्कर ने 1958 में यह निष्कर्ष निकाला कि गरम किरीट को पराध्वनिक पवन के रूप में बाहर की ओर फैलना चाहिए; कुछ वर्ष बाद अंतरिक्ष यानों ने इसकी पुष्टि की। कथन 2: सौर पवन प्रति सेकंड लगभग दस से पंद्रह लाख टन पदार्थ बाहर ले जाती है, हालाँकि सूर्य के द्रव्यमान की तुलना में यह नगण्य है। कथन 3: रक्षा करने वाला वैश्विक चुंबकीय क्षेत्र या वायुमंडल न होने से चंद्रमा की सतह पर सौर पवन के कण सीधे टकराते हैं और उसकी मिट्टी में समा जाते हैं।",
+   "en": "All three statements are correct. Statement 1: Eugene Parker worked out in 1958 that the hot corona must expand outward as a supersonic wind, which spacecraft confirmed a few years later. Statement 2: the solar wind carries away roughly one to one and a half million tonnes of matter every second, though this is negligible compared with the Sun's mass. Statement 3: with no global magnetic field or atmosphere to shield it, the lunar surface is bombarded by solar-wind particles, which get implanted in its soil."
+  }
+ },
+ {
+  "id": "ST-77-015",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. सौर पवन की तीव्र गति वाली धाराएँ कोरोनल होल (Coronal holes) से निकलती हैं।\n2. सूर्य के एक्स-किरण चित्रों में कोरोनल होल किरीट के सबसे चमकीले भागों के रूप में दिखाई देते हैं।\n3. भू-चुंबकीय सक्रियता के Kp सूचकांक पर, जो 0 से 9 तक होता है, मान 0 सबसे प्रबल तूफ़ान को दर्शाता है।\nउपर्युक्त में से कौन-सा/कौन-से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements:\n1. High-speed streams of the solar wind come from coronal holes.\n2. Coronal holes appear as the brightest regions of the corona in X-ray images of the Sun.\n3. On the Kp index of geomagnetic activity, which runs from 0 to 9, the value 0 denotes the most severe storm.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: कोरोनल होल में चुंबकीय क्षेत्र रेखाएँ अंतरिक्ष की ओर खुली होती हैं, जिससे तीव्र सौर पवन बाहर निकलती है। कथन 2 गलत है: वहाँ गैस विरल और अपेक्षाकृत ठंडी होने के कारण कोरोनल होल एक्स-किरण और चरम पराबैंगनी चित्रों में गहरे धब्बों के रूप में दिखते हैं। कथन 3 गलत है: Kp पैमाने पर 0 का अर्थ अत्यंत शांत स्थिति है और 9 सबसे प्रचंड भू-चुंबकीय तूफ़ान को दर्शाता है।",
+   "en": "Statement 1 is correct: in coronal holes the magnetic field lines open out into space, letting fast solar wind escape. Statement 2 is incorrect: because the gas there is thinner and cooler, coronal holes appear as dark patches in X-ray and extreme-ultraviolet images. Statement 3 is incorrect: on the Kp scale 0 means very quiet conditions and 9 denotes the most extreme geomagnetic storm."
+  }
+ },
+ {
+  "id": "ST-77-016",
+  "q": {
+   "hi": "पृथ्वी के घूर्णन के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. पृथ्वी पश्चिम से पूर्व की ओर घूर्णन करती है।\n2. दूरस्थ तारों के सापेक्ष पृथ्वी लगभग 23 घंटे 56 मिनट 4 सेकंड में एक घूर्णन पूरा करती है।\n3. इस घूर्णन के कारण तारे आकाश में पूर्व से पश्चिम की ओर चलते हुए प्रतीत होते हैं।\n4. पृथ्वी की सतह के किसी बिंदु की घूर्णन की रैखिक चाल सभी अक्षांशों पर समान होती है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about the rotation of the Earth:\n1. The Earth rotates from west to east.\n2. Relative to the distant stars, the Earth completes one rotation in about 23 hours 56 minutes 4 seconds.\n3. Because of this rotation, the stars appear to move across the sky from east to west.\n4. The linear speed of rotation of a point on the Earth's surface is the same at all latitudes.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है, इसी कारण सूर्य पूर्व में उदय होता है। कथन 2 सही है: यह अवधि नाक्षत्र दिवस (Sidereal day) कहलाती है। कथन 3 सही है: तारों की आभासी दैनिक गति पृथ्वी के घूर्णन की दिशा के विपरीत होती है। कथन 4 गलत है: सभी बिंदुओं की कोणीय चाल समान होती है, परंतु रैखिक चाल विषुवत रेखा पर सबसे अधिक, लगभग 1,670 किमी/घंटा, होती है और ध्रुवों पर घटकर शून्य हो जाती है।",
+   "en": "Statement 1 is correct, which is why the Sun rises in the east. Statement 2 is correct: this period is the sidereal day. Statement 3 is correct: the apparent daily motion of the stars is opposite to the direction of the Earth's rotation. Statement 4 is incorrect: all points share the same angular speed, but the linear speed is greatest at the equator, about 1,670 km/h, and falls to zero at the poles."
+  }
+ },
+ {
+  "id": "ST-77-017",
+  "q": {
+   "hi": "ग्लोब पर वह काल्पनिक वृत्त, जो पृथ्वी के दिन वाले आधे भाग को रात वाले आधे भाग से अलग करता है, क्या कहलाता है?",
+   "en": "The imaginary circle on the globe that separates the half of the Earth having day from the half having night is called the:"
+  },
+  "o": [
+   {
+    "hi": "प्रदीप्ति वृत्त (Circle of illumination)",
+    "en": "Circle of illumination"
+   },
+   {
+    "hi": "विषुवत वृत्त",
+    "en": "Great circle of the Equator"
+   },
+   {
+    "hi": "क्रांतिवृत्त (Ecliptic)",
+    "en": "Ecliptic"
+   },
+   {
+    "hi": "प्रधान याम्योत्तर (Prime Meridian)",
+    "en": "Prime Meridian"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "प्रदीप्ति वृत्त पृथ्वी के प्रकाशित आधे भाग और अंधकार वाले आधे भाग के बीच की सीमा है। पृथ्वी का अक्ष झुका होने के कारण यह वृत्त केवल विषुव के दिनों में दोनों ध्रुवों से होकर गुज़रता है, अन्य दिनों में नहीं; इसी से वर्ष के अधिकांश समय अधिकांश स्थानों पर दिन और रात की लंबाई असमान रहती है।",
+   "en": "The circle of illumination is the boundary between the sunlit half and the dark half of the Earth. Because the Earth's axis is tilted, this circle passes through the two poles only on the equinoxes and not on other days; this is what makes the lengths of day and night unequal at most places during most of the year."
+  }
+ },
+ {
+  "id": "ST-77-018",
+  "q": {
+   "hi": "किसी स्थान पर एक तारा आज रात 8:00 बजे उदय होता है। अगली रात वही तारा उस स्थान पर लगभग कितने बजे उदय होगा?",
+   "en": "A certain star rises at 8:00 p.m. tonight at a place. On the next night, the same star will rise at that place at about:"
+  },
+  "o": [
+   {
+    "hi": "रात 8:00 बजे",
+    "en": "8:00 p.m."
+   },
+   {
+    "hi": "रात 7:56 बजे",
+    "en": "7:56 p.m."
+   },
+   {
+    "hi": "रात 8:04 बजे",
+    "en": "8:04 p.m."
+   },
+   {
+    "hi": "रात 8:50 बजे",
+    "en": "8:50 p.m."
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "तारों के सापेक्ष पृथ्वी का एक घूर्णन लगभग 23 घंटे 56 मिनट में पूरा होता है, और इतने समय बाद तारा फिर उसी स्थिति में आ जाता है। हमारी घड़ियाँ 24 घंटे के सौर दिवस पर चलती हैं, जो लगभग 4 मिनट लंबा है क्योंकि पृथ्वी अपनी कक्षा में भी आगे बढ़ती है। इसलिए प्रत्येक तारा हर अगली रात लगभग 4 मिनट पहले उदय होता है, जो एक महीने में लगभग दो घंटे हो जाता है।",
+   "en": "A star returns to the same position after one rotation of the Earth relative to the stars, which takes about 23 hours 56 minutes. Our clocks follow the solar day of 24 hours, which is about 4 minutes longer because the Earth also moves along its orbit. Hence each star rises about 4 minutes earlier on every successive night, which adds up to about two hours in a month."
+  }
+ },
+ {
+  "id": "ST-77-019",
+  "q": {
+   "hi": "निम्नलिखित परिघटनाओं पर विचार कीजिए:\n1. पवनों और महासागरीय धाराओं का अपने सीधे मार्ग से विक्षेपित होना\n2. पृथ्वी का विषुवत रेखा पर उभरा हुआ और ध्रुवों पर चपटा होना\n3. आकाश में सूर्य और तारों की दैनिक आभासी गति\n4. ऋतुओं का परिवर्तन\n5. अलग-अलग देशांतरों पर स्थित स्थानों के स्थानीय समय में अंतर\nउपर्युक्त में से कौन-सी परिघटनाएँ पृथ्वी के अपने अक्ष पर घूर्णन के परिणाम हैं?",
+   "en": "Consider the following phenomena:\n1. Deflection of winds and ocean currents from their straight paths\n2. The bulge of the Earth at the equator and its flattening at the poles\n3. The daily apparent motion of the Sun and the stars across the sky\n4. The change of seasons\n5. The difference in local time between places on different meridians\nWhich of the above are consequences of the rotation of the Earth on its axis?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2, 3 और 5",
+    "en": "1, 2, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 3, 4 और 5",
+    "en": "3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "परिघटना 1, 2, 3 और 5 घूर्णन के परिणाम हैं: कोरिओलिस प्रभाव पवनों और धाराओं को विक्षेपित करता है, घूर्णन के अपकेंद्री प्रभाव से विषुवतीय उभार बना है, आकाश दिन में एक बार घूमता प्रतीत होता है, और अलग-अलग देशांतर अलग-अलग क्षणों पर सूर्य के सामने आते हैं जिससे स्थानीय समय भिन्न होता है। परिघटना 4 घूर्णन का परिणाम नहीं है: ऋतुएँ सूर्य के चारों ओर पृथ्वी के परिक्रमण और उसके अक्ष के झुकाव के कारण होती हैं।",
+   "en": "Items 1, 2, 3 and 5 follow from rotation: the Coriolis effect deflects winds and currents, the centrifugal effect of spinning has produced the equatorial bulge, the sky appears to turn once a day, and different meridians face the Sun at different moments, giving different local times. Item 4 is not a result of rotation: seasons arise from the revolution of the Earth around the Sun together with the tilt of its axis."
+  }
+ },
+ {
+  "id": "ST-77-020",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. पृथ्वी का विषुवतीय व्यास उसके ध्रुवीय व्यास से लगभग 43 किमी अधिक है।\n2. कोरिओलिस प्रभाव विषुवत रेखा पर सबसे प्रबल होता है और ध्रुवों पर समाप्त हो जाता है।\n3. कोरिओलिस प्रभाव गतिमान वायु को उत्तरी गोलार्ध में उसके दाईं ओर और दक्षिणी गोलार्ध में बाईं ओर विक्षेपित करता है।\nउपर्युक्त में से कौन-सा/कौन-से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements:\n1. The equatorial diameter of the Earth is greater than its polar diameter by about 43 km.\n2. The Coriolis effect is strongest at the equator and vanishes at the poles.\n3. The Coriolis effect deflects moving air to its right in the northern hemisphere and to its left in the southern hemisphere.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: विषुवतीय व्यास लगभग 12,756 किमी और ध्रुवीय व्यास लगभग 12,714 किमी है। कथन 2 गलत है: कोरिओलिस प्रभाव विषुवत रेखा पर शून्य होता है और अक्षांश के साथ बढ़ते हुए ध्रुवों पर सबसे अधिक हो जाता है। कथन 3 सही है: विक्षेप का यह नियम — उत्तर में दाईं ओर और दक्षिण में बाईं ओर — फेरल का नियम कहलाता है।",
+   "en": "Statement 1 is correct: the equatorial diameter is about 12,756 km and the polar diameter about 12,714 km. Statement 2 is incorrect: the Coriolis effect is zero at the equator and increases with latitude, becoming greatest at the poles. Statement 3 is correct: this rule of deflection, to the right in the north and to the left in the south, is known as Ferrel's law."
+  }
+ },
+ {
+  "id": "ST-77-021",
+  "q": {
+   "hi": "पृथ्वी के अक्ष और अयनांतों (Solstices) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. पृथ्वी का अक्ष उसके कक्षा-तल के साथ लगभग 66½° का कोण बनाता है।\n2. अक्ष पूरे वर्ष अंतरिक्ष में एक ही दिशा की ओर झुका रहता है।\n3. लगभग 22 दिसंबर को आर्कटिक वृत्त के भीतर के क्षेत्र में लगातार दिन रहता है।\n4. लगभग 21 जून को सूर्य की किरणें कर्क रेखा पर लंबवत पड़ती हैं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about the Earth's axis and the solstices:\n1. The Earth's axis makes an angle of about 66½° with the plane of its orbit.\n2. The axis keeps pointing in the same direction in space throughout the year.\n3. On about 22 December the region inside the Arctic Circle has continuous daylight.\n4. On about 21 June the Sun's rays fall vertically on the Tropic of Cancer.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: अक्ष कक्षा-तल पर खींचे गए लंब से 23½° झुका है, अर्थात् तल से 66½° का कोण बनाता है। कथन 2 सही है: इसे अक्ष की समानांतरता कहते हैं। कथन 3 गलत है: 22 दिसंबर को सूर्य मकर रेखा पर लंबवत होता है, इसलिए आर्कटिक क्षेत्र में लगातार रात रहती है और लगातार दिन अंटार्कटिक क्षेत्र में रहता है। कथन 4 सही है: 21 जून उत्तरी गोलार्ध का ग्रीष्म अयनांत है।",
+   "en": "Statement 1 is correct: the axis is tilted 23½° from the perpendicular to the orbital plane, that is, 66½° to the plane itself. Statement 2 is correct: this is called the parallelism of the axis. Statement 3 is incorrect: on 22 December the Sun is overhead at the Tropic of Capricorn, so the Arctic region is in continuous darkness and it is the Antarctic region that has continuous daylight. Statement 4 is correct: 21 June is the summer solstice of the northern hemisphere."
+  }
+ },
+ {
+  "id": "ST-77-022",
+  "q": {
+   "hi": "विषुव (Equinox) और दिन की अवधि के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. विषुव के दिन पूरी पृथ्वी पर दिन और रात की अवधि लगभग बराबर होती है।\n2. दोनों विषुव लगभग 21 जून और 22 दिसंबर को पड़ते हैं।\n3. विषुव के दिन दोपहर में सूर्य विषुवत रेखा पर ठीक सिर के ऊपर होता है।\n4. विषुवत रेखा पर जून और दिसंबर में दिन की अवधि में बहुत अधिक अंतर होता है।\n5. उत्तरी ध्रुव पर सूर्य मार्च विषुव से सितंबर विषुव तक, लगभग छह महीने, क्षितिज के ऊपर रहता है।\nउपर्युक्त में से कौन-सा/कौन-से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about equinoxes and the length of day:\n1. On an equinox, day and night are of nearly equal length all over the Earth.\n2. The two equinoxes fall on about 21 June and 22 December.\n3. On an equinox the Sun is overhead at noon at the Equator.\n4. At the Equator, the length of the day differs greatly between June and December.\n5. At the North Pole the Sun stays above the horizon for about six months, from the March equinox to the September equinox.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 5",
+    "en": "1 and 5 only"
+   },
+   {
+    "hi": "केवल 4 और 5",
+    "en": "4 and 5 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 और 3 सही हैं: विषुव के दिन सूर्य विषुवत रेखा पर लंबवत होता है और प्रदीप्ति वृत्त दोनों ध्रुवों से होकर गुज़रता है, इसलिए सर्वत्र दिन-रात लगभग बराबर होते हैं। कथन 2 गलत है: विषुव लगभग 21 मार्च और 23 सितंबर को पड़ते हैं; दी गई तिथियाँ अयनांतों की हैं। कथन 4 गलत है: विषुवत रेखा पर पूरे वर्ष दिन और रात लगभग 12-12 घंटे के रहते हैं। कथन 5 सही है: उत्तरी ध्रुव पर लगभग छह महीने लगातार दिन रहता है।",
+   "en": "Statements 1 and 3 are correct: on an equinox the Sun is vertically above the Equator and the circle of illumination passes through both poles, so day and night are nearly equal everywhere. Statement 2 is incorrect: the equinoxes fall on about 21 March and 23 September; the dates given are those of the solstices. Statement 4 is incorrect: at the Equator day and night remain about 12 hours each all through the year. Statement 5 is correct: the North Pole has about six months of continuous daylight."
+  }
+ },
+ {
+  "id": "ST-77-023",
+  "q": {
+   "hi": "यदि पृथ्वी का अक्ष उसके कक्षा-तल पर लंबवत होता, तो निम्नलिखित में से क्या सत्य होता?",
+   "en": "If the Earth's axis were perpendicular to the plane of its orbit, which one of the following would be true?"
+  },
+  "o": [
+   {
+    "hi": "सूर्य पूरे वर्ष कर्क रेखा पर लंबवत रहता",
+    "en": "The Sun would be overhead at the Tropic of Cancer throughout the year"
+   },
+   {
+    "hi": "वर्ष 365 दिन से छोटा हो जाता",
+    "en": "The year would become shorter than 365 days"
+   },
+   {
+    "hi": "ध्रुवों पर आज की तरह छह महीने का दिन और छह महीने की रात होती",
+    "en": "The poles would have six months of day followed by six months of night, as they have now"
+   },
+   {
+    "hi": "पूरे वर्ष सभी स्थानों पर दिन और रात बराबर होते और ऋतु परिवर्तन नहीं होता",
+    "en": "Day and night would be of equal length everywhere throughout the year, and there would be no change of seasons"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "अक्ष के सीधा खड़ा होने पर प्रदीप्ति वृत्त सदा दोनों ध्रुवों से होकर गुज़रता, इसलिए हर स्थान पर पूरे वर्ष लगभग 12 घंटे का दिन और 12 घंटे की रात होती। सूर्य सदा विषुवत रेखा पर लंबवत रहता और किसी भी अक्षांश पर मिलने वाली धूप की मात्रा वर्ष भर नहीं बदलती, अतः ऋतुएँ नहीं होतीं। वर्ष की अवधि कक्षा पर निर्भर करती है, झुकाव पर नहीं।",
+   "en": "With an upright axis the circle of illumination would always pass through both poles, so every place would have about 12 hours of day and 12 hours of night all year. The Sun would stay overhead at the Equator and the amount of sunlight received at any latitude would not change during the year, so there would be no seasons. The length of the year depends on the orbit, not on the tilt."
+  }
+ },
+ {
+  "id": "ST-77-024",
+  "q": {
+   "hi": "सिर के ठीक ऊपर आने वाले (लंबवत) सूर्य के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. कर्क रेखा के उत्तर में या मकर रेखा के दक्षिण में स्थित किसी भी स्थान पर सूर्य की किरणें कभी लंबवत नहीं पड़तीं।\n2. आर्कटिक वृत्त पर स्थित स्थान पर 21 जून की दोपहर को सूर्य ठीक सिर के ऊपर होता है।\n3. दोनों रेखाओं (कर्क और मकर) के बीच स्थित प्रत्येक स्थान पर वर्ष में दो दिन दोपहर को सूर्य ठीक सिर के ऊपर होता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about the overhead Sun:\n1. The Sun's rays never fall vertically at any place lying north of the Tropic of Cancer or south of the Tropic of Capricorn.\n2. At a place on the Arctic Circle, the Sun is exactly overhead at noon on 21 June.\n3. Every place lying between the two tropics has the Sun overhead at noon on two days in a year.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 सही है: लंबवत सूर्य केवल 23½° उत्तर और 23½° दक्षिण के बीच ही आता-जाता है। कथन 2 गलत है: 21 जून को सूर्य कर्क रेखा पर लंबवत होता है; आर्कटिक वृत्त पर वह केवल 24 घंटे क्षितिज के ऊपर रहता है और दोपहर में उसकी ऊँचाई लगभग 47° ही होती है। कथन 3 सही है: लंबवत सूर्य ऐसे प्रत्येक स्थान से एक बार उत्तर की ओर जाते हुए और एक बार दक्षिण की ओर लौटते हुए गुज़रता है, जबकि स्वयं कर्क और मकर रेखा पर वह वर्ष में केवल एक बार लंबवत होता है।",
+   "en": "Statement 1 is correct: the overhead Sun moves only between 23½° N and 23½° S. Statement 2 is incorrect: on 21 June the Sun is overhead at the Tropic of Cancer; at the Arctic Circle it merely stays above the horizon for 24 hours and its noon altitude is only about 47°. Statement 3 is correct: the overhead Sun passes each such place once on its northward journey and once on its southward journey, whereas on the tropics themselves it is overhead only once a year."
+  }
+ },
+ {
+  "id": "ST-77-025",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. सूर्य के चारों ओर पृथ्वी की कक्षा का तल क्रांतिवृत्त तल (Plane of the ecliptic) कहलाता है।\n2. तारों के बीच सूर्य का वार्षिक आभासी पथ क्रांतिवृत्त के अनुदिश होता है।\n3. जब उत्तरी गोलार्ध में ग्रीष्म ऋतु होती है, तब दक्षिणी गोलार्ध में शीत ऋतु होती है।\n4. दक्षिणी गोलार्ध में वर्ष का सबसे लंबा दिन लगभग 21 जून को होता है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The plane of the Earth's orbit around the Sun is called the plane of the ecliptic.\n2. The apparent yearly path of the Sun among the stars lies along the ecliptic.\n3. When it is summer in the northern hemisphere, it is winter in the southern hemisphere.\n4. The longest day of the year in the southern hemisphere falls on about 21 June.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "सभी चार",
+    "en": "All four"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "तीन कथन सही हैं। कथन 1 और 2 सही हैं: क्रांतिवृत्त पृथ्वी की कक्षा का तल है और पृथ्वी से देखने पर सूर्य वर्ष में एक बार इसी के अनुदिश चलता प्रतीत होता है। कथन 3 सही है: दोनों गोलार्ध वर्ष के विपरीत समयों पर सूर्य की ओर झुके होते हैं। कथन 4 गलत है: लगभग 21 जून दक्षिणी गोलार्ध का सबसे छोटा दिन है; वहाँ सबसे लंबा दिन लगभग 22 दिसंबर को होता है।",
+   "en": "Three statements are correct. Statements 1 and 2 are correct: the ecliptic is the plane of the Earth's orbit, and seen from the Earth the Sun appears to travel along it once a year. Statement 3 is correct: the two hemispheres are tilted towards the Sun at opposite times of the year. Statement 4 is incorrect: about 21 June is the shortest day in the southern hemisphere; its longest day falls on about 22 December."
+  }
+ },
+ {
+  "id": "ST-77-026",
+  "q": {
+   "hi": "देशांतर और समय के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. पृथ्वी एक घंटे में 15° देशांतर, अर्थात् 4 मिनट में 1° देशांतर, घूम जाती है।\n2. एक ही अक्षांश वृत्त पर स्थित सभी स्थानों का स्थानीय समय समान होता है।\n3. ग्रीनिच के पूर्व में स्थित स्थानों का स्थानीय समय ग्रीनिच के समय से आगे होता है।\n4. भारतीय मानक समय 82°30′ पूर्वी देशांतर पर आधारित है और ग्रीनिच माध्य समय से 5 घंटे 30 मिनट आगे है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about longitude and time:\n1. The Earth turns through 15° of longitude in one hour, that is, 1° in 4 minutes.\n2. All places lying on the same parallel of latitude have the same local time.\n3. The local time of places east of Greenwich is ahead of Greenwich time.\n4. Indian Standard Time is based on the meridian of 82°30′ E and is 5 hours 30 minutes ahead of Greenwich Mean Time.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: 24 घंटे में 360° का अर्थ है प्रति घंटा 15°। कथन 2 गलत है: स्थानीय समय एक ही देशांतर रेखा पर स्थित स्थानों का समान होता है, एक ही अक्षांश वृत्त पर स्थित स्थानों का नहीं। कथन 3 सही है: पृथ्वी पश्चिम से पूर्व घूमती है, इसलिए पूर्व के स्थानों पर सूर्य पहले दिखता है। कथन 4 सही है: 82½° × 4 मिनट = 330 मिनट, अर्थात् 5 घंटे 30 मिनट।",
+   "en": "Statement 1 is correct: 360° in 24 hours gives 15° per hour. Statement 2 is incorrect: local time is the same for places on the same meridian of longitude, not on the same parallel of latitude. Statement 3 is correct: since the Earth rotates from west to east, places to the east see the Sun earlier. Statement 4 is correct: 82½° × 4 minutes = 330 minutes, that is, 5 hours 30 minutes."
+  }
+ },
+ {
+  "id": "ST-77-027",
+  "q": {
+   "hi": "जब ग्रीनिच (0°) पर दोपहर के 12 बजे हों, तब 75° पश्चिमी देशांतर पर स्थित स्थान का स्थानीय समय क्या होगा?",
+   "en": "When it is 12 noon at Greenwich (0°), the local time at a place situated on 75° W longitude will be:"
+  },
+  "o": [
+   {
+    "hi": "सुबह 5:00 बजे",
+    "en": "5:00 a.m."
+   },
+   {
+    "hi": "सुबह 7:00 बजे",
+    "en": "7:00 a.m."
+   },
+   {
+    "hi": "शाम 5:00 बजे",
+    "en": "5:00 p.m."
+   },
+   {
+    "hi": "शाम 7:00 बजे",
+    "en": "7:00 p.m."
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "प्रत्येक 15° देशांतर एक घंटे के बराबर होता है, इसलिए 75° का अर्थ है 5 घंटे। ग्रीनिच के पश्चिम के स्थान ग्रीनिच के समय से पीछे होते हैं, इसलिए वहाँ का स्थानीय समय दोपहर 12 बजे से 5 घंटे कम, अर्थात् सुबह 7:00 बजे होगा।",
+   "en": "Each 15° of longitude corresponds to one hour, so 75° corresponds to 5 hours. Places to the west of Greenwich are behind Greenwich time, so the local time there is 12 noon minus 5 hours, that is, 7:00 a.m."
+  }
+ },
+ {
+  "id": "ST-77-028",
+  "q": {
+   "hi": "अंतर्राष्ट्रीय तिथि रेखा (International Date Line) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. यह मोटे तौर पर 180° देशांतर के साथ चलती है, परंतु कुछ स्थानों पर मुड़ जाती है ताकि किसी भूभाग या द्वीप समूह को न काटे।\n2. एशिया से अमेरिका की ओर पूर्व दिशा में जाते हुए इसे पार करने वाले जहाज़ को अपने कैलेंडर में एक दिन आगे बढ़ाना पड़ता है।\n3. यह प्रशांत महासागर से होकर गुज़रती है।\nउपर्युक्त में से कौन-सा/कौन-से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about the International Date Line:\n1. It broadly follows the 180° meridian but bends in places so that it does not cut through land or island groups.\n2. A ship that crosses it while sailing eastward from Asia towards America has to advance its calendar by one day.\n3. It passes through the Pacific Ocean.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: यह रेखा 180° देशांतर से कुछ स्थानों पर, जैसे बेरिंग जलसंधि के निकट और प्रशांत के कुछ द्वीप समूहों के आसपास, हट जाती है ताकि एक ही भूभाग में एक ही तिथि रहे। कथन 2 गलत है: एशिया से अमेरिका की ओर, अर्थात् पूर्व दिशा में, रेखा पार करने वाला यात्री कैलेंडर में एक दिन पीछे करता है (एक दिन दोहराता है); दिन केवल पश्चिम की ओर पार करते समय जोड़ा जाता है। कथन 3 सही है: यह रेखा प्रशांत महासागर से होकर गुज़रती है।",
+   "en": "Statement 1 is correct: the line deviates from the 180° meridian, for example near the Bering Strait and around some Pacific island groups, so that a single territory keeps one date. Statement 2 is incorrect: a traveller crossing the line eastward, from Asia towards America, sets the calendar back by one day (repeats a day); a day is added only when crossing westward. Statement 3 is correct: the line runs through the Pacific Ocean."
+  }
+ },
+ {
+  "id": "ST-77-029",
+  "q": {
+   "hi": "समय के मापन के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. किसी स्थान की स्थानीय मध्याह्न वह क्षण है जब सूर्य उस स्थान की याम्योत्तर रेखा को पार करता है।\n2. धूपघड़ी द्वारा दिखाया गया समय घड़ी के माध्य समय से लगभग 16 मिनट तक भिन्न हो सकता है; इस अंतर को समय का समीकरण (Equation of time) कहते हैं।\n3. समय का समीकरण पृथ्वी की कक्षा के दीर्घवृत्ताकार होने और पृथ्वी के अक्ष के झुकाव के कारण उत्पन्न होता है।\n4. ग्रीनिच की याम्योत्तर रेखा को 1884 में वाशिंगटन में हुए एक अंतर्राष्ट्रीय सम्मेलन में प्रधान याम्योत्तर के रूप में अपनाया गया था।\n5. अंतर्राष्ट्रीय नियमों के अनुसार प्रत्येक देश को अपने पूरे भूभाग के लिए एक ही मानक समय रखना अनिवार्य है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about the measurement of time:\n1. Local noon at a place is the moment when the Sun crosses the meridian of that place.\n2. The time shown by a sundial can differ from mean clock time by as much as about 16 minutes; this difference is called the equation of time.\n3. The equation of time arises from the elliptical shape of the Earth's orbit and the tilt of the Earth's axis.\n4. The meridian of Greenwich was adopted as the Prime Meridian at an international conference held in Washington in 1884.\n5. Under international rules, every country must keep a single standard time for the whole of its territory.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 5",
+    "en": "1, 3 and 5 only"
+   },
+   {
+    "hi": "1, 2, 3, 4 और 5",
+    "en": "1, 2, 3, 4 and 5"
+   },
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: जब सूर्य स्थानीय याम्योत्तर पर होता है, तब वह आकाश में सबसे ऊँचा होता है। कथन 2 और 3 सही हैं: पृथ्वी की कक्षीय चाल बदलती रहती है और उसका अक्ष झुका है, इसलिए वास्तविक सूर्य घड़ियों में प्रयुक्त एकसमान 'माध्य सूर्य' से लगभग 16 मिनट तक आगे या लगभग 14 मिनट तक पीछे हो जाता है। कथन 4 सही है: 1884 के अंतर्राष्ट्रीय याम्योत्तर सम्मेलन में ग्रीनिच को चुना गया। कथन 5 गलत है: प्रत्येक देश अपना मानक समय स्वयं तय करता है और रूस तथा संयुक्त राज्य अमेरिका जैसे बड़े देशों ने कई समय क्षेत्र अपनाए हैं।",
+   "en": "Statement 1 is correct: the Sun is highest in the sky when it is on the local meridian. Statements 2 and 3 are correct: because the Earth's orbital speed varies and its axis is tilted, the true Sun runs up to about 16 minutes ahead of or about 14 minutes behind the uniform 'mean Sun' used by clocks. Statement 4 is correct: the International Meridian Conference of 1884 chose Greenwich. Statement 5 is incorrect: each country fixes its own standard time, and large countries such as Russia and the United States have used several time zones."
+  }
+ },
+ {
+  "id": "ST-77-030",
+  "q": {
+   "hi": "किसी देश का मानक समय ग्रीनिच माध्य समय से 5 घंटे 45 मिनट आगे है। यह मानक समय किस देशांतर रेखा पर आधारित है?",
+   "en": "The standard time of a country is 5 hours 45 minutes ahead of Greenwich Mean Time. On which meridian is this standard time based?"
+  },
+  "o": [
+   {
+    "hi": "82°30′ पूर्व",
+    "en": "82°30′ E"
+   },
+   {
+    "hi": "88°45′ पूर्व",
+    "en": "88°45′ E"
+   },
+   {
+    "hi": "90°00′ पूर्व",
+    "en": "90°00′ E"
+   },
+   {
+    "hi": "86°15′ पूर्व",
+    "en": "86°15′ E"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "एक घंटा 15° देशांतर के और एक मिनट 15′ के बराबर होता है। अतः 5 घंटे = 75° और 45 मिनट = 11°15′, कुल 86°15′; समय ग्रीनिच से आगे है, इसलिए यह रेखा पूर्व में है। नेपाल का मानक समय यही है। तुलना के लिए, 82°30′ पूर्व से 5 घंटे 30 मिनट का अंतर आता है।",
+   "en": "One hour corresponds to 15° of longitude and one minute to 15′. So 5 hours correspond to 75° and 45 minutes to 11°15′, giving 86°15′; as the time is ahead of Greenwich, the meridian lies to the east. This is the standard time used by Nepal. For comparison, 82°30′ E gives a difference of 5 hours 30 minutes."
+  }
+ },
+ {
+  "id": "ST-77-031",
+  "q": {
+   "hi": "सौर कैलेंडर के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. सायन वर्ष (Tropical year), जिस पर ऋतुएँ निर्भर करती हैं, लगभग 365.2422 दिन का होता है।\n2. जूलियन कैलेंडर में वर्ष को 365.25 दिन का माना गया और हर चौथे वर्ष एक अतिरिक्त दिन जोड़ा गया।\n3. ग्रेगोरियन कैलेंडर 1582 में लागू हुआ, जब कैलेंडर को फिर से ऋतुओं के अनुरूप करने के लिए दस दिन हटा दिए गए।\n4. ग्रेगोरियन कैलेंडर में प्रत्येक शताब्दी वर्ष अधिवर्ष (Leap year) होता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about the solar calendar:\n1. The tropical year, on which the seasons depend, is about 365.2422 days long.\n2. The Julian calendar took the year as 365.25 days and added a leap day every fourth year.\n3. The Gregorian calendar was introduced in 1582, when ten days were dropped to bring the calendar back in step with the seasons.\n4. In the Gregorian calendar, every century year is a leap year.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 सही है: सायन वर्ष लगभग 365 दिन 5 घंटे 49 मिनट का होता है। कथन 2 सही है, और चूँकि 365.25 दिन थोड़ा अधिक है, जूलियन कैलेंडर धीरे-धीरे ऋतुओं से हटता गया। कथन 3 सही है: पोप ग्रेगरी तेरहवें के समय 4 अक्टूबर 1582 के बाद सीधे 15 अक्टूबर आया। कथन 4 गलत है: शताब्दी वर्ष तभी अधिवर्ष होता है जब वह 400 से विभाज्य हो।",
+   "en": "Statement 1 is correct: the tropical year is about 365 days 5 hours 49 minutes. Statement 2 is correct, and since 365.25 days is slightly too long the Julian calendar slowly drifted against the seasons. Statement 3 is correct: under Pope Gregory XIII, 4 October 1582 was followed by 15 October. Statement 4 is incorrect: a century year is a leap year only if it is divisible by 400."
+  }
+ },
+ {
+  "id": "ST-77-032",
+  "q": {
+   "hi": "भारतीय राष्ट्रीय पंचांग में चैत्र मास का पहला दिन सामान्य वर्ष में 22 मार्च को पड़ता है। अधिवर्ष (Leap year) में यह किस तिथि को पड़ता है?",
+   "en": "In the Indian National Calendar, the first day of the month of Chaitra falls on 22 March in an ordinary year. On which date does it fall in a leap year?"
+  },
+  "o": [
+   {
+    "hi": "1 अप्रैल",
+    "en": "1 April"
+   },
+   {
+    "hi": "23 मार्च",
+    "en": "23 March"
+   },
+   {
+    "hi": "20 मार्च",
+    "en": "20 March"
+   },
+   {
+    "hi": "21 मार्च",
+    "en": "21 March"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "भारतीय राष्ट्रीय पंचांग की तिथियों का ग्रेगोरियन कैलेंडर की तिथियों से स्थायी संबंध है। सामान्य वर्ष में चैत्र 30 दिन का होता है और 22 मार्च से आरंभ होता है; अधिवर्ष में यह 31 दिन का होता है और एक दिन पहले, 21 मार्च से आरंभ होता है। राष्ट्रीय पंचांग का वर्ष तभी अधिवर्ष होता है जब संगत ग्रेगोरियन वर्ष अधिवर्ष हो, इसलिए यह अतिरिक्त दिन दोनों कैलेंडरों का तालमेल बनाए रखता है।",
+   "en": "The dates of the Indian National Calendar have a fixed correspondence with those of the Gregorian calendar. Chaitra has 30 days in an ordinary year and begins on 22 March; in a leap year it has 31 days and begins a day earlier, on 21 March. A year of the national calendar is a leap year whenever the corresponding Gregorian year is one, so the extra day keeps the two calendars in step."
+  }
+ },
+ {
+  "id": "ST-77-033",
+  "q": {
+   "hi": "कैलेंडरों के खगोलीय आधार के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. इस्लामी (हिजरी) कैलेंडर पूर्णतः चंद्र-आधारित है, जिसका वर्ष 12 चंद्र मासों, अर्थात् लगभग 354 दिनों का होता है।\n2. पूर्णतः चंद्र-आधारित कैलेंडर के महीने प्रत्येक अगले सौर वर्ष में लगभग 11 दिन देर से आते हैं।\n3. विक्रम संवत जैसे चंद्र-सौर कैलेंडर ऋतुओं के साथ तालमेल बनाए रखने के लिए लगभग ढाई से तीन वर्ष के अंतराल पर एक अतिरिक्त मास (अधिक मास) जोड़ते हैं।\n4. भारतीय राष्ट्रीय पंचांग, जिसका पहला महीना चैत्र है, 22 मार्च 1957 से अपनाया गया।\n5. शक संवत ईस्वी सन् से 57 वर्ष आगे है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements about the astronomical basis of calendars:\n1. The Islamic (Hijri) calendar is purely lunar, with a year of 12 lunar months, or about 354 days.\n2. The months of a purely lunar calendar fall about 11 days later in each successive solar year.\n3. Luni-solar calendars such as the Vikram Samvat add an extra month (Adhik Maas) at intervals of roughly two and a half to three years to stay in step with the seasons.\n4. The Indian National Calendar, with Chaitra as its first month, was adopted from 22 March 1957.\n5. The Saka era is ahead of the Common (Christian) era by 57 years.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "केवल चार",
+    "en": "Only four"
+   },
+   {
+    "hi": "सभी पाँच",
+    "en": "All five"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "तीन कथन सही हैं। कथन 1 सही है: 12 चंद्र मास मिलकर लगभग 354 दिन के होते हैं। कथन 2 गलत है: चंद्र वर्ष सौर वर्ष से लगभग 11 दिन छोटा होता है, इसलिए उसके महीने हर वर्ष लगभग 11 दिन पहले आ जाते हैं और सभी ऋतुओं से होकर गुज़रते हैं। कथन 3 सही है: औसतन लगभग हर 32–33 महीने में जोड़ा जाने वाला अधिक मास इसी कमी को पूरा करता है। कथन 4 सही है: राष्ट्रीय पंचांग 1 चैत्र 1879 शक, अर्थात् 22 मार्च 1957 से प्रयोग में आया। कथन 5 गलत है: शक संवत ईस्वी सन् से 78 वर्ष पीछे है (1957 − 1879 = 78); 57 वर्ष आगे विक्रम संवत है।",
+   "en": "Three statements are correct. Statement 1 is correct: 12 lunar months add up to about 354 days. Statement 2 is incorrect: being about 11 days shorter than the solar year, a lunar year makes its months come about 11 days earlier each year, so they move through all the seasons. Statement 3 is correct: the intercalary month, added on average about every 32 to 33 months, makes up this shortfall. Statement 4 is correct: the national calendar came into use on 1 Chaitra 1879 Saka, that is, 22 March 1957. Statement 5 is incorrect: the Saka era is 78 years behind the Common era (1957 − 1879 = 78); it is the Vikram era that is 57 years ahead."
+  }
+ },
+ {
+  "id": "ST-77-034",
+  "q": {
+   "hi": "पृथ्वी के अक्ष के पुरस्सरण (Precession) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. घूमते हुए लट्टू के अक्ष की तरह पृथ्वी का अक्ष धीरे-धीरे एक शंकु बनाता हुआ घूमता है और एक चक्कर में लगभग 26,000 वर्ष लेता है।\n2. पुरस्सरण के कारण आज से लगभग 12,000 वर्ष बाद चमकीला तारा अभिजित (Vega) उत्तरी खगोलीय ध्रुव के निकट होगा।\n3. पुरस्सरण मुख्यतः पृथ्वी के विषुवतीय उभार पर सूर्य और चंद्रमा के गुरुत्वीय खिंचाव के कारण होता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about the precession of the Earth's axis:\n1. Like the axis of a spinning top, the Earth's axis slowly traces out a cone, taking about 26,000 years for one round.\n2. Because of precession, about 12,000 years from now the bright star Vega will lie near the north celestial pole.\n3. Precession is caused mainly by the gravitational pull of the Sun and the Moon on the equatorial bulge of the Earth.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "तीनों कथन सही हैं। कथन 1: अक्ष का झुकाव बना रहता है, परंतु अंतरिक्ष में उसकी दिशा लगभग 26,000 वर्ष में एक शंकु पर पूरा चक्कर लगाती है। कथन 2: खगोलीय ध्रुव तारों के बीच खिसकता रहता है, इसलिए वर्तमान ध्रुव तारा अपना स्थान खो देगा और लगभग 14,000 ईस्वी के आसपास अभिजित ध्रुव के सबसे निकट का चमकीला तारा होगा। कथन 3: सूर्य और चंद्रमा पृथ्वी के विषुवतीय उभार को खींचकर झुकी हुई, घूमती पृथ्वी को सीधा करने का प्रयास करते हैं, जिससे उसका अक्ष पुरस्सरण करता है।",
+   "en": "All three statements are correct. Statement 1: the axis keeps its tilt but its direction in space swings round a cone once in about 26,000 years. Statement 2: as the celestial pole moves among the stars, the present Pole Star will lose its place, and Vega will be the bright star nearest the pole around the year 14,000. Statement 3: the Sun and the Moon pull on the Earth's equatorial bulge and try to straighten the tilted, spinning Earth, which makes its axis precess."
+  }
+ },
+ {
+  "id": "ST-77-035",
+  "q": {
+   "hi": "पृथ्वी की गति में होने वाले धीमे परिवर्तनों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. पृथ्वी के अक्ष का झुकाव लगभग 41,000 वर्ष की अवधि में लगभग 22.1° और 24.5° के बीच बदलता रहता है।\n2. पृथ्वी की कक्षा की आकृति (उत्केंद्रता) में परिवर्तन का चक्र लगभग 100 वर्ष का होता है।\n3. हिमयुगों के आने-जाने से जुड़े ऐसे चक्रीय परिवर्तनों का नाम मिलुटिन मिलानकोविच के नाम पर रखा गया है।\n4. पुरस्सरण के कारण नाक्षत्र वर्ष (Sidereal year) सायन वर्ष (Tropical year) से लगभग 20 मिनट लंबा होता है।\nउपर्युक्त में से कौन-सा/कौन-से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about slow changes in the Earth's motion:\n1. The tilt of the Earth's axis varies between about 22.1° and 24.5° over a period of about 41,000 years.\n2. The shape (eccentricity) of the Earth's orbit goes through a cycle of change lasting about 100 years.\n3. Such cyclic changes, linked with the coming and going of ice ages, are named after Milutin Milankovitch.\n4. Because of precession, the sidereal year is about 20 minutes longer than the tropical year.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 4",
+    "en": "4 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: अक्ष का झुकाव लगभग हर 41,000 वर्ष में लगभग 22.1° और 24.5° के बीच दोलन करता है। कथन 2 गलत है: कक्षा की उत्केंद्रता लगभग 1,00,000 वर्ष के चक्र में बदलती है, 100 वर्ष में नहीं। कथन 3 सही है: इन्हें मिलानकोविच चक्र कहते हैं। कथन 4 सही है: विषुव बिंदु क्रांतिवृत्त पर धीरे-धीरे पीछे खिसकते हैं, इसलिए सूर्य उसी तारे के सामने लौटने से लगभग 20 मिनट पहले विषुव पर लौट आता है।",
+   "en": "Statement 1 is correct: the obliquity oscillates between about 22.1° and 24.5° roughly every 41,000 years. Statement 2 is incorrect: the eccentricity of the orbit changes over a cycle of about 100,000 years, not 100 years. Statement 3 is correct: these are the Milankovitch cycles. Statement 4 is correct: as the equinox points slide slowly backward along the ecliptic, the Sun returns to the equinox about 20 minutes before it returns to the same star."
+  }
+ },
+ {
+  "id": "ST-77-036",
+  "q": {
+   "hi": "चंद्रमा की कलाओं के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. एक अमावस्या से अगली अमावस्या तक की अवधि, जिसे संयुति मास (Synodic month) कहते हैं, लगभग 29.5 दिन की होती है।\n2. कलाएँ इसलिए बनती हैं कि पृथ्वी की परिक्रमा करते चंद्रमा के सूर्य से प्रकाशित आधे भाग का अलग-अलग हिस्सा हमें दिखाई देता है, न कि इसलिए कि चंद्रमा पर पृथ्वी की छाया पड़ती है।\n3. अमावस्या से पूर्णिमा तक चंद्रमा को वर्धमान (Waxing) कहा जाता है।\n4. प्रथम चतुर्थांश (First quarter) की कला में हमें चंद्र बिंब का केवल एक-चौथाई भाग प्रकाशित दिखता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about the phases of the Moon:\n1. The interval from one new moon to the next, called the synodic month, is about 29.5 days.\n2. The phases arise because we see different portions of the Moon's sunlit half as it goes round the Earth, and not because the Earth's shadow falls on the Moon.\n3. From new moon to full moon the Moon is said to be waxing.\n4. At the first-quarter phase, only one-fourth of the Moon's disc appears lit to us.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 सही है: कलाओं का चक्र लगभग 29.5 दिन का होता है। कथन 2 सही है: चंद्रमा का आधा भाग सदा सूर्य से प्रकाशित रहता है, और उस भाग का कितना हिस्सा हमारी ओर है यह कक्षा में चंद्रमा की स्थिति पर निर्भर करता है; पृथ्वी की छाया चंद्रमा पर केवल चंद्र ग्रहण के समय पड़ती है। कथन 3 सही है: प्रकाशित भाग अमावस्या से पूर्णिमा तक बढ़ता है और फिर घटता है। कथन 4 गलत है: प्रथम चतुर्थांश पर हमें बिंब का आधा भाग प्रकाशित दिखता है; यह नाम इस कारण है कि चंद्रमा अपने चक्र का एक-चौथाई भाग पूरा कर चुका होता है।",
+   "en": "Statement 1 is correct: the cycle of phases takes about 29.5 days. Statement 2 is correct: one half of the Moon is always lit by the Sun, and how much of that half faces us depends on the Moon's position in its orbit; the Earth's shadow falls on the Moon only during a lunar eclipse. Statement 3 is correct: the lit part grows from new moon to full moon and then wanes. Statement 4 is incorrect: at first quarter we see half of the disc lit; the name refers to the Moon having completed one-quarter of its cycle."
+  }
+ },
+ {
+  "id": "ST-77-037",
+  "q": {
+   "hi": "चंद्रोदय के समय के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. पूर्णिमा का चंद्रमा लगभग सूर्यास्त के समय उदय होता है और लगभग सूर्योदय के समय अस्त होता है।\n2. अमावस्या का चंद्रमा लगभग सूर्य के साथ ही उदय और अस्त होता है।\n3. प्रथम चतुर्थांश का चंद्रमा लगभग मध्यरात्रि में उदय होता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about the times of moonrise:\n1. A full moon rises at about the time of sunset and sets at about the time of sunrise.\n2. A new moon rises and sets at nearly the same times as the Sun.\n3. A first-quarter moon rises at about midnight.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: पूर्णिमा का चंद्रमा आकाश में सूर्य के ठीक विपरीत होता है, इसलिए पूरी रात दिखाई देता है। कथन 2 सही है: अमावस्या का चंद्रमा सूर्य की ही दिशा में होता है और दिन में आकाश में रहता है, पर सूर्य की चमक में दिखता नहीं। कथन 3 गलत है: प्रथम चतुर्थांश का चंद्रमा सूर्य से 90° पूर्व में होता है, इसलिए वह लगभग दोपहर में उदय और लगभग मध्यरात्रि में अस्त होता है; मध्यरात्रि के आसपास अंतिम चतुर्थांश का चंद्रमा उदय होता है।",
+   "en": "Statement 1 is correct: the full moon is opposite the Sun in the sky, so it is up all night. Statement 2 is correct: the new moon lies in the same direction as the Sun and is in the sky during the day, lost in the glare. Statement 3 is incorrect: the first-quarter moon is 90° east of the Sun, so it rises at about noon and sets at about midnight; it is the last-quarter moon that rises at about midnight."
+  }
+ },
+ {
+  "id": "ST-77-038",
+  "q": {
+   "hi": "जब चंद्रमा पतले हँसिये (बालचंद्र) के रूप में होता है, तब उसके बिंब का शेष भाग भी प्रायः धुँधला चमकता दिखता है। 'अर्थशाइन' (Earthshine) कही जाने वाली यह आभा किस कारण होती है?",
+   "en": "When the Moon is a thin crescent, the rest of its disc can often be seen glowing faintly. This glow, called earthshine, is caused by:"
+  },
+  "o": [
+   {
+    "hi": "चंद्रमा के सघन वायुमंडल द्वारा प्रकीर्णित सूर्य का प्रकाश",
+    "en": "sunlight scattered by the Moon's dense atmosphere"
+   },
+   {
+    "hi": "चंद्रमा के अपने गरम आंतरिक भाग से उत्पन्न प्रकाश",
+    "en": "light produced by the Moon's own hot interior"
+   },
+   {
+    "hi": "चंद्रमा के अंधेरे भाग पर पड़ने वाला तारों का प्रकाश",
+    "en": "starlight falling on the dark part of the Moon"
+   },
+   {
+    "hi": "पृथ्वी से परावर्तित होकर चंद्रमा पर पड़ने वाला सूर्य का प्रकाश",
+    "en": "sunlight reflected from the Earth on to the Moon"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "अमावस्या के आसपास चंद्रमा से देखने पर पृथ्वी लगभग पूरी प्रकाशित दिखती है। पृथ्वी के बादलों, महासागरों और भूमि से परावर्तित सूर्य का प्रकाश चंद्रमा के रात वाले भाग पर पड़ता है और वहाँ से लौटकर हम तक आता है; यही धुँधली आभा अर्थशाइन कहलाती है। चंद्रमा का अपना कोई प्रकाश नहीं है और उस पर लगभग कोई वायुमंडल भी नहीं है।",
+   "en": "Near new moon, an observer on the Moon would see an almost fully lit Earth. Sunlight reflected by the Earth's clouds, oceans and land falls on the night side of the Moon and is reflected back to us, giving the faint glow called earthshine. The Moon has no light of its own and practically no atmosphere."
+  }
+ },
+ {
+  "id": "ST-77-039",
+  "q": {
+   "hi": "चंद्रमा को दिए गए कुछ प्रचलित नामों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. सुपरमून वह पूर्णिमा (या अमावस्या) है जो उस समय होती है जब चंद्रमा उपभू (Perigee), अर्थात् पृथ्वी के सबसे निकट के बिंदु, के पास होता है।\n2. उपभू पर होने वाली पूर्णिमा का चंद्रमा अपभू (Apogee) पर होने वाली पूर्णिमा की तुलना में लगभग 14 प्रतिशत तक बड़ा और लगभग 30 प्रतिशत तक अधिक चमकीला दिखता है।\n3. प्रचलित अर्थ में एक ही कैलेंडर माह में पड़ने वाली दूसरी पूर्णिमा को ब्लू मून कहा जाता है।\n4. ब्लड मून शब्द पूर्ण चंद्र ग्रहण के समय के चंद्रमा के लिए प्रयुक्त होता है।\n5. ब्लू मून इसलिए कहा जाता है क्योंकि उस रात चंद्रमा वास्तव में नीला हो जाता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about some popular names given to the Moon:\n1. A supermoon is a full moon (or new moon) that occurs when the Moon is near perigee, its closest point to the Earth.\n2. A full moon at perigee appears up to about 14 per cent larger and about 30 per cent brighter than a full moon at apogee.\n3. In popular usage, the second full moon falling in a single calendar month is called a blue moon.\n4. The term blood moon is used for the Moon during a total lunar eclipse.\n5. A blue moon is so called because the Moon actually turns blue on that night.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 5",
+    "en": "1, 2 and 5 only"
+   },
+   {
+    "hi": "केवल 3, 4 और 5",
+    "en": "3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 और 2 सही हैं: चंद्रमा की कक्षा दीर्घवृत्ताकार है, इसलिए उपभू के निकट की पूर्णिमा का चंद्रमा अपभू के निकट की पूर्णिमा से बड़ा और अधिक चमकीला दिखता है। कथन 3 सही है: कलाओं का चक्र लगभग 29.5 दिन का होने से कभी-कभी एक कैलेंडर माह में दो पूर्णिमाएँ आ जाती हैं। कथन 4 सही है: पूर्ण ग्रहण के समय चंद्रमा ताँबे जैसा लाल दिखता है। कथन 5 गलत है: 'ब्लू मून' केवल कैलेंडर से जुड़ा शब्द है; इसका चंद्रमा के रंग से कोई संबंध नहीं है।",
+   "en": "Statements 1 and 2 are correct: the Moon's orbit is elliptical, so a full moon near perigee looks larger and brighter than one near apogee. Statement 3 is correct: since the cycle of phases is about 29.5 days, a calendar month occasionally contains two full moons. Statement 4 is correct: the totally eclipsed Moon looks coppery red. Statement 5 is incorrect: 'blue moon' is only a calendar term and has nothing to do with the Moon's colour."
+  }
+ },
+ {
+  "id": "ST-77-040",
+  "q": {
+   "hi": "पृथ्वी से दिखने वाले चंद्रमा के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. पृथ्वी से चंद्रमा की दूरी उपभू पर लगभग 3,63,000 किमी से अपभू पर लगभग 4,05,000 किमी तक बदलती है।\n2. पृथ्वी से चंद्रमा की औसत दूरी लगभग 3,84,400 किमी है।\n3. पृथ्वी से चंद्रमा की सतह का ठीक 50 प्रतिशत भाग ही कभी देखा जा सकता है, उससे अधिक नहीं।\n4. हार्वेस्ट मून वह पूर्णिमा है जो शीत अयनांत के सबसे निकट पड़ती है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements about the Moon as seen from the Earth:\n1. The Moon's distance from the Earth varies from about 3,63,000 km at perigee to about 4,05,000 km at apogee.\n2. The mean distance of the Moon from the Earth is about 3,84,400 km.\n3. Exactly 50 per cent of the Moon's surface, and no more, can ever be seen from the Earth.\n4. The Harvest Moon is the full moon that falls nearest to the winter solstice.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "सभी चार",
+    "en": "All four"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "दो कथन सही हैं। कथन 1 और 2 सही हैं: दीर्घवृत्ताकार कक्षा के कारण चंद्रमा की दूरी लगभग 3,63,000 किमी से लगभग 4,05,000 किमी तक बदलती है और औसत दूरी लगभग 3,84,400 किमी है। कथन 3 गलत है: लाइब्रेशन (Libration) नामक हलकी आभासी डोलन गतियों के कारण समय के साथ पृथ्वी से चंद्रमा की सतह का लगभग 59 प्रतिशत भाग देखा जा सकता है। कथन 4 गलत है: हार्वेस्ट मून उत्तरी गोलार्ध के शरद विषुव के सबसे निकट पड़ने वाली पूर्णिमा है।",
+   "en": "Two statements are correct. Statements 1 and 2 are correct: the Moon's elliptical orbit takes it from about 3,63,000 km to about 4,05,000 km, with a mean distance of about 3,84,400 km. Statement 3 is incorrect: because of slight apparent rocking motions called librations, about 59 per cent of the Moon's surface can be seen from the Earth over time. Statement 4 is incorrect: the Harvest Moon is the full moon nearest to the autumnal equinox of the northern hemisphere."
+  }
+ },
+ {
+  "id": "ST-77-041",
+  "q": {
+   "hi": "ग्रहणों की ज्यामिति के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. चंद्र ग्रहण की पूर्णता की अवस्था अधिक से अधिक कुछ सेकंड तक रहती है।\n2. छाया की प्रच्छाया (Umbra) में सूर्य पूरी तरह छिप जाता है, जबकि उपच्छाया (Penumbra) में वह केवल आंशिक रूप से छिपता है।\n3. पूर्ण सूर्य ग्रहण पृथ्वी की सतह की केवल एक संकरी पट्टी से दिखता है, जो सामान्यतः लगभग 250 किमी से अधिक चौड़ी नहीं होती।\n4. किसी एक स्थान पर सूर्य ग्रहण की पूर्णता की अवस्था लगभग साढ़े सात मिनट से अधिक नहीं रह सकती।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about the geometry of eclipses:\n1. The total phase of a lunar eclipse lasts for a few seconds at the most.\n2. In the umbra of a shadow the Sun is completely hidden, while in the penumbra it is only partly hidden.\n3. A total solar eclipse is seen only from a narrow strip of the Earth's surface, usually not more than about 250 km wide.\n4. At any one place, the total phase of a solar eclipse cannot last longer than about seven and a half minutes.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 गलत है: पृथ्वी की प्रच्छाया चंद्रमा से बहुत चौड़ी होती है, इसलिए चंद्र ग्रहण में पूर्णता डेढ़ घंटे से भी अधिक (लगभग 1 घंटा 47 मिनट तक) रह सकती है। कथन 2 प्रच्छाया और उपच्छाया की परिभाषा के अनुसार सही है। कथन 3 और 4 सही हैं: चंद्रमा की प्रच्छाया का सिरा पृथ्वी तक मुश्किल से पहुँचता है, इसलिए पूर्णता का पथ संकरा होता है (यह केवल वहीं अधिक चौड़ा होता है जहाँ छाया पृथ्वी पर बहुत तिरछी पड़ती है, जैसे ध्रुवों के निकट) और किसी स्थान पर पूर्णता थोड़ी देर ही रहती है — अधिक से अधिक लगभग साढ़े सात मिनट।",
+   "en": "Statement 1 is incorrect: the Earth's umbra is much wider than the Moon, so totality in a lunar eclipse can last more than an hour and a half (up to about 1 hour 47 minutes). Statement 2 is correct by the definition of umbra and penumbra. Statements 3 and 4 are correct: the tip of the Moon's umbra barely reaches the Earth, so the path of totality is narrow (it becomes wider only where the shadow strikes the Earth very obliquely, near the poles) and totality at a given place is brief, at the very most about seven and a half minutes."
+  }
+ },
+ {
+  "id": "ST-77-042",
+  "q": {
+   "hi": "ग्रहणों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. वे दो बिंदु, जहाँ चंद्रमा की कक्षा पृथ्वी की कक्षा के तल को काटती है, पात (Nodes) कहलाते हैं।\n2. ग्रहण तभी हो सकता है जब अमावस्या या पूर्णिमा किसी पात के निकट पड़े।\n3. सैरोस (Saros), अर्थात् वह अवधि जिसके बाद ग्रहण लगभग उसी क्रम में दोहराए जाते हैं, लगभग 11 वर्ष की होती है।\n4. पूर्ण चंद्र ग्रहण पृथ्वी की सतह की केवल एक संकरी पट्टी से देखा जा सकता है।\n5. सूर्य ग्रहण में पूर्णता से ठीक पहले और बाद दिखने वाले 'बेलीज़ बीड्स' (Baily's beads) चंद्रमा के किनारे की घाटियों से होकर आते सूर्य के प्रकाश के कारण बनते हैं।\nउपर्युक्त में से कौन-सा/कौन-से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about eclipses:\n1. The two points at which the Moon's orbit crosses the plane of the Earth's orbit are called nodes.\n2. An eclipse can take place only when a new moon or a full moon occurs close to a node.\n3. The Saros, the period after which eclipses repeat in a similar sequence, is about 11 years long.\n4. A total lunar eclipse can be seen only from a narrow strip of the Earth's surface.\n5. Baily's beads, seen just before and after totality in a solar eclipse, are caused by sunlight shining through valleys on the Moon's edge.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 5",
+    "en": "1 and 5 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 3, 4 और 5",
+    "en": "3, 4 and 5 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 और 2 सही हैं: चंद्रमा की कक्षा झुकी होने के कारण सूर्य, पृथ्वी और चंद्रमा तभी एक सीध में आते हैं जब अमावस्या या पूर्णिमा किसी पात के निकट पड़े। कथन 3 गलत है: सैरोस लगभग 18 वर्ष 11 दिन का होता है। कथन 4 गलत है: पूर्ण चंद्र ग्रहण पृथ्वी के रात वाले उस पूरे भाग से देखा जा सकता है जहाँ चंद्रमा क्षितिज के ऊपर हो। कथन 5 सही है: चंद्रमा के ऊबड़-खाबड़ किनारे की घाटियों से सूर्य का प्रकाश मोतियों की तरह निकलता दिखता है।",
+   "en": "Statements 1 and 2 are correct: since the Moon's orbit is tilted, the Sun, the Earth and the Moon come into line only when a new or full moon falls near a node. Statement 3 is incorrect: the Saros is about 18 years 11 days long. Statement 4 is incorrect: a total lunar eclipse can be seen from the whole of the Earth's night side where the Moon is above the horizon. Statement 5 is correct: the uneven edge of the Moon lets beads of sunlight through its valleys."
+  }
+ },
+ {
+  "id": "ST-77-043",
+  "q": {
+   "hi": "चंद्रमा सूर्य से बहुत छोटा है, फिर भी पूर्ण सूर्य ग्रहण में वह सूर्य के बिंब को पूरी तरह ढक लेता है। यह किस कारण संभव होता है?",
+   "en": "The Moon is far smaller than the Sun, yet it can cover the Sun's disc completely during a total solar eclipse. This is possible because:"
+  },
+  "o": [
+   {
+    "hi": "चंद्रमा के सामने आने पर सूर्य कुछ सिकुड़ जाता है",
+    "en": "the Sun shrinks slightly whenever the Moon comes in front of it"
+   },
+   {
+    "hi": "ग्रहण के समय पृथ्वी का वायुमंडल चंद्रमा के बिंब को बड़ा करके दिखाता है",
+    "en": "the Earth's atmosphere magnifies the Moon's disc during an eclipse"
+   },
+   {
+    "hi": "सूर्य चंद्रमा से लगभग 400 गुना चौड़ा है, पर लगभग 400 गुना दूर भी है",
+    "en": "the Sun is about 400 times wider than the Moon but also about 400 times farther away"
+   },
+   {
+    "hi": "चंद्रमा का गुरुत्व सूर्य की किरणों को पृथ्वी से दूर मोड़ देता है",
+    "en": "the Moon's gravity bends the Sun's rays away from the Earth"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "सूर्य का व्यास चंद्रमा के व्यास का लगभग 400 गुना है, परंतु सूर्य पृथ्वी से लगभग 400 गुना दूर भी है। इस कारण आकाश में दोनों का आभासी आकार लगभग समान, लगभग आधा अंश, दिखता है और चंद्रमा सूर्य को ठीक-ठीक ढक पाता है। जब चंद्रमा अपनी कक्षा के दूर वाले भाग में होता है, तब वह सूर्य से कुछ छोटा दिखता है और ग्रहण वलयाकार हो जाता है।",
+   "en": "The Sun's diameter is about 400 times that of the Moon, but the Sun is also about 400 times farther from the Earth. As a result both bodies have nearly the same apparent size in our sky, about half a degree, and the Moon can just cover the Sun. When the Moon is in the farther part of its orbit it looks slightly smaller than the Sun and the eclipse is annular instead."
+  }
+ },
+ {
+  "id": "ST-77-044",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. आंशिक सूर्य ग्रहण को नंगी आँखों से सुरक्षित रूप से देखा जा सकता है, परंतु चंद्र ग्रहण को केवल विशेष फ़िल्टर से ही देखना चाहिए।\n2. उपच्छाया चंद्र ग्रहण में चंद्रमा केवल पृथ्वी की उपच्छाया से होकर गुज़रता है और उसकी चमक बस थोड़ी-सी घटती है।\n3. संकर सूर्य ग्रहण (Hybrid solar eclipse) अपने पथ के कुछ स्थानों से वलयाकार और कुछ स्थानों से पूर्ण दिखाई देता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. A partial solar eclipse can be watched safely with the naked eye, but a lunar eclipse must be watched only through special filters.\n2. In a penumbral lunar eclipse the Moon passes only through the Earth's penumbra and is dimmed just slightly.\n3. A hybrid solar eclipse appears annular from some places along its path and total from others.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 गलत है: स्थिति इसके उलट है। आंशिक रूप से ढके सूर्य को भी उचित सौर फ़िल्टर के बिना देखने से रेटिना को स्थायी क्षति हो सकती है, जबकि चंद्र ग्रहण को नंगी आँखों से देखना पूरी तरह सुरक्षित है। कथन 2 सही है: उपच्छाया ग्रहण में चंद्रमा का कोई भाग प्रच्छाया में प्रवेश नहीं करता। कथन 3 सही है: पृथ्वी की सतह वक्र होने के कारण संकर ग्रहण के पथ के केवल कुछ भाग में ही चंद्रमा की प्रच्छाया धरातल तक पहुँचती है।",
+   "en": "Statement 1 is incorrect: it is the reverse. Looking at even a partly covered Sun without a proper solar filter can permanently damage the retina, whereas a lunar eclipse is completely safe to watch with the naked eye. Statement 2 is correct: no part of the Moon enters the umbra in a penumbral eclipse. Statement 3 is correct: because the Earth's surface is curved, the Moon's umbra reaches the ground along only part of the path of a hybrid eclipse."
+  }
+ },
+ {
+  "id": "ST-77-045",
+  "q": {
+   "hi": "उपगूहन (Occultation) और पारगमन (Transit) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. उपगूहन तब होता है जब कोई निकट का पिंड किसी दूर के पिंड को छिपा लेता है, जैसे चंद्रमा का किसी तारे के सामने से गुज़रना।\n2. सूर्य के बिंब के सामने से शुक्र के पारगमन 2004 और 2012 में हुए थे।\n3. पृथ्वी से मंगल को भी सूर्य के बिंब के सामने से पारगमन करते देखा जा सकता है।\n4. बुध के पारगमन शुक्र के पारगमनों की तुलना में अधिक बार होते हैं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about occultations and transits:\n1. An occultation occurs when a nearer body hides a more distant one, as when the Moon passes in front of a star.\n2. Transits of Venus across the disc of the Sun took place in 2004 and 2012.\n3. From the Earth, Mars can also be seen crossing the disc of the Sun in transit.\n4. Transits of Mercury are more frequent than transits of Venus.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: उपगूहन में निकट का पिंड दूर के पिंड को पूरी तरह छिपा लेता है। कथन 2 सही है: शुक्र के पारगमन आठ वर्ष के अंतर वाले जोड़ों में होते हैं; ऐसा एक जोड़ा जून 2004 और जून 2012 में हुआ। कथन 3 गलत है: केवल बुध और शुक्र, जिनकी कक्षाएँ पृथ्वी की कक्षा के भीतर हैं, पृथ्वी और सूर्य के बीच से गुज़र सकते हैं। कथन 4 सही है: बुध एक शताब्दी में लगभग 13 या 14 बार सूर्य के सामने से गुज़रता है, जबकि शुक्र के पारगमन बहुत दुर्लभ हैं।",
+   "en": "Statement 1 is correct: in an occultation the nearer body completely hides the farther one. Statement 2 is correct: transits of Venus come in pairs eight years apart, and one such pair occurred in June 2004 and June 2012. Statement 3 is incorrect: only Mercury and Venus, whose orbits lie inside the Earth's orbit, can pass between the Earth and the Sun. Statement 4 is correct: Mercury transits the Sun about 13 or 14 times in a century, whereas transits of Venus are much rarer."
+  }
+ },
+ {
+  "id": "ST-77-046",
+  "q": {
+   "hi": "चंद्रमा की सतह के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. 'मारिया' (Maria) कहे जाने वाले गहरे रंग के क्षेत्र जमे हुए बेसाल्टी लावा के मैदान हैं।\n2. हलके रंग के उच्चभूमि क्षेत्र मारिया से अधिक पुराने हैं और उन पर क्रेटर भी अधिक हैं।\n3. चंद्रमा के अधिकांश क्रेटर उल्कापिंडों और क्षुद्रग्रहों के टकराने से बने हैं।\n4. इसकी सतह को ढकने वाली धूल और टूटी चट्टानों की ढीली परत रेगोलिथ (Regolith) कहलाती है।\n5. मारिया चंद्रमा के पृथ्वी की ओर वाले भाग की तुलना में उसके दूरस्थ भाग पर अधिक क्षेत्र में फैले हैं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about the surface of the Moon:\n1. The dark areas called maria are plains of solidified basaltic lava.\n2. The lighter highlands are older and more heavily cratered than the maria.\n3. Most of the craters on the Moon were formed by the impact of meteoroids and asteroids.\n4. The loose layer of dust and broken rock covering its surface is called regolith.\n5. Maria cover a larger area on the far side of the Moon than on the side facing the Earth.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3, 4 और 5",
+    "en": "3, 4 and 5 only"
+   },
+   {
+    "hi": "1, 2, 3, 4 और 5",
+    "en": "1, 2, 3, 4 and 5"
+   },
+   {
+    "hi": "केवल 1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 5",
+    "en": "1, 2 and 5 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 सही है: मारिया, जिन्हें कभी समुद्र समझा गया था, बेसाल्ट के मैदान हैं जो बड़ी संघात द्रोणियों में लावा भर जाने से बने। कथन 2 सही है: चमकीले उच्चभूमि क्षेत्र पुरानी पर्पटी हैं और उन पर कहीं अधिक क्रेटर हैं। कथन 3 सही है: चंद्रमा के लगभग सभी क्रेटर संघात क्रेटर हैं। कथन 4 सही है: लगातार होते संघातों ने सतह को पीसकर रेगोलिथ बना दिया है। कथन 5 गलत है: मारिया मुख्यतः निकटस्थ भाग पर हैं; दूरस्थ भाग अधिकांशतः क्रेटरों से भरी उच्चभूमि है, जहाँ मारिया बहुत कम हैं।",
+   "en": "Statement 1 is correct: maria, once mistaken for seas, are basalt plains formed when lava flooded large impact basins. Statement 2 is correct: the bright highlands are the older crust and carry many more craters. Statement 3 is correct: nearly all lunar craters are impact craters. Statement 4 is correct: ceaseless impacts have ground the surface into regolith. Statement 5 is incorrect: maria are concentrated on the near side; the far side is mostly cratered highland with very few maria."
+  }
+ },
+ {
+  "id": "ST-77-047",
+  "q": {
+   "hi": "चंद्रमा की उत्पत्ति के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. अपने आकार के अनुपात में चंद्रमा का लौह क्रोड पृथ्वी के क्रोड से बड़ा है।\n2. विशाल संघात परिकल्पना (Giant-impact hypothesis) के अनुसार चंद्रमा उस मलबे से बना जो मंगल के आकार के एक पिंड के प्रारंभिक पृथ्वी से टकराने पर बाहर फेंका गया था।\n3. चंद्रमा की चट्टानों और पृथ्वी की चट्टानों के ऑक्सीजन समस्थानिक अनुपातों की गहरी समानता इस परिकल्पना का समर्थन करती है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about the origin of the Moon:\n1. In proportion to its size, the Moon has a larger iron core than the Earth.\n2. According to the giant-impact hypothesis, the Moon formed from debris thrown out when a Mars-sized body struck the early Earth.\n3. The close similarity between the oxygen-isotope ratios of lunar rocks and Earth rocks supports this hypothesis.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 गलत है: चंद्रमा का लौह क्रोड बहुत छोटा है और उसका औसत घनत्व कम है; यह स्वयं इस बात का संकेत है कि वह मुख्यतः चट्टानी प्रावार (मैंटल) के पदार्थ से बना। कथन 2 सही है: सर्वाधिक स्वीकृत व्याख्या, विशाल संघात परिकल्पना, में मंगल के आकार के एक पिंड की बात है जिसे प्रायः थिया (Theia) कहा जाता है। कथन 3 सही है: चंद्रमा से लाई गई चट्टानों के ऑक्सीजन समस्थानिक अनुपात पृथ्वी की चट्टानों से लगभग मिलते हैं।",
+   "en": "Statement 1 is incorrect: the Moon has only a very small iron core and a low average density, which is itself a clue that it formed mainly from rocky mantle material. Statement 2 is correct: the giant-impact hypothesis, the most widely accepted explanation, involves a Mars-sized body often called Theia. Statement 3 is correct: rocks brought back from the Moon have oxygen-isotope ratios almost identical to those of the Earth."
+  }
+ },
+ {
+  "id": "ST-77-048",
+  "q": {
+   "hi": "चंद्रमा की परिस्थितियों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. चंद्रमा की सतह से दिन के समय आकाश पृथ्वी की तरह नीला दिखाई देता है।\n2. चंद्रमा की विषुवत रेखा पर तापमान दिन में 100 °C से अधिक और रात में −100 °C से नीचे तक पहुँच जाता है।\n3. चंद्रमा के ध्रुवों के निकट स्थायी रूप से छाया में रहने वाले क्रेटरों में जल-हिम के प्रमाण मिले हैं।\n4. चंद्रमा के किसी स्थान पर एक सूर्योदय से अगले सूर्योदय तक का समय लगभग 24 घंटे होता है।\n5. चंद्रमा के दूरस्थ भाग का पहला छायाचित्र 1959 में सोवियत यान लूना 3 ने लिया था।\nउपर्युक्त में से कौन-सा/कौन-से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about conditions on the Moon:\n1. Seen from the Moon's surface in the daytime, the sky appears blue as it does from the Earth.\n2. The temperature at the Moon's equator ranges from more than 100 °C by day to below −100 °C at night.\n3. Evidence of water ice has been found in permanently shadowed craters near the Moon's poles.\n4. At a place on the Moon, the time from one sunrise to the next is about 24 hours.\n5. The far side of the Moon was photographed for the first time by the Soviet probe Luna 3 in 1959.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 5",
+    "en": "1 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 गलत है: सूर्य के प्रकाश को प्रकीर्णित करने वाला वायुमंडल लगभग न होने से चंद्रमा का आकाश दिन में भी काला दिखता है। कथन 2 सही है: ऊष्मा फैलाने के लिए वायु न होने से सतह बहुत गरम दिनों और अत्यंत ठंडी रातों के बीच झूलती है। कथन 3 सही है: कुछ ध्रुवीय क्रेटरों के तल पर कभी धूप नहीं पहुँचती और वे शीत-पाश का काम करते हैं। कथन 4 गलत है: चंद्रमा का एक दिन, सूर्योदय से सूर्योदय तक, पृथ्वी के लगभग 29.5 दिनों के बराबर होता है। कथन 5 सही है: लूना 3 ने अक्टूबर 1959 में दूरस्थ भाग के पहले चित्र भेजे।",
+   "en": "Statement 1 is incorrect: with practically no atmosphere to scatter sunlight, the lunar sky is black even in the daytime. Statement 2 is correct: without air to spread heat, the surface swings between very hot days and extremely cold nights. Statement 3 is correct: the floors of some polar craters never receive sunlight and act as cold traps. Statement 4 is incorrect: a lunar day, from sunrise to sunrise, lasts about 29.5 Earth days. Statement 5 is correct: Luna 3 returned the first pictures of the far side in October 1959."
+  }
+ },
+ {
+  "id": "ST-77-049",
+  "q": {
+   "hi": "जिस तट पर प्रत्येक चंद्र दिवस में केवल एक उच्च ज्वार और एक निम्न ज्वार आता है, वहाँ किस प्रकार का ज्वार माना जाता है?",
+   "en": "A coast that experiences only one high tide and one low tide in each lunar day is said to have:"
+  },
+  "o": [
+   {
+    "hi": "मिश्रित ज्वार (Mixed tide)",
+    "en": "mixed tides"
+   },
+   {
+    "hi": "अर्ध-दैनिक ज्वार (Semi-diurnal tide)",
+    "en": "semi-diurnal tides"
+   },
+   {
+    "hi": "लघु ज्वार (Neap tide)",
+    "en": "neap tides"
+   },
+   {
+    "hi": "दैनिक ज्वार (Diurnal tide)",
+    "en": "diurnal tides"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "ज्वारों का वर्गीकरण उनके दैनिक स्वरूप के आधार पर किया जाता है। दैनिक ज्वार में लगभग 24 घंटे 50 मिनट के चंद्र दिवस में एक उच्च ज्वार और एक निम्न ज्वार आता है। अर्ध-दैनिक ज्वार में लगभग बराबर ऊँचाई के दो उच्च और दो निम्न ज्वार आते हैं, और मिश्रित ज्वार में दो उच्च तथा दो निम्न ज्वार स्पष्ट रूप से असमान ऊँचाई के होते हैं। लघु ज्वार का संबंध चंद्रमा की चतुर्थांश कलाओं पर होने वाले कम ज्वारीय अंतर से है, दैनिक स्वरूप से नहीं।",
+   "en": "Tides are classified by their daily pattern. A diurnal tide has one high water and one low water in a lunar day of about 24 hours 50 minutes. A semi-diurnal tide has two nearly equal highs and two lows, and a mixed tide has two highs and two lows of clearly unequal heights. Neap tide refers to the small tidal range at the quarter phases of the Moon, not to the daily pattern."
+  }
+ },
+ {
+  "id": "ST-77-050",
+  "q": {
+   "hi": "ज्वार के प्रकारों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. अर्ध-दैनिक ज्वार में एक चंद्र दिवस के दोनों उच्च ज्वार लगभग बराबर ऊँचाई के होते हैं।\n2. मिश्रित ज्वार में एक चंद्र दिवस में दो उच्च और दो निम्न ज्वार आते हैं, परंतु उनकी ऊँचाइयाँ स्पष्ट रूप से असमान होती हैं।\n3. चढ़ते हुए ज्वार को भाटा (Ebb tide) और उतरते हुए ज्वार को ज्वार-प्रवाह (Flood tide) कहते हैं।\n4. मेक्सिको की खाड़ी के तट के अनेक भागों में दैनिक ज्वार आते हैं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about types of tides:\n1. In a semi-diurnal tide, the two high tides of a lunar day are of nearly equal height.\n2. In a mixed tide, there are two high tides and two low tides in a lunar day, but of markedly unequal heights.\n3. The rising tide is called the ebb tide and the falling tide is called the flood tide.\n4. Many parts of the coast of the Gulf of Mexico have diurnal tides.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 और 2 सही हैं: ये अर्ध-दैनिक और मिश्रित ज्वार की पहचान हैं; अर्ध-दैनिक ज्वार अटलांटिक के तटों पर और मिश्रित ज्वार उत्तरी अमेरिका के प्रशांत तट पर सामान्य हैं। कथन 3 गलत है: नाम उलट दिए गए हैं — चढ़ता या आता हुआ ज्वार 'फ्लड टाइड' और उतरता या लौटता हुआ ज्वार 'एब टाइड' (भाटा) कहलाता है। कथन 4 सही है: मेक्सिको की खाड़ी दैनिक ज्वार का प्रसिद्ध क्षेत्र है।",
+   "en": "Statements 1 and 2 are correct: these are the defining features of semi-diurnal and mixed tides; semi-diurnal tides are common on Atlantic coasts and mixed tides on the Pacific coast of North America. Statement 3 is incorrect: the terms are reversed, since the rising or incoming tide is the flood tide and the falling or outgoing tide is the ebb tide. Statement 4 is correct: the Gulf of Mexico is a well-known region of diurnal tides."
+  }
+ }
+]

@@ -1,0 +1,1502 @@
+[
+ {
+  "id": "WG-05-001",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए (ऑस्ट्रेलिया का राज्य : राजधानी):\n1. न्यू साउथ वेल्स : सिडनी\n2. विक्टोरिया : मेलबर्न\n3. क्वींसलैंड : केर्न्स (Cairns)\n4. दक्षिण ऑस्ट्रेलिया : एडिलेड\n5. तस्मानिया : लॉन्सेस्टन (Launceston)\nउपर्युक्त में से कौन-से युग्म सही सुमेलित हैं?",
+   "en": "Consider the following pairs (Australian state : Capital):\n1. New South Wales : Sydney\n2. Victoria : Melbourne\n3. Queensland : Cairns\n4. South Australia : Adelaide\n5. Tasmania : Launceston\nWhich of the pairs given above are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 3, 4 और 5",
+    "en": "1, 3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "युग्म 1, 2 और 4 सही हैं: सिडनी, मेलबर्न और एडिलेड क्रमशः न्यू साउथ वेल्स, विक्टोरिया और दक्षिण ऑस्ट्रेलिया की राजधानियाँ हैं। युग्म 3 गलत है: क्वींसलैंड की राजधानी ब्रिस्बेन है; केर्न्स इसी राज्य के उत्तरी भाग का एक नगर है। युग्म 5 गलत है: तस्मानिया की राजधानी होबार्ट है; लॉन्सेस्टन इसी द्वीप का एक अन्य नगर है।",
+   "en": "Pairs 1, 2 and 4 are correct: Sydney, Melbourne and Adelaide are the capitals of New South Wales, Victoria and South Australia. Pair 3 is incorrect: the capital of Queensland is Brisbane; Cairns is a city in the north of the same state. Pair 5 is incorrect: the capital of Tasmania is Hobart; Launceston is another city of the island."
+  }
+ },
+ {
+  "id": "WG-05-002",
+  "q": {
+   "hi": "ऑस्ट्रेलिया की राजधानी कैनबरा 'ऑस्ट्रेलियाई राजधानी क्षेत्र' (Australian Capital Territory) में स्थित है। यह क्षेत्र किस राज्य से घिरा हुआ है?",
+   "en": "Canberra, the capital of Australia, lies in the Australian Capital Territory. This territory is surrounded by which state?"
+  },
+  "o": [
+   {
+    "hi": "विक्टोरिया",
+    "en": "Victoria"
+   },
+   {
+    "hi": "दक्षिण ऑस्ट्रेलिया",
+    "en": "South Australia"
+   },
+   {
+    "hi": "न्यू साउथ वेल्स",
+    "en": "New South Wales"
+   },
+   {
+    "hi": "क्वींसलैंड",
+    "en": "Queensland"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "ऑस्ट्रेलियाई राजधानी क्षेत्र दक्षिण-पूर्वी ऑस्ट्रेलिया में न्यू साउथ वेल्स राज्य के भीतर स्थित है और चारों ओर से इसी राज्य से घिरा है। कैनबरा को दो बड़े प्रतिद्वंद्वी नगरों, सिडनी (न्यू साउथ वेल्स) और मेलबर्न (विक्टोरिया), के बीच एक नियोजित राजधानी के रूप में बसाया गया।",
+   "en": "The Australian Capital Territory is an enclave within New South Wales, in south-eastern Australia. Canberra was built as a planned capital between the two big rival cities, Sydney in New South Wales and Melbourne in Victoria."
+  }
+ },
+ {
+  "id": "WG-05-003",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. तस्मानिया, टोरेस जलडमरूमध्य द्वारा ऑस्ट्रेलिया की मुख्य भूमि से अलग होता है।\n2. ऑस्ट्रेलिया की संपूर्ण मुख्य भूमि दक्षिणी गोलार्ध में स्थित है।\n3. मकर रेखा ऑस्ट्रेलिया की मुख्य भूमि से होकर गुजरती है।\n4. क्षेत्रफल की दृष्टि से पश्चिमी ऑस्ट्रेलिया इस देश का सबसे बड़ा राज्य है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Tasmania is separated from the Australian mainland by the Torres Strait.\n2. The whole of the Australian mainland lies in the Southern Hemisphere.\n3. The Tropic of Capricorn passes through the Australian mainland.\n4. Western Australia is the largest state of Australia by area.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 गलत है: तस्मानिया को मुख्य भूमि से बास जलडमरूमध्य (Bass Strait) अलग करता है; टोरेस जलडमरूमध्य उत्तरी ऑस्ट्रेलिया को न्यू गिनी से अलग करता है। कथन 2, 3 और 4 सही हैं: ऑस्ट्रेलिया पूर्णतः भूमध्य रेखा के दक्षिण में है, मकर रेखा पश्चिमी ऑस्ट्रेलिया, उत्तरी क्षेत्र (Northern Territory) और क्वींसलैंड से गुजरती है तथा पश्चिमी ऑस्ट्रेलिया सबसे बड़ा राज्य है।",
+   "en": "Statement 1 is incorrect: Tasmania is separated from the mainland by the Bass Strait; the Torres Strait separates northern Australia from New Guinea. Statements 2, 3 and 4 are correct: Australia lies wholly south of the Equator, the Tropic of Capricorn crosses Western Australia, the Northern Territory and Queensland, and Western Australia is the largest state."
+  }
+ },
+ {
+  "id": "WG-05-004",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. पर्थ के आसपास के क्षेत्र में भूमध्यसागरीय जलवायु पाई जाती है, जहाँ वर्षा मुख्यतः शीत ऋतु में होती है।\n2. डार्विन के आसपास के क्षेत्र में अधिकांश वर्षा जून, जुलाई और अगस्त में होती है।\n3. तस्मानिया की जलवायु शीत शीतोष्ण है, जिस पर पछुआ पवनों का प्रभाव रहता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The area around Perth has a Mediterranean type of climate with rain mainly in winter.\n2. The area around Darwin receives most of its rain in June, July and August.\n3. Tasmania has a cool temperate climate influenced by the westerly winds.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: पर्थ के आसपास दक्षिण-पश्चिमी ऑस्ट्रेलिया में पछुआ पवनों से शीत ऋतु में वर्षा होती है और ग्रीष्म ऋतु शुष्क रहती है। कथन 2 गलत है: उत्तरी तट पर स्थित डार्विन में उष्णकटिबंधीय मानसूनी प्रकार की जलवायु है और वर्षा दक्षिणी गोलार्ध की ग्रीष्म ऋतु में, मुख्यतः दिसंबर से मार्च तक, होती है; जून से अगस्त वहाँ शुष्क ऋतु है। कथन 3 सही है: तस्मानिया द्वीप पछुआ पवनों की पेटी में स्थित है और उसकी जलवायु शीत शीतोष्ण है।",
+   "en": "Statement 1 is correct: south-western Australia around Perth gets winter rain from the westerlies and has dry summers. Statement 2 is incorrect: Darwin, on the northern coast, has a tropical monsoon type of climate and gets its rain in the southern summer, mainly from December to March; June to August is its dry season. Statement 3 is correct: the island of Tasmania lies in the belt of the westerlies and has a cool temperate climate."
+  }
+ },
+ {
+  "id": "WG-05-005",
+  "q": {
+   "hi": "ऑस्ट्रेलिया के पूर्वी तट पर अच्छी वर्षा होती है, परंतु ग्रेट डिवाइडिंग रेंज के पश्चिम में वर्षा तेज़ी से घटती जाती है। इसका मुख्य कारण क्या है?",
+   "en": "The eastern coast of Australia receives good rainfall, but rainfall decreases sharply to the west of the Great Dividing Range. What is the main reason?"
+  },
+  "o": [
+   {
+    "hi": "एशिया का उत्तर-पूर्वी मानसून केवल पूर्वी तट पर बहता है",
+    "en": "The north-east monsoon of Asia blows only along the eastern coast"
+   },
+   {
+    "hi": "श्रेणी के पश्चिम की भूमि स्वयं श्रेणी से भी अधिक ऊँची है",
+    "en": "The land west of the range is higher than the range itself"
+   },
+   {
+    "hi": "यह श्रेणी प्रशांत महासागर से आने वाली आर्द्र दक्षिण-पूर्वी व्यापारिक पवनों को रोक लेती है",
+    "en": "The range blocks the moist south-east trade winds coming from the Pacific"
+   },
+   {
+    "hi": "पूर्वी तट के साथ ठंडी पश्चिम ऑस्ट्रेलियाई धारा बहती है",
+    "en": "The cold West Australian Current flows along the eastern coast"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "प्रशांत महासागर से आने वाली आर्द्र दक्षिण-पूर्वी व्यापारिक पवनें पूर्वी ऑस्ट्रेलिया की ग्रेट डिवाइडिंग रेंज से टकराकर ऊपर उठती हैं और इसके पूर्वी भाग में वर्षा करती हैं। पश्चिम की भूमि वृष्टि-छाया क्षेत्र में पड़ती है और आंतरिक भाग की ओर शुष्कता बढ़ती जाती है। ठंडी पश्चिम ऑस्ट्रेलियाई धारा पूर्वी नहीं, बल्कि पश्चिमी तट पर बहती है तथा श्रेणी के पश्चिम में निचले मैदान हैं।",
+   "en": "The moist south-east trade winds from the Pacific Ocean rise against the Great Dividing Range of eastern Australia and give rain on its eastern side. The land to the west lies in the rain shadow and gets drier towards the interior. The cold West Australian Current flows along the western coast, not the eastern one, and the land west of the range is lower plains."
+  }
+ },
+ {
+  "id": "WG-05-006",
+  "q": {
+   "hi": "ऑस्ट्रेलिया के ग्रेट आर्टीजियन बेसिन के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. यह क्वींसलैंड, न्यू साउथ वेल्स, दक्षिण ऑस्ट्रेलिया और उत्तरी क्षेत्र (Northern Territory) के कुछ भागों के नीचे फैला है।\n2. इसका जल शुष्क आंतरिक भाग में भेड़ों और मवेशियों को पानी पिलाने के लिए बहुत महत्वपूर्ण रहा है।\n3. इसका पुनर्भरण मुख्यतः पश्चिमी ऑस्ट्रेलिया के पठार पर होने वाली वर्षा से होता है।\n4. यह विश्व की सबसे बड़ी भूमिगत जल द्रोणियों में से एक है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about the Great Artesian Basin of Australia:\n1. It lies beneath parts of Queensland, New South Wales, South Australia and the Northern Territory.\n2. Its water has been very important for watering sheep and cattle in the dry interior.\n3. It is recharged mainly by rain falling on the plateau of Western Australia.\n4. It is one of the largest underground water basins in the world.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 3 गलत है: ग्रेट आर्टीजियन बेसिन का पुनर्भरण मुख्यतः इसके पूर्वी किनारे पर, पूर्वी ऑस्ट्रेलिया की ग्रेट डिवाइडिंग रेंज की ढालों पर होने वाली वर्षा के रिसाव से होता है; यह बेसिन पश्चिमी ऑस्ट्रेलिया तक फैला ही नहीं है। कथन 1, 2 और 4 सही हैं: यह तीन राज्यों और उत्तरी क्षेत्र के कुछ भागों के नीचे फैला है, शुष्क आंतरिक भाग में पशुपालन का आधार है और विश्व की सबसे बड़ी भूजल द्रोणियों में से एक है।",
+   "en": "Statement 3 is incorrect: the Great Artesian Basin is recharged mainly by rain soaking in along its eastern margin, on the slopes of the Great Dividing Range in eastern Australia; the basin does not extend into Western Australia. Statements 1, 2 and 4 are correct: it lies under parts of three states and the Northern Territory, it supports livestock in the dry interior, and it is one of the largest groundwater basins in the world."
+  }
+ },
+ {
+  "id": "WG-05-007",
+  "q": {
+   "hi": "ऑस्ट्रेलिया के मरे-डार्लिंग नदी तंत्र के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. मरे नदी (Murray) ऑस्ट्रेलियाई आल्प्स से निकलती है।\n2. मरमबिजी (Murrumbidgee) डार्लिंग नदी की सहायक नदी है।\n3. डार्लिंग नदी मरे नदी में मिलती है।\n4. मरे नदी न्यू साउथ वेल्स और क्वींसलैंड के बीच सीमा का एक लंबा भाग बनाती है।\n5. मरे नदी दक्षिण ऑस्ट्रेलिया राज्य में समुद्र से मिलती है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about the Murray-Darling river system of Australia:\n1. The Murray River rises in the Australian Alps.\n2. The Murrumbidgee is a tributary of the Darling River.\n3. The Darling River joins the Murray River.\n4. The Murray forms a long stretch of the boundary between New South Wales and Queensland.\n5. The Murray reaches the sea in the state of South Australia.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2, 4 और 5",
+    "en": "1, 2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 5",
+    "en": "2, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 5",
+    "en": "1, 3 and 5 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1, 3 और 5 सही हैं: मरे नदी दक्षिण-पूर्वी ऑस्ट्रेलिया के ऑस्ट्रेलियाई आल्प्स से निकलती है, इसमें डार्लिंग नदी मिलती है और यह दक्षिण ऑस्ट्रेलिया में अलेक्जेंड्रिना झील से होकर समुद्र तक पहुँचती है। कथन 2 गलत है: मरमबिजी, डार्लिंग की नहीं बल्कि मरे की सहायक नदी है। कथन 4 गलत है: मरे नदी न्यू साउथ वेल्स और विक्टोरिया के बीच सीमा का बड़ा भाग बनाती है।",
+   "en": "Statements 1, 3 and 5 are correct: the Murray rises in the Australian Alps of south-eastern Australia, receives the Darling, and reaches the sea through Lake Alexandrina in South Australia. Statement 2 is incorrect: the Murrumbidgee is a tributary of the Murray, not of the Darling. Statement 4 is incorrect: the Murray forms much of the boundary between New South Wales and Victoria."
+  }
+ },
+ {
+  "id": "WG-05-008",
+  "q": {
+   "hi": "ऑस्ट्रेलिया की आयर झील (Lake Eyre) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. ऑस्ट्रेलिया की मुख्य भूमि का सबसे निचला बिंदु इसी में स्थित है।\n2. इसका जल एक स्थायी नदी द्वारा दक्षिणी महासागर में गिरता है।\n3. यह प्रायः नमक से ढका सूखा तल रहती है और कभी-कभी ही जल से भरती है।\n4. यह दक्षिण ऑस्ट्रेलिया राज्य में स्थित है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements about Lake Eyre of Australia:\n1. It contains the lowest point on the Australian mainland.\n2. It drains into the Southern Ocean through a permanent river.\n3. It is usually a dry salt-covered bed and fills with water only occasionally.\n4. It lies in the state of South Australia.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "सभी चार",
+    "en": "All four"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1, 3 और 4 सही हैं: आयर झील, जिसका आधिकारिक नाम काटी थांडा-आयर झील (Kati Thanda-Lake Eyre) है, दक्षिण ऑस्ट्रेलिया में समुद्र तल से लगभग 15 मीटर नीचे है, मुख्य भूमि का सबसे निचला भाग है और अधिकांश समय सूखी एवं लवणीय रहती है। कथन 2 गलत है: यह अंतःस्थलीय अपवाह का क्षेत्र है जिसका समुद्र में कोई निकास नहीं है; इसका जल वाष्पीकरण से समाप्त होता है। अतः तीन कथन सही हैं।",
+   "en": "Statements 1, 3 and 4 are correct: Lake Eyre, officially Kati Thanda-Lake Eyre, lies in South Australia about 15 m below sea level, is the lowest part of the mainland, and is dry and salty for most of the time. Statement 2 is incorrect: it is a basin of inland drainage with no outlet to the sea; its water is lost by evaporation. So three statements are correct."
+  }
+ },
+ {
+  "id": "WG-05-009",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए (ऑस्ट्रेलिया का मरुस्थल : राज्य या क्षेत्र जहाँ यह मुख्यतः स्थित है):\n1. गिब्सन मरुस्थल : पश्चिमी ऑस्ट्रेलिया\n2. ग्रेट सैंडी मरुस्थल : क्वींसलैंड\n3. ग्रेट विक्टोरिया मरुस्थल : पश्चिमी ऑस्ट्रेलिया और दक्षिण ऑस्ट्रेलिया\n4. सिम्पसन मरुस्थल : उत्तरी क्षेत्र, क्वींसलैंड और दक्षिण ऑस्ट्रेलिया\n5. तनामी मरुस्थल : विक्टोरिया\nउपर्युक्त में से कौन-से युग्म सही सुमेलित हैं?",
+   "en": "Consider the following pairs (Australian desert : State or territory where it mainly lies):\n1. Gibson Desert : Western Australia\n2. Great Sandy Desert : Queensland\n3. Great Victoria Desert : Western Australia and South Australia\n4. Simpson Desert : Northern Territory, Queensland and South Australia\n5. Tanami Desert : Victoria\nWhich of the pairs given above are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 3, 4 और 5",
+    "en": "1, 3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "युग्म 1, 3 और 4 सही हैं: गिब्सन पश्चिमी ऑस्ट्रेलिया में है, ग्रेट विक्टोरिया पश्चिमी ऑस्ट्रेलिया और दक्षिण ऑस्ट्रेलिया में फैला है तथा सिम्पसन उत्तरी क्षेत्र, क्वींसलैंड और दक्षिण ऑस्ट्रेलिया में फैला है। युग्म 2 गलत है: ग्रेट सैंडी मरुस्थल मुख्यतः उत्तर-पश्चिमी ऑस्ट्रेलिया में, पश्चिमी ऑस्ट्रेलिया राज्य में स्थित है। युग्म 5 गलत है: तनामी मरुस्थल मुख्यतः उत्तरी क्षेत्र (Northern Territory) में स्थित है।",
+   "en": "Pairs 1, 3 and 4 are correct: the Gibson is in Western Australia, the Great Victoria extends across Western Australia and South Australia, and the Simpson spreads over the Northern Territory, Queensland and South Australia. Pair 2 is incorrect: the Great Sandy Desert lies mainly in north-western Australia, in the state of Western Australia. Pair 5 is incorrect: the Tanami Desert lies mainly in the Northern Territory."
+  }
+ },
+ {
+  "id": "WG-05-010",
+  "q": {
+   "hi": "ग्रेट बैरियर रीफ के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. यह प्रवाल सागर (Coral Sea) में स्थित है।\n2. यह प्रवाल की एक अखंड और अविच्छिन्न दीवार है।\n3. यह क्वींसलैंड के तट के पास स्थित है।\n4. यह विश्व का सबसे बड़ा प्रवाल भित्ति तंत्र है।\n5. इसका दक्षिणी सिरा सिडनी नगर के सामने स्थित है।\nउपर्युक्त में से कौन-से कथन सही नहीं हैं?",
+   "en": "Consider the following statements about the Great Barrier Reef:\n1. It lies in the Coral Sea.\n2. It is one single unbroken wall of coral.\n3. It lies off the coast of Queensland.\n4. It is the largest coral reef system in the world.\n5. Its southern end lies off the city of Sydney.\nWhich of the statements given above are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3 और 5",
+    "en": "3 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 2 और 5",
+    "en": "2 and 5 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 2 गलत है: ग्रेट बैरियर रीफ हज़ारों अलग-अलग भित्तियों और सैकड़ों द्वीपों से मिलकर बनी है, जिनके बीच जलमार्ग हैं। कथन 5 गलत है: यह क्वींसलैंड के तट के सामने, मकर रेखा से थोड़ा दक्षिण में समाप्त हो जाती है, जो सिडनी से बहुत उत्तर में है। कथन 1, 3 और 4 सही हैं: यह उत्तर-पूर्वी ऑस्ट्रेलिया में क्वींसलैंड के पास प्रवाल सागर में स्थित है और विश्व का सबसे बड़ा प्रवाल भित्ति तंत्र है।",
+   "en": "Statement 2 is incorrect: the Great Barrier Reef is made up of thousands of separate reefs and hundreds of islands with channels between them. Statement 5 is incorrect: it ends off Queensland, a little south of the Tropic of Capricorn, far to the north of Sydney. Statements 1, 3 and 4 are correct: it lies in the Coral Sea off Queensland in north-eastern Australia and is the largest coral reef system in the world."
+  }
+ },
+ {
+  "id": "WG-05-011",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. प्लैटिपस ऑस्ट्रेलिया और न्यूजीलैंड दोनों का मूल निवासी जीव है।\n2. एकिडना ऑस्ट्रेलिया के साथ-साथ न्यू गिनी में भी पाए जाते हैं।\n3. प्लैटिपस और एकिडना ही मोनोट्रीम (Monotremes) समूह के जीवित प्रतिनिधि हैं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The platypus is native to both Australia and New Zealand.\n2. Echidnas are found in New Guinea as well as in Australia.\n3. The platypus and the echidnas are the only living monotremes.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 गलत है: प्लैटिपस केवल पूर्वी ऑस्ट्रेलिया (तस्मानिया सहित) का मूल निवासी है; न्यूजीलैंड में आज कोई मूल मोनोट्रीम नहीं है। कथन 2 सही है: छोटी चोंच वाला एकिडना ऑस्ट्रेलिया और न्यू गिनी में तथा लंबी चोंच वाले एकिडना न्यू गिनी में रहते हैं। कथन 3 सही है: प्लैटिपस और एकिडना ही आज जीवित मोनोट्रीम, अर्थात अंडे देने वाले स्तनधारी हैं।",
+   "en": "Statement 1 is incorrect: the platypus is native only to eastern Australia, including Tasmania; New Zealand has no native monotremes today. Statement 2 is correct: the short-beaked echidna lives in Australia and New Guinea, and the long-beaked echidnas live in New Guinea. Statement 3 is correct: the platypus and the echidnas are the only monotremes, or egg-laying mammals, alive today."
+  }
+ },
+ {
+  "id": "WG-05-012",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. कोआला मुख्यतः घास खाता है।\n2. वॉम्बैट बिल खोदने वाला मार्सूपियल (शिशुधानी) जीव है।\n3. ओपोसम मार्सूपियल जीव हैं जो प्राकृतिक रूप से अमेरिका महाद्वीपों में पाए जाते हैं।\n4. डिंगो एक मार्सूपियल जीव है।\n5. तस्मानियन डेविल एक मांसाहारी मार्सूपियल जीव है।\nउपर्युक्त में से कौन-से कथन सही नहीं हैं?",
+   "en": "Consider the following statements:\n1. The koala feeds mainly on grass.\n2. The wombat is a burrowing marsupial.\n3. Opossums are marsupials found naturally in the Americas.\n4. The dingo is a marsupial.\n5. The Tasmanian devil is a flesh-eating marsupial.\nWhich of the statements given above are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 4 और 5",
+    "en": "4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 5",
+    "en": "1, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 गलत है: पूर्वी ऑस्ट्रेलिया का कोआला मुख्यतः यूकेलिप्टस की पत्तियाँ खाता है। कथन 4 गलत है: डिंगो एक जंगली कुत्ता है, जो अपरायुक्त (Placental) स्तनधारी है और जिसे मनुष्य कुछ हज़ार वर्ष पूर्व ऑस्ट्रेलिया लाए थे। कथन 2, 3 और 5 सही हैं: वॉम्बैट बिल खोदता है, ओपोसम उत्तर और दक्षिण अमेरिका के मार्सूपियल हैं तथा तस्मानिया द्वीप का तस्मानियन डेविल मांसाहारी है।",
+   "en": "Statement 1 is incorrect: the koala of eastern Australia lives mainly on eucalyptus leaves. Statement 4 is incorrect: the dingo is a wild dog, a placental mammal that people brought to Australia a few thousand years ago. Statements 2, 3 and 5 are correct: the wombat digs burrows, opossums are the marsupials of North and South America, and the Tasmanian devil of the island of Tasmania eats flesh."
+  }
+ },
+ {
+  "id": "WG-05-013",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. यूकेलिप्टस वृक्ष ऑस्ट्रेलिया के मूल वृक्ष हैं और अधिकांशतः सदाबहार होते हैं।\n2. ऑस्ट्रेलिया के शुष्क भागों में सामान्यतः मिलने वाला मुल्गा (Mulga) एक प्रकार का बबूल (Acacia) है।\n3. क्वींसलैंड के उत्तर-पूर्वी तट पर उष्णकटिबंधीय वर्षावन पाए जाते हैं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Eucalyptus trees are native to Australia and are mostly evergreen.\n2. Mulga, common in the dry parts of Australia, is a type of acacia.\n3. Tropical rainforest is found on the north-eastern coast of Queensland.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "तीनों कथन सही हैं। यूकेलिप्टस (गम ट्री) मुख्यतः ऑस्ट्रेलिया के मूल सदाबहार वृक्ष हैं। मुल्गा एक सहनशील बबूल है जो ऑस्ट्रेलिया के आंतरिक शुष्क भागों के बड़े क्षेत्र में फैला है। क्वींसलैंड के आर्द्र उत्तर-पूर्वी तट पर, केर्न्स के पास, आर्द्र व्यापारिक पवनों से भारी वर्षा होने के कारण उष्णकटिबंधीय वर्षावन पाए जाते हैं।",
+   "en": "All three statements are correct. Eucalyptus, or gum trees, are evergreen trees native mainly to Australia. Mulga is a hardy acacia that covers large dry areas of inland Australia. The wet north-eastern coast of Queensland, near Cairns, has tropical rainforest because moist trade winds bring heavy rain."
+  }
+ },
+ {
+  "id": "WG-05-014",
+  "q": {
+   "hi": "ऑस्ट्रेलिया का निम्नलिखित में से कौन-सा नगर देश के उत्तरी तट पर, तिमोर सागर की ओर स्थित है?",
+   "en": "Which one of the following Australian cities lies on the northern coast of the country, facing the Timor Sea?"
+  },
+  "o": [
+   {
+    "hi": "डार्विन",
+    "en": "Darwin"
+   },
+   {
+    "hi": "एडिलेड",
+    "en": "Adelaide"
+   },
+   {
+    "hi": "पर्थ",
+    "en": "Perth"
+   },
+   {
+    "hi": "होबार्ट",
+    "en": "Hobart"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "उत्तरी क्षेत्र (Northern Territory) की राजधानी डार्विन ऑस्ट्रेलिया के उत्तरी तट पर तिमोर सागर की ओर स्थित है। पर्थ पश्चिमी ऑस्ट्रेलिया में पश्चिमी तट पर, हिंद महासागर के निकट है। एडिलेड दक्षिण ऑस्ट्रेलिया में दक्षिणी तट पर है। होबार्ट तस्मानिया द्वीप के दक्षिण-पूर्वी भाग में है।",
+   "en": "Darwin, the capital of the Northern Territory, stands on the northern coast of Australia facing the Timor Sea. Perth is on the western coast in Western Australia, near the Indian Ocean. Adelaide is on the southern coast in South Australia. Hobart is in the south-east of the island of Tasmania."
+  }
+ },
+ {
+  "id": "WG-05-015",
+  "q": {
+   "hi": "ऑस्ट्रेलिया के नगरों का पश्चिम से पूर्व की ओर सही क्रम निम्नलिखित में से कौन-सा है?",
+   "en": "Which one of the following is the correct order of Australian cities from west to east?"
+  },
+  "o": [
+   {
+    "hi": "पर्थ – एडिलेड – मेलबर्न – ब्रिस्बेन",
+    "en": "Perth – Adelaide – Melbourne – Brisbane"
+   },
+   {
+    "hi": "मेलबर्न – एडिलेड – पर्थ – ब्रिस्बेन",
+    "en": "Melbourne – Adelaide – Perth – Brisbane"
+   },
+   {
+    "hi": "एडिलेड – पर्थ – ब्रिस्बेन – मेलबर्न",
+    "en": "Adelaide – Perth – Brisbane – Melbourne"
+   },
+   {
+    "hi": "पर्थ – मेलबर्न – एडिलेड – ब्रिस्बेन",
+    "en": "Perth – Melbourne – Adelaide – Brisbane"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "पर्थ ऑस्ट्रेलिया के पश्चिमी तट पर, एडिलेड दक्षिणी तट पर दक्षिण ऑस्ट्रेलिया में, मेलबर्न उससे पूर्व में विक्टोरिया में और ब्रिस्बेन पूर्वी तट पर क्वींसलैंड में स्थित है। अतः पश्चिम से पूर्व का क्रम पर्थ, एडिलेड, मेलबर्न, ब्रिस्बेन है।",
+   "en": "Perth is on the western coast of Australia, Adelaide on the southern coast in South Australia, Melbourne further east in Victoria, and Brisbane on the eastern coast in Queensland. So from west to east the order is Perth, Adelaide, Melbourne, Brisbane."
+  }
+ },
+ {
+  "id": "WG-05-016",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए (ऑस्ट्रेलिया का नगर : नदी, बंदरगाह या खाड़ी जिस पर/जिसके पास वह स्थित है):\n1. पर्थ : स्वान नदी\n2. ब्रिस्बेन : यारा नदी (Yarra)\n3. एडिलेड : कारपेंटारिया की खाड़ी\n4. सिडनी : पोर्ट जैक्सन\n5. होबार्ट : डरवेंट नदी (Derwent)\nउपर्युक्त में से कौन-से युग्म सही सुमेलित हैं?",
+   "en": "Consider the following pairs (Australian city : River, harbour or gulf on which it stands):\n1. Perth : Swan River\n2. Brisbane : Yarra River\n3. Adelaide : Gulf of Carpentaria\n4. Sydney : Port Jackson\n5. Hobart : Derwent River\nWhich of the pairs given above are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 3 और 5",
+    "en": "2, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2, 4 और 5",
+    "en": "1, 2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 4 और 5",
+    "en": "1, 4 and 5 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "युग्म 1, 4 और 5 सही हैं: पर्थ पश्चिमी ऑस्ट्रेलिया में स्वान नदी पर, सिडनी न्यू साउथ वेल्स में पोर्ट जैक्सन नामक प्राकृतिक बंदरगाह पर और होबार्ट तस्मानिया में डरवेंट नदी पर स्थित है। युग्म 2 गलत है: ब्रिस्बेन क्वींसलैंड में ब्रिस्बेन नदी पर स्थित है, जबकि यारा नदी विक्टोरिया के मेलबर्न से होकर बहती है। युग्म 3 गलत है: एडिलेड दक्षिणी तट पर सेंट विंसेंट की खाड़ी के पास है, जबकि कारपेंटारिया की खाड़ी ऑस्ट्रेलिया के उत्तरी तट पर है।",
+   "en": "Pairs 1, 4 and 5 are correct: Perth stands on the Swan River in Western Australia, Sydney on the natural harbour of Port Jackson in New South Wales, and Hobart on the Derwent in Tasmania. Pair 2 is incorrect: Brisbane stands on the Brisbane River in Queensland, while the Yarra flows through Melbourne in Victoria. Pair 3 is incorrect: Adelaide lies near the Gulf St Vincent on the southern coast, while the Gulf of Carpentaria is on the northern coast of Australia."
+  }
+ },
+ {
+  "id": "WG-05-017",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. तस्मान सागर ऑस्ट्रेलिया और न्यूजीलैंड के बीच स्थित है।\n2. ग्रेट ऑस्ट्रेलियन बाइट ऑस्ट्रेलिया के पूर्वी तट पर है।\n3. कारपेंटारिया की खाड़ी आर्नहेम लैंड और केप यॉर्क प्रायद्वीप के बीच स्थित है।\n4. अराफुरा सागर तस्मानिया के दक्षिण में स्थित है।\nउपर्युक्त में से कौन-से कथन सही नहीं हैं?",
+   "en": "Consider the following statements:\n1. The Tasman Sea lies between Australia and New Zealand.\n2. The Great Australian Bight is on the eastern coast of Australia.\n3. The Gulf of Carpentaria lies between Arnhem Land and the Cape York Peninsula.\n4. The Arafura Sea lies to the south of Tasmania.\nWhich of the statements given above are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 2 गलत है: ग्रेट ऑस्ट्रेलियन बाइट दक्षिणी तट पर स्थित एक चौड़ी खुली खाड़ी है। कथन 4 गलत है: अराफुरा सागर ऑस्ट्रेलिया के उत्तर में, उसके और न्यू गिनी के बीच स्थित है। कथन 1 और 3 सही हैं: तस्मान सागर दक्षिण-पूर्वी ऑस्ट्रेलिया को न्यूजीलैंड से अलग करता है और कारपेंटारिया की खाड़ी उत्तरी तट पर आर्नहेम लैंड (उत्तरी क्षेत्र) तथा केप यॉर्क (क्वींसलैंड) के बीच है।",
+   "en": "Statement 2 is incorrect: the Great Australian Bight is a wide open bay on the southern coast. Statement 4 is incorrect: the Arafura Sea lies to the north of Australia, between it and New Guinea. Statements 1 and 3 are correct: the Tasman Sea separates south-eastern Australia from New Zealand, and the Gulf of Carpentaria lies on the northern coast between Arnhem Land in the Northern Territory and Cape York in Queensland."
+  }
+ },
+ {
+  "id": "WG-05-018",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. ऑस्ट्रेलिया के अधिकांश लोग शुष्क आंतरिक भाग में रहते हैं।\n2. ऑस्ट्रेलिया के सुदूर और विरल जनसंख्या वाले आंतरिक भाग को 'आउटबैक' (Outback) कहते हैं।\n3. ऐलिस स्प्रिंग्स ऑस्ट्रेलिया के मध्य भाग का एक नगर है।\n4. नलारबोर मैदान दक्षिणी ऑस्ट्रेलिया का शुष्क और लगभग वृक्षविहीन मैदान है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Most of the people of Australia live in the dry interior.\n2. The remote and thinly peopled interior of Australia is called the Outback.\n3. Alice Springs is a town in the central part of Australia.\n4. The Nullarbor Plain is a dry, almost treeless plain in southern Australia.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 गलत है: अधिकांश ऑस्ट्रेलियावासी तट के पास, विशेषकर पूर्व और दक्षिण-पूर्व में रहते हैं, जहाँ वर्षा बेहतर है और बड़े नगर स्थित हैं। कथन 2, 3 और 4 सही हैं: विरल आंतरिक भाग 'आउटबैक' कहलाता है, ऐलिस स्प्रिंग्स महाद्वीप के मध्य के निकट उत्तरी क्षेत्र (Northern Territory) में है तथा नलारबोर दक्षिण ऑस्ट्रेलिया और पश्चिमी ऑस्ट्रेलिया में ग्रेट ऑस्ट्रेलियन बाइट के किनारे चूना पत्थर का वृक्षविहीन मैदान है।",
+   "en": "Statement 1 is incorrect: most Australians live along the coast, especially in the east and south-east, where rainfall is better and the big cities are located. Statements 2, 3 and 4 are correct: the empty interior is called the Outback, Alice Springs lies in the Northern Territory near the centre of the continent, and the Nullarbor is a treeless limestone plain along the Great Australian Bight in South Australia and Western Australia."
+  }
+ },
+ {
+  "id": "WG-05-019",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. ऑस्ट्रेलिया छह राज्यों का संघ है, जिसके साथ कुछ क्षेत्र (Territories) भी हैं।\n2. ऑस्ट्रेलिया का क्षेत्र क्रिसमस द्वीप हिंद महासागर में स्थित है।\n3. ऑस्ट्रेलिया का क्षेत्र नॉरफ़ॉक द्वीप (Norfolk) हिंद महासागर में स्थित है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Australia is a federation of six states, along with some territories.\n2. Christmas Island, a territory of Australia, lies in the Indian Ocean.\n3. Norfolk Island, a territory of Australia, lies in the Indian Ocean.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: छह राज्य न्यू साउथ वेल्स, विक्टोरिया, क्वींसलैंड, दक्षिण ऑस्ट्रेलिया, पश्चिमी ऑस्ट्रेलिया और तस्मानिया हैं। कथन 2 सही है: क्रिसमस द्वीप हिंद महासागर में, इंडोनेशिया के जावा द्वीप के दक्षिण में है। कथन 3 गलत है: नॉरफ़ॉक द्वीप प्रशांत महासागर में, ऑस्ट्रेलिया के पूर्व में, न्यूजीलैंड और न्यू कैलेडोनिया के बीच स्थित है।",
+   "en": "Statement 1 is correct: the six states are New South Wales, Victoria, Queensland, South Australia, Western Australia and Tasmania. Statement 2 is correct: Christmas Island lies in the Indian Ocean, south of Java in Indonesia. Statement 3 is incorrect: Norfolk Island lies in the Pacific Ocean, east of Australia, between New Zealand and New Caledonia."
+  }
+ },
+ {
+  "id": "WG-05-020",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए (ऑस्ट्रेलिया की मुख्य भूमि का चरम बिंदु : स्थान):\n1. सबसे उत्तरी बिंदु : केप यॉर्क\n2. सबसे पूर्वी बिंदु : केप बायरन\n3. सबसे पश्चिमी बिंदु : स्टीप पॉइंट\n4. सबसे दक्षिणी बिंदु : केप ल्यूविन\nउपर्युक्त में से कितने युग्म सही सुमेलित हैं?",
+   "en": "Consider the following pairs (Extreme point of the Australian mainland : Place):\n1. Northernmost point : Cape York\n2. Easternmost point : Cape Byron\n3. Westernmost point : Steep Point\n4. Southernmost point : Cape Leeuwin\nHow many of the pairs given above are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "सभी चार",
+    "en": "All four"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "युग्म 1, 2 और 3 सही हैं: केप यॉर्क क्वींसलैंड में, केप बायरन न्यू साउथ वेल्स में और स्टीप पॉइंट पश्चिमी ऑस्ट्रेलिया में है। युग्म 4 गलत है: ऑस्ट्रेलिया की मुख्य भूमि का सबसे दक्षिणी बिंदु विक्टोरिया में विल्सन्स प्रोमॉन्टरी का साउथ पॉइंट है; केप ल्यूविन पश्चिमी ऑस्ट्रेलिया में दक्षिण-पश्चिमी कोने पर है। अतः तीन युग्म सही हैं।",
+   "en": "Pairs 1, 2 and 3 are correct: Cape York is in Queensland, Cape Byron in New South Wales and Steep Point in Western Australia. Pair 4 is incorrect: the southernmost point of the Australian mainland is South Point on Wilsons Promontory in Victoria; Cape Leeuwin is at the south-western corner, in Western Australia. So three pairs are correct."
+  }
+ },
+ {
+  "id": "WG-05-021",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. ऑस्ट्रेलिया सभी आबाद महाद्वीपों में सबसे शुष्क है।\n2. एल नीनो वर्षों में पूर्वी ऑस्ट्रेलिया में प्रायः सामान्य से अधिक वर्षा होती है।\n3. ऑस्ट्रेलिया के उत्तरी तटों पर उष्णकटिबंधीय चक्रवात मुख्यतः नवंबर से अप्रैल के बीच आते हैं।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. Australia is the driest of all the inhabited continents.\n2. El Niño years usually bring above-normal rainfall to eastern Australia.\n3. Tropical cyclones affect the northern coasts of Australia mainly between November and April.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: केवल अंटार्कटिका, जहाँ कोई स्थायी जनसंख्या नहीं है, इससे अधिक शुष्क है। कथन 2 गलत है: एल नीनो वर्षों में पूर्वी और उत्तरी ऑस्ट्रेलिया में प्रायः सामान्य से कम वर्षा होती है और सूखा पड़ता है; ला नीना वर्ष अपेक्षाकृत अधिक आर्द्र होते हैं। कथन 3 सही है: चक्रवात दक्षिणी गोलार्ध की ग्रीष्म और शरद ऋतु में उत्तर के गर्म सागरों पर बनते हैं।",
+   "en": "Statement 1 is correct: only Antarctica, which has no permanent population, is drier. Statement 2 is incorrect: in El Niño years eastern and northern Australia generally get less rain than normal and face droughts; La Niña years tend to be wetter. Statement 3 is correct: cyclones form over the warm seas to the north during the southern summer and autumn."
+  }
+ },
+ {
+  "id": "WG-05-022",
+  "q": {
+   "hi": "ऑस्ट्रेलिया के ग्रेट आर्टीजियन बेसिन में नलकूपों से जल प्रायः बिना पंप के ही ऊपर आ जाता है। ऐसा मुख्यतः किस कारण होता है?",
+   "en": "In the Great Artesian Basin of Australia, water rises up in bores, often without pumping. This happens mainly because:"
+  },
+  "o": [
+   {
+    "hi": "ऑस्ट्रेलिया के आंतरिक भाग में वर्ष भर भारी वर्षा होती है",
+    "en": "The interior of Australia receives heavy rain throughout the year"
+   },
+   {
+    "hi": "बेसिन सक्रिय ज्वालामुखियों के ऊपर है, जो जल को बाहर धकेलते हैं",
+    "en": "The basin lies over active volcanoes that push the water out"
+   },
+   {
+    "hi": "जलधारी शैल अप्रवेश्य परतों के बीच है और उसका पुनर्भरण क्षेत्र अधिक ऊँचाई पर है",
+    "en": "Water-bearing rock is held between impervious layers and its recharge area is at a higher level"
+   },
+   {
+    "hi": "ऊँचे ज्वार समुद्री जल को चट्टानों में धकेल देते हैं",
+    "en": "High ocean tides force sea water into the rocks"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "जल सरंध्र बलुआ पत्थर में संचित है, जो अप्रवेश्य शैल परतों के बीच स्थित है। वर्षा का जल इस शैल में उसके ऊँचे किनारे से प्रवेश करता है, इसलिए निचले मध्य भाग में जल दाब में रहता है और नलकूप खोदने पर ऊपर आ जाता है। वास्तव में ऑस्ट्रेलिया का आंतरिक भाग शुष्क है, इसीलिए यह जल इतना मूल्यवान है।",
+   "en": "The water is stored in porous sandstone that lies between impervious rock layers. Rain enters this rock at its higher edge, so the water in the lower central part is under pressure and rises when a bore is drilled. The interior of Australia is in fact dry, which is why this water is so valuable."
+  }
+ },
+ {
+  "id": "WG-05-023",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए (ऑस्ट्रेलिया का द्वीप : राज्य या क्षेत्र जिसका वह भाग है):\n1. कंगारू द्वीप : दक्षिण ऑस्ट्रेलिया\n2. गारी (K'gari / फ्रेज़र द्वीप) : क्वींसलैंड\n3. मेलविल द्वीप : विक्टोरिया\n4. रॉटनेस्ट द्वीप (Rottnest) : पश्चिमी ऑस्ट्रेलिया\nउपर्युक्त में से कौन-सा/से युग्म सही सुमेलित नहीं है/हैं?",
+   "en": "Consider the following pairs (Australian island : State or territory to which it belongs):\n1. Kangaroo Island : South Australia\n2. K'gari (Fraser Island) : Queensland\n3. Melville Island : Victoria\n4. Rottnest Island : Western Australia\nWhich of the pairs given above is/are NOT correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 4",
+    "en": "4 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "युग्म 3 सही सुमेलित नहीं है: मेलविल द्वीप, जो तिवी द्वीप समूह का भाग है, उत्तरी क्षेत्र (Northern Territory) में डार्विन के पास स्थित है। युग्म 1, 2 और 4 सही हैं: कंगारू द्वीप दक्षिण ऑस्ट्रेलिया के पास, विश्व का सबसे बड़ा रेतीला द्वीप गारी (फ्रेज़र द्वीप) क्वींसलैंड के पास और रॉटनेस्ट द्वीप पश्चिमी ऑस्ट्रेलिया में पर्थ के पास स्थित है।",
+   "en": "Pair 3 is not correctly matched: Melville Island, one of the Tiwi Islands, lies off Darwin in the Northern Territory. Pairs 1, 2 and 4 are correct: Kangaroo Island lies off South Australia, K'gari (Fraser Island), the world's largest sand island, lies off Queensland, and Rottnest Island lies off Perth in Western Australia."
+  }
+ },
+ {
+  "id": "WG-05-024",
+  "q": {
+   "hi": "ऑस्ट्रेलिया का निम्नलिखित में से कौन-सा राज्य न्यू साउथ वेल्स के साथ स्थलीय सीमा साझा नहीं करता है?",
+   "en": "Which one of the following Australian states does NOT share a land border with New South Wales?"
+  },
+  "o": [
+   {
+    "hi": "क्वींसलैंड",
+    "en": "Queensland"
+   },
+   {
+    "hi": "विक्टोरिया",
+    "en": "Victoria"
+   },
+   {
+    "hi": "दक्षिण ऑस्ट्रेलिया",
+    "en": "South Australia"
+   },
+   {
+    "hi": "पश्चिमी ऑस्ट्रेलिया",
+    "en": "Western Australia"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "दक्षिण-पूर्वी ऑस्ट्रेलिया में स्थित न्यू साउथ वेल्स की सीमा उत्तर में क्वींसलैंड, पश्चिम में दक्षिण ऑस्ट्रेलिया और दक्षिण में विक्टोरिया से लगती है तथा यह ऑस्ट्रेलियाई राजधानी क्षेत्र को चारों ओर से घेरता है। पश्चिमी ऑस्ट्रेलिया की सीमा केवल दक्षिण ऑस्ट्रेलिया और उत्तरी क्षेत्र (Northern Territory) से लगती है।",
+   "en": "New South Wales in south-eastern Australia borders Queensland in the north, South Australia in the west and Victoria in the south, and it surrounds the Australian Capital Territory. Western Australia borders only South Australia and the Northern Territory."
+  }
+ },
+ {
+  "id": "WG-05-025",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए (जीव : जहाँ वह प्राकृतिक रूप से पाया जाता है):\n1. तुआतारा (Tuatara) : ऑस्ट्रेलिया\n2. काकापो (Kakapo) : न्यूजीलैंड\n3. क्वोका (Quokka) : पश्चिमी ऑस्ट्रेलिया\n4. एमू : ऑस्ट्रेलिया\n5. स्वर्ग पक्षी (Birds of paradise) : न्यू गिनी\nउपर्युक्त में से कौन-से युग्म सही सुमेलित हैं?",
+   "en": "Consider the following pairs (Animal : Where it is found naturally):\n1. Tuatara : Australia\n2. Kakapo : New Zealand\n3. Quokka : Western Australia\n4. Emu : Australia\n5. Birds of paradise : New Guinea\nWhich of the pairs given above are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "1, 2, 3, 4 और 5",
+    "en": "1, 2, 3, 4 and 5"
+   },
+   {
+    "hi": "केवल 2, 3, 4 और 5",
+    "en": "2, 3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 3, 4 और 5",
+    "en": "3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "युग्म 1 गलत है: तुआतारा, जो एक प्राचीन प्रकार का सरीसृप है, प्राकृतिक रूप से केवल न्यूजीलैंड में बचा है। युग्म 2 से 5 सही हैं: काकापो न्यूजीलैंड का उड़ने में असमर्थ तोता है, क्वोका पश्चिमी ऑस्ट्रेलिया का छोटा मार्सूपियल है जो रॉटनेस्ट द्वीप के लिए प्रसिद्ध है, एमू ऑस्ट्रेलिया का बड़ा उड़ने में असमर्थ पक्षी है और अधिकांश स्वर्ग पक्षी न्यू गिनी तथा उसके निकटवर्ती द्वीपों पर रहते हैं।",
+   "en": "Pair 1 is incorrect: the tuatara, an ancient type of reptile, survives in the wild only in New Zealand. Pairs 2 to 5 are correct: the kakapo is a flightless parrot of New Zealand, the quokka is a small marsupial of Western Australia, best known from Rottnest Island, the emu is the large flightless bird of Australia, and most birds of paradise live on New Guinea and nearby islands."
+  }
+ },
+ {
+  "id": "WG-05-026",
+  "q": {
+   "hi": "न्यूजीलैंड के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. कुक जलडमरूमध्य उत्तरी द्वीप को दक्षिणी द्वीप से अलग करता है।\n2. राजधानी वेलिंग्टन उत्तरी द्वीप पर है।\n3. ऑकलैंड दक्षिणी द्वीप पर है।\n4. स्टीवर्ट द्वीप दक्षिणी द्वीप के दक्षिण में स्थित है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements about New Zealand:\n1. The Cook Strait separates the North Island from the South Island.\n2. Wellington, the capital, is on the North Island.\n3. Auckland is on the South Island.\n4. Stewart Island lies to the south of the South Island.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "सभी चार",
+    "en": "All four"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1, 2 और 4 सही हैं: कुक जलडमरूमध्य दोनों मुख्य द्वीपों के बीच है, वेलिंग्टन उत्तरी द्वीप के दक्षिणी सिरे पर है और स्टीवर्ट द्वीप फोवो जलडमरूमध्य (Foveaux Strait) के पार दक्षिणी द्वीप के दक्षिण में है। कथन 3 गलत है: न्यूजीलैंड का सबसे बड़ा नगर ऑकलैंड उत्तरी द्वीप पर है। अतः तीन कथन सही हैं।",
+   "en": "Statements 1, 2 and 4 are correct: the Cook Strait lies between the two main islands, Wellington stands at the southern end of the North Island, and Stewart Island lies south of the South Island across the Foveaux Strait. Statement 3 is incorrect: Auckland, the largest city of New Zealand, is on the North Island. So three statements are correct."
+  }
+ },
+ {
+  "id": "WG-05-027",
+  "q": {
+   "hi": "न्यूजीलैंड के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. दक्षिणी आल्प्स पर्वत दक्षिणी द्वीप पर फैले हैं।\n2. उत्तरी द्वीप की तुलना में दक्षिणी द्वीप पर अधिक लोग रहते हैं।\n3. कैंटरबरी मैदान दक्षिणी द्वीप के पूर्वी भाग में स्थित है।\n4. टाउपो झील (Taupo) दक्षिणी द्वीप पर स्थित है।\n5. उत्तरी द्वीप पर रोटोरुआ (Rotorua) के आसपास गीजर और गर्म जल के स्रोत पाए जाते हैं।\nउपर्युक्त में से कौन-से कथन सही नहीं हैं?",
+   "en": "Consider the following statements about New Zealand:\n1. The Southern Alps run along the South Island.\n2. More people live on the South Island than on the North Island.\n3. The Canterbury Plains lie on the eastern side of the South Island.\n4. Lake Taupo is on the South Island.\n5. Geysers and hot springs occur around Rotorua on the North Island.\nWhich of the statements given above are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 4 और 5",
+    "en": "4 and 5 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 2 गलत है: क्षेत्रफल में दक्षिणी द्वीप बड़ा है, परंतु न्यूजीलैंड के लगभग तीन-चौथाई लोग उत्तरी द्वीप पर रहते हैं। कथन 4 गलत है: टाउपो झील उत्तरी द्वीप पर एक ज्वालामुखीय गर्त (काल्डेरा) में स्थित है। कथन 1, 3 और 5 सही हैं: दक्षिणी आल्प्स और कैंटरबरी मैदान दक्षिणी द्वीप पर हैं तथा उत्तरी द्वीप का रोटोरुआ गीजरों के लिए प्रसिद्ध क्षेत्र है।",
+   "en": "Statement 2 is incorrect: the South Island is larger in area, but about three-fourths of the people of New Zealand live on the North Island. Statement 4 is incorrect: Lake Taupo fills a volcanic crater (caldera) on the North Island. Statements 1, 3 and 5 are correct: the Southern Alps and the Canterbury Plains are on the South Island, and Rotorua on the North Island is a well-known area of geysers."
+  }
+ },
+ {
+  "id": "WG-05-028",
+  "q": {
+   "hi": "न्यूजीलैंड के दक्षिणी द्वीप के पश्चिमी तट पर वर्ष भर होने वाली भारी वर्षा मुख्यतः किन पवनों से होती है?",
+   "en": "The heavy rain that falls on the western coast of New Zealand's South Island throughout the year is brought mainly by which winds?"
+  },
+  "o": [
+   {
+    "hi": "पछुआ पवनें",
+    "en": "Westerlies"
+   },
+   {
+    "hi": "ग्रीष्मकालीन मानसूनी पवनें",
+    "en": "Summer monsoon winds"
+   },
+   {
+    "hi": "दक्षिण-पूर्वी व्यापारिक पवनें",
+    "en": "South-east trade winds"
+   },
+   {
+    "hi": "ध्रुवीय पूर्वी पवनें",
+    "en": "Polar easterlies"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "न्यूजीलैंड का दक्षिणी द्वीप दक्षिणी गोलार्ध की पछुआ पवनों की पेटी में स्थित है। ये पवनें तस्मान सागर से आर्द्रता ग्रहण करके दक्षिणी आल्प्स से टकराकर ऊपर उठती हैं और पश्चिमी तट पर सभी ऋतुओं में भारी वर्षा करती हैं। इसी कारण न्यूजीलैंड की जलवायु सम और आर्द्र महासागरीय है।",
+   "en": "New Zealand's South Island lies in the belt of the westerlies of the Southern Hemisphere. These winds pick up moisture over the Tasman Sea and rise against the Southern Alps, giving heavy rain on the western coast in all seasons. New Zealand therefore has a mild, moist oceanic climate."
+  }
+ },
+ {
+  "id": "WG-05-029",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. कंगारू न्यूजीलैंड के मूल जीव हैं।\n2. चमगादड़ ही न्यूजीलैंड में रहने वाले एकमात्र मूल स्थलीय स्तनधारी हैं।\n3. मोआ (Moa) न्यूजीलैंड का एक विशाल, उड़ने में असमर्थ पक्षी था, जो अब विलुप्त हो चुका है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. Kangaroos are native to New Zealand.\n2. Bats are the only native land mammals living in New Zealand.\n3. The moa was a large flightless bird of New Zealand that is now extinct.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 गलत है: कंगारू ऑस्ट्रेलिया और न्यू गिनी के मूल जीव हैं; न्यूजीलैंड में कोई मूल मार्सूपियल नहीं है और वहाँ पाए जाने वाले वालाबी मनुष्यों द्वारा लाए गए थे। कथन 2 सही है: न्यूजीलैंड लंबे समय से अन्य भूभागों से अलग रहा है, इसलिए चमगादड़ ही वहाँ के मूल स्थलीय स्तनधारी हैं, जबकि सील और ह्वेल समुद्री जीव हैं। कथन 3 सही है: मनुष्यों के आगमन और शिकार के बाद मोआ विलुप्त हो गए।",
+   "en": "Statement 1 is incorrect: kangaroos are native to Australia and New Guinea; New Zealand has no native marsupials, and the wallabies found there were brought by people. Statement 2 is correct: because New Zealand has long been separated from other lands, bats are its only native land mammals, while seals and whales belong to the sea. Statement 3 is correct: moas died out after people arrived and hunted them."
+  }
+ },
+ {
+  "id": "WG-05-030",
+  "q": {
+   "hi": "प्रशांत महासागर के द्वीप समूहों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. 'पोलिनेशिया' नाम का अर्थ 'अनेक द्वीप' है।\n2. माइक्रोनेशिया के अधिकांश द्वीप भूमध्य रेखा के उत्तर में स्थित हैं।\n3. मेलानेशिया ऑस्ट्रेलिया के उत्तर-पूर्व में स्थित है और इसमें न्यू गिनी शामिल है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about the island groups of the Pacific Ocean:\n1. The name Polynesia means 'many islands'.\n2. Most of the islands of Micronesia lie north of the Equator.\n3. Melanesia lies to the north-east of Australia and includes New Guinea.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "तीनों कथन सही हैं। पोलिनेशिया, जिसका अर्थ 'अनेक द्वीप' है, मध्य और पूर्वी प्रशांत महासागर में फैला है। माइक्रोनेशिया, जिसका अर्थ 'छोटे द्वीप' है, अधिकांशतः भूमध्य रेखा के उत्तर में, फिलीपींस के पूर्व में है। मेलानेशिया ऑस्ट्रेलिया के उत्तर और उत्तर-पूर्व में न्यू गिनी से फिजी तक फैला है।",
+   "en": "All three statements are correct. Polynesia, meaning 'many islands', covers the central and eastern Pacific. Micronesia, meaning 'small islands', lies mostly north of the Equator, to the east of the Philippines. Melanesia stretches from New Guinea to Fiji, north and north-east of Australia."
+  }
+ },
+ {
+  "id": "WG-05-031",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए (प्रशांत महासागर का द्वीपीय देश : द्वीप समूह):\n1. फिजी : मेलानेशिया\n2. वानुआतु : पोलिनेशिया\n3. समोआ : पोलिनेशिया\n4. पलाऊ : माइक्रोनेशिया\n5. किरिबाती : मेलानेशिया\nउपर्युक्त में से कौन-से युग्म सही सुमेलित हैं?",
+   "en": "Consider the following pairs (Pacific island country : Island group):\n1. Fiji : Melanesia\n2. Vanuatu : Polynesia\n3. Samoa : Polynesia\n4. Palau : Micronesia\n5. Kiribati : Melanesia\nWhich of the pairs given above are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3, 4 और 5",
+    "en": "1, 3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "युग्म 1, 3 और 4 सही हैं: फिजी दक्षिण-पश्चिमी प्रशांत के मेलानेशिया में, समोआ दक्षिण प्रशांत के पोलिनेशिया में और पलाऊ पश्चिमी प्रशांत के माइक्रोनेशिया में है। युग्म 2 गलत है: वानुआतु, सोलोमन द्वीप की तरह, मेलानेशिया में है। युग्म 5 गलत है: मध्य प्रशांत में स्थित किरिबाती की गणना माइक्रोनेशिया में होती है।",
+   "en": "Pairs 1, 3 and 4 are correct: Fiji is in Melanesia in the south-western Pacific, Samoa in Polynesia in the South Pacific, and Palau in Micronesia in the western Pacific. Pair 2 is incorrect: Vanuatu is in Melanesia, like the Solomon Islands. Pair 5 is incorrect: Kiribati, in the central Pacific, is counted in Micronesia."
+  }
+ },
+ {
+  "id": "WG-05-032",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए (देश : राजधानी):\n1. पापुआ न्यू गिनी : पोर्ट मोरेस्बी\n2. फिजी : सुवा\n3. टोंगा : आपिया (Apia)\n4. सोलोमन द्वीप : होनियारा\nउपर्युक्त में से कौन-से युग्म सही सुमेलित हैं?",
+   "en": "Consider the following pairs (Country : Capital):\n1. Papua New Guinea : Port Moresby\n2. Fiji : Suva\n3. Tonga : Apia\n4. Solomon Islands : Honiara\nWhich of the pairs given above are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "युग्म 1, 2 और 4 सही हैं: पोर्ट मोरेस्बी, सुवा और होनियारा क्रमशः दक्षिण-पश्चिमी प्रशांत के पापुआ न्यू गिनी, फिजी और सोलोमन द्वीप की राजधानियाँ हैं। युग्म 3 गलत है: दक्षिण प्रशांत में स्थित टोंगा की राजधानी नुकुआलोफा (Nuku'alofa) है; आपिया समोआ की राजधानी है।",
+   "en": "Pairs 1, 2 and 4 are correct: Port Moresby, Suva and Honiara are the capitals of Papua New Guinea, Fiji and the Solomon Islands in the south-western Pacific. Pair 3 is incorrect: the capital of Tonga in the South Pacific is Nuku'alofa; Apia is the capital of Samoa."
+  }
+ },
+ {
+  "id": "WG-05-033",
+  "q": {
+   "hi": "पापुआ न्यू गिनी के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. इसकी स्थलीय सीमा ऑस्ट्रेलिया से लगती है।\n2. यह न्यू गिनी द्वीप के पूर्वी आधे भाग में स्थित है।\n3. न्यू गिनी द्वीप का पश्चिमी आधा भाग इंडोनेशिया का है।\n4. संपूर्ण देश भूमध्य रेखा के उत्तर में स्थित है।\n5. न्यू ब्रिटेन और न्यू आयरलैंड इसी देश के द्वीप हैं।\nउपर्युक्त में से कौन-से कथन सही नहीं हैं?",
+   "en": "Consider the following statements about Papua New Guinea:\n1. It shares a land border with Australia.\n2. It occupies the eastern half of the island of New Guinea.\n3. The western half of New Guinea belongs to Indonesia.\n4. The whole country lies north of the Equator.\n5. New Britain and New Ireland are islands of this country.\nWhich of the statements given above are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 5",
+    "en": "1 and 5 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 गलत है: पापुआ न्यू गिनी की स्थलीय सीमा केवल इंडोनेशिया से लगती है; टोरेस जलडमरूमध्य इसे ऑस्ट्रेलिया से अलग करता है। कथन 4 गलत है: इसका मुख्य भूभाग भूमध्य रेखा के ठीक दक्षिण में है। कथन 2, 3 और 5 सही हैं: यह देश न्यू गिनी के पूर्वी आधे भाग में है, पश्चिमी आधा भाग इंडोनेशिया का है तथा न्यू ब्रिटेन और न्यू आयरलैंड इसके बिस्मार्क द्वीपसमूह के द्वीप हैं।",
+   "en": "Statement 1 is incorrect: Papua New Guinea has a land border only with Indonesia; the Torres Strait separates it from Australia. Statement 4 is incorrect: its main territory lies just south of the Equator. Statements 2, 3 and 5 are correct: the country covers the eastern half of New Guinea, the western half is part of Indonesia, and New Britain and New Ireland are islands of its Bismarck Archipelago."
+  }
+ },
+ {
+  "id": "WG-05-034",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. किरिबाती के द्वीप भूमध्य रेखा के उत्तर और दक्षिण दोनों ओर स्थित हैं।\n2. तुवालु को पहले एलिस द्वीप (Ellice Islands) कहा जाता था।\n3. नौरू (2026 में आधिकारिक नाम बदलकर Naoero) की कोई आधिकारिक रूप से घोषित राजधानी नहीं है।\n4. बिकिनी एटॉल, जहाँ कभी परमाणु परीक्षण किए गए थे, मार्शल द्वीप में है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Kiribati has islands both north and south of the Equator.\n2. Tuvalu was earlier known as the Ellice Islands.\n3. Nauru (officially renamed Naoero in 2026) has no officially declared capital city.\n4. Bikini Atoll, once used for nuclear tests, is in the Marshall Islands.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "सभी चार",
+    "en": "All four"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "चारों कथन सही हैं। मध्य प्रशांत का किरिबाती भूमध्य रेखा के दोनों ओर फैला है। दक्षिण प्रशांत का तुवालु ब्रिटिश शासन में एलिस द्वीप कहलाता था। मध्य प्रशांत के नौरू का आधिकारिक नाम 2026 में Naoero हो गया; इसके सरकारी कार्यालय यारेन (Yaren) ज़िले में हैं, पर उसकी कोई आधिकारिक राजधानी नहीं है। मार्शल द्वीप के बिकिनी एटॉल पर 1946 से 1958 के बीच संयुक्त राज्य अमेरिका ने परमाणु परीक्षण किए थे।",
+   "en": "All four statements are correct. Kiribati in the central Pacific is spread across the Equator. Tuvalu in the South Pacific was the Ellice Islands under British rule. Nauru in the central Pacific, whose official name became Naoero in 2026, has its government offices in Yaren district but no official capital. Bikini Atoll in the Marshall Islands was used for United States nuclear tests from 1946 to 1958."
+  }
+ },
+ {
+  "id": "WG-05-035",
+  "q": {
+   "hi": "प्रशांत महासागर के 'पोलिनेशियाई त्रिभुज' (Polynesian Triangle) के तीन कोने कहाँ स्थित हैं?",
+   "en": "The 'Polynesian Triangle' of the Pacific Ocean has its three corners at:"
+  },
+  "o": [
+   {
+    "hi": "हवाई, फिलीपींस और फिजी",
+    "en": "Hawaii, Philippines and Fiji"
+   },
+   {
+    "hi": "गुआम, न्यू गिनी और ईस्टर द्वीप",
+    "en": "Guam, New Guinea and Easter Island"
+   },
+   {
+    "hi": "जापान, न्यूजीलैंड और गैलापागोस द्वीप",
+    "en": "Japan, New Zealand and Galapagos Islands"
+   },
+   {
+    "hi": "हवाई, न्यूजीलैंड और ईस्टर द्वीप",
+    "en": "Hawaii, New Zealand and Easter Island"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "पोलिनेशिया एक विशाल त्रिभुज में फैला है, जिसके उत्तर में हवाई (संयुक्त राज्य अमेरिका का राज्य), दक्षिण-पश्चिम में न्यूजीलैंड और दक्षिण-पूर्व में ईस्टर द्वीप (चिली का क्षेत्र) है। समोआ, टोंगा, तुवालु और फ्रेंच पोलिनेशिया इसके भीतर स्थित हैं। गुआम माइक्रोनेशिया में तथा न्यू गिनी और फिजी मेलानेशिया में आते हैं।",
+   "en": "Polynesia covers a huge triangle with Hawaii (a state of the USA) in the north, New Zealand in the south-west and Easter Island (a territory of Chile) in the south-east. Samoa, Tonga, Tuvalu and French Polynesia lie within it. Guam belongs to Micronesia, while New Guinea and Fiji belong to Melanesia."
+  }
+ },
+ {
+  "id": "WG-05-036",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए (प्रशांत महासागर का द्वीप या द्वीप समूह : देश जिसके वह अधीन है):\n1. गुआम : संयुक्त राज्य अमेरिका\n2. पिटकेर्न द्वीप (Pitcairn) : ऑस्ट्रेलिया\n3. फ्रेंच पोलिनेशिया : फ्रांस\n4. ईस्टर द्वीप : पेरू\n5. टोकेलाऊ (Tokelau) : न्यूजीलैंड\nउपर्युक्त में से कौन-से युग्म सही सुमेलित नहीं हैं?",
+   "en": "Consider the following pairs (Pacific island or group : Country to which it belongs):\n1. Guam : United States of America\n2. Pitcairn Islands : Australia\n3. French Polynesia : France\n4. Easter Island : Peru\n5. Tokelau : New Zealand\nWhich of the pairs given above are NOT correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "युग्म 2 सही सुमेलित नहीं है: दक्षिण प्रशांत के पिटकेर्न द्वीप यूनाइटेड किंगडम के अधीन हैं। युग्म 4 सही सुमेलित नहीं है: दक्षिण-पूर्वी प्रशांत का ईस्टर द्वीप चिली का है। युग्म 1, 3 और 5 सही हैं: पश्चिमी प्रशांत का गुआम संयुक्त राज्य अमेरिका का, ताहिती सहित फ्रेंच पोलिनेशिया फ्रांस का और दक्षिण प्रशांत का टोकेलाऊ न्यूजीलैंड का अधीन क्षेत्र है।",
+   "en": "Pair 2 is not correctly matched: the Pitcairn Islands in the South Pacific are a territory of the United Kingdom. Pair 4 is not correctly matched: Easter Island in the south-eastern Pacific belongs to Chile. Pairs 1, 3 and 5 are correct: Guam in the western Pacific belongs to the USA, French Polynesia, which includes Tahiti, belongs to France, and Tokelau in the South Pacific is a territory of New Zealand."
+  }
+ },
+ {
+  "id": "WG-05-037",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. फ्रेंच पोलिनेशिया का ताहिती (Tahiti) ज्वालामुखीय उत्पत्ति का ऊँचा द्वीप है।\n2. फिजी का मुख्य द्वीप विती लेवु (Viti Levu) एक निचला प्रवाल एटॉल है।\n3. तुवालु और मार्शल द्वीप निचले प्रवाल द्वीप हैं, जिन्हें समुद्र तल में वृद्धि से खतरा है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Tahiti, in French Polynesia, is a high island of volcanic origin.\n2. Viti Levu, the main island of Fiji, is a low coral atoll.\n3. Tuvalu and the Marshall Islands are low coral islands threatened by the rise in sea level.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: दक्षिण प्रशांत का ताहिती पुराने ज्वालामुखियों से बना पर्वतीय द्वीप है। कथन 2 गलत है: विती लेवु मुख्यतः ज्वालामुखीय उत्पत्ति का ऊँचा और पर्वतीय द्वीप है, एटॉल नहीं। कथन 3 सही है: दक्षिण प्रशांत का तुवालु और उत्तरी प्रशांत के मार्शल द्वीप ऐसे एटॉल और प्रवाल द्वीपों से बने हैं जो समुद्र से केवल कुछ मीटर ऊँचे हैं।",
+   "en": "Statement 1 is correct: Tahiti, in the South Pacific, is a mountainous island built by old volcanoes. Statement 2 is incorrect: Viti Levu is a high, mountainous island of mainly volcanic origin, not an atoll. Statement 3 is correct: Tuvalu in the South Pacific and the Marshall Islands in the northern Pacific are made of atolls and reef islands only a few metres above the sea."
+  }
+ },
+ {
+  "id": "WG-05-038",
+  "q": {
+   "hi": "प्रशांत महासागर का द्वीपीय देश वानुआतु 1980 में स्वतंत्र होने से पहले किस नाम से जाना जाता था?",
+   "en": "The Pacific island country Vanuatu was known by which name before its independence in 1980?"
+  },
+  "o": [
+   {
+    "hi": "कुक द्वीप",
+    "en": "Cook Islands"
+   },
+   {
+    "hi": "न्यू हेब्रिड्स",
+    "en": "New Hebrides"
+   },
+   {
+    "hi": "गिल्बर्ट द्वीप",
+    "en": "Gilbert Islands"
+   },
+   {
+    "hi": "सोलोमन द्वीप",
+    "en": "Solomon Islands"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "दक्षिण-पश्चिमी प्रशांत के मेलानेशिया में स्थित वानुआतु को न्यू हेब्रिड्स कहा जाता था और 1980 तक इस पर ब्रिटेन और फ्रांस का संयुक्त शासन था। गिल्बर्ट द्वीप मध्य प्रशांत का किरिबाती बना। कुक द्वीप और सोलोमन द्वीप प्रशांत के अन्य द्वीप समूह हैं, जो आज भी इन्हीं नामों से जाने जाते हैं।",
+   "en": "Vanuatu, in Melanesia in the south-western Pacific, was called the New Hebrides and was ruled jointly by Britain and France until 1980. The Gilbert Islands became Kiribati in the central Pacific. The Cook Islands and the Solomon Islands are other Pacific island groups that still use those names."
+  }
+ },
+ {
+  "id": "WG-05-039",
+  "q": {
+   "hi": "अंटार्कटिका के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. क्षेत्रफल में यह ऑस्ट्रेलिया से बड़ा है।\n2. सभी महाद्वीपों में इसकी औसत ऊँचाई सबसे कम है।\n3. विश्व का अधिकांश मीठा जल इसकी हिम में संचित है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about Antarctica:\n1. It is larger in area than Australia.\n2. It has the lowest average elevation of all the continents.\n3. Most of the world's fresh water is stored in its ice.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 2 गलत है: अत्यंत मोटी हिम चादर के कारण अंटार्कटिका की औसत ऊँचाई सभी महाद्वीपों में सबसे अधिक है। कथन 1 सही है: अंटार्कटिका, ऑस्ट्रेलिया से लगभग दोगुना बड़ा है। कथन 3 सही है: अंटार्कटिका की हिम चादर में पृथ्वी के कुल मीठे जल का आधे से काफी अधिक भाग संचित है।",
+   "en": "Statement 2 is incorrect: because of its very thick ice sheet, Antarctica has the highest average elevation of all the continents. Statement 1 is correct: Antarctica is nearly twice as large as Australia. Statement 3 is correct: the Antarctic ice sheet holds well over half of all the fresh water on the Earth."
+  }
+ },
+ {
+  "id": "WG-05-040",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. अंटार्कटिका का आंतरिक भाग बहुत कम वर्षण वाला एक शीत मरुस्थल है।\n2. 1983 में वोस्तोक स्टेशन पर –89.2°C तापमान दर्ज किया गया था।\n3. अंटार्कटिका में अवरोही (Katabatic) पवनें समुद्र से आंतरिक पठार की ओर ऊपर चढ़ती हैं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The interior of Antarctica is a cold desert with very little precipitation.\n2. A temperature of –89.2°C was recorded at Vostok station in 1983.\n3. Katabatic winds in Antarctica blow from the sea up towards the interior plateau.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: आंतरिक भाग की अत्यंत ठंडी वायु में आर्द्रता बहुत कम होती है, इसलिए हिमपात बहुत कम होता है। कथन 2 सही है: पूर्वी अंटार्कटिका के वोस्तोक में जुलाई 1983 में –89.2°C दर्ज किया गया, जो किसी भू-स्थित केंद्र पर मापा गया न्यूनतम वायु तापमान है। कथन 3 गलत है: अवरोही पवनें ठंडी और भारी वायु होती हैं, जो ऊँचे आंतरिक पठार से तट की ओर नीचे बहती हैं।",
+   "en": "Statement 1 is correct: the very cold air over the interior holds little moisture, so very little snow falls. Statement 2 is correct: Vostok in East Antarctica recorded –89.2°C in July 1983, the lowest air temperature measured at a ground station. Statement 3 is incorrect: katabatic winds are cold, heavy air that flows down from the high interior plateau towards the coast."
+  }
+ },
+ {
+  "id": "WG-05-041",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. ट्रांस-अंटार्कटिक पर्वत पूर्वी अंटार्कटिका को पश्चिमी अंटार्कटिका से अलग करते हैं।\n2. अंटार्कटिक प्रायद्वीप ऑस्ट्रेलिया की ओर फैला है।\n3. पश्चिमी अंटार्कटिका, पूर्वी अंटार्कटिका से बड़ा है।\n4. भौगोलिक दक्षिणी ध्रुव हिम से ढके आंतरिक पठार पर स्थित है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The Transantarctic Mountains separate East Antarctica from West Antarctica.\n2. The Antarctic Peninsula extends towards Australia.\n3. West Antarctica is larger than East Antarctica.\n4. The geographic South Pole lies on the ice-covered interior plateau.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "सभी चार",
+    "en": "All four"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 और 4 सही हैं: ट्रांस-अंटार्कटिक पर्वत महाद्वीप के आर-पार फैले हैं और इसे दो भागों में बाँटते हैं तथा दक्षिणी ध्रुव ऊँचे ध्रुवीय पठार पर स्थित है। कथन 2 गलत है: अंटार्कटिक प्रायद्वीप दक्षिण अमेरिका की ओर फैला है। कथन 3 गलत है: पूर्वी अंटार्कटिका कहीं अधिक बड़ा भाग है। अतः दो कथन सही हैं।",
+   "en": "Statements 1 and 4 are correct: the Transantarctic Mountains run across the continent and divide it into two parts, and the South Pole lies on the high polar plateau. Statement 2 is incorrect: the Antarctic Peninsula extends towards South America. Statement 3 is incorrect: East Antarctica is much the larger part. So two statements are correct."
+  }
+ },
+ {
+  "id": "WG-05-042",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. रॉस सागर अंटार्कटिका के प्रशांत महासागर वाले भाग में, न्यूजीलैंड के दक्षिण में स्थित है।\n2. वेडेल सागर अंटार्कटिका के हिंद महासागर वाले भाग में स्थित है।\n3. रॉस हिम शेल्फ अंटार्कटिका का सबसे बड़ा हिम शेल्फ है।\n4. फिल्चनर-रॉने हिम शेल्फ रॉस सागर के शीर्ष पर स्थित है।\n5. वेडेल सागर अंटार्कटिक प्रायद्वीप के पूर्व में स्थित है।\nउपर्युक्त में से कौन-से कथन सही नहीं हैं?",
+   "en": "Consider the following statements:\n1. The Ross Sea lies on the Pacific side of Antarctica, south of New Zealand.\n2. The Weddell Sea lies on the Indian Ocean side of Antarctica.\n3. The Ross Ice Shelf is the largest ice shelf of Antarctica.\n4. The Filchner-Ronne Ice Shelf is at the head of the Ross Sea.\n5. The Weddell Sea lies to the east of the Antarctic Peninsula.\nWhich of the statements given above are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 4 और 5",
+    "en": "1, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 2 और 5",
+    "en": "2 and 5 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 2 गलत है: वेडेल सागर अंटार्कटिका के अटलांटिक महासागर वाले भाग में है। कथन 4 गलत है: फिल्चनर-रॉने हिम शेल्फ वेडेल सागर के शीर्ष पर है; रॉस सागर के शीर्ष पर रॉस हिम शेल्फ है। कथन 1, 3 और 5 सही हैं: रॉस सागर न्यूजीलैंड के दक्षिण में प्रशांत महासागर की ओर खुलता है, इसका हिम शेल्फ सबसे बड़ा है और वेडेल सागर अंटार्कटिक प्रायद्वीप के पूर्व में है।",
+   "en": "Statement 2 is incorrect: the Weddell Sea lies on the Atlantic side of Antarctica. Statement 4 is incorrect: the Filchner-Ronne Ice Shelf is at the head of the Weddell Sea; the Ross Ice Shelf is at the head of the Ross Sea. Statements 1, 3 and 5 are correct: the Ross Sea opens to the Pacific south of New Zealand, its ice shelf is the largest, and the Weddell Sea lies east of the Antarctic Peninsula."
+  }
+ },
+ {
+  "id": "WG-05-043",
+  "q": {
+   "hi": "अंटार्कटिक संधि के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. इस पर 1959 में हस्ताक्षर हुए और यह 1961 में लागू हुई।\n2. यह 60° दक्षिणी अक्षांश के दक्षिण के क्षेत्र पर लागू होती है।\n3. यह सदस्य देशों को अंटार्कटिका में सैन्य अड्डे बनाने की अनुमति देती है।\n4. इस पर मूल रूप से बारह देशों ने हस्ताक्षर किए थे।\n5. इसका सचिवालय अर्जेंटीना के ब्यूनस आयर्स में है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about the Antarctic Treaty:\n1. It was signed in 1959 and came into force in 1961.\n2. It applies to the area south of 60° South latitude.\n3. It allows member countries to build military bases in Antarctica.\n4. It was originally signed by twelve countries.\n5. Its secretariat is at Buenos Aires in Argentina.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2, 4 और 5",
+    "en": "1, 2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 3, 4 और 5",
+    "en": "2, 3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 5",
+    "en": "1, 3 and 5 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1, 2, 4 और 5 सही हैं: 1959 में वॉशिंगटन में बारह देशों ने संधि पर हस्ताक्षर किए, यह 1961 से लागू है, 60° दक्षिण के दक्षिणी क्षेत्र पर लागू होती है और इसका सचिवालय दक्षिण अमेरिका में अर्जेंटीना के ब्यूनस आयर्स में है। कथन 3 गलत है: संधि अंटार्कटिका के केवल शांतिपूर्ण उपयोग की अनुमति देती है और सैन्य अड्डों, सैन्य अभ्यासों तथा हथियारों के परीक्षण पर रोक लगाती है।",
+   "en": "Statements 1, 2, 4 and 5 are correct: twelve countries signed the treaty at Washington in 1959, it has been in force since 1961, it covers the area south of 60° South, and its secretariat is at Buenos Aires in Argentina, South America. Statement 3 is incorrect: the treaty allows only peaceful use of Antarctica and forbids military bases, manoeuvres and weapons testing."
+  }
+ },
+ {
+  "id": "WG-05-044",
+  "q": {
+   "hi": "अंटार्कटिका में भारत के अनुसंधान केंद्रों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. भारत का पहला स्टेशन दक्षिण गंगोत्री अब अनुसंधान केंद्र के रूप में प्रयोग में नहीं है।\n2. मैत्री शिरमाकर ओएसिस (Schirmacher Oasis) में स्थित है।\n3. भारती लार्समैन हिल्स (Larsemann Hills) में स्थित है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about India's research stations in Antarctica:\n1. Dakshin Gangotri, India's first station, is no longer used as a research station.\n2. Maitri is located in the Schirmacher Oasis.\n3. Bharati is located in the Larsemann Hills.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "तीनों कथन सही हैं। दक्षिण गंगोत्री 1983-84 में एक हिम शेल्फ पर स्थापित हुआ था और बाद में बर्फ में दब जाने के कारण छोड़ दिया गया। मैत्री पूर्वी अंटार्कटिका के शिरमाकर ओएसिस में हिम-मुक्त चट्टानी भूमि पर है और 1989 से कार्यरत है। 2012 में आरंभ हुआ भारती भी पूर्वी अंटार्कटिका में, प्रिड्ज़ खाड़ी के निकट लार्समैन हिल्स में स्थित है।",
+   "en": "All three statements are correct. Dakshin Gangotri was set up on an ice shelf in 1983-84 and was later buried by ice and given up. Maitri stands on rocky, ice-free ground in the Schirmacher Oasis in East Antarctica and has worked since 1989. Bharati, opened in 2012, stands in the Larsemann Hills near Prydz Bay, also in East Antarctica."
+  }
+ },
+ {
+  "id": "WG-05-045",
+  "q": {
+   "hi": "भारत और अंटार्कटिका के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. 1981-82 में अंटार्कटिका के लिए भारत के पहले वैज्ञानिक अभियान का नेतृत्व एस. ज़ेड. कासिम ने किया था।\n2. राष्ट्रीय ध्रुवीय एवं समुद्री अनुसंधान केंद्र चेन्नई में स्थित है।\n3. हिमाद्रि अंटार्कटिका में भारत का एक अनुसंधान केंद्र है।\n4. भारत 1983 में अंटार्कटिक संधि में शामिल हुआ।\n5. भारतीय संसद ने 2022 में भारतीय अंटार्कटिक अधिनियम पारित किया।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about India and Antarctica:\n1. India's first scientific expedition to Antarctica in 1981-82 was led by S. Z. Qasim.\n2. The National Centre for Polar and Ocean Research is located in Chennai.\n3. Himadri is a research station of India in Antarctica.\n4. India joined the Antarctic Treaty in 1983.\n5. The Indian Parliament passed the Indian Antarctic Act in 2022.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 4 और 5",
+    "en": "1, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 3, 4 और 5",
+    "en": "1, 3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 3, 4 और 5",
+    "en": "3, 4 and 5 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1, 4 और 5 सही हैं: पहले अभियान का नेतृत्व एस. ज़ेड. कासिम ने किया, भारत 1983 में संधि में शामिल हुआ और उसी वर्ष परामर्शदात्री सदस्य (Consultative Party) बना तथा भारतीय अंटार्कटिक अधिनियम 2022 में पारित हुआ। कथन 2 गलत है: राष्ट्रीय ध्रुवीय एवं समुद्री अनुसंधान केंद्र गोवा में है। कथन 3 गलत है: हिमाद्रि आर्कटिक में, नॉर्वे के स्वालबार्ड में न्य-ओलेसुंड (Ny-Alesund) स्थित भारत का केंद्र है।",
+   "en": "Statements 1, 4 and 5 are correct: S. Z. Qasim led the first expedition, India joined the treaty in 1983 and became a Consultative Party in the same year, and the Indian Antarctic Act was passed in 2022. Statement 2 is incorrect: the National Centre for Polar and Ocean Research is in Goa. Statement 3 is incorrect: Himadri is India's station in the Arctic, at Ny-Alesund in Svalbard, Norway."
+  }
+ },
+ {
+  "id": "WG-05-046",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए (अन्वेषक : किसलिए प्रसिद्ध):\n1. एडमंड हिलेरी : दक्षिणी ध्रुव पर पहुँचने वाले पहले व्यक्ति\n2. रोआल्ड एमंडसन : 1911 में दक्षिणी ध्रुव पर पहुँचने वाले पहले दल के नेता\n3. अर्नेस्ट शैकलटन : इनका जहाज़ 'एंड्योरेंस' वेडेल सागर की बर्फ में कुचल गया\n4. जेम्स कुक : अंटार्कटिका की मुख्य भूमि पर पहली बार उतरे\n5. रिचर्ड बर्ड : 1929 में दक्षिणी ध्रुव के ऊपर पहली उड़ान\nउपर्युक्त में से कौन-से युग्म सही सुमेलित हैं?",
+   "en": "Consider the following pairs (Explorer : Known for):\n1. Edmund Hillary : First person to reach the South Pole\n2. Roald Amundsen : Led the first party to reach the South Pole, in 1911\n3. Ernest Shackleton : His ship Endurance was crushed by the ice of the Weddell Sea\n4. James Cook : First landing on the mainland of Antarctica\n5. Richard Byrd : First flight over the South Pole, in 1929\nWhich of the pairs given above are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 3 और 5",
+    "en": "2, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 3, 4 और 5",
+    "en": "2, 3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "युग्म 2, 3 और 5 सही हैं: नॉर्वे के एमंडसन ब्रिटेन के रॉबर्ट स्कॉट से कुछ पहले दिसंबर 1911 में दक्षिणी ध्रुव पहुँचे; शैकलटन का एंड्योरेंस 1915 में वेडेल सागर में नष्ट हुआ; और संयुक्त राज्य अमेरिका के बर्ड ने 1929 में ध्रुव के ऊपर उड़ान भरी। युग्म 1 गलत है: न्यूजीलैंड के हिलेरी स्थल मार्ग से जनवरी 1958 में ध्रुव पर पहुँचे थे। युग्म 4 गलत है: कुक ने 1773 में अंटार्कटिक वृत्त पार किया, परंतु मुख्य भूमि को न कभी देखा और न उस पर उतरे।",
+   "en": "Pairs 2, 3 and 5 are correct: Amundsen of Norway reached the South Pole in December 1911, just ahead of Robert Scott of Britain; Shackleton lost the Endurance in the Weddell Sea in 1915; and Byrd of the USA flew over the Pole in 1929. Pair 1 is incorrect: Hillary of New Zealand reached the Pole overland only in January 1958. Pair 4 is incorrect: Cook crossed the Antarctic Circle in 1773 but never saw or landed on the mainland."
+  }
+ },
+ {
+  "id": "WG-05-047",
+  "q": {
+   "hi": "अंटार्कटिका के जीव-जगत के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. अंटार्कटिका के तट पर मेंढकों की अनेक प्रजातियाँ रहती हैं।\n2. वहाँ स्थल पर वनस्पति के रूप में मुख्यतः मॉस (Mosses), लाइकेन और शैवाल पाए जाते हैं।\n3. अंटार्कटिका की मुख्य भूमि और प्रायद्वीप पर पुष्पी पौधों की केवल दो मूल प्रजातियाँ हैं।\n4. क्रिल वहाँ के पेंगुइन, सील और ह्वेल का महत्वपूर्ण भोजन है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about the living things of Antarctica:\n1. Several kinds of frogs live along the coast of Antarctica.\n2. Mosses, lichens and algae make up most of its plant-like life on land.\n3. Only two species of flowering plants are native to the Antarctic mainland and peninsula.\n4. Krill is an important food of its penguins, seals and whales.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 गलत है: अत्यधिक ठंड के कारण अंटार्कटिका में आज कोई मूल उभयचर या सरीसृप नहीं है। कथन 2, 3 और 4 सही हैं: थोड़े-से हिम-मुक्त क्षेत्रों में मॉस, लाइकेन और शैवाल उगते हैं, केवल दो मूल पुष्पी पौधे अंटार्कटिक हेयर ग्रास और अंटार्कटिक पर्लवर्ट हैं तथा झींगे जैसा क्रिल दक्षिणी महासागर के अनेक बड़े जीवों का आधारभूत भोजन है।",
+   "en": "Statement 1 is incorrect: Antarctica has no native amphibians or reptiles today because of the extreme cold. Statements 2, 3 and 4 are correct: mosses, lichens and algae grow on the few ice-free areas, the only two native flowering plants are the Antarctic hair grass and the Antarctic pearlwort, and shrimp-like krill is the base food for many larger animals of the Southern Ocean."
+  }
+ },
+ {
+  "id": "WG-05-048",
+  "q": {
+   "hi": "'अंटार्कटिक अभिसरण' (Antarctic Convergence) क्या है?",
+   "en": "What is the 'Antarctic Convergence'?"
+  },
+  "o": [
+   {
+    "hi": "वह बिंदु जहाँ सभी देशांतर रेखाएँ मिलती हैं",
+    "en": "The point where all the meridians meet"
+   },
+   {
+    "hi": "वह क्षेत्र जहाँ अंटार्कटिका का ठंडा सतही जल उत्तर के अपेक्षाकृत गर्म जल से मिलकर उसके नीचे चला जाता है",
+    "en": "The zone where cold Antarctic surface water meets and sinks below warmer water from the north"
+   },
+   {
+    "hi": "रॉस हिम शेल्फ का बाहरी किनारा",
+    "en": "The outer edge of the Ross Ice Shelf"
+   },
+   {
+    "hi": "वह रेखा जहाँ पूर्वी और पश्चिमी अंटार्कटिका मिलते हैं",
+    "en": "The line where East and West Antarctica meet"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "अंटार्कटिक अभिसरण, जिसे अंटार्कटिक ध्रुवीय फ्रंट (Polar Front) भी कहते हैं, दक्षिणी महासागर में अंटार्कटिका को घेरने वाली एक पेटी है। यहाँ उत्तर की ओर बहता ठंडा जल अपेक्षाकृत गर्म उप-अंटार्कटिक जल से मिलता है और उसके नीचे चला जाता है। इसके आर-पार समुद्री तापमान और समुद्री जीवन में तीव्र परिवर्तन होता है, इसलिए इसे अंटार्कटिक प्रदेश की प्राकृतिक सीमा माना जाता है।",
+   "en": "The Antarctic Convergence, also called the Antarctic Polar Front, is a belt in the Southern Ocean that circles Antarctica. Here cold water flowing north meets warmer sub-Antarctic water and sinks below it. Sea temperature and marine life change sharply across it, so it is treated as a natural boundary of the Antarctic region."
+  }
+ },
+ {
+  "id": "WG-05-049",
+  "q": {
+   "hi": "अंटार्कटिका की वोस्तोक झील का सर्वोत्तम वर्णन निम्नलिखित में से कौन-सा है?",
+   "en": "Lake Vostok in Antarctica is best described as:"
+  },
+  "o": [
+   {
+    "hi": "मोटी हिम चादर के नीचे स्थित तरल जल की एक बड़ी झील",
+    "en": "A large lake of liquid water lying beneath the thick ice sheet"
+   },
+   {
+    "hi": "माउंट एरेबस की चोटी पर स्थित क्रेटर झील",
+    "en": "A crater lake on the top of Mount Erebus"
+   },
+   {
+    "hi": "हिम से घिरा वेडेल सागर का एक भाग",
+    "en": "A part of the Weddell Sea enclosed by ice"
+   },
+   {
+    "hi": "अंटार्कटिक प्रायद्वीप की एक खारी झील",
+    "en": "A salt lake on the Antarctic Peninsula"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "वोस्तोक झील पूर्वी अंटार्कटिका में रूस के वोस्तोक स्टेशन के नीचे, लगभग 4 किमी मोटी हिम के नीचे स्थित है। यह इस महाद्वीप की सबसे बड़ी ज्ञात उपहिमानी (Subglacial) झील है। ऊपर की हिम के भारी दाब और पृथ्वी के भीतर से आने वाली ऊष्मा के कारण इसका जल तरल बना रहता है।",
+   "en": "Lake Vostok lies under nearly 4 km of ice in East Antarctica, below the Russian station Vostok. It is the largest known subglacial lake of the continent. Its water stays liquid because of the great pressure of the ice above and the heat coming from within the Earth."
+  }
+ },
+ {
+  "id": "WG-05-050",
+  "q": {
+   "hi": "अंटार्कटिका का सबसे बड़ा अनुसंधान केंद्र 'मैकमर्डो स्टेशन' (McMurdo) किस देश द्वारा संचालित है?",
+   "en": "McMurdo Station, the largest research station in Antarctica, is run by which country?"
+  },
+  "o": [
+   {
+    "hi": "यूनाइटेड किंगडम",
+    "en": "United Kingdom"
+   },
+   {
+    "hi": "संयुक्त राज्य अमेरिका",
+    "en": "United States of America"
+   },
+   {
+    "hi": "ऑस्ट्रेलिया",
+    "en": "Australia"
+   },
+   {
+    "hi": "रूस",
+    "en": "Russia"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "मैकमर्डो स्टेशन संयुक्त राज्य अमेरिका द्वारा संचालित है और अंटार्कटिका में रॉस सागर के पास रॉस द्वीप पर स्थित है। दक्षिणी ध्रुव पर स्थित एमंडसन-स्कॉट स्टेशन भी संयुक्त राज्य अमेरिका का है। वोस्तोक रूस का, केसी और डेविस ऑस्ट्रेलिया के तथा अंटार्कटिक प्रायद्वीप की ओर स्थित रोथेरा यूनाइटेड किंगडम का केंद्र है।",
+   "en": "McMurdo Station is run by the United States of America and stands on Ross Island, beside the Ross Sea in Antarctica. The USA also runs the Amundsen-Scott station at the South Pole. Vostok is a Russian station, Casey and Davis are Australian stations, and Rothera is a British station on the Antarctic Peninsula side."
+  }
+ }
+]

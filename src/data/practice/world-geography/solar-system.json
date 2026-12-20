@@ -1,0 +1,1502 @@
+[
+ {
+  "id": "ST-76-001",
+  "q": {
+   "hi": "बुध (Mercury) ग्रह के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. आठों ग्रहों में इसकी कक्षा सबसे अधिक दीर्घवृत्ताकार (उत्केंद्री) है।\n2. यह सूर्य की प्रत्येक दो परिक्रमाओं में अपने अक्ष पर तीन बार घूर्णन करता है।\n3. इसका एक ही फलक सदैव सूर्य की ओर रहता है।\n4. यह आठों ग्रहों में सबसे छोटा है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about the planet Mercury:\n1. Its orbit is the most elongated (eccentric) among the eight planets.\n2. It rotates three times on its axis for every two revolutions around the Sun.\n3. It keeps the same face permanently turned towards the Sun.\n4. It is the smallest of the eight planets.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1, 2 और 4 सही हैं: आठों ग्रहों में बुध की कक्षा सबसे अधिक उत्केंद्री है, यह 3:2 घूर्णन–परिक्रमण अनुनाद में बँधा है (दो परिक्रमाओं में तीन घूर्णन) और यह सबसे छोटा ग्रह है। कथन 3 गलत है: इसी 3:2 अनुनाद के कारण बुध का एक ही फलक सूर्य की ओर नहीं रहता; इसकी सतह के हर भाग पर बारी-बारी से दिन और रात होते हैं।",
+   "en": "Statements 1, 2 and 4 are correct: Mercury has the most eccentric orbit of the eight planets, it is locked in a 3:2 spin–orbit resonance (three rotations in two revolutions), and it is the smallest planet. Statement 3 is incorrect: because of this 3:2 resonance Mercury does not keep one face towards the Sun; every part of its surface gets day and night in turn."
+  }
+ },
+ {
+  "id": "ST-76-002",
+  "q": {
+   "hi": "बुध का दिन वाला भाग अत्यधिक गर्म तथा रात वाला भाग अत्यधिक ठंडा होता है। इस बहुत बड़े अंतर का मुख्य कारण क्या है?",
+   "en": "The day side of Mercury is extremely hot while its night side is extremely cold. What is the main reason for this very large difference?"
+  },
+  "o": [
+   {
+    "hi": "इसका अक्ष किसी भी अन्य ग्रह की तुलना में कहीं अधिक झुका हुआ है",
+    "en": "Its axis is tilted far more than that of any other planet"
+   },
+   {
+    "hi": "इसकी सतह अत्यधिक परावर्तक बर्फ़ से ढकी है",
+    "en": "Its surface is covered with highly reflective ice"
+   },
+   {
+    "hi": "इस पर ऊष्मा को रोके रखने और रात वाले भाग तक पहुँचाने के लिए लगभग कोई वायुमंडल नहीं है",
+    "en": "It has practically no atmosphere to hold heat and carry it to the night side"
+   },
+   {
+    "hi": "इसका अत्यंत प्रबल चुंबकीय क्षेत्र सूर्य के प्रकाश को रोक देता है",
+    "en": "It has a very strong magnetic field that blocks sunlight"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "बुध पर गैस का केवल अत्यंत विरल आवरण है, वास्तविक वायुमंडल नहीं, और यह धीरे-धीरे घूर्णन करता है। सूर्य की ऊष्मा को रोकने या ग्रह के चारों ओर ले जाने वाला कोई माध्यम न होने से प्रकाशित भाग बहुत गर्म हो जाता है और अँधेरा भाग अपनी ऊष्मा अंतरिक्ष में खो देता है। बुध का अक्ष वास्तव में लगभग सीधा है और इसका चुंबकीय क्षेत्र दुर्बल है।",
+   "en": "Mercury has only an extremely thin envelope of gas, not a real atmosphere, and it rotates slowly. With nothing to trap the Sun's heat or carry it round the planet, the sunlit side heats up strongly and the dark side loses its heat to space. Mercury's axis is in fact almost upright, and its magnetic field is weak."
+  }
+ },
+ {
+  "id": "ST-76-003",
+  "q": {
+   "hi": "शुक्र (Venus) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. इसका वायुमंडल मुख्यतः कार्बन डाइऑक्साइड से बना है।\n2. इसके बादल मुख्यतः सल्फ्यूरिक अम्ल की बूँदों से बने हैं।\n3. इसकी सतह पर वायुमंडलीय दाब पृथ्वी के समुद्र तल के दाब का लगभग 90 गुना है।\n4. इसका वैश्विक चुंबकीय क्षेत्र पृथ्वी के चुंबकीय क्षेत्र से अधिक प्रबल है।\n5. इसे सूर्य की एक परिक्रमा की तुलना में अपने अक्ष पर एक घूर्णन पूरा करने में अधिक समय लगता है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about Venus:\n1. Its atmosphere consists mainly of carbon dioxide.\n2. Its clouds are made up mostly of droplets of sulphuric acid.\n3. The atmospheric pressure at its surface is about 90 times that at sea level on the Earth.\n4. It has a global magnetic field stronger than that of the Earth.\n5. It takes longer to complete one rotation on its axis than to complete one revolution around the Sun.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 5",
+    "en": "2 and 5 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 4",
+    "en": "4 only"
+   },
+   {
+    "hi": "केवल 4 और 5",
+    "en": "4 and 5 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 4 गलत है: पृथ्वी के विपरीत शुक्र का अपने आंतरिक भाग में उत्पन्न कोई वैश्विक चुंबकीय क्षेत्र नहीं है। शेष कथन सही हैं: इसका वायुमंडल मुख्यतः कार्बन डाइऑक्साइड का है जिसमें सल्फ्यूरिक अम्ल के बादल हैं, सतह का दाब पृथ्वी के दाब का लगभग 90 गुना है, और एक घूर्णन (लगभग 243 पृथ्वी-दिवस) में एक परिक्रमण (लगभग 225 पृथ्वी-दिवस) से अधिक समय लगता है।",
+   "en": "Statement 4 is the incorrect one: Venus has no global magnetic field of its own generated in its interior, unlike the Earth. The other statements are correct: the atmosphere is mostly carbon dioxide with clouds of sulphuric acid, the surface pressure is roughly 90 times the Earth's, and one rotation (about 243 Earth days) takes longer than one revolution (about 225 Earth days)."
+  }
+ },
+ {
+  "id": "ST-76-004",
+  "q": {
+   "hi": "पृथ्वी से बुध और शुक्र के दिखाई देने के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. पृथ्वी के आकाश में शुक्र सबसे चमकीला ग्रह है।\n2. शुक्र केवल सूर्यास्त के बाद या सूर्योदय से पहले कुछ समय तक दिखाई देता है, इसीलिए इसे सांध्य तारा और भोर का तारा कहा जाता है।\n3. दूरबीन से देखने पर बुध और शुक्र कभी भी चंद्रमा जैसी कलाएँ नहीं दिखाते।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about how Mercury and Venus appear from the Earth:\n1. Venus is the brightest planet in the Earth's sky.\n2. Venus is seen only for some time after sunset or before sunrise, which is why it is called the evening star and the morning star.\n3. Seen through a telescope, Mercury and Venus never show phases like those of the Moon.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 और 2 सही हैं: पृथ्वी से दिखने वाले ग्रहों में शुक्र सबसे चमकीला है, और इसकी कक्षा पृथ्वी की कक्षा के भीतर होने के कारण यह आकाश में सूर्य से कभी अधिक दूर नहीं दिखता, इसलिए केवल शाम या सुबह के आकाश में दिखाई देता है। कथन 3 गलत है: बुध और शुक्र दोनों चंद्रमा की तरह सभी कलाएँ दिखाते हैं, क्योंकि वे पृथ्वी और सूर्य के बीच परिक्रमा करते हैं।",
+   "en": "Statements 1 and 2 are correct: Venus is the brightest planet seen from the Earth, and because its orbit lies inside the Earth's orbit it never appears far from the Sun, so it is seen only in the evening or morning sky. Statement 3 is incorrect: both Mercury and Venus show a full set of phases like the Moon, because they orbit between the Earth and the Sun."
+  }
+ },
+ {
+  "id": "ST-76-005",
+  "q": {
+   "hi": "बुध और शुक्र पर भेजे गए अंतरिक्षयानों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. 1974 में बुध के पास से गुज़रा मेरिनर 10 पहला अंतरिक्षयान था जिसने एक ग्रह के गुरुत्व का उपयोग दूसरे ग्रह तक पहुँचने के लिए किया।\n2. मैसेंजर (MESSENGER) 2011 में बुध की कक्षा में स्थापित होने वाला पहला अंतरिक्षयान बना।\n3. सोवियत संघ का वेनेरा 7, 1970 में, किसी अन्य ग्रह की सतह से आँकड़े भेजने वाला पहला अंतरिक्षयान था।\n4. मैगेलन अंतरिक्षयान ने 1990 के दशक के आरंभ में साधारण दृश्य-प्रकाश कैमरों से शुक्र की सतह का मानचित्रण किया।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements about spacecraft sent to Mercury and Venus:\n1. Mariner 10, which flew past Mercury in 1974, was the first spacecraft to use the gravity of one planet to reach another.\n2. MESSENGER became the first spacecraft to go into orbit around Mercury, in 2011.\n3. Venera 7 of the Soviet Union, in 1970, was the first spacecraft to send back data from the surface of another planet.\n4. The Magellan spacecraft mapped the surface of Venus in the early 1990s with ordinary visible-light cameras.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "चारों",
+    "en": "All four"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "तीन कथन सही हैं। मेरिनर 10 ने 1974 में शुक्र के पास से गुज़रकर उसके गुरुत्व की सहायता से बुध तक पहुँच बनाई, मैसेंजर 2011 में बुध की कक्षा में स्थापित हुआ, और वेनेरा 7 ने 1970 में शुक्र की सतह से संकेत भेजे। कथन 4 गलत है: शुक्र सदैव घने बादलों से ढका रहता है, इसलिए मैगेलन ने उसकी सतह का मानचित्रण दृश्य-प्रकाश कैमरों से नहीं, बल्कि रडार से किया।",
+   "en": "Three statements are correct. Mariner 10 used a swing past Venus to reach Mercury in 1974, MESSENGER entered orbit around Mercury in 2011, and Venera 7 transmitted from the surface of Venus in 1970. Statement 4 is incorrect: Venus is permanently covered by thick clouds, so Magellan mapped its surface by radar, not by visible-light cameras."
+  }
+ },
+ {
+  "id": "ST-76-006",
+  "q": {
+   "hi": "मंगल (Mars) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. मंगल पर स्थित ओलिंपस मॉन्स सौरमंडल का सबसे ऊँचा ज्ञात ज्वालामुखी है।\n2. वैलेस मेरिनेरिस मंगल पर स्थित गहरी घाटियों (कैन्यन) का एक विशाल तंत्र है।\n3. मंगल का वायुमंडल मुख्यतः नाइट्रोजन से बना है।\n4. मंगल की ध्रुवीय टोपियों में जल की बर्फ़ तथा जमी हुई कार्बन डाइऑक्साइड पाई जाती है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about Mars:\n1. Olympus Mons on Mars is the tallest known volcano in the solar system.\n2. Valles Marineris is a vast system of canyons on Mars.\n3. The atmosphere of Mars consists mainly of nitrogen.\n4. The polar caps of Mars contain water ice and frozen carbon dioxide.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1, 2 और 4 सही हैं: ओलिंपस मॉन्स एक विशाल शील्ड ज्वालामुखी है जो सौरमंडल में सबसे ऊँचा ज्ञात ज्वालामुखी है; वैलेस मेरिनेरिस घाटियों का एक विशाल तंत्र है; और मंगल की ध्रुवीय टोपियों में जल की बर्फ़ के साथ जमी हुई कार्बन डाइऑक्साइड (शुष्क बर्फ़) होती है। कथन 3 गलत है: मंगल का विरल वायुमंडल मुख्यतः कार्बन डाइऑक्साइड से बना है, नाइट्रोजन उसका केवल छोटा अंश है।",
+   "en": "Statements 1, 2 and 4 are correct: Olympus Mons is a giant shield volcano, the tallest known in the solar system; Valles Marineris is an enormous canyon system; and the Martian polar caps hold water ice along with frozen carbon dioxide (dry ice). Statement 3 is incorrect: the thin atmosphere of Mars is made up mainly of carbon dioxide, with nitrogen only a minor part."
+  }
+ },
+ {
+  "id": "ST-76-007",
+  "q": {
+   "hi": "मंगल पर ऋतुओं का क्रम मोटे तौर पर पृथ्वी जैसा है। इसका मुख्य कारण है:",
+   "en": "Mars has seasons broadly similar in pattern to those of the Earth. This is mainly because:"
+  },
+  "o": [
+   {
+    "hi": "इसके दो उपग्रह हैं जो इसके वायुमंडल को खींचते हैं",
+    "en": "it has two moons that pull on its atmosphere"
+   },
+   {
+    "hi": "इसकी सतह लोहे से समृद्ध लाल धूल से ढकी है",
+    "en": "its surface is covered with red iron-rich dust"
+   },
+   {
+    "hi": "इसका अक्ष लगभग 25° झुका है, जो पृथ्वी के अक्ष के झुकाव के निकट है",
+    "en": "its axis is tilted by about 25°, close to the tilt of the Earth's axis"
+   },
+   {
+    "hi": "इसका वायुमंडल पृथ्वी के वायुमंडल जितना ही सघन है",
+    "en": "its atmosphere is as dense as that of the Earth"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "ऋतुएँ किसी ग्रह के अक्ष के उसकी कक्षा के तल के सापेक्ष झुकाव के कारण होती हैं। मंगल का अक्ष लगभग 25° झुका है, जो पृथ्वी के 23.5° के निकट है, इसलिए मंगल पर भी चार ऋतुएँ होती हैं; मंगल का वर्ष लगभग 687 पृथ्वी-दिवस का होने से प्रत्येक ऋतु लगभग दुगुनी लंबी होती है। उपग्रह या धूल ऋतुओं का कारण नहीं हैं, और मंगल का वायुमंडल पृथ्वी की तुलना में बहुत विरल है।",
+   "en": "Seasons arise from the tilt of a planet's axis to the plane of its orbit. The axis of Mars is tilted by about 25°, close to the Earth's 23.5°, so Mars also has four seasons; each lasts roughly twice as long because the Martian year is about 687 Earth days. The moons and the dust do not cause seasons, and the Martian atmosphere is far thinner than the Earth's."
+  }
+ },
+ {
+  "id": "ST-76-008",
+  "q": {
+   "hi": "मंगल के दो उपग्रहों फोबोस और डीमोस के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. दोनों की खोज 1877 में आसफ हॉल ने की थी।\n2. फोबोस दोनों में बड़ा है और मंगल के अधिक निकट परिक्रमा करता है।\n3. फोबोस अपनी एक परिक्रमा उससे कम समय में पूरी कर लेता है जितना समय मंगल को अपने अक्ष पर एक घूर्णन में लगता है।\n4. मंगल की सतह से देखने पर फोबोस पूर्व में उदय होता है और पश्चिम में अस्त होता है।\n5. दोनों में से डीमोस ही धीरे-धीरे सर्पिल पथ पर मंगल की ओर भीतर खिसक रहा है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about Phobos and Deimos, the two moons of Mars:\n1. Both were discovered by Asaph Hall in 1877.\n2. Phobos is the larger of the two and orbits closer to Mars.\n3. Phobos completes one orbit in less time than Mars takes to rotate once on its axis.\n4. Seen from the surface of Mars, Phobos rises in the east and sets in the west.\n5. Of the two, it is Deimos that is slowly spiralling inward towards Mars.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2, 3 और 5",
+    "en": "1, 2, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1, 2 और 3 सही हैं: आसफ हॉल ने 1877 में दोनों उपग्रह खोजे; फोबोस बड़ा और भीतरी उपग्रह है; और वह 8 घंटे से कम में मंगल की परिक्रमा कर लेता है, जो मंगल के 24 घंटे से कुछ अधिक के घूर्णन से तेज़ है। कथन 4 गलत है: फोबोस मंगल के घूर्णन से तेज़ चलता है, इसलिए वह पश्चिम में उदय होकर पूर्व में अस्त होता है। कथन 5 गलत है: धीरे-धीरे भीतर की ओर खिसकने वाला उपग्रह डीमोस नहीं, फोबोस है।",
+   "en": "Statements 1, 2 and 3 are correct: Asaph Hall found both moons in 1877; Phobos is the larger, inner moon; and it circles Mars in under 8 hours, faster than the planet's rotation of a little over 24 hours. Statement 4 is incorrect: because Phobos outruns the rotation of Mars, it rises in the west and sets in the east. Statement 5 is incorrect: it is Phobos, not Deimos, that is slowly spiralling inward."
+  }
+ },
+ {
+  "id": "ST-76-009",
+  "q": {
+   "hi": "मंगल और पृथ्वी की तुलना के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. मंगल का एक दिन पृथ्वी के एक दिन से केवल थोड़ा ही लंबा होता है।\n2. मंगल को सूर्य की एक परिक्रमा पूरी करने में लगभग 687 पृथ्वी-दिवस लगते हैं।\n3. मंगल की सतह का औसत ताप पृथ्वी की सतह के औसत ताप से अधिक है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements comparing Mars with the Earth:\n1. A day on Mars is only slightly longer than a day on the Earth.\n2. Mars takes about 687 Earth days to complete one revolution around the Sun.\n3. The average temperature at the surface of Mars is higher than that at the surface of the Earth.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 3 गलत है: मंगल सूर्य से पृथ्वी की तुलना में लगभग डेढ़ गुना दूर है और ऊष्मा रोकने के लिए उसका वायुमंडल बहुत विरल है, इसलिए उसकी सतह का औसत ताप लगभग −60 °C है, जो पृथ्वी के लगभग 15 °C के औसत से बहुत कम है। कथन 1 और 2 सही हैं: मंगल लगभग 24 घंटे 37 मिनट में एक घूर्णन करता है और उसका वर्ष लगभग 687 पृथ्वी-दिवस का होता है।",
+   "en": "Statement 3 is the incorrect one: Mars is about one and a half times as far from the Sun as the Earth and has only a very thin atmosphere to hold heat, so its average surface temperature is roughly −60 °C, far below the Earth's average of about 15 °C. Statements 1 and 2 are correct: Mars rotates once in about 24 hours 37 minutes, and its year lasts about 687 Earth days."
+  }
+ },
+ {
+  "id": "ST-76-010",
+  "q": {
+   "hi": "मंगल के पर्यावरण के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. मंगल का पृथ्वी जैसा प्रबल वैश्विक चुंबकीय क्षेत्र है।\n2. मंगल की सतह पर वायुमंडलीय दाब पृथ्वी के समुद्र तल के दाब के 1 प्रतिशत से भी कम है।\n3. मंगल पर धूल भरी आँधियाँ कभी-कभी इतनी बड़ी हो जाती हैं कि पूरे ग्रह को ढक लेती हैं।\n4. मंगल के विरल और ठंडे वायुमंडल में उसकी खुली सतह पर द्रव जल अधिक समय तक स्थायी नहीं रह सकता।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about the environment of Mars:\n1. Mars has a strong global magnetic field like that of the Earth.\n2. The atmospheric pressure at the surface of Mars is less than 1 per cent of that at sea level on the Earth.\n3. Dust storms on Mars can at times grow large enough to cover the whole planet.\n4. Under its thin, cold atmosphere, liquid water cannot remain stable for long on the open surface of Mars.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 2, 3 और 4 सही हैं: मंगल की सतह का दाब पृथ्वी के दाब के 1 प्रतिशत से काफ़ी कम है, वहाँ की धूल भरी आँधियाँ कभी-कभी पूरे ग्रह पर छा जाती हैं, और इतने कम दाब व ताप पर द्रव जल शीघ्र ही जम जाता है या वाष्प बन जाता है। कथन 1 गलत है: मंगल का कोई वैश्विक चुंबकीय क्षेत्र नहीं है; केवल उसकी पर्पटी के कुछ भाग चुंबकित हैं।",
+   "en": "Statements 2, 3 and 4 are correct: the surface pressure on Mars is well under 1 per cent of the Earth's, its dust storms sometimes become planet-wide, and at such low pressure and temperature liquid water quickly freezes or turns to vapour. Statement 1 is incorrect: Mars has no global magnetic field today; only patches of its crust are magnetised."
+  }
+ },
+ {
+  "id": "ST-76-011",
+  "q": {
+   "hi": "बृहस्पति (Jupiter) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. यह किसी भी अन्य ग्रह से तेज़ घूर्णन करता है और 10 घंटे से कम में एक घूर्णन पूरा कर लेता है।\n2. इसे सूर्य की एक परिक्रमा पूरी करने में लगभग 12 पृथ्वी-वर्ष लगते हैं।\n3. ग्रहों में इसका चुंबकीय क्षेत्र सबसे प्रबल है।\n4. यह सूर्य से जितनी ऊष्मा प्राप्त करता है उससे कम ऊष्मा उत्सर्जित करता है।\n5. इसका द्रव्यमान शेष सभी ग्रहों के सम्मिलित द्रव्यमान से अधिक है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about Jupiter:\n1. It rotates faster than any other planet, completing one rotation in less than 10 hours.\n2. It takes about 12 Earth years to complete one revolution around the Sun.\n3. It has the strongest magnetic field among the planets.\n4. It gives out less heat than it receives from the Sun.\n5. Its mass is greater than that of all the other planets put together.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3, 4 और 5",
+    "en": "1, 3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2, 3 और 5",
+    "en": "1, 2, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1, 2, 3 और 5 सही हैं: बृहस्पति 10 घंटे से कुछ कम में एक घूर्णन करता है, लगभग 12 वर्ष में सूर्य की परिक्रमा करता है, ग्रहों में सबसे शक्तिशाली चुंबकीय क्षेत्र रखता है और शेष सभी ग्रहों के सम्मिलित द्रव्यमान का लगभग ढाई गुना भारी है। कथन 4 गलत है: बृहस्पति सूर्य से प्राप्त ऊष्मा से अधिक ऊष्मा उत्सर्जित करता है, जिसका कारण उसके निर्माण के समय की बची ऊष्मा और धीमा संकुचन है।",
+   "en": "Statements 1, 2, 3 and 5 are correct: Jupiter spins once in just under 10 hours, orbits the Sun in about 12 years, has the most powerful planetary magnetic field, and is about two and a half times as massive as all the other planets combined. Statement 4 is incorrect: Jupiter gives out more heat than it receives from the Sun, because of heat left over from its formation and slow contraction."
+  }
+ },
+ {
+  "id": "ST-76-012",
+  "q": {
+   "hi": "बृहस्पति के चार बड़े (गैलीलियन) उपग्रहों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. इनकी खोज 1610 में गैलीलियो गैलिली ने की थी।\n2. इन चारों में आयो (Io) सबसे भीतरी है।\n3. इन चारों में यूरोपा सबसे बड़ा है।\n4. कैलिस्टो की सतह बहुत प्राचीन तथा क्रेटरों से भरी हुई है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about the four large (Galilean) moons of Jupiter:\n1. They were discovered by Galileo Galilei in 1610.\n2. Io is the innermost of the four.\n3. Europa is the largest of the four.\n4. Callisto has a very old, heavily cratered surface.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 3 गलत है: चार गैलीलियन उपग्रहों में यूरोपा सबसे छोटा है और सबसे बड़ा गैनिमीड है। शेष कथन सही हैं: गैलीलियो ने 1610 में इन चारों उपग्रहों की खोज की; बृहस्पति से बाहर की ओर इनका क्रम आयो, यूरोपा, गैनिमीड और कैलिस्टो है; और कैलिस्टो की प्राचीन सतह संघात क्रेटरों से घनी भरी है।",
+   "en": "Statement 3 is the incorrect one: Europa is the smallest of the four Galilean moons, and the largest is Ganymede. The other statements are correct: Galileo discovered the four moons in 1610; in order outward from Jupiter they are Io, Europa, Ganymede and Callisto; and Callisto's ancient surface is densely covered with impact craters."
+  }
+ },
+ {
+  "id": "ST-76-013",
+  "q": {
+   "hi": "बृहस्पति का उपग्रह आयो (Io) सौरमंडल का सबसे अधिक ज्वालामुखीय रूप से सक्रिय ज्ञात पिंड है। इसके ज्वालामुखियों को चलाने वाली ऊष्मा का मुख्य स्रोत क्या है?",
+   "en": "Io, a moon of Jupiter, is the most volcanically active body known in the solar system. What is the main source of the heat that drives its volcanoes?"
+  },
+  "o": [
+   {
+    "hi": "बृहस्पति के ज्वारीय खिंचाव से इसके आंतरिक भाग का बार-बार खिंचना और दबना",
+    "en": "Repeated flexing of its interior by the tidal pull of Jupiter"
+   },
+   {
+    "hi": "इसकी गहरे रंग की सतह द्वारा अवशोषित सूर्य का प्रकाश",
+    "en": "Sunlight absorbed by its dark surface"
+   },
+   {
+    "hi": "इसके क्रोड में नाभिकीय संलयन",
+    "en": "Nuclear fusion in its core"
+   },
+   {
+    "hi": "इसके वायुमंडल में मेथेन का दहन",
+    "en": "Burning of methane in its atmosphere"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "आयो थोड़ी दीर्घवृत्ताकार कक्षा में घूमता है, जिसे पड़ोसी उपग्रहों यूरोपा और गैनिमीड के नियमित खिंचाव बनाए रखते हैं। बृहस्पति से दूरी बदलने पर इस विशाल ग्रह का ज्वारीय खिंचाव आयो के आंतरिक भाग को बार-बार खींचता और दबाता है, और इस घर्षण से इतनी ऊष्मा बनती है कि शैल पिघल जाते हैं। यही ज्वारीय तापन इसके ज्वालामुखियों को ऊर्जा देता है, न कि सूर्य का प्रकाश या कोई नाभिकीय अथवा रासायनिक दहन।",
+   "en": "Io moves in a slightly elongated orbit, kept that way by the regular pulls of the neighbouring moons Europa and Ganymede. As its distance from Jupiter changes, the giant planet's tidal pull stretches and squeezes Io's interior, and the friction produces enough heat to melt rock. This tidal heating, not sunlight or any nuclear or chemical burning, powers its volcanoes."
+  }
+ },
+ {
+  "id": "ST-76-014",
+  "q": {
+   "hi": "गैनिमीड और यूरोपा के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. गैनिमीड का व्यास बुध ग्रह के व्यास से अधिक है।\n2. गैलीलियो अंतरिक्षयान ने 1996 में पाया कि गैनिमीड अपना स्वयं का चुंबकीय क्षेत्र उत्पन्न करता है।\n3. यूरोपा पर सघन नाइट्रोजन वायुमंडल है और उसकी सतह पर द्रव मेथेन की झीलें हैं।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about Ganymede and Europa:\n1. Ganymede is larger in diameter than the planet Mercury.\n2. The Galileo spacecraft found in 1996 that Ganymede generates a magnetic field of its own.\n3. Europa has a dense nitrogen atmosphere and lakes of liquid methane on its surface.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 और 2 सही हैं: सौरमंडल का सबसे बड़ा उपग्रह गैनिमीड व्यास में बुध से बड़ा है (यद्यपि द्रव्यमान में कम), और गैलीलियो अंतरिक्षयान ने 1996 में खोजा कि इसका अपने भीतर उत्पन्न चुंबकीय क्षेत्र है। कथन 3 गलत है: यह वर्णन शनि के उपग्रह टाइटन का है। यूरोपा पर जल की बर्फ़ का चमकीला आवरण है जिसके नीचे द्रव जल के महासागर के प्रबल प्रमाण हैं, और वायुमंडल नाममात्र का ही है।",
+   "en": "Statements 1 and 2 are correct: Ganymede, the largest moon in the solar system, is bigger across than Mercury (though less massive), and the Galileo spacecraft discovered in 1996 that it has its own internally generated magnetic field. Statement 3 is incorrect: that description fits Saturn's moon Titan. Europa has a bright shell of water ice with strong evidence of an ocean of liquid water beneath it, and only a very thin trace of atmosphere."
+  }
+ },
+ {
+  "id": "ST-76-015",
+  "q": {
+   "hi": "बृहस्पति तंत्र के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. धूमकेतु शूमेकर–लेवी 9 के टुकड़े 1994 में बृहस्पति से टकराए थे।\n2. बृहस्पति के धुँधले वलयों की खोज गैलीलियो गैलिली ने 1610 में अपनी दूरबीन से की थी।\n3. जितने समय में आयो बृहस्पति की एक परिक्रमा पूरी करता है, उतने में गैनिमीड चार परिक्रमाएँ पूरी कर लेता है।\n4. नासा ने बृहस्पति के उपग्रह यूरोपा के अध्ययन के लिए अक्टूबर 2024 में यूरोपा क्लिपर अंतरिक्षयान प्रक्षेपित किया।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements about the Jupiter system:\n1. Fragments of Comet Shoemaker–Levy 9 collided with Jupiter in 1994.\n2. The faint rings of Jupiter were discovered by Galileo Galilei with his telescope in 1610.\n3. In the time Io completes one orbit around Jupiter, Ganymede completes four.\n4. NASA launched the Europa Clipper spacecraft in October 2024 to study Jupiter's moon Europa.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "चारों",
+    "en": "All four"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "दो कथन (1 और 4) सही हैं: टूटे हुए धूमकेतु शूमेकर–लेवी 9 के टुकड़े जुलाई 1994 में बृहस्पति से टकराए, और यूरोपा क्लिपर अक्टूबर 2024 में प्रक्षेपित हुआ। कथन 2 गलत है: बृहस्पति के धुँधले वलयों की खोज 1979 में वॉयेजर 1 अंतरिक्षयान ने की थी। कथन 3 गलत है: अनुपात इसका उलटा है; सबसे निकट होने के कारण आयो सबसे तेज़ है और जितने समय में गैनिमीड एक परिक्रमा करता है उतने में यूरोपा दो और आयो चार परिक्रमाएँ करता है।",
+   "en": "Two statements (1 and 4) are correct: the broken-up Comet Shoemaker–Levy 9 struck Jupiter in July 1994, and Europa Clipper was launched in October 2024. Statement 2 is incorrect: Jupiter's faint rings were discovered by the Voyager 1 spacecraft in 1979. Statement 3 is incorrect: the ratio is the other way round; Io, being closest, is fastest and completes four orbits while Europa completes two and Ganymede one."
+  }
+ },
+ {
+  "id": "ST-76-016",
+  "q": {
+   "hi": "शनि (Saturn) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. यह सबसे कम घनत्व वाला ग्रह है; इसका औसत घनत्व जल के घनत्व से भी कम है।\n2. इसे सूर्य की एक परिक्रमा पूरी करने में लगभग 29.5 पृथ्वी-वर्ष लगते हैं।\n3. इसके उत्तरी ध्रुव के चारों ओर छह भुजाओं वाला (षट्कोणीय) मेघ प्रतिरूप है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about Saturn:\n1. It is the least dense planet; its mean density is lower than that of water.\n2. It takes about 29.5 Earth years to complete one revolution around the Sun.\n3. A six-sided (hexagonal) cloud pattern surrounds its north pole.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "तीनों कथन सही हैं। शनि का औसत घनत्व लगभग 0.69 g/cm³ है, जो जल से कम है, अतः यह सबसे कम घनत्व वाला ग्रह है। यह लगभग 29.5 वर्ष में सूर्य की एक परिक्रमा करता है। इसके उत्तरी ध्रुव के चारों ओर दीर्घजीवी षट्कोणीय जेट धारा को पहले वॉयेजर यानों ने देखा था और बाद में कैसिनी मिशन ने उसका विस्तार से अध्ययन किया।",
+   "en": "All three statements are correct. Saturn's mean density is about 0.69 g/cm³, lower than that of water, making it the least dense planet. It orbits the Sun once in about 29.5 years. A long-lived hexagon-shaped jet stream around its north pole was first seen by the Voyager spacecraft and later studied in detail by the Cassini mission."
+  }
+ },
+ {
+  "id": "ST-76-017",
+  "q": {
+   "hi": "शनि के उपग्रह टाइटन के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. इसकी खोज 1610 में गैलीलियो गैलिली ने की थी।\n2. इसका सघन वायुमंडल मुख्यतः नाइट्रोजन से बना है।\n3. इसकी सतह पर वायुमंडलीय दाब मंगल की सतह के दाब से कम है।\n4. इसकी सतह पर द्रव मेथेन और एथेन की झीलें एवं सागर हैं।\n5. हाइगेंस प्रोब 2005 में इसकी सतह पर उतरा था।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about Titan, a moon of Saturn:\n1. It was discovered by Galileo Galilei in 1610.\n2. Its dense atmosphere consists mainly of nitrogen.\n3. The atmospheric pressure at its surface is lower than that at the surface of Mars.\n4. Lakes and seas of liquid methane and ethane exist on its surface.\n5. The Huygens probe landed on its surface in 2005.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 5",
+    "en": "2 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 और 3 गलत हैं। टाइटन की खोज गैलीलियो ने नहीं, बल्कि क्रिस्टियान हाइगेंस ने 1655 में की थी। इसकी सतह का दाब पृथ्वी के दाब का लगभग डेढ़ गुना है, जो मंगल के अत्यंत कम दाब से बहुत अधिक है। शेष कथन सही हैं: टाइटन का घना वायुमंडल मुख्यतः नाइट्रोजन का है, उस पर द्रव मेथेन और एथेन की झीलें एवं सागर हैं, और कैसिनी के साथ गया हाइगेंस प्रोब जनवरी 2005 में वहाँ उतरा।",
+   "en": "Statements 1 and 3 are the incorrect ones. Titan was discovered by Christiaan Huygens in 1655, not by Galileo. Its surface pressure is about one and a half times that of the Earth, vastly higher than the very low pressure on Mars. The others are correct: Titan's thick atmosphere is mostly nitrogen, it has lakes and seas of liquid methane and ethane, and the Huygens probe carried by Cassini landed there in January 2005."
+  }
+ },
+ {
+  "id": "ST-76-018",
+  "q": {
+   "hi": "शनि के मुख्य वलय ग्रह के निकट, उस दूरी के भीतर स्थित हैं जिसे रोश सीमा (Roche limit) कहा जाता है। वहाँ का वलय-पदार्थ एकत्र होकर एक उपग्रह क्यों नहीं बना?",
+   "en": "The main rings of Saturn lie close to the planet, within a distance known as the Roche limit. Why has the ring material there not gathered together to form a single moon?"
+  },
+  "o": [
+   {
+    "hi": "वहाँ ग्रह का ज्वारीय खिंचाव उस पारस्परिक गुरुत्व से अधिक प्रबल है जो कणों को एक साथ बाँधे रखता",
+    "en": "The planet's tidal pull there is stronger than the mutual gravity that would hold the particles together"
+   },
+   {
+    "hi": "सूर्य के प्रकाश का दाब कणों को लगातार अलग धकेलता रहता है",
+    "en": "The pressure of sunlight keeps pushing the particles apart"
+   },
+   {
+    "hi": "शनि का चुंबकीय क्षेत्र बर्फ़ीले कणों को एक-दूसरे से प्रतिकर्षित करता है",
+    "en": "Saturn's magnetic field repels the icy particles from one another"
+   },
+   {
+    "hi": "कण इतने ठंडे हैं कि आपस में चिपक नहीं सकते",
+    "en": "The particles are too cold to stick to one another"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "रोश सीमा के भीतर, केवल अपने गुरुत्व से बँधे किसी पिंड के आर-पार ग्रह के गुरुत्वीय खिंचाव का अंतर उस पिंड के अपने गुरुत्व से अधिक होता है। इसलिए वहाँ बिखरा पदार्थ जुड़कर बड़ा उपग्रह नहीं बन सकता, और ढीले बँधे किसी पिंड के भीतर आ जाने पर वह टूटकर बिखर जाएगा। यही कारण है कि चौड़े वलय-तंत्र अपने ग्रहों के निकट पाए जाते हैं।",
+   "en": "Inside the Roche limit, the difference in the planet's gravitational pull across a body held together only by its own gravity is greater than that self-gravity. Loose material there therefore cannot clump into a large moon, and a weakly bound body straying inside would be pulled apart. This is why broad ring systems are found close to their planets."
+  }
+ },
+ {
+  "id": "ST-76-019",
+  "q": {
+   "hi": "शनि के वलयों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. ये मुख्यतः जल की बर्फ़ के कणों से बने हैं।\n2. ये एक ही ठोस चकती के रूप में हैं जो एक दृढ़ पिंड की तरह घूमती है।\n3. कैसिनी विभाजन (Cassini Division) दो मुख्य वलयों के बीच का अंतराल है।\n4. पृथ्वी से देखने पर लगभग 13 से 15 वर्ष के अंतराल पर ये वलय लगभग अदृश्य हो जाते हैं, जब वे किनारे की ओर से दिखाई देते हैं।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about the rings of Saturn:\n1. They are made up mainly of particles of water ice.\n2. They form a single solid disc that turns as one rigid body.\n3. The Cassini Division is a gap between two of the main rings.\n4. Seen from the Earth, the rings almost disappear at intervals of about 13 to 15 years, when they are viewed edge-on.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1, 3 और 4 सही हैं: वलय मुख्यतः जल-बर्फ़ के कणों से बने हैं; कैसिनी विभाजन दो सबसे चमकीले मुख्य वलयों (A और B) को अलग करता है; और वलय अत्यंत पतले होने के कारण, जब पृथ्वी उनके तल से गुज़रती है (लगभग हर 13 से 15 वर्ष में), तब वे लगभग दिखना बंद हो जाते हैं। कथन 2 गलत है: वलय असंख्य अलग-अलग कणों से बने हैं, जिनमें प्रत्येक अपनी कक्षा में घूमता है और भीतरी कण बाहरी कणों से तेज़ चलते हैं।",
+   "en": "Statements 1, 3 and 4 are correct: the rings consist chiefly of water-ice particles; the Cassini Division separates the two brightest main rings (A and B); and since the rings are extremely thin, they almost vanish from view when the Earth passes through their plane, about every 13 to 15 years. Statement 2 is incorrect: the rings are countless separate particles, each moving in its own orbit, with the inner ones moving faster than the outer ones."
+  }
+ },
+ {
+  "id": "ST-76-020",
+  "q": {
+   "hi": "शनि के उपग्रह एन्सेलेडस के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. कैसिनी अंतरिक्षयान ने इसके दक्षिणी ध्रुवीय क्षेत्र से जलवाष्प और बर्फ़ के कणों के फव्वारे निकलते पाए।\n2. यह शनि का सबसे बड़ा उपग्रह है।\n3. इससे निकला पदार्थ शनि के E वलय को सामग्री प्रदान करता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about Enceladus, a moon of Saturn:\n1. The Cassini spacecraft found jets of water vapour and ice particles erupting from its south polar region.\n2. It is the largest moon of Saturn.\n3. Material thrown out by it supplies Saturn's E ring.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 और 3 सही हैं: 2005 में कैसिनी ने एन्सेलेडस के दक्षिणी ध्रुव के निकट की दरारों से जलवाष्प और बर्फ़ के कणों के फव्वारे खोजे, जो उसकी बर्फ़ीली पर्पटी के नीचे द्रव जल की ओर संकेत करते हैं, और यही पदार्थ चौड़े, धुँधले E वलय को पोषित करता है। कथन 2 गलत है: एन्सेलेडस लगभग 500 km व्यास का छोटा उपग्रह है; शनि का सबसे बड़ा उपग्रह टाइटन है।",
+   "en": "Statements 1 and 3 are correct: in 2005 Cassini discovered plumes of water vapour and ice grains spraying from fractures near the south pole of Enceladus, pointing to liquid water beneath its icy crust, and this material feeds the broad, faint E ring. Statement 2 is incorrect: Enceladus is a small moon about 500 km across; the largest moon of Saturn is Titan."
+  }
+ },
+ {
+  "id": "ST-76-021",
+  "q": {
+   "hi": "अरुण (Uranus) और वरुण (Neptune) की खोज के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. अरुण की खोज 1781 में विलियम हर्शेल ने की थी।\n2. अरुण दूरबीन की सहायता से खोजा गया पहला ग्रह था।\n3. अरुण अत्यंत अँधेरे आकाश में नंगी आँखों से बस दिख सकता है, परंतु वरुण इतना धुँधला है कि बिना प्रकाशीय उपकरण के नहीं देखा जा सकता।\n4. वरुण को ग्रह के रूप में सबसे पहले क्लाइड टॉमबॉ ने पहचाना था।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about the discovery of Uranus and Neptune:\n1. Uranus was discovered by William Herschel in 1781.\n2. Uranus was the first planet to be discovered with the help of a telescope.\n3. Uranus can just be glimpsed with the unaided eye under very dark skies, but Neptune is too faint to be seen without optical aid.\n4. Neptune was first identified as a planet by Clyde Tombaugh.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1, 2 और 3 सही हैं: हर्शेल ने 1781 में दूरबीन से अरुण को खोजा, जो इस प्रकार खोजा गया पहला ग्रह था; अरुण अपनी अधिकतम चमक (लगभग 5.7 कांतिमान) पर नंगी आँखों से दिखने की सीमा पर होता है, जबकि वरुण (लगभग 7.8 कांतिमान) को देखने के लिए सदैव बाइनोक्युलर या दूरबीन चाहिए। कथन 4 गलत है: वरुण को सबसे पहले 1846 में योहान गाले ने उर्बैं ल वेरिए द्वारा गणना की गई स्थिति पर पहचाना; क्लाइड टॉमबॉ ने 1930 में प्लूटो की खोज की थी।",
+   "en": "Statements 1, 2 and 3 are correct: Herschel found Uranus with a telescope in 1781, the first planet discovered in that way; Uranus at its brightest (about magnitude 5.7) lies at the limit of naked-eye visibility, whereas Neptune (about magnitude 7.8) always needs binoculars or a telescope. Statement 4 is incorrect: Neptune was first identified by Johann Galle in 1846, at a position calculated by Urbain Le Verrier; Clyde Tombaugh discovered Pluto in 1930."
+  }
+ },
+ {
+  "id": "ST-76-022",
+  "q": {
+   "hi": "अरुण (Uranus) और वरुण (Neptune) मुख्यतः किस कारण नीले-से दिखाई देते हैं?",
+   "en": "Uranus and Neptune appear bluish in colour mainly because:"
+  },
+  "o": [
+   {
+    "hi": "उनके वायुमंडल में ऑक्सीजन प्रचुर मात्रा में है",
+    "en": "their atmospheres are rich in oxygen"
+   },
+   {
+    "hi": "उनकी सतह द्रव जल के महासागरों से ढकी है",
+    "en": "their surfaces are covered by oceans of liquid water"
+   },
+   {
+    "hi": "वे पृथ्वी के आकाश के नीले प्रकाश को परावर्तित करते हैं",
+    "en": "they reflect the blue light of the Earth's sky"
+   },
+   {
+    "hi": "उनके ऊपरी वायुमंडल की मेथेन लाल प्रकाश को अवशोषित कर लेती है",
+    "en": "methane in their upper atmospheres absorbs red light"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "अरुण और वरुण के वायुमंडल में मुख्यतः हाइड्रोजन और हीलियम है तथा थोड़ी मात्रा में मेथेन है। मेथेन सूर्य के प्रकाश के लाल भाग को अवशोषित कर लेती है, इसलिए हमारी ओर परावर्तित प्रकाश में नीला और हरा भाग अधिक रहता है। इन दोनों ग्रहों पर न तो दिखाई देने वाला जल का सतही महासागर है और न ही ऑक्सीजन-समृद्ध वायुमंडल।",
+   "en": "The atmospheres of Uranus and Neptune are mostly hydrogen and helium with a small amount of methane. Methane absorbs the red part of sunlight, so the light reflected back to us is rich in blue and green. Neither planet has a surface ocean of water open to view or an oxygen-rich atmosphere."
+  }
+ },
+ {
+  "id": "ST-76-023",
+  "q": {
+   "hi": "अरुण (Uranus) और वरुण (Neptune) को प्रायः 'गैस दानव' के स्थान पर 'हिम दानव' (Ice giants) कहा जाता है। इसका कारण यह है कि बृहस्पति और शनि की तुलना में:",
+   "en": "Uranus and Neptune are often called 'ice giants' rather than 'gas giants'. This is because, compared with Jupiter and Saturn, they:"
+  },
+  "o": [
+   {
+    "hi": "इनमें जल, अमोनिया और मेथेन जैसे यौगिकों का अनुपात कहीं अधिक है",
+    "en": "contain a much larger proportion of compounds such as water, ammonia and methane"
+   },
+   {
+    "hi": "इनकी जमे हुए जल की ठोस सतह है जिस पर अंतरिक्षयान उतर सकता है",
+    "en": "have solid surfaces of frozen water on which a spacecraft could land"
+   },
+   {
+    "hi": "इनका व्यास अधिक है और इसलिए ये अधिक ठंडे हैं",
+    "en": "are larger in diameter and therefore colder"
+   },
+   {
+    "hi": "इनमें हाइड्रोजन या हीलियम बिल्कुल नहीं है",
+    "en": "contain no hydrogen or helium at all"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "बृहस्पति और शनि लगभग पूरी तरह हाइड्रोजन और हीलियम से बने हैं। अरुण और वरुण में इन गैसों की केवल बाहरी परत है; उनके द्रव्यमान का अधिकांश भाग जल, अमोनिया और मेथेन जैसे भारी यौगिकों का सघन, गर्म तरल है, जिन्हें ग्रह-वैज्ञानिक 'हिम' कहते हैं। इनकी कोई ठोस सतह नहीं है, इनमें हाइड्रोजन और हीलियम उपस्थित हैं, और ये बृहस्पति व शनि से छोटे हैं।",
+   "en": "Jupiter and Saturn are made up overwhelmingly of hydrogen and helium. Uranus and Neptune have only an outer layer of these gases; most of their mass is a dense, hot fluid of heavier compounds such as water, ammonia and methane, which planetary scientists call 'ices'. They have no solid surface, they do contain hydrogen and helium, and they are smaller than Jupiter and Saturn."
+  }
+ },
+ {
+  "id": "ST-76-024",
+  "q": {
+   "hi": "ट्राइटन के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. यह वरुण (Neptune) का सबसे बड़ा उपग्रह है।\n2. यह वरुण की परिक्रमा ग्रह के घूर्णन की विपरीत दिशा में करता है।\n3. इसे काइपर बेल्ट से पकड़ा गया पिंड माना जाता है।\n4. वॉयेजर 2 ने 1989 में इसकी सतह से गीज़र जैसे फव्वारे उठते देखे।\n5. इसकी खोज विलियम हर्शेल ने की थी।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about Triton:\n1. It is the largest moon of Neptune.\n2. It revolves around Neptune in a direction opposite to the planet's rotation.\n3. It is thought to be a body captured from the Kuiper belt.\n4. Voyager 2 observed geyser-like plumes rising from its surface in 1989.\n5. It was discovered by William Herschel.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 5",
+    "en": "1, 2 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 3, 4 और 5",
+    "en": "1, 3, 4 and 5 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 से 4 सही हैं: ट्राइटन वरुण का सबसे बड़ा उपग्रह है; यह प्रतिगामी कक्षा में चलता है, इसीलिए इसे वरुण के साथ बना पिंड न मानकर काइपर बेल्ट से पकड़ा गया पिंड माना जाता है; और वॉयेजर 2 ने 1989 में इसकी जमी हुई नाइट्रोजन की सतह से उठते गहरे रंग के फव्वारों के चित्र लिए। कथन 5 गलत है: ट्राइटन की खोज विलियम लैसेल ने 1846 में की थी, वरुण की खोज के कुछ ही सप्ताह बाद।",
+   "en": "Statements 1 to 4 are correct: Triton is by far the largest moon of Neptune; it moves in a retrograde orbit, which is why it is believed to be a captured Kuiper-belt body rather than one formed alongside Neptune; and Voyager 2 photographed dark plumes rising from its frozen nitrogen surface in 1989. Statement 5 is incorrect: Triton was discovered by William Lassell in 1846, only weeks after Neptune itself was found."
+  }
+ },
+ {
+  "id": "ST-76-025",
+  "q": {
+   "hi": "अरुण (Uranus) और वरुण (Neptune) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. 2025 तक अरुण (1986) और वरुण (1989) के पास से गुज़रने वाला एकमात्र अंतरिक्षयान वॉयेजर 2 था।\n2. अरुण के अधिकांश उपग्रहों के नाम विलियम शेक्सपियर और अलेक्ज़ेंडर पोप की रचनाओं के पात्रों पर रखे गए हैं।\n3. अरुण के वलयों की खोज सबसे पहले वॉयेजर 2 द्वारा लिए गए चित्रों में हुई थी।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about Uranus and Neptune:\n1. Up to 2025, the only spacecraft to have flown past Uranus (1986) and Neptune (1989) was Voyager 2.\n2. Most moons of Uranus are named after characters from the works of William Shakespeare and Alexander Pope.\n3. The rings of Uranus were first discovered in photographs taken by Voyager 2.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 3 गलत है: अरुण के वलयों की खोज 1977 में हुई, जब एक तारे के सामने से ग्रह के गुज़रने का प्रेक्षण कर रहे खगोलविदों ने ग्रह के आगे और पीछे तारे के प्रकाश को कई बार मंद होते देखा; वॉयेजर 2 ने उनके चित्र बाद में, 1986 में लिए। कथन 1 और 2 सही हैं: 2025 तक इन दोनों ग्रहों के पास से केवल वॉयेजर 2 ही गुज़रा था, और टाइटेनिया, ओबेरॉन, मिरांडा, एरियल तथा अम्ब्रियल जैसे उपग्रहों के नाम शेक्सपियर और पोप की रचनाओं से लिए गए हैं।",
+   "en": "Statement 3 is the incorrect one: the rings of Uranus were discovered in 1977, when astronomers watching the planet pass in front of a star saw the star's light dip several times before and after; Voyager 2 only photographed them later, in 1986. Statements 1 and 2 are correct: up to 2025 Voyager 2 remained the only spacecraft to have flown past either planet, and Uranian moons such as Titania, Oberon, Miranda, Ariel and Umbriel take their names from Shakespeare and Pope."
+  }
+ },
+ {
+  "id": "ST-76-026",
+  "q": {
+   "hi": "पार्थिव (आंतरिक) और जोवियन (बाह्य) ग्रहों की तुलना के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. पार्थिव ग्रहों का औसत घनत्व जोवियन ग्रहों से अधिक होता है।\n2. जोवियन ग्रह पार्थिव ग्रहों की तुलना में अपने अक्ष पर अधिक धीरे घूर्णन करते हैं।\n3. जोवियन ग्रहों की पार्थिव ग्रहों जैसी कोई ठोस सतह नहीं होती।\n4. पृथ्वी सौरमंडल का सबसे अधिक घनत्व वाला ग्रह है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements comparing the terrestrial (inner) and Jovian (outer) planets:\n1. The terrestrial planets have higher mean densities than the Jovian planets.\n2. The Jovian planets rotate on their axes more slowly than the terrestrial planets.\n3. The Jovian planets have no solid surface like that of the terrestrial planets.\n4. The Earth is the densest planet of the solar system.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1, 3 और 4 सही हैं: शैलीय आंतरिक ग्रह विशाल बाह्य ग्रहों से कहीं अधिक घने हैं, बाह्य ग्रह गहरे तरल पिंड हैं जिनकी ठोस सतह नहीं होती, और सभी ग्रहों में पृथ्वी का औसत घनत्व सबसे अधिक (लगभग 5.5 g/cm³) है। कथन 2 गलत है: जोवियन ग्रह अधिक तेज़ घूमते हैं और लगभग 10 से 17 घंटे में एक घूर्णन पूरा करते हैं, जबकि पार्थिव ग्रहों को लगभग एक दिन या उससे बहुत अधिक समय लगता है।",
+   "en": "Statements 1, 3 and 4 are correct: the rocky inner planets are much denser than the giant outer planets, which are deep fluid bodies without a solid surface, and the Earth has the highest mean density of all the planets (about 5.5 g/cm³). Statement 2 is incorrect: the Jovian planets spin faster, each completing a rotation in roughly 10 to 17 hours, while the terrestrial planets take about a day or much longer."
+  }
+ },
+ {
+  "id": "ST-76-027",
+  "q": {
+   "hi": "प्रारंभिक सौरमंडल में विशाल ग्रह बाहरी क्षेत्र में तो विकसित हो सके, पर सूर्य के निकट नहीं। इसका कारण क्या था?",
+   "en": "In the early solar system, why could giant planets grow in the outer region but not close to the Sun?"
+  },
+  "o": [
+   {
+    "hi": "बाहरी क्षेत्र इतना ठंडा था कि जल और ऐसे ही यौगिक जम सके, जिससे बड़े क्रोड बनाने के लिए कहीं अधिक ठोस पदार्थ उपलब्ध हुआ",
+    "en": "The outer region was cold enough for water and similar compounds to freeze, giving far more solid material to build large cores"
+   },
+   {
+    "hi": "सूर्य का गुरुत्व इतना दुर्बल था कि भीतरी क्षेत्र में कोई गैस नहीं रुक सकी",
+    "en": "The Sun's gravity was too weak to hold any gas in the inner region"
+   },
+   {
+    "hi": "भीतरी क्षेत्र में कोई शैलीय या धात्विक पदार्थ नहीं था",
+    "en": "The inner region contained no rocky or metallic material"
+   },
+   {
+    "hi": "बाहरी ग्रह दूसरे तारों से पकड़े गए थे",
+    "en": "The outer planets were captured from other stars"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "नवजात सूर्य से एक निश्चित दूरी के पार, जिसे तुषार रेखा या हिम रेखा (Frost line) कहते हैं, ताप इतना कम था कि जल, अमोनिया और मेथेन बर्फ़ के रूप में संघनित हो सके। इस अतिरिक्त ठोस पदार्थ से ग्रहों के क्रोड इतने बड़े हो गए कि वे बड़ी मात्रा में हाइड्रोजन और हीलियम खींच सके। सूर्य के निकट केवल शैल और धातु ही संघनित हो सके, इसलिए आंतरिक ग्रह छोटे और शैलीय रह गए।",
+   "en": "Beyond a certain distance from the young Sun, called the frost line or snow line, it was cold enough for water, ammonia and methane to condense as ice. The extra solid material let planetary cores grow big enough to pull in large amounts of hydrogen and helium. Closer to the Sun only rock and metal could condense, so the inner planets stayed small and rocky."
+  }
+ },
+ {
+  "id": "ST-76-028",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. बुध और शुक्र को अवर ग्रह (Inferior planets) कहा जाता है क्योंकि उनकी कक्षाएँ पृथ्वी की कक्षा के भीतर हैं।\n2. पृथ्वी से देखने पर कोई अवर ग्रह कभी विमुखता (Opposition) की स्थिति में, अर्थात् आकाश में सूर्य के ठीक विपरीत भाग में, नहीं आ सकता।\n3. पृथ्वी के आकाश में शुक्र सूर्य से जितनी अधिकतम कोणीय दूरी तक पहुँच सकता है, वह बुध की अधिकतम कोणीय दूरी से कम है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. Mercury and Venus are called inferior planets because their orbits lie inside the orbit of the Earth.\n2. Seen from the Earth, an inferior planet can never be at opposition, that is, in the part of the sky directly opposite the Sun.\n3. The greatest angular distance from the Sun that Venus can reach in the Earth's sky is smaller than that of Mercury.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 और 2 सही हैं: पृथ्वी की कक्षा के भीतर परिक्रमा करने वाले ग्रह अवर ग्रह कहलाते हैं, और ऐसी कक्षा पूरी तरह पृथ्वी की कक्षा के भीतर होने के कारण वह ग्रह आकाश में सूर्य के विपरीत भाग में कभी नहीं दिख सकता; विमुखता की स्थिति में केवल पृथ्वी से अधिक दूर के ग्रह आते हैं। कथन 3 गलत है: बड़ी कक्षा वाला शुक्र सूर्य से लगभग 47° तक दूर जा सकता है, जबकि बुध सूर्य से कभी लगभग 28° से अधिक दूर नहीं जाता।",
+   "en": "Statements 1 and 2 are correct: planets orbiting inside the Earth's orbit are termed inferior planets, and because such an orbit lies wholly inside the Earth's, the planet can never appear in the part of the sky opposite the Sun; only planets farther out than the Earth come to opposition. Statement 3 is incorrect: Venus, having the larger orbit, can swing out to about 47° from the Sun, whereas Mercury never gets more than about 28° from it."
+  }
+ },
+ {
+  "id": "ST-76-029",
+  "q": {
+   "hi": "आठ ग्रहों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. ये सभी सूर्य की परिक्रमा एक ही दिशा में करते हैं।\n2. इनकी कक्षाएँ लगभग एक ही तल में स्थित हैं।\n3. बुध का अक्ष उसकी कक्षा के तल पर लगभग लंबवत है।\n4. ये सभी अपने अक्ष पर उसी दिशा में घूर्णन करते हैं जिस दिशा में वे सूर्य की परिक्रमा करते हैं।\n5. सभी ग्रहों में शुक्र का घूर्णन काल सबसे लंबा है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about the eight planets:\n1. All of them revolve around the Sun in the same direction.\n2. Their orbits lie nearly in the same plane.\n3. Mercury's axis is almost perpendicular to the plane of its orbit.\n4. All of them rotate on their axes in the same direction as that in which they revolve around the Sun.\n5. Venus has the longest period of rotation of all the planets.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 4",
+    "en": "4 only"
+   },
+   {
+    "hi": "केवल 1 और 5",
+    "en": "1 and 5 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 4 गलत है: शुक्र अपनी परिक्रमा की विपरीत दिशा में घूर्णन करता है (प्रतिगामी घूर्णन), और अरुण (Uranus) का अक्ष लगभग 98° झुका है, जिससे वह लगभग करवट के बल लेटा हुआ घूमता है। शेष कथन सही हैं: सभी ग्रह सूर्य की परिक्रमा एक ही दिशा में और लगभग एक ही तल में करते हैं, बुध का अक्ष एक अंश के बहुत छोटे भाग जितना ही झुका है, और शुक्र को एक घूर्णन में लगभग 243 पृथ्वी-दिवस लगते हैं, जो किसी भी अन्य ग्रह से अधिक है।",
+   "en": "Statement 4 is the incorrect one: Venus rotates in the direction opposite to its revolution (retrograde rotation), and Uranus is tipped over by about 98°, so that it spins almost on its side. The others are correct: all planets go round the Sun in the same direction and nearly in one plane, Mercury's axis is tilted by only a tiny fraction of a degree, and Venus takes about 243 Earth days to rotate once, longer than any other planet."
+  }
+ },
+ {
+  "id": "ST-76-030",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. बुध, शुक्र, मंगल, बृहस्पति और शनि प्राचीन काल से ज्ञात हैं क्योंकि इन्हें नंगी आँखों से देखा जा सकता है।\n2. पृथ्वी की अपेक्षा सूर्य से अधिक दूर स्थित ग्रह प्रेक्षण के लिए सबसे अनुकूल स्थिति में तब होता है जब वह विमुखता (Opposition) पर हो।\n3. चार पार्थिव ग्रहों में पृथ्वी सबसे बड़ी है।\n4. मंगल शुक्र से बड़ा है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Mercury, Venus, Mars, Jupiter and Saturn have been known since ancient times because they can be seen with the naked eye.\n2. A planet lying farther from the Sun than the Earth is best placed for observation when it is at opposition.\n3. The Earth is the largest of the four terrestrial planets.\n4. Mars is larger than Venus.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "चारों",
+    "en": "All four"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "तीन कथन सही हैं। पाँच चमकीले ग्रह प्राचीन काल से देखे जाते रहे हैं; विमुखता की स्थिति में बाहरी ग्रह आकाश में सूर्य के ठीक विपरीत, पृथ्वी के सबसे निकट होता है और पूरी रात दिखाई देता है; और पृथ्वी सबसे बड़ा पार्थिव ग्रह है। कथन 4 गलत है: शुक्र लगभग पृथ्वी जितना बड़ा है, जबकि मंगल का व्यास पृथ्वी के व्यास का केवल लगभग आधा है।",
+   "en": "Three statements are correct. The five bright planets have been watched since antiquity; an outer planet at opposition lies opposite the Sun in the sky, is nearest to the Earth and is visible all night; and the Earth is the largest terrestrial planet. Statement 4 is incorrect: Venus is nearly as large as the Earth, while the diameter of Mars is only about half that of the Earth."
+  }
+ },
+ {
+  "id": "ST-76-031",
+  "q": {
+   "hi": "बौने ग्रहों (Dwarf planets) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. 2008 के अंत तक अंतरराष्ट्रीय खगोलीय संघ ने पाँच बौने ग्रहों को मान्यता दी थी: सीरीस, प्लूटो, एरिस, हउमेया और माकेमाके।\n2. माकेमाके मंगल और बृहस्पति की कक्षाओं के बीच स्थित है।\n3. इन पाँचों में केवल सीरीस ही आंतरिक सौरमंडल में स्थित है।\n4. एरिस का द्रव्यमान प्लूटो से अधिक है।\n5. वरुण (Neptune) के पार परिक्रमा करने वाले बौने ग्रहों को प्लूटॉइड कहा जाता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about dwarf planets:\n1. By the end of 2008 the International Astronomical Union had recognised five dwarf planets: Ceres, Pluto, Eris, Haumea and Makemake.\n2. Makemake lies between the orbits of Mars and Jupiter.\n3. Ceres is the only one of these five that lies in the inner solar system.\n4. Eris is more massive than Pluto.\n5. Dwarf planets that orbit beyond Neptune are termed plutoids.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 3 और 5",
+    "en": "2, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 5",
+    "en": "1, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 3, 4 और 5",
+    "en": "1, 3, 4 and 5 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1, 3, 4 और 5 सही हैं: 2008 तक इन्हीं पाँच पिंडों को बौने ग्रह के रूप में मान्यता मिली थी; क्षुद्रग्रह पट्टी में स्थित सीरीस इनमें अकेला है जो आंतरिक सौरमंडल में है; एरिस का द्रव्यमान प्लूटो से कुछ अधिक है, यद्यपि व्यास थोड़ा कम है; और वरुण के पार के बौने ग्रहों के लिए 'प्लूटॉइड' नाम 2008 में अपनाया गया। कथन 2 गलत है: माकेमाके वरुण से बहुत आगे, काइपर बेल्ट में परिक्रमा करता है।",
+   "en": "Statements 1, 3, 4 and 5 are correct: those five bodies were the dwarf planets recognised by 2008; Ceres, in the asteroid belt, is the only one in the inner solar system; Eris is somewhat more massive than Pluto although slightly smaller across; and 'plutoid' is the name adopted in 2008 for dwarf planets beyond Neptune. Statement 2 is incorrect: Makemake orbits far beyond Neptune, in the Kuiper belt."
+  }
+ },
+ {
+  "id": "ST-76-032",
+  "q": {
+   "hi": "प्लूटो के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. इसकी खोज 1930 में क्लाइड टॉमबॉ ने की थी।\n2. इसकी कक्षा इतनी दीर्घवृत्ताकार है कि प्रत्येक परिक्रमा के कुछ भाग में यह वरुण (Neptune) की अपेक्षा सूर्य के अधिक निकट होता है।\n3. इसे सूर्य की एक परिक्रमा पूरी करने में लगभग 84 पृथ्वी-वर्ष लगते हैं।\n4. वॉयेजर 2 अंतरिक्षयान 1989 में इसके पास से गुज़रा था।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about Pluto:\n1. It was discovered in 1930 by Clyde Tombaugh.\n2. Its orbit is so elongated that for a part of each orbit it is nearer to the Sun than Neptune.\n3. It takes about 84 Earth years to complete one revolution around the Sun.\n4. The Voyager 2 spacecraft flew past it in 1989.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 3 और 4 गलत हैं। प्लूटो को सूर्य की परिक्रमा में लगभग 248 पृथ्वी-वर्ष लगते हैं; लगभग 84 वर्ष अरुण (Uranus) का परिक्रमण काल है। कोई भी वॉयेजर यान प्लूटो तक नहीं गया: 2025 तक इसके पास से गुज़रने वाला पहला और एकमात्र यान न्यू होराइज़न्स था (जुलाई 2015), जबकि वॉयेजर 2 1989 में वरुण के पास से गुज़रा था। कथन 1 और 2 सही हैं: टॉमबॉ ने 1930 में प्लूटो खोजा, और 1979 से 1999 के बीच प्लूटो वरुण की अपेक्षा सूर्य के अधिक निकट था।",
+   "en": "Statements 3 and 4 are the incorrect ones. Pluto takes about 248 Earth years to orbit the Sun; about 84 years is the period of Uranus. No Voyager visited Pluto: the first and only flyby up to 2025 was made by New Horizons in July 2015, while Voyager 2 passed Neptune in 1989. Statements 1 and 2 are correct: Tombaugh found Pluto in 1930, and between 1979 and 1999 Pluto was closer to the Sun than Neptune."
+  }
+ },
+ {
+  "id": "ST-76-033",
+  "q": {
+   "hi": "प्लूटो और उसके बड़े उपग्रह शैरन को 'परस्पर ज्वारीय रूप से बद्ध' (Mutually tidally locked) कहा जाता है। इसका क्या अर्थ है?",
+   "en": "Pluto and its large moon Charon are described as being 'mutually tidally locked'. What does this mean?"
+  },
+  "o": [
+   {
+    "hi": "दोनों पिंड समान आवर्तकाल वाली अलग-अलग कक्षाओं में सूर्य की परिक्रमा करते हैं",
+    "en": "The two bodies move round the Sun in separate orbits of equal period"
+   },
+   {
+    "hi": "प्रत्येक पिंड का एक ही फलक सदैव दूसरे पिंड की ओर रहता है",
+    "en": "Each body always keeps the same face turned towards the other"
+   },
+   {
+    "hi": "दोनों पिंडों का एक ही फलक सदैव सूर्य की ओर रहता है",
+    "en": "Both bodies always keep the same face turned towards the Sun"
+   },
+   {
+    "hi": "दोनों में से कोई भी पिंड अपने अक्ष पर बिल्कुल घूर्णन नहीं करता",
+    "en": "Neither body rotates on its axis at all"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "प्लूटो की तुलना में शैरन बहुत बड़ा है, और दोनों द्वारा एक-दूसरे पर उत्पन्न ज्वारों ने दोनों के घूर्णन को इतना धीमा कर दिया कि प्रत्येक पिंड ठीक उतने समय में एक घूर्णन करता है जितने में शैरन एक परिक्रमा पूरी करता है (लगभग 6.4 पृथ्वी-दिवस)। फलस्वरूप शैरन का एक ही फलक सदैव प्लूटो की ओर और प्लूटो का एक ही फलक सदैव शैरन की ओर रहता है; प्लूटो के एक ओर से शैरन आकाश में स्थिर टँगा दिखता है।",
+   "en": "Charon is very large in comparison with Pluto, and tides raised by each on the other have slowed both rotations until each body spins once in exactly the time Charon takes to complete one orbit (about 6.4 Earth days). As a result Charon always shows one face to Pluto and Pluto always shows one face to Charon; from one side of Pluto, Charon hangs motionless in the sky."
+  }
+ },
+ {
+  "id": "ST-76-034",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. 2015 में सीरीस पहुँचे डॉन अंतरिक्षयान ने पाया कि सीरीस पर कार्बन डाइऑक्साइड का घना वायुमंडल है।\n2. हउमेया का आकार स्पष्टतः लंबोतरा है और यह लगभग चार घंटे में एक घूर्णन करता है।\n3. हउमेया के चारों ओर एक वलय पाए जाने की सूचना 2017 में दी गई थी।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. The Dawn spacecraft, which reached Ceres in 2015, found that Ceres has a thick atmosphere of carbon dioxide.\n2. Haumea is markedly elongated in shape and spins once in about four hours.\n3. The detection of a ring around Haumea was reported in 2017.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 2 और 3 सही हैं: हउमेया इतनी तेज़ी से (लगभग चार घंटे में एक बार) घूमता है कि वह खिंचकर लंबोतरा हो गया है, और एक तारे के सामने से उसके गुज़रने के प्रेक्षणों के आधार पर 2017 में उसके चारों ओर वलय की सूचना दी गई। कथन 1 गलत है: सीरीस पर कोई घना वायुमंडल नहीं है; वहाँ डॉन की उल्लेखनीय खोज लवणों के चमकीले निक्षेप थे, जैसे ऑकेटर क्रेटर में।",
+   "en": "Statements 2 and 3 are correct: Haumea spins so fast, once in about four hours, that it is stretched into an elongated shape, and a ring around it was reported in 2017 from observations of it passing in front of a star. Statement 1 is incorrect: Ceres has no thick atmosphere; Dawn's notable finding there was bright deposits of salts, such as those in Occator crater."
+  }
+ },
+ {
+  "id": "ST-76-035",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. न्यू होराइज़न्स ने प्लूटो पर हृदय के आकार का एक बड़ा चमकीला क्षेत्र दिखाया, जिसका एक भाग जमी हुई नाइट्रोजन का मैदान है।\n2. प्लूटो पर मुख्यतः नाइट्रोजन से बना विरल वायुमंडल है।\n3. एरिस की खोज उन्नीसवीं शताब्दी में, प्लूटो से बहुत पहले हो गई थी।\n4. प्लूटो की कक्षा पृथ्वी की कक्षा के तल से आठों ग्रहों में से किसी की भी कक्षा की तुलना में कहीं अधिक झुकी है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. New Horizons revealed a large, bright heart-shaped region on Pluto, part of which is a plain of frozen nitrogen.\n2. Pluto has a thin atmosphere made up mainly of nitrogen.\n3. Eris was discovered in the nineteenth century, well before Pluto.\n4. Pluto's orbit is tilted to the plane of the Earth's orbit far more than the orbit of any of the eight planets.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1, 2 और 4 सही हैं: 2015 की उड़ान में हृदयाकार क्षेत्र दिखा, जिसका पश्चिमी भाग नाइट्रोजन की बर्फ़ का विशाल मैदान है, और विरल नाइट्रोजन वायुमंडल की पुष्टि हुई; प्लूटो की कक्षा लगभग 17° झुकी है, जबकि ग्रहों में सबसे अधिक झुकी कक्षा, बुध की, केवल लगभग 7° झुकी है। कथन 3 गलत है: एरिस की खोज 2005 में हुई, और इसी खोज ने ग्रह की परिभाषा पर 2006 के निर्णय को प्रेरित करने में भूमिका निभाई।",
+   "en": "Statements 1, 2 and 4 are correct: the 2015 flyby showed the heart-shaped region whose western lobe is a vast plain of nitrogen ice, and confirmed a thin nitrogen atmosphere; Pluto's orbit is inclined by about 17°, whereas the most inclined planetary orbit, that of Mercury, is tilted by only about 7°. Statement 3 is incorrect: Eris was discovered in 2005, and its discovery helped prompt the 2006 decision on the definition of a planet."
+  }
+ },
+ {
+  "id": "ST-76-036",
+  "q": {
+   "hi": "क्षुद्रग्रहों (Asteroids) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. मुख्य क्षुद्रग्रह पट्टी के सभी पिंडों का सम्मिलित द्रव्यमान चंद्रमा के द्रव्यमान से कम है।\n2. क्षुद्रग्रह पट्टी के किर्कवुड अंतराल (Kirkwood gaps) बृहस्पति के गुरुत्वीय प्रभाव के कारण बने हैं।\n3. क्षुद्रग्रहों को लघु ग्रह (Minor planets) भी कहा जाता है।\n4. पृथ्वी से देखने पर वेस्टा सबसे चमकीला क्षुद्रग्रह है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about asteroids:\n1. The combined mass of all the bodies in the main asteroid belt is less than the mass of the Moon.\n2. The Kirkwood gaps in the asteroid belt are caused by the gravitational influence of Jupiter.\n3. Asteroids are also known as minor planets.\n4. Vesta is the brightest asteroid as seen from the Earth.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "चारों कथन सही हैं। पूरी क्षुद्रग्रह पट्टी का द्रव्यमान चंद्रमा के द्रव्यमान का केवल कुछ प्रतिशत है। किर्कवुड अंतराल वे लगभग रिक्त क्षेत्र हैं जहाँ किसी क्षुद्रग्रह का आवर्तकाल बृहस्पति के आवर्तकाल का सरल भिन्न होता, जिससे बृहस्पति के बार-बार के खिंचाव उस कक्षा को खाली कर देते हैं। क्षुद्रग्रहों को लघु ग्रह भी कहते हैं, और अत्यधिक परावर्तक सतह वाला वेस्टा इनमें सबसे चमकीला है, जो अनुकूलतम स्थिति में नंगी आँखों से बस दिख सकता है।",
+   "en": "All four statements are correct. The whole asteroid belt adds up to only a few per cent of the Moon's mass. The Kirkwood gaps are nearly empty zones where an asteroid's period would be a simple fraction of Jupiter's, so that repeated pulls from Jupiter clear the orbit. Asteroids are also called minor planets, and Vesta, with its highly reflective surface, is the brightest of them and at its best can just be seen with the naked eye."
+  }
+ },
+ {
+  "id": "ST-76-037",
+  "q": {
+   "hi": "क्षुद्रग्रहों पर भेजे गए अंतरिक्षयानों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. 2000 में इरोस की कक्षा में पहुँचा नियर शूमेकर किसी क्षुद्रग्रह की परिक्रमा करने वाला पहला अंतरिक्षयान था।\n2. जापान का हायाबूसा 2010 में क्षुद्रग्रह इतोकावा से कण लेकर लौटा।\n3. नासा के डॉन अंतरिक्षयान ने क्षुद्रग्रह बेन्नू और रयुगु की परिक्रमा की।\n4. जापान का हायाबूसा2 2020 में क्षुद्रग्रह रयुगु से नमूने लेकर लौटा।\n5. नासा के ओसाइरिस-रेक्स ने 2023 में क्षुद्रग्रह बेन्नू का नमूना पृथ्वी पर पहुँचाया।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about spacecraft sent to asteroids:\n1. NEAR Shoemaker, which went into orbit around Eros in 2000, was the first spacecraft to orbit an asteroid.\n2. Japan's Hayabusa brought back particles from the asteroid Itokawa in 2010.\n3. NASA's Dawn spacecraft orbited the asteroids Bennu and Ryugu.\n4. Japan's Hayabusa2 returned samples from the asteroid Ryugu in 2020.\n5. NASA's OSIRIS-REx delivered a sample of the asteroid Bennu to the Earth in 2023.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3, 4 और 5",
+    "en": "1, 3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 2, 4 और 5",
+    "en": "1, 2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1, 2, 4 और 5 सही हैं: नियर शूमेकर ने 2000 से इरोस की परिक्रमा की और 2001 में उस पर उतरा; हायाबूसा 2010 में इतोकावा के कण लाया; हायाबूसा2 दिसंबर 2020 में रयुगु के नमूने लाया; और ओसाइरिस-रेक्स ने सितंबर 2023 में बेन्नू का नमूना पहुँचाया। कथन 3 गलत है: डॉन ने वेस्टा (2011–12) और फिर सीरीस (2015 से) की परिक्रमा की और पृथ्वी से परे दो पिंडों की परिक्रमा करने वाला पहला अंतरिक्षयान बना।",
+   "en": "Statements 1, 2, 4 and 5 are correct: NEAR Shoemaker orbited Eros from 2000 and touched down on it in 2001; Hayabusa returned grains of Itokawa in 2010; Hayabusa2 returned samples of Ryugu in December 2020; and OSIRIS-REx delivered its Bennu sample in September 2023. Statement 3 is incorrect: Dawn orbited Vesta (2011–12) and then Ceres (from 2015), becoming the first spacecraft to orbit two bodies beyond the Earth."
+  }
+ },
+ {
+  "id": "ST-76-038",
+  "q": {
+   "hi": "ट्रोजन क्षुद्रग्रह, जो 2021 में प्रक्षेपित लूसी मिशन का लक्ष्य हैं, कहाँ पाए जाते हैं?",
+   "en": "The Trojan asteroids, the target of the Lucy mission launched in 2021, are found:"
+  },
+  "o": [
+   {
+    "hi": "वरुण (Neptune) की कक्षा के पार, काइपर बेल्ट में",
+    "en": "beyond the orbit of Neptune, in the Kuiper belt"
+   },
+   {
+    "hi": "बृहस्पति की कक्षा पर, ग्रह से लगभग 60° आगे और 60° पीछे दो समूहों में",
+    "en": "along Jupiter's orbit, in two groups about 60° ahead of and behind the planet"
+   },
+   {
+    "hi": "उन कक्षाओं में जो पूरी तरह पृथ्वी की कक्षा के भीतर हैं",
+    "en": "in orbits that lie entirely inside the orbit of the Earth"
+   },
+   {
+    "hi": "मंगल और बृहस्पति के ठीक बीच मुख्य पट्टी में",
+    "en": "in the main belt midway between Mars and Jupiter"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "ट्रोजन क्षुद्रग्रह सूर्य के चारों ओर बृहस्पति की ही कक्षा में चलते हैं। ये सूर्य–बृहस्पति तंत्र के दो स्थायी लैग्रांज बिंदुओं (L4 और L5) के आसपास एकत्र हैं, जो ग्रह से लगभग 60° आगे और 60° पीछे स्थित हैं, जहाँ सूर्य और बृहस्पति का सम्मिलित गुरुत्व छोटे पिंडों को बृहस्पति के साथ कदम मिलाकर चलने देता है। इन्हें बाह्य ग्रहों के निर्माण से बचा हुआ पदार्थ माना जाता है।",
+   "en": "The Trojans share Jupiter's orbit around the Sun. They cluster around the two stable Lagrange points of the Sun–Jupiter system (L4 and L5), which lie about 60° ahead of and 60° behind the planet, where the combined gravity of the Sun and Jupiter lets small bodies stay in step with Jupiter. They are thought to be material left over from the formation of the outer planets."
+  }
+ },
+ {
+  "id": "ST-76-039",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. सबसे पहले खोजा गया क्षुद्रग्रह सीरीस 1781 में विलियम हर्शेल ने खोजा था।\n2. मुख्य पट्टी में गहरे रंग के, कार्बन-समृद्ध (C-प्रकार) क्षुद्रग्रह सबसे सामान्य प्रकार के हैं।\n3. क्षुद्रग्रह साइकी (Psyche), जिसकी ओर नासा ने 2023 में अंतरिक्षयान प्रक्षेपित किया, लगभग पूरी तरह जल की बर्फ़ से बने होने के लिए उल्लेखनीय है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements:\n1. Ceres, the first asteroid to be found, was discovered by William Herschel in 1781.\n2. Dark, carbon-rich (C-type) asteroids are the most common kind in the main belt.\n3. The asteroid Psyche, towards which NASA launched a spacecraft in 2023, is notable for being made almost entirely of water ice.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 और 3 गलत हैं। सीरीस की खोज जुसेप्पे पियाज़ी ने 1 जनवरी 1801 को की थी; 1781 में हर्शेल ने अरुण (Uranus) ग्रह खोजा था। साइकी धातु (मुख्यतः लोहा और निकल) से समृद्ध होने के लिए उल्लेखनीय है, बर्फ़ से बने होने के लिए नहीं। कथन 2 सही है: कार्बनमय C-प्रकार के क्षुद्रग्रह मुख्य पट्टी का सबसे बड़ा समूह हैं।",
+   "en": "Statements 1 and 3 are the incorrect ones. Ceres was discovered by Giuseppe Piazzi on 1 January 1801; Herschel's discovery of 1781 was the planet Uranus. Psyche is notable for being rich in metal, chiefly iron and nickel, not for being made of ice. Statement 2 is correct: carbonaceous C-type asteroids form the largest group in the main belt."
+  }
+ },
+ {
+  "id": "ST-76-040",
+  "q": {
+   "hi": "अंतरिक्ष से आए पिंडों के संघात के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. लगभग 6.6 करोड़ वर्ष पूर्व डायनासोरों के विलुप्त होने से जुड़ा चिकशुलूब क्रेटर ऑस्ट्रेलिया में स्थित है।\n2. 1908 की तुंगुस्का घटना साइबेरिया में हुई थी।\n3. महाराष्ट्र की लोनार झील बेसाल्ट शैल में उल्कापिंड के संघात से बने क्रेटर में स्थित है।\n4. पृथ्वी पर पाए गए अधिकांश उल्कापिंड क्षुद्रग्रहों के टुकड़े हैं।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about impacts of bodies from space:\n1. The Chicxulub crater, linked with the extinction of the dinosaurs about 66 million years ago, lies in Australia.\n2. The Tunguska event of 1908 took place in Siberia.\n3. Lonar Lake in Maharashtra occupies a crater formed by a meteorite impact in basalt rock.\n4. Most meteorites found on the Earth are fragments of asteroids.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 2, 3 और 4 सही हैं: 1908 के तुंगुस्का विस्फोट ने साइबेरिया के बड़े क्षेत्र में वन को धराशायी कर दिया; बुलढाणा ज़िले की लोनार झील दक्कन के बेसाल्ट में बने संघात क्रेटर में स्थित है; और अधिकांश उल्कापिंड क्षुद्रग्रहों से टूटे टुकड़े हैं। कथन 1 गलत है: चिकशुलूब क्रेटर मेक्सिको के युकाटन प्रायद्वीप और उससे लगे समुद्र के नीचे दबा हुआ है।",
+   "en": "Statements 2, 3 and 4 are correct: the 1908 Tunguska explosion flattened forest over a wide area of Siberia; Lonar Lake in Buldhana district lies in an impact crater excavated in the Deccan basalt; and the great majority of meteorites are pieces broken off asteroids. Statement 1 is incorrect: the Chicxulub crater lies buried on and off the Yucatán Peninsula of Mexico."
+  }
+ },
+ {
+  "id": "ST-76-041",
+  "q": {
+   "hi": "किसी चमकीले धूमकेतु की प्रायः दो अलग पूँछें दिखती हैं: एक सीधी और नीली-सी, दूसरी चौड़ी और वक्राकार। सीधी नीली पूँछ किससे बनी होती है?",
+   "en": "A bright comet often shows two separate tails: one straight and bluish, the other broad and curved. The straight bluish tail consists of:"
+  },
+  "o": [
+   {
+    "hi": "सौर पवन द्वारा बहा ले जाई गई आयनित गैस से",
+    "en": "ionised gas swept along by the solar wind"
+   },
+   {
+    "hi": "नाभिक से टूटे बड़े टुकड़ों से",
+    "en": "large fragments broken off the nucleus"
+   },
+   {
+    "hi": "धूमकेतु के पीछे छूटती द्रव जल की बूँदों से",
+    "en": "droplets of liquid water trailing behind the comet"
+   },
+   {
+    "hi": "सूर्य के प्रकाश के दाब से धीरे-धीरे धकेले गए धूल कणों से",
+    "en": "dust grains pushed gently by the pressure of sunlight"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "धूमकेतु से निकली गैस सूर्य के प्रकाश से आयनित हो जाती है और फिर तीव्र गति वाली, चुंबकित सौर पवन उसे बहा ले जाती है, जिससे सँकरी, सीधी, नीली-सी आयन (प्लाज़्मा) पूँछ बनती है। धूल के कण सूर्य के प्रकाश के दाब से अपेक्षाकृत धीरे धकेले जाते हैं और धूमकेतु के पथ के साथ पिछड़ते जाते हैं, जिससे चौड़ी, वक्राकार, पीली-श्वेत धूल पूँछ बनती है जो परावर्तित सूर्य-प्रकाश से चमकती है।",
+   "en": "Gas released from a comet is ionised by sunlight and is then caught up by the fast-moving, magnetised solar wind, forming a narrow, straight, bluish ion (plasma) tail. Dust grains are pushed more gently by the pressure of sunlight and lag along the comet's path, producing the broad, curved, yellowish-white dust tail that shines by reflected sunlight."
+  }
+ },
+ {
+  "id": "ST-76-042",
+  "q": {
+   "hi": "धूमकेतुओं (Comets) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. धूमकेतु के ठोस केंद्रीय भाग को नाभिक (Nucleus) कहते हैं।\n2. धूमकेतु की पूँछ तब सबसे लंबी होती है जब धूमकेतु सूर्य से सबसे दूर होता है।\n3. कोमा गैस और धूल का वह बादल है जो सूर्य की ऊष्मा से नाभिक की बर्फ़ के वाष्प बनने पर उसके चारों ओर बन जाता है।\n4. जो धूमकेतु एक परिक्रमा 200 वर्ष से कम में पूरी करते हैं, उन्हें लघु-आवर्ती धूमकेतु कहा जाता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about comets:\n1. The solid central part of a comet is called the nucleus.\n2. A comet's tail is longest when the comet is farthest from the Sun.\n3. The coma is the cloud of gas and dust that forms around the nucleus as its ices turn to vapour on being heated by the Sun.\n4. Comets that take less than 200 years to complete an orbit are termed short-period comets.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1, 3 और 4 सही हैं: नाभिक बर्फ़ और धूल का छोटा ठोस पिंड है; कोमा वह चमकीला बादल है जो सूर्य के निकट बर्फ़ के ऊर्ध्वपातन से बनता है; और 200 वर्ष से कम आवर्तकाल वाले धूमकेतु लघु-आवर्ती श्रेणी में आते हैं। कथन 2 गलत है: सूर्य से दूर धूमकेतु जमा हुआ, बिना पूँछ का पिंड होता है; पूँछ तब बनती और सबसे लंबी होती है जब धूमकेतु सूर्य के निकट होता है।",
+   "en": "Statements 1, 3 and 4 are correct: the nucleus is the small solid body of ice and dust; the coma is the glowing cloud that forms when its ices sublime near the Sun; and comets with periods under 200 years are classed as short-period. Statement 2 is incorrect: far from the Sun a comet is a frozen, tailless body; the tail develops and grows longest when the comet is near the Sun."
+  }
+ },
+ {
+  "id": "ST-76-043",
+  "q": {
+   "hi": "उल्का वर्षा (Meteor showers) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. उल्का वर्षा तब होती है जब पृथ्वी किसी धूमकेतु की कक्षा के साथ फैले मलबे की धारा से होकर गुज़रती है।\n2. उल्का वर्षा का नाम उस तारामंडल पर रखा जाता है जिससे उसकी उल्काएँ निकलती हुई प्रतीत होती हैं।\n3. अगस्त की पर्सीड उल्का वर्षा धूमकेतु स्विफ्ट–टटल से संबंधित है।\n4. नवंबर की लियोनिड उल्का वर्षा हैली धूमकेतु से संबंधित है।\n5. दिसंबर की जेमिनिड उल्का वर्षा क्षुद्रग्रह 3200 फेथॉन से संबंधित है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about meteor showers:\n1. A meteor shower occurs when the Earth passes through the stream of debris spread along the orbit of a comet.\n2. A meteor shower is named after the constellation from which its meteors appear to radiate.\n3. The Perseid shower of August is associated with Comet Swift–Tuttle.\n4. The Leonid shower of November is associated with Halley's Comet.\n5. The Geminid shower of December is associated with the asteroid 3200 Phaethon.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 3, 4 और 5",
+    "en": "2, 3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 5",
+    "en": "1, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2, 3 और 5",
+    "en": "1, 2, 3 and 5 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1, 2, 3 और 5 सही हैं: जब पृथ्वी धूमकेतु के मलबे की पट्टी को पार करती है तब प्रत्येक वर्ष उल्का वर्षा दोहराई जाती है; इनका नाम उस तारामंडल पर पड़ता है जिसमें वह बिंदु (विकिरण बिंदु) स्थित है जहाँ से उल्काएँ फैलती प्रतीत होती हैं; पर्सीड धूमकेतु स्विफ्ट–टटल से आती हैं; और जेमिनिड इस दृष्टि से असामान्य हैं कि वे एक क्षुद्रग्रह, 3200 फेथॉन, से आती हैं। कथन 4 गलत है: लियोनिड उल्काएँ धूमकेतु टेम्पल–टटल से आती हैं।",
+   "en": "Statements 1, 2, 3 and 5 are correct: showers recur each year when the Earth crosses a trail of comet debris; they take their names from the constellation containing the point (radiant) from which the meteors seem to spread; the Perseids come from Comet Swift–Tuttle; and the Geminids are unusual in coming from an asteroid, 3200 Phaethon. Statement 4 is incorrect: the Leonids come from Comet Tempel–Tuttle."
+  }
+ },
+ {
+  "id": "ST-76-044",
+  "q": {
+   "hi": "हैली धूमकेतु के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. एडमंड हैली ने दर्शाया कि 1531, 1607 और 1682 में देखे गए धूमकेतु एक ही पिंड थे और उसकी वापसी की भविष्यवाणी की।\n2. यूरोपीय अंतरिक्ष एजेंसी के जियोटो अंतरिक्षयान ने 1986 में इसके नाभिक के निकट से चित्र लिए।\n3. ओरायनिड और ईटा एक्वेरिड उल्का वर्षाएँ इसी धूमकेतु के मलबे से उत्पन्न होती हैं।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements about Halley's Comet:\n1. Edmond Halley showed that the comets seen in 1531, 1607 and 1682 were one and the same object and predicted its return.\n2. The Giotto spacecraft of the European Space Agency took close-up images of its nucleus in 1986.\n3. The Orionid and Eta Aquariid meteor showers are produced by debris from this comet.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "कोई नहीं",
+    "en": "None"
+   },
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "तीनों",
+    "en": "All three"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "तीनों कथन सही हैं। हैली ने पहचाना कि तीनों अभिलिखित धूमकेतु एक ही कक्षा पर चले थे और उसकी वापसी की भविष्यवाणी की, जो उनकी मृत्यु के बाद 1758 में हुई। जियोटो मार्च 1986 में धूमकेतु के नाभिक से लगभग 600 km की दूरी से गुज़रा और उसके विस्तृत निकटवर्ती चित्र भेजे। पृथ्वी वर्ष में दो बार इस धूमकेतु की मलबा-धारा को पार करती है, जिससे मई में ईटा एक्वेरिड और अक्टूबर में ओरायनिड उल्का वर्षा होती है।",
+   "en": "All three statements are correct. Halley recognised that the three recorded comets followed the same orbit and predicted a return, which took place in 1758 after his death. Giotto passed within about 600 km of the comet's nucleus in March 1986 and returned detailed close-up pictures of it. The Earth crosses the comet's debris stream twice a year, giving the Eta Aquariids in May and the Orionids in October."
+  }
+ },
+ {
+  "id": "ST-76-045",
+  "q": {
+   "hi": "धूमकेतुओं पर भेजे गए अंतरिक्ष मिशनों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. 2014 में रोज़ेटा मिशन के फिले लैंडर ने किसी धूमकेतु के नाभिक पर पहली बार सॉफ्ट लैंडिंग की।\n2. रोज़ेटा मिशन ने जिस धूमकेतु का अध्ययन किया वह हेल–बॉप धूमकेतु था।\n3. स्टारडस्ट मिशन 2006 में धूमकेतु वाइल्ड 2 से एकत्र की गई धूल पृथ्वी पर लाया।\n4. 2005 में डीप इम्पैक्ट मिशन ने हैली धूमकेतु पर एक संघातक (इम्पैक्टर) टकराया।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about space missions to comets:\n1. In 2014 the Philae lander of the Rosetta mission made the first soft landing on the nucleus of a comet.\n2. The comet studied by the Rosetta mission was Comet Hale–Bopp.\n3. The Stardust mission brought back to the Earth, in 2006, dust collected from Comet Wild 2.\n4. In 2005 the Deep Impact mission sent an impactor crashing into Halley's Comet.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 4",
+    "en": "4 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 2 और 4 गलत हैं। रोज़ेटा ने हेल–बॉप का नहीं, बल्कि धूमकेतु 67P/चुर्युमोव–गेरासिमेंको का अध्ययन किया, और डीप इम्पैक्ट का संघातक जुलाई 2005 में हैली धूमकेतु से नहीं, धूमकेतु टेम्पल 1 से टकराया। कथन 1 और 3 सही हैं: फिले नवंबर 2014 में धूमकेतु के नाभिक पर उतरा, और स्टारडस्ट का कैप्सूल जनवरी 2006 में धूमकेतु वाइल्ड 2 की धूल लेकर लौटा।",
+   "en": "Statements 2 and 4 are the incorrect ones. Rosetta studied Comet 67P/Churyumov–Gerasimenko, not Hale–Bopp, and Deep Impact's impactor struck Comet Tempel 1 in July 2005, not Halley's Comet. Statements 1 and 3 are correct: Philae touched down on the comet's nucleus in November 2014, and Stardust's capsule returned dust from Comet Wild 2 in January 2006."
+  }
+ },
+ {
+  "id": "ST-76-046",
+  "q": {
+   "hi": "हीलियोस्फीयर (Heliosphere) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. यह सौर पवन द्वारा सूर्य के चारों ओर बनाया गया विशाल बुलबुला है।\n2. हीलियोपॉज़ वह सीमा है जहाँ सौर पवन का बाहर की ओर दबाव तारों के बीच की गैस द्वारा संतुलित हो जाता है।\n3. वॉयेजर 1 ने 2012 में और वॉयेजर 2 ने 2018 में हीलियोपॉज़ को पार किया।\n4. टर्मिनेशन शॉक, जहाँ सौर पवन अचानक धीमी हो जाती है, हीलियोपॉज़ के बाहर स्थित है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about the heliosphere:\n1. It is the vast bubble blown around the Sun by the solar wind.\n2. The heliopause is the boundary where the outward push of the solar wind is balanced by the gas between the stars.\n3. Voyager 1 crossed the heliopause in 2012 and Voyager 2 did so in 2018.\n4. The termination shock, where the solar wind slows down abruptly, lies outside the heliopause.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1, 2 और 3 सही हैं: हीलियोस्फीयर सौर पवन से भरा क्षेत्र है; इसका बाहरी किनारा, हीलियोपॉज़, वह स्थान है जहाँ यह पवन अंततः अंतरतारकीय माध्यम द्वारा रोक दी जाती है; और दोनों वॉयेजर यानों ने इस किनारे को अगस्त 2012 तथा नवंबर 2018 में पार किया। कथन 4 गलत है: टर्मिनेशन शॉक हीलियोपॉज़ के भीतर है; बाहर की ओर जाता यान पहले टर्मिनेशन शॉक, फिर हीलियोशीथ और उसके बाद हीलियोपॉज़ से गुज़रता है।",
+   "en": "Statements 1, 2 and 3 are correct: the heliosphere is the region filled by the solar wind; its outer edge, the heliopause, is where that wind is finally halted by the interstellar medium; and the two Voyagers crossed this edge in August 2012 and November 2018. Statement 4 is incorrect: the termination shock lies inside the heliopause; a spacecraft travelling outward meets the termination shock first, then the heliosheath, and then the heliopause."
+  }
+ },
+ {
+  "id": "ST-76-047",
+  "q": {
+   "hi": "किसी तारे का 'वासयोग्य क्षेत्र' (Habitable zone) उसके चारों ओर का वह क्षेत्र है जहाँ किसी ग्रह पर:",
+   "en": "The 'habitable zone' of a star is the region around it where a planet could have:"
+  },
+  "o": [
+   {
+    "hi": "प्रबल चुंबकीय क्षेत्र हो सकता है",
+    "en": "a strong magnetic field"
+   },
+   {
+    "hi": "ठीक 24 घंटे का दिन हो सकता है",
+    "en": "a day exactly 24 hours long"
+   },
+   {
+    "hi": "सतह पर द्रव जल रह सकता है",
+    "en": "liquid water on its surface"
+   },
+   {
+    "hi": "ऑक्सीजन-समृद्ध वायुमंडल हो सकता है",
+    "en": "an atmosphere rich in oxygen"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "वासयोग्य क्षेत्र ताप के आधार पर परिभाषित है: यह तारे से दूरियों का वह परास है जहाँ उपयुक्त वायुमंडल वाला ग्रह अपनी सतह पर जल को द्रव अवस्था में बनाए रख सकता है, अर्थात् न इतना गर्म कि जल उबलकर उड़ जाए और न इतना ठंडा कि वह स्थायी रूप से जम जाए। इसका ऑक्सीजन, चुंबकीय क्षेत्र या दिन की लंबाई से कोई सीधा संबंध नहीं है।",
+   "en": "The habitable zone is defined by temperature: it is the range of distances from a star at which a planet with a suitable atmosphere could keep water liquid on its surface, being neither so hot that the water boils away nor so cold that it freezes permanently. It says nothing directly about oxygen, magnetic fields or the length of the day."
+  }
+ },
+ {
+  "id": "ST-76-048",
+  "q": {
+   "hi": "किसी तारे के वासयोग्य क्षेत्र (Habitable zone) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. ठंडे, मंद तारे का वासयोग्य क्षेत्र अधिक गर्म, चमकीले तारे की तुलना में तारे के अधिक निकट होता है।\n2. अपने तारे के वासयोग्य क्षेत्र में स्थित प्रत्येक ग्रह पर अनिवार्य रूप से जीवन होता है।\n3. इसे लोकप्रिय रूप से 'गोल्डीलॉक्स ज़ोन' कहा जाता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about the habitable zone of a star:\n1. The habitable zone of a cool, dim star lies closer to the star than that of a hotter, brighter star.\n2. Every planet lying within the habitable zone of its star necessarily supports life.\n3. It is popularly called the 'Goldilocks zone'.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 और 3 सही हैं: मंद तारा कम ऊर्जा देता है, इसलिए द्रव जल के लिए पर्याप्त गर्म रहने हेतु ग्रह को उसके अधिक निकट परिक्रमा करनी होगी; और इस क्षेत्र को गोल्डीलॉक्स ज़ोन इसलिए कहा जाता है कि वहाँ की परिस्थितियाँ न बहुत गर्म होती हैं न बहुत ठंडी। कथन 2 गलत है: इस क्षेत्र में होने से केवल सतह पर द्रव जल संभव होता है; ग्रह वास्तव में वासयोग्य है या नहीं, यह उसके वायुमंडल, द्रव्यमान, जल और अन्य कारकों पर भी निर्भर करता है।",
+   "en": "Statements 1 and 3 are correct: a dimmer star gives out less energy, so a planet must orbit nearer to it to be warm enough for liquid water; and the zone is nicknamed the Goldilocks zone because conditions there are neither too hot nor too cold. Statement 2 is incorrect: lying in the zone only makes surface liquid water possible; whether a planet is actually habitable also depends on its atmosphere, mass, water and other factors."
+  }
+ },
+ {
+  "id": "ST-76-049",
+  "q": {
+   "hi": "सौरमंडल के बाहर के ग्रहों (बाह्यग्रह/Exoplanets) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. 1992 में घोषित पहले पुष्ट बाह्यग्रह एक पल्सर की परिक्रमा करते पाए गए थे।\n2. 1995 में घोषित 51 पेगासी b सूर्य जैसे किसी तारे की परिक्रमा करता पाया गया पहला ग्रह था।\n3. इस खोज के लिए मिशेल मेयर और दिदिए क्वेलोज़ 2019 के भौतिकी के नोबेल पुरस्कार विजेताओं में सम्मिलित थे।\n4. 51 पेगासी b की खोज केप्लर अंतरिक्ष दूरबीन ने पारगमन विधि से की थी।\n5. अपने तारे के बहुत निकट परिक्रमा करने वाले विशाल ग्रहों को 'हॉट जुपिटर' कहा जाता है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements about planets outside the solar system (exoplanets):\n1. The first confirmed exoplanets, reported in 1992, were found orbiting a pulsar.\n2. 51 Pegasi b, announced in 1995, was the first planet found orbiting a Sun-like star.\n3. Michel Mayor and Didier Queloz were among the winners of the Nobel Prize in Physics in 2019 for that discovery.\n4. 51 Pegasi b was discovered by the Kepler space telescope using the transit method.\n5. Giant planets that orbit very close to their stars are called 'hot Jupiters'.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "केवल चार",
+    "en": "Only four"
+   },
+   {
+    "hi": "पाँचों",
+    "en": "All five"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "चार कथन सही हैं। पल्सर PSR B1257+12 के चारों ओर ग्रहों की घोषणा 1992 में हुई; 51 पेगासी b (1995) सूर्य जैसे तारे के चारों ओर मिला पहला ग्रह था और हॉट जुपिटर का मानक उदाहरण है; और इसके लिए मेयर तथा क्वेलोज़ 2019 के भौतिकी के नोबेल पुरस्कार में सहभागी रहे। कथन 4 गलत है: 51 पेगासी b को धरती से त्रिज्य वेग (Radial velocity) विधि द्वारा खोजा गया था, जो तारे के हल्के डगमगाने को पकड़ती है; केप्लर तो 2009 में ही प्रक्षेपित हुआ।",
+   "en": "Four statements are correct. Planets around the pulsar PSR B1257+12 were reported in 1992; 51 Pegasi b (1995) was the first found around a Sun-like star and is the standard example of a hot Jupiter; and Mayor and Queloz shared in the 2019 Nobel Prize in Physics for it. Statement 4 is incorrect: 51 Pegasi b was found from the ground by the radial-velocity method, which detects the star's slight wobble; Kepler was launched only in 2009."
+  }
+ },
+ {
+  "id": "ST-76-050",
+  "q": {
+   "hi": "बाह्यग्रहों (Exoplanets) की खोज की पारगमन विधि (Transit method) में ग्रह का पता किससे लगाया जाता है?",
+   "en": "In the transit method of finding exoplanets, a planet is detected through:"
+  },
+  "o": [
+   {
+    "hi": "ग्रह द्वारा भेजे गए रेडियो संकेतों से",
+    "en": "radio signals sent out by the planet"
+   },
+   {
+    "hi": "ग्रह के तारे के सामने से गुज़रने पर तारे की चमक में होने वाली हल्की, नियमित रूप से दोहराई जाने वाली कमी से",
+    "en": "the slight, regularly repeated dimming of the star as the planet passes in front of it"
+   },
+   {
+    "hi": "ग्रह के गुरुत्व से किसी दूरस्थ पृष्ठभूमि तारे के क्षणिक रूप से चमक उठने से",
+    "en": "the brief brightening of a distant background star by the planet's gravity"
+   },
+   {
+    "hi": "तारे के डगमगाने से उसकी स्पेक्ट्रमी रेखाओं के आगे-पीछे विस्थापन से",
+    "en": "the back-and-forth shift in the star's spectral lines as the star wobbles"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "जब किसी ग्रह की कक्षा किनारे की ओर से दिखती है, तो ग्रह प्रत्येक परिक्रमा में एक बार अपने तारे के सामने से गुज़रता है और तारे के प्रकाश का बहुत छोटा अंश रोक लेता है; इस नियमित कमी की मात्रा से ग्रह का आकार ज्ञात होता है। केप्लर (2009 में प्रक्षेपित) और टेस (2018 में प्रक्षेपित) जैसी अंतरिक्ष दूरबीनों ने इसी विधि का उपयोग किया। स्पेक्ट्रमी रेखाओं का विस्थापन त्रिज्य वेग विधि है, और पृष्ठभूमि तारे का चमक उठना गुरुत्वीय सूक्ष्म-लेंसिंग है।",
+   "en": "When a planet's orbit is seen edge-on, the planet crosses the face of its star once in every orbit and blocks a tiny fraction of the starlight; the depth of this regular dip shows the size of the planet. Space telescopes such as Kepler (launched 2009) and TESS (launched 2018) used this method. The shift in spectral lines is the radial-velocity method, and the brightening of a background star is gravitational microlensing."
+  }
+ }
+]

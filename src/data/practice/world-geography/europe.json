@@ -1,0 +1,1502 @@
+[
+ {
+  "id": "WG-03-001",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. डेनमार्क, फिनलैंड, आइसलैंड, नॉर्वे और स्वीडन पाँच संप्रभु नॉर्डिक देश हैं।\n2. फैरो द्वीप समूह (Faroe Islands) नॉर्वे का स्वायत्त क्षेत्र है।\n3. ऑलैंड द्वीप समूह (Aland Islands) फिनलैंड का स्वायत्त, स्वीडिश-भाषी क्षेत्र है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. Denmark, Finland, Iceland, Norway and Sweden are the five sovereign Nordic countries.\n2. The Faroe Islands are an autonomous territory of Norway.\n3. The Aland Islands are an autonomous, Swedish-speaking region of Finland.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 सही है: उत्तरी यूरोप के ये पाँच संप्रभु देश नॉर्डिक समूह बनाते हैं। कथन 2 गलत है: उत्तरी अटलांटिक में स्थित फैरो द्वीप समूह नॉर्वे का नहीं, डेनमार्क का स्वायत्त क्षेत्र है। कथन 3 सही है: बाल्टिक सागर में स्वीडन और फिनलैंड के बीच स्थित ऑलैंड द्वीप समूह फिनलैंड का भाग है, इसे स्वायत्तता प्राप्त है और यहाँ स्वीडिश भाषा बोली जाती है।",
+   "en": "Statement 1 is correct: these five sovereign countries of northern Europe form the Nordic group. Statement 2 is incorrect: the Faroe Islands, in the North Atlantic, are an autonomous territory of Denmark, not Norway. Statement 3 is correct: the Aland Islands, in the Baltic Sea between Sweden and Finland, belong to Finland, have autonomy and are Swedish-speaking."
+  }
+ },
+ {
+  "id": "WG-03-002",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. उत्तर से दक्षिण की ओर तीनों बाल्टिक देशों का क्रम एस्टोनिया, लातविया, लिथुआनिया है।\n2. तीनों देश पूर्व सोवियत संघ के गणराज्य थे।\n3. एस्टोनिया की स्थल सीमा लिथुआनिया से लगती है।\n4. रीगा (Riga) लातविया की राजधानी है।\n5. ये तीनों देश बाल्टिक सागर के पश्चिमी तट पर स्थित हैं।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. From north to south, the order of the three Baltic countries is Estonia, Latvia, Lithuania.\n2. All three countries were republics of the former Soviet Union.\n3. Estonia shares a land border with Lithuania.\n4. Riga is the capital of Latvia.\n5. The three countries lie on the western shore of the Baltic Sea.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2, 4 और 5",
+    "en": "1, 2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 5",
+    "en": "1, 2 and 5 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1, 2 और 4 सही हैं: उत्तर में एस्टोनिया, बीच में लातविया और दक्षिण में लिथुआनिया है; तीनों 1991 तक सोवियत गणराज्य थे; और रीगा लातविया की राजधानी है। कथन 3 गलत है: एस्टोनिया और लिथुआनिया के बीच लातविया स्थित है, इसलिए इन दोनों की सीमा आपस में नहीं मिलती। कथन 5 गलत है: बाल्टिक देश बाल्टिक सागर के पूर्वी तट पर हैं; पश्चिमी ओर स्वीडन है।",
+   "en": "Statements 1, 2 and 4 are correct: Estonia lies in the north, Latvia in the middle and Lithuania in the south, all three were Soviet republics until 1991, and Riga is the Latvian capital. Statement 3 is incorrect: Latvia lies between Estonia and Lithuania, so those two do not touch. Statement 5 is incorrect: the Baltic countries lie on the eastern shore of the Baltic Sea; Sweden lies on the western side."
+  }
+ },
+ {
+  "id": "WG-03-003",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n1. स्लोवाकिया : ब्रातिस्लावा\n2. क्रोएशिया : सारायेवो\n3. स्लोवेनिया : ल्युब्ल्याना (Ljubljana)\n4. बुल्गारिया : बुखारेस्ट\n5. मोंटेनेग्रो : पोडगोरिका (Podgorica)\nउपर्युक्त में से कौन-सा/से युग्म सही सुमेलित है/हैं?",
+   "en": "Consider the following pairs:\n1. Slovakia : Bratislava\n2. Croatia : Sarajevo\n3. Slovenia : Ljubljana\n4. Bulgaria : Bucharest\n5. Montenegro : Podgorica\nWhich of the pairs given above is/are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 4 और 5",
+    "en": "1, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 5",
+    "en": "2, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 5",
+    "en": "1, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "युग्म 1, 3 और 5 सही सुमेलित हैं: ये क्रमशः मध्य यूरोप के स्लोवाकिया तथा एड्रियाटिक सागर के निकट स्थित स्लोवेनिया और मोंटेनेग्रो की राजधानियाँ हैं। युग्म 2 गलत है: क्रोएशिया की राजधानी ज़ाग्रेब है, जबकि सारायेवो बोस्निया और हर्ज़ेगोविना की राजधानी है। युग्म 4 गलत है: बुल्गारिया की राजधानी सोफिया है, जबकि बुखारेस्ट रोमानिया की राजधानी है।",
+   "en": "Pairs 1, 3 and 5 are correctly matched: these are the capitals of Slovakia in central Europe and of Slovenia and Montenegro near the Adriatic Sea. Pair 2 is wrong: the capital of Croatia is Zagreb, while Sarajevo is the capital of Bosnia and Herzegovina. Pair 4 is wrong: the capital of Bulgaria is Sofia, while Bucharest is the capital of Romania."
+  }
+ },
+ {
+  "id": "WG-03-004",
+  "q": {
+   "hi": "निम्नलिखित में से कौन-सा यूरोपीय देश 'दोहरा स्थलरुद्ध' (Doubly landlocked) है, अर्थात् केवल ऐसे देशों से घिरा है जो स्वयं स्थलरुद्ध हैं?",
+   "en": "Which one of the following European countries is 'doubly landlocked', that is, surrounded only by countries that are themselves landlocked?"
+  },
+  "o": [
+   {
+    "hi": "स्लोवाकिया",
+    "en": "Slovakia"
+   },
+   {
+    "hi": "लक्ज़मबर्ग",
+    "en": "Luxembourg"
+   },
+   {
+    "hi": "लिकटेंस्टीन",
+    "en": "Liechtenstein"
+   },
+   {
+    "hi": "अंडोरा",
+    "en": "Andorra"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "लिकटेंस्टीन की सीमा केवल स्विट्ज़रलैंड और ऑस्ट्रिया से लगती है और इन दोनों का कोई समुद्र तट नहीं है, इसलिए यह दोहरा स्थलरुद्ध देश है। लक्ज़मबर्ग की सीमा बेल्जियम, फ्रांस और जर्मनी से तथा अंडोरा की सीमा फ्रांस और स्पेन से लगती है, और इन सभी के समुद्र तट हैं। स्लोवाकिया स्थलरुद्ध है, पर उसके पड़ोसी पोलैंड और यूक्रेन के पास समुद्र तट हैं।",
+   "en": "Liechtenstein touches only Switzerland and Austria, and neither of them has a sea coast, so it is doubly landlocked. Luxembourg touches Belgium, France and Germany, and Andorra touches France and Spain, all of which have coasts. Slovakia is landlocked, but its neighbours Poland and Ukraine have sea coasts."
+  }
+ },
+ {
+  "id": "WG-03-005",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. स्लोवेनिया और क्रोएशिया पूर्व यूगोस्लाविया के गणराज्य थे।\n2. अल्बानिया पूर्व यूगोस्लाविया का एक गणराज्य था।\n3. बुल्गारिया पूर्व यूगोस्लाविया का एक गणराज्य था।\n4. उत्तरी मैसेडोनिया बाल्कन क्षेत्र का एक स्थलरुद्ध देश है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements:\n1. Slovenia and Croatia were republics of the former Yugoslavia.\n2. Albania was a republic of the former Yugoslavia.\n3. Bulgaria was a republic of the former Yugoslavia.\n4. North Macedonia is a landlocked country of the Balkan region.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 2 और 3 गलत हैं: अल्बानिया और बुल्गारिया बाल्कन देश हैं, पर दोनों अलग राष्ट्र थे और कभी यूगोस्लाविया के गणराज्य नहीं रहे। कथन 1 सही है: यूगोस्लाविया के छह गणराज्य स्लोवेनिया, क्रोएशिया, बोस्निया और हर्ज़ेगोविना, सर्बिया, मोंटेनेग्रो और मैसेडोनिया थे। कथन 4 सही है: दक्षिण-पूर्वी यूरोप में स्थित उत्तरी मैसेडोनिया का कोई समुद्र तट नहीं है।",
+   "en": "Statements 2 and 3 are incorrect: Albania and Bulgaria are Balkan countries, but both were separate states and never republics of Yugoslavia. Statement 1 is correct: the six Yugoslav republics were Slovenia, Croatia, Bosnia and Herzegovina, Serbia, Montenegro and Macedonia. Statement 4 is correct: North Macedonia, in south-eastern Europe, has no sea coast."
+  }
+ },
+ {
+  "id": "WG-03-006",
+  "q": {
+   "hi": "निम्नलिखित में से किस देश की स्थल सीमा जर्मनी से नहीं लगती?",
+   "en": "Which one of the following countries does NOT share a land border with Germany?"
+  },
+  "o": [
+   {
+    "hi": "लक्ज़मबर्ग",
+    "en": "Luxembourg"
+   },
+   {
+    "hi": "चेकिया",
+    "en": "Czechia"
+   },
+   {
+    "hi": "स्लोवाकिया",
+    "en": "Slovakia"
+   },
+   {
+    "hi": "डेनमार्क",
+    "en": "Denmark"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "जर्मनी के नौ स्थलीय पड़ोसी हैं: डेनमार्क, पोलैंड, चेकिया, ऑस्ट्रिया, स्विट्ज़रलैंड, फ्रांस, लक्ज़मबर्ग, बेल्जियम और नीदरलैंड। मध्य यूरोप का स्लोवाकिया चेकिया के पूर्व में स्थित है और जर्मनी को नहीं छूता।",
+   "en": "Germany has nine land neighbours: Denmark, Poland, Czechia, Austria, Switzerland, France, Luxembourg, Belgium and the Netherlands. Slovakia, in central Europe, lies east of Czechia and does not touch Germany."
+  }
+ },
+ {
+  "id": "WG-03-007",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. अंडोरा फ्रांस और स्पेन के बीच स्थित है।\n2. सैन मैरिनो पूरी तरह इटली से घिरा है।\n3. मोनाको एड्रियाटिक सागर के तट पर स्थित है।\n4. वेटिकन सिटी रोम नगर के भीतर स्थित एक एन्क्लेव (अंतःक्षेत्र) है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. Andorra lies between France and Spain.\n2. San Marino is completely surrounded by Italy.\n3. Monaco lies on the coast of the Adriatic Sea.\n4. Vatican City is an enclave within the city of Rome.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1, 2 और 4 सही हैं: अंडोरा पिरेनीज़ पर्वत क्षेत्र में फ्रांस और स्पेन के बीच है, सैन मैरिनो इटली के भीतर एक एन्क्लेव है और वेटिकन सिटी इटली की राजधानी रोम के भीतर है। कथन 3 गलत है: मोनाको भूमध्य सागर के तट पर है और स्थल की ओर से दक्षिण-पूर्वी फ्रांस से घिरा है; एड्रियाटिक सागर इटली के पूर्व में है।",
+   "en": "Statements 1, 2 and 4 are correct: Andorra lies in the Pyrenees between France and Spain, San Marino is an enclave inside Italy, and Vatican City lies within Rome, the capital of Italy. Statement 3 is incorrect: Monaco lies on the Mediterranean coast and is surrounded on the land side by south-eastern France; the Adriatic Sea is east of Italy."
+  }
+ },
+ {
+  "id": "WG-03-008",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. लिस्बन, रोम और एथेंस तीनों में ग्रीष्म ऋतु शुष्क रहती है।\n2. दक्षिणी यूरोप में शीतकालीन वर्षा मुख्यतः पछुआ पवनों से होती है, जिनकी पेटी शीत ऋतु में दक्षिण की ओर खिसक जाती है।\n3. जैतून और कॉर्क ओक दक्षिणी यूरोप के विशिष्ट पौधे हैं, जो ग्रीष्मकालीन सूखे को सहने के लिए अनुकूलित हैं।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. Lisbon, Rome and Athens all have a dry season in summer.\n2. Winter rainfall in southern Europe is brought mainly by the westerlies, whose belt shifts southwards in winter.\n3. Olive and cork oak are typical plants of southern Europe, adapted to survive summer drought.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "तीनों कथन सही हैं। लिस्बन (पुर्तगाल), रोम (इटली) और एथेंस (यूनान) में भूमध्यसागरीय जलवायु है, जहाँ उपोष्ण उच्च वायुदाब के कारण ग्रीष्म ऋतु शुष्क रहती है। शीत ऋतु में वायुदाब और पवन पेटियाँ दक्षिण की ओर खिसकती हैं, इसलिए पछुआ पवनें वर्षा लाती हैं। जैतून और कॉर्क ओक गहरी जड़ों, छोटी चमड़े जैसी पत्तियों या मोटी छाल के सहारे शुष्क ग्रीष्म को सह लेते हैं।",
+   "en": "All three statements are correct. Lisbon (Portugal), Rome (Italy) and Athens (Greece) have the Mediterranean climate, with dry summers under subtropical high pressure. In winter the pressure and wind belts move south, so the westerlies bring rain. Olive and cork oak survive the dry summer with deep roots, small leathery leaves or thick bark."
+  }
+ },
+ {
+  "id": "WG-03-009",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. उत्तर-पश्चिमी यूरोप की ब्रिटिश तुल्य जलवायु में वर्षा वर्ष भर होती है।\n2. उत्तर-पश्चिमी यूरोप की शीत ऋतु पछुआ पवनों और उत्तरी अटलांटिक प्रवाह के कारण मृदु रहती है।\n3. यूक्रेन की राजधानी कीव में भी इसी प्रकार की जलवायु पाई जाती है।\n4. इस जलवायु की प्राकृतिक वनस्पति मुख्यतः पर्णपाती चौड़ी पत्ती वाले वन हैं।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements:\n1. In the British type climate of north-western Europe, rain falls throughout the year.\n2. The winters of north-western Europe are kept mild by the westerlies and the North Atlantic Drift.\n3. Kyiv, the capital of Ukraine, also has this type of climate.\n4. The natural vegetation of this climate is mainly deciduous broad-leaved forest.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "सभी चार",
+    "en": "All four"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "तीन कथन सही हैं: समुद्र से आने वाली पछुआ पवनें हर महीने वर्षा लाती हैं, ये पवनें और गर्म उत्तरी अटलांटिक प्रवाह शीत ऋतु को मृदु रखते हैं, तथा ओक और बीच जैसे पर्णपाती वृक्ष यहाँ की प्राकृतिक वनस्पति हैं। कथन 3 गलत है: कीव (यूक्रेन) पूर्वी यूरोप में समुद्र से दूर स्थित है और वहाँ महाद्वीपीय जलवायु है, जिसमें शीत ऋतु ठंडी एवं हिमयुक्त होती है और अधिकांश वर्षा ग्रीष्म ऋतु में होती है।",
+   "en": "Three statements are correct: on-shore westerlies bring rain in every month, they and the warm North Atlantic Drift keep winters mild, and oak, beech and similar deciduous trees are the natural cover. Statement 3 is incorrect: Kyiv (Ukraine) lies far inland in eastern Europe and has a continental climate, with cold snowy winters and most of its rain in summer."
+  }
+ },
+ {
+  "id": "WG-03-010",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. आर्कटिक वृत्त नॉर्वे, स्वीडन और फिनलैंड से होकर गुजरता है।\n2. आर्कटिक वृत्त एस्टोनिया से होकर गुजरता है।\n3. आर्कटिक वृत्त रूस के उत्तरी भाग से होकर गुजरता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. The Arctic Circle passes through Norway, Sweden and Finland.\n2. The Arctic Circle passes through Estonia.\n3. The Arctic Circle passes through the northern part of Russia.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 और 3 सही हैं: आर्कटिक वृत्त (लगभग 66.5° उत्तर) नॉर्वे, स्वीडन, फिनलैंड और रूस के उत्तरी भागों से गुजरता है। कथन 2 गलत है: बाल्टिक सागर के पूर्वी तट पर स्थित एस्टोनिया लगभग 57° से 60° उत्तरी अक्षांश के बीच है, जो आर्कटिक वृत्त से काफी दक्षिण में है।",
+   "en": "Statements 1 and 3 are correct: the Arctic Circle (about 66.5° N) crosses northern Norway, Sweden, Finland and Russia. Statement 2 is incorrect: Estonia, on the eastern shore of the Baltic Sea, lies between about 57° and 60° N, well south of the Arctic Circle."
+  }
+ },
+ {
+  "id": "WG-03-011",
+  "q": {
+   "hi": "मुख्य भूमि फ्रांस (यूरोप में स्थित भाग) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. इसकी स्थल सीमा लक्ज़मबर्ग से लगती है।\n2. इसकी स्थल सीमा नीदरलैंड से लगती है।\n3. इसकी स्थल सीमा स्विट्ज़रलैंड से लगती है।\n4. इसकी स्थल सीमा इटली से लगती है।\n5. इसकी स्थल सीमा पुर्तगाल से लगती है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about mainland France (the part in Europe):\n1. It shares a land border with Luxembourg.\n2. It shares a land border with the Netherlands.\n3. It shares a land border with Switzerland.\n4. It shares a land border with Italy.\n5. It shares a land border with Portugal.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 3, 4 और 5",
+    "en": "3, 4 and 5 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "यूरोपीय मुख्य भूमि पर फ्रांस की सीमा बेल्जियम, लक्ज़मबर्ग, जर्मनी, स्विट्ज़रलैंड, इटली, मोनाको, स्पेन और अंडोरा से लगती है, इसलिए कथन 1, 3 और 4 सही हैं। कथन 2 गलत है: मुख्य भूमि फ्रांस और नीदरलैंड के बीच बेल्जियम स्थित है। कथन 5 गलत है: फ्रांस और पुर्तगाल के बीच स्पेन स्थित है।",
+   "en": "On the European mainland, France touches Belgium, Luxembourg, Germany, Switzerland, Italy, Monaco, Spain and Andorra, so statements 1, 3 and 4 are correct. Statement 2 is incorrect: Belgium lies between mainland France and the Netherlands. Statement 5 is incorrect: Spain lies between France and Portugal."
+  }
+ },
+ {
+  "id": "WG-03-012",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n1. आइबेरियन प्रायद्वीप : स्पेन और पुर्तगाल\n2. जटलैंड प्रायद्वीप (Jutland) : डेनमार्क और जर्मनी\n3. ब्रिटनी प्रायद्वीप (Brittany) : बेल्जियम\n4. पेलोपोनीज़ प्रायद्वीप (Peloponnese) : यूनान\n5. कोला प्रायद्वीप (Kola) : फिनलैंड\nउपर्युक्त में से कौन-सा/से युग्म सही सुमेलित नहीं है/हैं?",
+   "en": "Consider the following pairs:\n1. Iberian Peninsula : Spain and Portugal\n2. Jutland Peninsula : Denmark and Germany\n3. Brittany Peninsula : Belgium\n4. Peloponnese Peninsula : Greece\n5. Kola Peninsula : Finland\nWhich of the pairs given above is/are NOT correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3, 4 और 5",
+    "en": "3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 2 और 5",
+    "en": "2 and 5 only"
+   },
+   {
+    "hi": "केवल 3 और 5",
+    "en": "3 and 5 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "युग्म 3 और 5 सही सुमेलित नहीं हैं: ब्रिटनी उत्तर-पश्चिमी फ्रांस का प्रायद्वीप है और कोला प्रायद्वीप उत्तर-पश्चिमी रूस में बैरेंट्स सागर और श्वेत सागर के बीच स्थित है। युग्म 1, 2 और 4 सही हैं: आइबेरिया मुख्यतः स्पेन और पुर्तगाल में, जटलैंड डेनमार्क और उत्तरी जर्मनी में फैला है तथा पेलोपोनीज़ यूनान की मुख्य भूमि का दक्षिणी भाग है।",
+   "en": "Pairs 3 and 5 are not correctly matched: Brittany is a peninsula of north-western France, and the Kola Peninsula lies in north-western Russia, between the Barents Sea and the White Sea. Pairs 1, 2 and 4 are correct: Iberia is shared mainly by Spain and Portugal, Jutland by Denmark and northern Germany, and the Peloponnese forms the southern part of mainland Greece."
+  }
+ },
+ {
+  "id": "WG-03-013",
+  "q": {
+   "hi": "यूरोप और एशिया के बीच सामान्यतः मान्य सीमा के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. यूराल पर्वत इस सीमा का एक भाग बनाते हैं।\n2. वोल्गा नदी इस सीमा का एक भाग बनाती है।\n3. यूराल नदी इस सीमा का एक भाग बनाती है।\n4. बोस्पोरस और डार्डनेल्स जलडमरूमध्य इस सीमा का एक भाग बनाते हैं।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about the commonly accepted boundary between Europe and Asia:\n1. The Ural Mountains form a part of this boundary.\n2. The Volga River forms a part of this boundary.\n3. The Ural River forms a part of this boundary.\n4. The Bosporus and the Dardanelles form a part of this boundary.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 4",
+    "en": "4 only"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 2 गलत है: वोल्गा नदी पूरी तरह रूस के यूरोपीय भाग में बहती है और इस सीमा का भाग नहीं है। कथन 1, 3 और 4 सही हैं: सामान्यतः मान्य सीमा यूराल पर्वत और यूराल नदी के साथ कैस्पियन सागर तक जाती है, फिर काकेशस क्षेत्र और काला सागर से होते हुए तुर्की जलडमरूमध्यों, अर्थात् बोस्पोरस, मरमरा सागर और डार्डनेल्स से होकर जाती है।",
+   "en": "Statement 2 is incorrect: the Volga flows entirely within the European part of Russia and is not part of the boundary. Statements 1, 3 and 4 are correct: the usual line runs along the Ural Mountains and the Ural River to the Caspian Sea, then through the Caucasus region and the Black Sea, and on along the Turkish Straits, that is, the Bosporus, the Sea of Marmara and the Dardanelles."
+  }
+ },
+ {
+  "id": "WG-03-014",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. तुर्किये (Turkiye) के क्षेत्रफल का अधिकांश भाग यूरोप में है।\n2. रूस की अधिकांश जनसंख्या उसके एशियाई भाग में रहती है।\n3. इस्तांबुल नगर यूरोप और एशिया दोनों में फैला है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. The larger part of the area of Turkiye lies in Europe.\n2. The larger part of the population of Russia lives in its Asian part.\n3. The city of Istanbul extends over both Europe and Asia.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 गलत है: तुर्किये का केवल छोटा भाग, पूर्वी थ्रेस, यूरोप में है; देश का अधिकांश भाग (अनातोलिया) एशिया में है। कथन 2 गलत है: रूस का अधिकांश क्षेत्रफल एशिया में है, पर अधिकांश जनसंख्या यूराल पर्वत के पश्चिम में, यूरोपीय भाग में रहती है। कथन 3 सही है: तुर्किये का इस्तांबुल नगर बोस्पोरस के दोनों ओर बसा है।",
+   "en": "Statement 1 is incorrect: only a small part of Turkiye, Eastern Thrace, lies in Europe; most of the country (Anatolia) lies in Asia. Statement 2 is incorrect: most of Russia's area is in Asia, but most of its people live in the European part, west of the Ural Mountains. Statement 3 is correct: Istanbul, in Turkiye, stands on both sides of the Bosporus."
+  }
+ },
+ {
+  "id": "WG-03-015",
+  "q": {
+   "hi": "रूस का कैलिनिनग्राद (Kaliningrad) क्षेत्र, जो देश के शेष भाग से अलग स्थित है, किन दो देशों के बीच है?",
+   "en": "Kaliningrad, a part of Russia separated from the rest of the country, lies between which two countries?"
+  },
+  "o": [
+   {
+    "hi": "पोलैंड और जर्मनी",
+    "en": "Poland and Germany"
+   },
+   {
+    "hi": "फिनलैंड और एस्टोनिया",
+    "en": "Finland and Estonia"
+   },
+   {
+    "hi": "पोलैंड और लिथुआनिया",
+    "en": "Poland and Lithuania"
+   },
+   {
+    "hi": "लातविया और एस्टोनिया",
+    "en": "Latvia and Estonia"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कैलिनिनग्राद बाल्टिक सागर के तट पर स्थित रूस का एक बहिःक्षेत्र (Exclave) है। इसके दक्षिण में पोलैंड तथा उत्तर और पूर्व में लिथुआनिया है और रूस के शेष भाग से इसका कोई स्थलीय संपर्क नहीं है।",
+   "en": "Kaliningrad is a Russian exclave on the Baltic Sea coast. It has Poland to the south and Lithuania to the north and east, and no land connection with the rest of Russia."
+  }
+ },
+ {
+  "id": "WG-03-016",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n1. सिसिली : इटली\n2. कोर्सिका : इटली\n3. क्रीट : यूनान\n4. बैलेरिक द्वीप समूह (Balearic Islands) : स्पेन\nउपर्युक्त में से कौन-सा/से युग्म सही सुमेलित है/हैं?",
+   "en": "Consider the following pairs:\n1. Sicily : Italy\n2. Corsica : Italy\n3. Crete : Greece\n4. Balearic Islands : Spain\nWhich of the pairs given above is/are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "युग्म 1, 3 और 4 सही सुमेलित हैं: सिसिली इटली का, क्रीट यूनान का तथा बैलेरिक द्वीप समूह (मेजोर्का, मिनोर्का, इबीसा आदि) स्पेन का भाग है; ये सभी भूमध्य सागर में हैं। युग्म 2 गलत है: इटली के सार्डिनिया द्वीप के ठीक उत्तर में स्थित कोर्सिका फ्रांस का भाग है।",
+   "en": "Pairs 1, 3 and 4 are correctly matched: Sicily belongs to Italy, Crete to Greece, and the Balearic Islands (Majorca, Menorca, Ibiza and others) to Spain; all are in the Mediterranean Sea. Pair 2 is wrong: Corsica, lying just north of the Italian island of Sardinia, belongs to France."
+  }
+ },
+ {
+  "id": "WG-03-017",
+  "q": {
+   "hi": "निम्नलिखित में से किस समूह के तीनों देश स्थलरुद्ध हैं?",
+   "en": "In which one of the following groups are all three countries landlocked?"
+  },
+  "o": [
+   {
+    "hi": "बेलारूस, मोल्दोवा, यूक्रेन",
+    "en": "Belarus, Moldova, Ukraine"
+   },
+   {
+    "hi": "ऑस्ट्रिया, हंगरी, स्लोवाकिया",
+    "en": "Austria, Hungary, Slovakia"
+   },
+   {
+    "hi": "सर्बिया, क्रोएशिया, लक्ज़मबर्ग",
+    "en": "Serbia, Croatia, Luxembourg"
+   },
+   {
+    "hi": "स्विट्ज़रलैंड, चेकिया, स्लोवेनिया",
+    "en": "Switzerland, Czechia, Slovenia"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "मध्य यूरोप के ऑस्ट्रिया, हंगरी और स्लोवाकिया का कोई समुद्र तट नहीं है। अन्य समूहों में स्लोवेनिया और क्रोएशिया के तट एड्रियाटिक सागर पर हैं तथा यूक्रेन का तट काला सागर और अज़ोव सागर पर है।",
+   "en": "Austria, Hungary and Slovakia, all in central Europe, have no sea coast. In the other groups, Slovenia and Croatia have coasts on the Adriatic Sea, and Ukraine has a coast on the Black Sea and the Sea of Azov."
+  }
+ },
+ {
+  "id": "WG-03-018",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. निकोसिया साइप्रस की राजधानी है।\n2. माल्टा सिसिली के दक्षिण में स्थित है।\n3. साइप्रस और माल्टा दोनों एजियन सागर में स्थित हैं।\n4. साइप्रस और माल्टा दोनों पहले ब्रिटिश शासन के अधीन थे।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. Nicosia is the capital of Cyprus.\n2. Malta lies to the south of Sicily.\n3. Both Cyprus and Malta lie in the Aegean Sea.\n4. Both Cyprus and Malta were formerly under British rule.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1, 2 और 4 सही हैं: निकोसिया साइप्रस की राजधानी है, माल्टा इटली के सिसिली द्वीप के ठीक दक्षिण में है और दोनों 1960 के दशक में ब्रिटेन से स्वतंत्र हुए। कथन 3 गलत है: साइप्रस पूर्वी भूमध्य सागर में तुर्किये के दक्षिण में और माल्टा मध्य भूमध्य सागर में है; एजियन सागर यूनान और तुर्किये के बीच है।",
+   "en": "Statements 1, 2 and 4 are correct: Nicosia is the capital of Cyprus, Malta lies just south of the Italian island of Sicily, and the two became independent of Britain in the 1960s. Statement 3 is incorrect: Cyprus is in the eastern Mediterranean, south of Turkiye, and Malta is in the central Mediterranean; the Aegean Sea lies between Greece and Turkiye."
+  }
+ },
+ {
+  "id": "WG-03-019",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. ग्रेट ब्रिटेन द्वीप में इंग्लैंड, स्कॉटलैंड और वेल्स शामिल हैं।\n2. उत्तरी आयरलैंड यूनाइटेड किंगडम का भाग है।\n3. बेलफास्ट आयरलैंड गणराज्य की राजधानी है।\n4. कार्डिफ वेल्स की राजधानी है।\n5. ग्लासगो स्कॉटलैंड की राजधानी है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements:\n1. The island of Great Britain includes England, Scotland and Wales.\n2. Northern Ireland is a part of the United Kingdom.\n3. Belfast is the capital of the Republic of Ireland.\n4. Cardiff is the capital of Wales.\n5. Glasgow is the capital of Scotland.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 4 और 5",
+    "en": "4 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 5",
+    "en": "2, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 3 और 5",
+    "en": "3 and 5 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 3 और 5 गलत हैं: आयरलैंड गणराज्य की राजधानी डबलिन है, जबकि बेलफास्ट उत्तरी आयरलैंड की राजधानी है; और स्कॉटलैंड की राजधानी एडिनबर्ग है, यद्यपि ग्लासगो उसका सबसे बड़ा नगर है। कथन 1, 2 और 4 सही हैं: यूनाइटेड किंगडम में ग्रेट ब्रिटेन द्वीप के इंग्लैंड, स्कॉटलैंड और वेल्स के साथ उत्तरी आयरलैंड शामिल है, और कार्डिफ वेल्स की राजधानी है।",
+   "en": "Statements 3 and 5 are incorrect: the capital of the Republic of Ireland is Dublin, while Belfast is the capital of Northern Ireland; and the capital of Scotland is Edinburgh, although Glasgow is its largest city. Statements 1, 2 and 4 are correct: the United Kingdom consists of England, Scotland and Wales on Great Britain, together with Northern Ireland, and Cardiff is the Welsh capital."
+  }
+ },
+ {
+  "id": "WG-03-020",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. बेनेलक्स समूह में बेल्जियम, नीदरलैंड और लक्ज़मबर्ग शामिल हैं।\n2. द हेग (The Hague) नीदरलैंड की संवैधानिक राजधानी है।\n3. लक्ज़मबर्ग की सीमा नीदरलैंड से लगती है।\n4. बेल्जियम का तट उत्तरी सागर पर है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements:\n1. The Benelux group consists of Belgium, the Netherlands and Luxembourg.\n2. The Hague is the constitutional capital of the Netherlands.\n3. Luxembourg shares a border with the Netherlands.\n4. Belgium has a coast on the North Sea.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 2 गलत है: नीदरलैंड की संवैधानिक राजधानी एम्स्टर्डम है, जबकि द हेग सरकार का मुख्यालय (Seat of government) है। कथन 3 गलत है: लक्ज़मबर्ग की सीमा केवल बेल्जियम, जर्मनी और फ्रांस से लगती है। कथन 1 और 4 सही हैं: बेनेलक्स नाम पश्चिमी यूरोप के बेल्जियम, नीदरलैंड और लक्ज़मबर्ग से बना है, और बेल्जियम का एक छोटा तट उत्तरी सागर पर है।",
+   "en": "Statement 2 is incorrect: Amsterdam is the constitutional capital of the Netherlands, while The Hague is the seat of government. Statement 3 is incorrect: Luxembourg touches only Belgium, Germany and France. Statements 1 and 4 are correct: the name Benelux comes from Belgium, the Netherlands and Luxembourg in western Europe, and Belgium has a short North Sea coast."
+  }
+ },
+ {
+  "id": "WG-03-021",
+  "q": {
+   "hi": "दी गई राजधानियों का उत्तर से दक्षिण की ओर सही क्रम निम्नलिखित में से कौन-सा है?",
+   "en": "Which one of the following is the correct north-to-south order of the given capital cities?"
+  },
+  "o": [
+   {
+    "hi": "हेलसिंकी – वारसॉ – रीगा – बेलग्रेड",
+    "en": "Helsinki – Warsaw – Riga – Belgrade"
+   },
+   {
+    "hi": "हेलसिंकी – रीगा – वारसॉ – बेलग्रेड",
+    "en": "Helsinki – Riga – Warsaw – Belgrade"
+   },
+   {
+    "hi": "हेलसिंकी – रीगा – बेलग्रेड – वारसॉ",
+    "en": "Helsinki – Riga – Belgrade – Warsaw"
+   },
+   {
+    "hi": "रीगा – हेलसिंकी – वारसॉ – बेलग्रेड",
+    "en": "Riga – Helsinki – Warsaw – Belgrade"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "फिनलैंड की राजधानी हेलसिंकी लगभग 60° उत्तर, लातविया की रीगा लगभग 57° उत्तर, पोलैंड की वारसॉ लगभग 52° उत्तर और सर्बिया की बेलग्रेड लगभग 45° उत्तर पर है। इसलिए उत्तर से दक्षिण का क्रम हेलसिंकी, रीगा, वारसॉ, बेलग्रेड है।",
+   "en": "Helsinki in Finland lies at about 60° N, Riga in Latvia at about 57° N, Warsaw in Poland at about 52° N and Belgrade in Serbia at about 45° N. Hence the north-to-south order is Helsinki, Riga, Warsaw, Belgrade."
+  }
+ },
+ {
+  "id": "WG-03-022",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. स्पेन की राजधानी मैड्रिड भूमध्य सागर के तट पर स्थित है।\n2. स्पेन एकमात्र देश है जिसकी स्थल सीमा पुर्तगाल से लगती है।\n3. आइबेरियन प्रायद्वीप के दक्षिणी सिरे पर स्थित जिब्राल्टर यूनाइटेड किंगडम का क्षेत्र है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements:\n1. Madrid, the capital of Spain, lies on the Mediterranean coast.\n2. Spain is the only country that shares a land border with Portugal.\n3. Gibraltar, at the southern end of the Iberian Peninsula, is a territory of the United Kingdom.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 गलत है: मैड्रिड तट पर नहीं, बल्कि स्पेन के आंतरिक भाग में, देश के केंद्र के निकट स्थित है। कथन 2 सही है: पुर्तगाल के उत्तर और पूर्व में स्पेन तथा पश्चिम और दक्षिण में अटलांटिक महासागर है। कथन 3 सही है: जिब्राल्टर दक्षिणी स्पेन से सटा ब्रिटेन का समुद्रपारीय क्षेत्र है।",
+   "en": "Statement 1 is incorrect: Madrid lies inland, near the centre of Spain, not on the coast. Statement 2 is correct: Portugal has Spain to its north and east and the Atlantic Ocean to its west and south. Statement 3 is correct: Gibraltar is a British overseas territory bordering southern Spain."
+  }
+ },
+ {
+  "id": "WG-03-023",
+  "q": {
+   "hi": "दी गई राजधानियों का पश्चिम से पूर्व की ओर सही क्रम निम्नलिखित में से कौन-सा है?",
+   "en": "Which one of the following is the correct west-to-east order of the given capital cities?"
+  },
+  "o": [
+   {
+    "hi": "लिस्बन – पेरिस – कीव – वियना",
+    "en": "Lisbon – Paris – Kyiv – Vienna"
+   },
+   {
+    "hi": "लिस्बन – पेरिस – वियना – कीव",
+    "en": "Lisbon – Paris – Vienna – Kyiv"
+   },
+   {
+    "hi": "लिस्बन – वियना – पेरिस – कीव",
+    "en": "Lisbon – Vienna – Paris – Kyiv"
+   },
+   {
+    "hi": "पेरिस – लिस्बन – वियना – कीव",
+    "en": "Paris – Lisbon – Vienna – Kyiv"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "पुर्तगाल की राजधानी लिस्बन लगभग 9° पश्चिम, फ्रांस की पेरिस लगभग 2° पूर्व, ऑस्ट्रिया की वियना लगभग 16° पूर्व और यूक्रेन की कीव लगभग 30° पूर्व देशांतर पर है। इसलिए पश्चिम से पूर्व का क्रम लिस्बन, पेरिस, वियना, कीव है।",
+   "en": "Lisbon in Portugal lies at about 9° W, Paris in France at about 2° E, Vienna in Austria at about 16° E and Kyiv in Ukraine at about 30° E. Hence the west-to-east order is Lisbon, Paris, Vienna, Kyiv."
+  }
+ },
+ {
+  "id": "WG-03-024",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. वार्षिक तापांतर लंदन की तुलना में मॉस्को में अधिक होता है।\n2. पूर्वी यूरोप के आंतरिक भाग में अधिकांश वर्षा शीत ऋतु में होती है।\n3. यूरोप के मैदानी भाग में वार्षिक वर्षा सामान्यतः पश्चिम से पूर्व की ओर घटती है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. The annual range of temperature is greater in Moscow than in London.\n2. In the interior of eastern Europe most of the rain falls in winter.\n3. On the plains of Europe, annual rainfall generally decreases from west to east.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: रूस का मॉस्को अटलांटिक महासागर से दूर है और वहाँ महाद्वीपीय जलवायु है, जबकि यूनाइटेड किंगडम के लंदन में सम समुद्री जलवायु है। कथन 2 गलत है: पूर्वी यूरोप में अधिकांश वर्षा ग्रीष्म ऋतु में होती है, जब स्थल के गर्म होने से संवहन होता है; शीत ऋतु में वर्षण कम और मुख्यतः हिम के रूप में होता है। कथन 3 सही है: स्थल के भीतर बढ़ने पर पछुआ पवनों की आर्द्रता घटती जाती है।",
+   "en": "Statement 1 is correct: Moscow in Russia is far from the Atlantic Ocean and has a continental climate, while London in the United Kingdom has a moderate maritime climate. Statement 2 is incorrect: in eastern Europe most rain falls in summer, when heating of the land causes convection; winter precipitation is light and falls mostly as snow. Statement 3 is correct: the westerlies lose moisture as they move inland."
+  }
+ },
+ {
+  "id": "WG-03-025",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. नॉर्वे का जनसंख्या घनत्व नीदरलैंड से अधिक है।\n2. सघन जनसंख्या की एक पेटी इंग्लैंड से राइन क्षेत्र होते हुए उत्तरी इटली तक फैली है।\n3. उत्तरी स्कैंडिनेविया में मुख्यतः ठंडी जलवायु और कृषि की प्रतिकूल दशाओं के कारण जनसंख्या विरल है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. Norway is more densely populated than the Netherlands.\n2. A densely populated belt extends from England through the Rhine region to northern Italy.\n3. Northern Scandinavia is sparsely populated mainly because of its cold climate and poor conditions for farming.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 गलत है: पश्चिमी यूरोप का छोटा, निचला देश नीदरलैंड महाद्वीप के सर्वाधिक सघन जनसंख्या वाले देशों में है, जबकि पर्वतीय नॉर्वे का घनत्व बहुत कम है। कथन 2 सही है: उद्योग, व्यापार और अच्छी कृषि भूमि के कारण इस पेटी में जनसंख्या केंद्रित है। कथन 3 सही है: लंबी ठंडी शीत ऋतु और पतली मिट्टी नॉर्वे, स्वीडन और फिनलैंड के उत्तरी भागों में बसाव को सीमित करती हैं।",
+   "en": "Statement 1 is incorrect: the Netherlands, a small lowland country of western Europe, is one of the most densely populated countries of the continent, while mountainous Norway has a very low density. Statement 2 is correct: industry, trade and good farmland have concentrated people in this belt. Statement 3 is correct: long cold winters and thin soils limit settlement in northern Norway, Sweden and Finland."
+  }
+ },
+ {
+  "id": "WG-03-026",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n1. बार्सिलोना : स्पेन\n2. क्राकोव (Krakow) : हंगरी\n3. साल्ज़बर्ग (Salzburg) : स्विट्ज़रलैंड\n4. गोथेनबर्ग (Gothenburg) : स्वीडन\n5. रॉटरडैम : नीदरलैंड\nउपर्युक्त में से कौन-सा/से युग्म सही सुमेलित नहीं है/हैं?",
+   "en": "Consider the following pairs:\n1. Barcelona : Spain\n2. Krakow : Hungary\n3. Salzburg : Switzerland\n4. Gothenburg : Sweden\n5. Rotterdam : Netherlands\nWhich of the pairs given above is/are NOT correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 3 और 5",
+    "en": "3 and 5 only"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "युग्म 2 और 3 सही सुमेलित नहीं हैं: क्राकोव दक्षिणी पोलैंड का नगर है और साल्ज़बर्ग ऑस्ट्रिया का नगर है, जो जर्मनी की सीमा के निकट है। युग्म 1, 4 और 5 सही हैं: बार्सिलोना स्पेन का भूमध्यसागरीय बंदरगाह है, गोथेनबर्ग स्वीडन के पश्चिमी तट का बंदरगाह है और रॉटरडैम नीदरलैंड का प्रमुख बंदरगाह है।",
+   "en": "Pairs 2 and 3 are not correctly matched: Krakow is a city of southern Poland, and Salzburg is a city of Austria, near its border with Germany. Pairs 1, 4 and 5 are correct: Barcelona is a Mediterranean port of Spain, Gothenburg is a port on the west coast of Sweden, and Rotterdam is the great port of the Netherlands."
+  }
+ },
+ {
+  "id": "WG-03-027",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. यूक्रेन की स्थल सीमा पोलैंड से लगती है।\n2. यूक्रेन की स्थल सीमा स्लोवाकिया से लगती है।\n3. यूक्रेन की स्थल सीमा हंगरी से लगती है।\n4. यूक्रेन की स्थल सीमा बुल्गारिया से लगती है।\n5. यूक्रेन की स्थल सीमा लिथुआनिया से लगती है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Ukraine shares a land border with Poland.\n2. Ukraine shares a land border with Slovakia.\n3. Ukraine shares a land border with Hungary.\n4. Ukraine shares a land border with Bulgaria.\n5. Ukraine shares a land border with Lithuania.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "केवल चार",
+    "en": "Only four"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "सभी पाँच",
+    "en": "All five"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "तीन कथन सही हैं। पूर्वी यूरोप के यूक्रेन के सात स्थलीय पड़ोसी हैं: रूस, बेलारूस, पोलैंड, स्लोवाकिया, हंगरी, रोमानिया और मोल्दोवा। कथन 4 गलत है, क्योंकि यूक्रेन और बुल्गारिया के बीच रोमानिया स्थित है। कथन 5 गलत है, क्योंकि यूक्रेन और लिथुआनिया के बीच बेलारूस और पोलैंड स्थित हैं।",
+   "en": "Three statements are correct. Ukraine, in eastern Europe, has seven land neighbours: Russia, Belarus, Poland, Slovakia, Hungary, Romania and Moldova. Statement 4 is incorrect because Romania lies between Ukraine and Bulgaria. Statement 5 is incorrect because Belarus and Poland lie between Ukraine and Lithuania."
+  }
+ },
+ {
+  "id": "WG-03-028",
+  "q": {
+   "hi": "स्विट्ज़रलैंड के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. इसकी सीमा फ्रांस, जर्मनी, ऑस्ट्रिया, लिकटेंस्टीन और इटली से लगती है।\n2. जिनेवा इसके जर्मन-भाषी उत्तर-पूर्वी भाग में स्थित है।\n3. इसकी संघीय सरकार का मुख्यालय बर्न में है।\n4. जर्मन, फ्रेंच, इतालवी और रोमांश इसकी राष्ट्रीय भाषाएँ हैं।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about Switzerland:\n1. It is bordered by France, Germany, Austria, Liechtenstein and Italy.\n2. Geneva lies in its German-speaking north-eastern part.\n3. Its federal government is seated at Bern.\n4. German, French, Italian and Romansh are its national languages.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1, 3 और 4 सही हैं: स्विट्ज़रलैंड मध्य यूरोप का स्थलरुद्ध देश है जिसके पाँच पड़ोसी हैं, इसकी संघीय संस्थाएँ बर्न में हैं और इसकी चार राष्ट्रीय भाषाएँ हैं। कथन 2 गलत है: जिनेवा स्विट्ज़रलैंड के सुदूर दक्षिण-पश्चिम में, फ्रांस के निकट स्थित है और फ्रेंच-भाषी है।",
+   "en": "Statements 1, 3 and 4 are correct: Switzerland is a landlocked country of central Europe with five neighbours, its federal authorities are in Bern, and it has four national languages. Statement 2 is incorrect: Geneva lies in the far south-west of Switzerland, near France, and is French-speaking."
+  }
+ },
+ {
+  "id": "WG-03-029",
+  "q": {
+   "hi": "निम्नलिखित में से किस देश की स्थल सीमा यूनान (Greece) से नहीं लगती?",
+   "en": "Which one of the following countries does NOT share a land border with Greece?"
+  },
+  "o": [
+   {
+    "hi": "अल्बानिया",
+    "en": "Albania"
+   },
+   {
+    "hi": "बुल्गारिया",
+    "en": "Bulgaria"
+   },
+   {
+    "hi": "तुर्किये",
+    "en": "Turkiye"
+   },
+   {
+    "hi": "सर्बिया",
+    "en": "Serbia"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "बाल्कन प्रायद्वीप के दक्षिणी सिरे पर स्थित यूनान के चार स्थलीय पड़ोसी हैं: अल्बानिया, उत्तरी मैसेडोनिया, बुल्गारिया और तुर्किये। सर्बिया इससे उत्तर में है और यूनान तथा सर्बिया के बीच उत्तरी मैसेडोनिया स्थित है।",
+   "en": "Greece, at the southern end of the Balkan Peninsula, has four land neighbours: Albania, North Macedonia, Bulgaria and Turkiye. Serbia lies farther north and is separated from Greece by North Macedonia."
+  }
+ },
+ {
+  "id": "WG-03-030",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. 1993 में चेकोस्लोवाकिया के विभाजन से चेकिया और स्लोवाकिया बने।\n2. मोल्दोवा और बेलारूस यूगोस्लाविया के विघटन से स्वतंत्र हुए।\n3. मोंटेनेग्रो 2006 में सर्बिया के साथ अपने संघ से अलग हुआ।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. Czechoslovakia divided in 1993 to form Czechia and Slovakia.\n2. Moldova and Belarus became independent on the break-up of Yugoslavia.\n3. Montenegro separated from its union with Serbia in 2006.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: मध्य यूरोप के चेकोस्लोवाकिया का शांतिपूर्ण विभाजन 1 जनवरी 1993 को लागू हुआ। कथन 2 गलत है: पूर्वी यूरोप के मोल्दोवा और बेलारूस सोवियत संघ के गणराज्य थे और 1991 में स्वतंत्र हुए। कथन 3 सही है: एड्रियाटिक तट पर स्थित मोंटेनेग्रो जनमत संग्रह के बाद 2006 में स्वतंत्र हुआ।",
+   "en": "Statement 1 is correct: the peaceful division of Czechoslovakia, in central Europe, took effect on 1 January 1993. Statement 2 is incorrect: Moldova and Belarus, in eastern Europe, were republics of the Soviet Union and became independent in 1991. Statement 3 is correct: Montenegro, on the Adriatic coast, became independent in 2006 after a referendum."
+  }
+ },
+ {
+  "id": "WG-03-031",
+  "q": {
+   "hi": "फिनलैंड के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. इसकी स्थल सीमा एस्टोनिया से लगती है।\n2. इसकी स्थल सीमा रूस से लगती है।\n3. इसकी राजधानी हेलसिंकी फिनलैंड की खाड़ी के तट पर स्थित है।\n4. फिनिश और स्वीडिश इसकी राजभाषाएँ हैं।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about Finland:\n1. It shares a land border with Estonia.\n2. It shares a land border with Russia.\n3. Its capital, Helsinki, lies on the Gulf of Finland.\n4. Finnish and Swedish are its official languages.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 गलत है: फिनलैंड और एस्टोनिया के बीच फिनलैंड की खाड़ी है; फिनलैंड के स्थलीय पड़ोसी स्वीडन, नॉर्वे और रूस हैं। कथन 2 सही है: पूर्व में फिनलैंड की लंबी सीमा रूस से लगती है। कथन 3 सही है: हेलसिंकी दक्षिणी तट पर, बाल्टिक सागर की एक शाखा फिनलैंड की खाड़ी पर स्थित है। कथन 4 सही है: फिनलैंड की दो राजभाषाएँ फिनिश और स्वीडिश हैं।",
+   "en": "Statement 1 is incorrect: the Gulf of Finland separates Finland from Estonia; Finland's land neighbours are Sweden, Norway and Russia. Statement 2 is correct: Finland has a long eastern border with Russia. Statement 3 is correct: Helsinki is on the southern coast, on the Gulf of Finland, an arm of the Baltic Sea. Statement 4 is correct: Finland has two official languages, Finnish and Swedish."
+  }
+ },
+ {
+  "id": "WG-03-032",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n1. बेलारूस : मिन्स्क\n2. मोल्दोवा : किशिनाउ (Chisinau)\n3. अल्बानिया : तिराना\n4. उत्तरी मैसेडोनिया : स्कोप्ये (Skopje)\nउपर्युक्त में से कौन-सा/से युग्म सही सुमेलित है/हैं?",
+   "en": "Consider the following pairs:\n1. Belarus : Minsk\n2. Moldova : Chisinau\n3. Albania : Tirana\n4. North Macedonia : Skopje\nWhich of the pairs given above is/are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "चारों युग्म सही सुमेलित हैं। मिन्स्क और किशिनाउ पूर्वी यूरोप के दो स्थलरुद्ध देशों, बेलारूस और मोल्दोवा, की राजधानियाँ हैं। तिराना और स्कोप्ये बाल्कन क्षेत्र के दो पड़ोसी देशों, अल्बानिया और उत्तरी मैसेडोनिया, की राजधानियाँ हैं।",
+   "en": "All four pairs are correctly matched. Minsk and Chisinau are the capitals of Belarus and Moldova, two landlocked countries of eastern Europe. Tirana and Skopje are the capitals of Albania and North Macedonia, two neighbouring countries of the Balkan region."
+  }
+ },
+ {
+  "id": "WG-03-033",
+  "q": {
+   "hi": "यूरोपीय रूस में उत्तर से दक्षिण की ओर जाने पर प्राकृतिक वनस्पति पेटियों का सही क्रम निम्नलिखित में से कौन-सा है?",
+   "en": "Going from north to south across European Russia, which one of the following is the correct order of the natural vegetation belts?"
+  },
+  "o": [
+   {
+    "hi": "टैगा – टुंड्रा – मिश्रित एवं पर्णपाती वन – स्टेपी",
+    "en": "Taiga – Tundra – Mixed and deciduous forest – Steppe"
+   },
+   {
+    "hi": "टुंड्रा – मिश्रित एवं पर्णपाती वन – टैगा – स्टेपी",
+    "en": "Tundra – Mixed and deciduous forest – Taiga – Steppe"
+   },
+   {
+    "hi": "टुंड्रा – टैगा – स्टेपी – मिश्रित एवं पर्णपाती वन",
+    "en": "Tundra – Taiga – Steppe – Mixed and deciduous forest"
+   },
+   {
+    "hi": "टुंड्रा – टैगा – मिश्रित एवं पर्णपाती वन – स्टेपी",
+    "en": "Tundra – Taiga – Mixed and deciduous forest – Steppe"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "यूरोपीय रूस के ठंडे आर्कटिक तट पर टुंड्रा है। उसके दक्षिण में चीड़ और स्प्रूस का टैगा वन, फिर मॉस्को के अक्षांश के आसपास मिश्रित एवं पर्णपाती वनों की पेटी और अंत में काला सागर तथा कैस्पियन सागर की ओर अपेक्षाकृत गर्म एवं शुष्क दक्षिणी भाग में स्टेपी घासभूमि है।",
+   "en": "The tundra lies along the cold Arctic coast of European Russia. South of it comes the taiga of pine and spruce, then a belt of mixed and deciduous forest around the latitude of Moscow, and finally the steppe grassland in the warmer and drier south, towards the Black Sea and the Caspian Sea."
+  }
+ },
+ {
+  "id": "WG-03-034",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. आइसलैंड डेनमार्क का स्वायत्त क्षेत्र है।\n2. आइसलैंड की राजधानी रेक्याविक (Reykjavik) देश के दक्षिण-पश्चिमी भाग में स्थित है।\n3. आइसलैंड की अधिकांश जनसंख्या द्वीप के मध्य आंतरिक भाग में रहती है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. Iceland is an autonomous territory of Denmark.\n2. Reykjavik, the capital of Iceland, lies in the south-western part of the country.\n3. Most of Iceland's population lives in the central interior of the island.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 गलत है: उत्तरी अटलांटिक महासागर का द्वीपीय देश आइसलैंड 1944 से स्वतंत्र गणराज्य है; डेनमार्क के स्वायत्त क्षेत्र ग्रीनलैंड और फैरो द्वीप समूह हैं। कथन 2 सही है: रेक्याविक दक्षिण-पश्चिमी तट पर है। कथन 3 गलत है: उच्चभूमि, हिमटोपियों और लावा क्षेत्रों वाला ठंडा आंतरिक भाग लगभग निर्जन है और लोग तट के निकट रहते हैं।",
+   "en": "Statement 1 is incorrect: Iceland, an island country of the North Atlantic Ocean, has been an independent republic since 1944; Greenland and the Faroe Islands are the autonomous territories of Denmark. Statement 2 is correct: Reykjavik is on the south-western coast. Statement 3 is incorrect: the cold interior of highlands, ice caps and lava fields is almost uninhabited, and people live near the coast."
+  }
+ },
+ {
+  "id": "WG-03-035",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. स्लोवेनिया का तट एड्रियाटिक सागर पर है।\n2. बोस्निया और हर्ज़ेगोविना का तट एड्रियाटिक सागर पर है।\n3. सर्बिया का तट एड्रियाटिक सागर पर है।\n4. मोंटेनेग्रो का तट एड्रियाटिक सागर पर है।\n5. अल्बानिया का तट एड्रियाटिक सागर पर है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Slovenia has a coast on the Adriatic Sea.\n2. Bosnia and Herzegovina has a coast on the Adriatic Sea.\n3. Serbia has a coast on the Adriatic Sea.\n4. Montenegro has a coast on the Adriatic Sea.\n5. Albania has a coast on the Adriatic Sea.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "केवल चार",
+    "en": "Only four"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "सभी पाँच",
+    "en": "All five"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "चार कथन सही हैं। एड्रियाटिक सागर के पूर्वी ओर स्लोवेनिया, क्रोएशिया, बोस्निया और हर्ज़ेगोविना, मोंटेनेग्रो और अल्बानिया सभी के तट हैं; बोस्निया और हर्ज़ेगोविना का तट नेउम (Neum) के पास केवल बहुत छोटी पट्टी है। कथन 3 गलत है: बाल्कन क्षेत्र का सर्बिया स्थलरुद्ध देश है।",
+   "en": "Four statements are correct. On the eastern side of the Adriatic, Slovenia, Croatia, Bosnia and Herzegovina, Montenegro and Albania all have coasts; that of Bosnia and Herzegovina is only a very short strip at Neum. Statement 3 is incorrect: Serbia, in the Balkan region, is landlocked."
+  }
+ },
+ {
+  "id": "WG-03-036",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. बुल्गारिया का तट काला सागर पर है।\n2. मोल्दोवा का तट काला सागर पर है।\n3. रोमानिया का तट काला सागर पर है।\n4. हंगरी का तट काला सागर पर है।\n5. रूस का तट काला सागर पर है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements:\n1. Bulgaria has a coast on the Black Sea.\n2. Moldova has a coast on the Black Sea.\n3. Romania has a coast on the Black Sea.\n4. Hungary has a coast on the Black Sea.\n5. Russia has a coast on the Black Sea.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 4",
+    "en": "4 only"
+   },
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 2 और 5",
+    "en": "2 and 5 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 2 गलत है: मोल्दोवा काला सागर के निकट है, पर रोमानिया और यूक्रेन से घिरा होने के कारण स्थलरुद्ध है। कथन 4 गलत है: हंगरी मध्य यूरोप का स्थलरुद्ध देश है। कथन 1, 3 और 5 सही हैं: काला सागर पर तट वाले यूरोपीय देशों में बुल्गारिया, रोमानिया, यूक्रेन और रूस शामिल हैं।",
+   "en": "Statement 2 is incorrect: Moldova lies close to the Black Sea but is landlocked, shut in by Romania and Ukraine. Statement 4 is incorrect: Hungary is a landlocked country of central Europe. Statements 1, 3 and 5 are correct: the European countries with Black Sea coasts include Bulgaria, Romania, Ukraine and Russia."
+  }
+ },
+ {
+  "id": "WG-03-037",
+  "q": {
+   "hi": "निम्नलिखित में से कौन-सी राष्ट्रीय राजधानी सीधे दो अन्य देशों की सीमाओं पर स्थित है?",
+   "en": "Which one of the following national capitals lies directly on the borders of two other countries?"
+  },
+  "o": [
+   {
+    "hi": "प्राग",
+    "en": "Prague"
+   },
+   {
+    "hi": "मैड्रिड",
+    "en": "Madrid"
+   },
+   {
+    "hi": "ब्रातिस्लावा",
+    "en": "Bratislava"
+   },
+   {
+    "hi": "वारसॉ",
+    "en": "Warsaw"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "स्लोवाकिया की राजधानी ब्रातिस्लावा देश के सुदूर दक्षिण-पश्चिम में है और इसकी सीमा ऑस्ट्रिया तथा हंगरी दोनों से लगती है। वारसॉ (पोलैंड), प्राग (चेकिया) और मैड्रिड (स्पेन) अपने-अपने देश की सीमाओं से काफी भीतर स्थित हैं।",
+   "en": "Bratislava, the capital of Slovakia, lies in the extreme south-west of the country and touches the borders of both Austria and Hungary. Warsaw (Poland), Prague (Czechia) and Madrid (Spain) all lie well inside their own countries."
+  }
+ },
+ {
+  "id": "WG-03-038",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. नॉर्वे की स्थल सीमा रूस से लगती है।\n2. स्वीडन की स्थल सीमा रूस से लगती है।\n3. स्वीडन की स्थल सीमा फिनलैंड से लगती है।\n4. नॉर्वे की स्थल सीमा डेनमार्क से लगती है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. Norway shares a land border with Russia.\n2. Sweden shares a land border with Russia.\n3. Sweden shares a land border with Finland.\n4. Norway shares a land border with Denmark.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: सुदूर उत्तर-पूर्व में नॉर्वे की छोटी स्थल सीमा रूस से लगती है। कथन 2 गलत है: स्वीडन और रूस के बीच फिनलैंड है और स्वीडन के स्थलीय पड़ोसी केवल नॉर्वे और फिनलैंड हैं। कथन 3 सही है: स्वीडन और फिनलैंड की सीमा बोथनिया की खाड़ी के उत्तर में मिलती है। कथन 4 गलत है: नॉर्वे और डेनमार्क के बीच उत्तरी सागर की शाखा स्केगेरक (Skagerrak) है।",
+   "en": "Statement 1 is correct: in the far north-east, Norway has a short land border with Russia. Statement 2 is incorrect: Finland lies between Sweden and Russia, and Sweden's land neighbours are only Norway and Finland. Statement 3 is correct: Sweden and Finland meet north of the Gulf of Bothnia. Statement 4 is incorrect: the Skagerrak, an arm of the North Sea, separates Norway from Denmark."
+  }
+ },
+ {
+  "id": "WG-03-039",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. पोलैंड की स्थल सीमा चेकिया से लगती है।\n2. पोलैंड की स्थल सीमा लातविया से लगती है।\n3. पोलैंड की स्थल सीमा स्लोवाकिया से लगती है।\n4. पोलैंड की स्थल सीमा बेलारूस से लगती है।\n5. पोलैंड की स्थल सीमा हंगरी से लगती है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements:\n1. Poland shares a land border with Czechia.\n2. Poland shares a land border with Latvia.\n3. Poland shares a land border with Slovakia.\n4. Poland shares a land border with Belarus.\n5. Poland shares a land border with Hungary.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 5",
+    "en": "2, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 4 और 5",
+    "en": "4 and 5 only"
+   },
+   {
+    "hi": "केवल 2 और 5",
+    "en": "2 and 5 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "बाल्टिक सागर के दक्षिणी तट पर स्थित पोलैंड की सीमा जर्मनी, चेकिया, स्लोवाकिया, यूक्रेन, बेलारूस, लिथुआनिया और रूस (कैलिनिनग्राद) से लगती है, इसलिए कथन 1, 3 और 4 सही हैं। कथन 2 गलत है: पोलैंड और लातविया के बीच लिथुआनिया स्थित है। कथन 5 गलत है: पोलैंड और हंगरी के बीच स्लोवाकिया स्थित है।",
+   "en": "Poland, on the southern shore of the Baltic Sea, touches Germany, Czechia, Slovakia, Ukraine, Belarus, Lithuania and Russia (Kaliningrad), so statements 1, 3 and 4 are correct. Statement 2 is incorrect: Lithuania lies between Poland and Latvia. Statement 5 is incorrect: Slovakia lies between Poland and Hungary."
+  }
+ },
+ {
+  "id": "WG-03-040",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. यूरोपीय रूस के आर्कटिक तट पर टुंड्रा वनस्पति पाई जाती है।\n2. यूरोप की प्राकृतिक स्टेपी घासभूमि मुख्यतः आयरलैंड और डेनमार्क में पाई जाती है।\n3. स्वीडन और फिनलैंड का बड़ा भाग चीड़ और स्प्रूस के शंकुधारी वनों से ढका है।\n4. काई (मॉस), लाइकेन और बौनी झाड़ियाँ यूरोपीय टुंड्रा के मुख्य पौधे हैं।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. Tundra vegetation is found along the Arctic coast of European Russia.\n2. The natural steppe grassland of Europe is found mainly in Ireland and Denmark.\n3. Much of Sweden and Finland is covered by coniferous forest of pine and spruce.\n4. Mosses, lichens and dwarf shrubs are the main plants of the European tundra.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1, 3 और 4 सही हैं: यूरोप के सुदूर उत्तरी किनारे पर काई, लाइकेन और बौनी झाड़ियों वाला टुंड्रा है और उसके दक्षिण में चीड़ और स्प्रूस का टैगा वन स्वीडन, फिनलैंड और उत्तरी रूस के बड़े भाग में फैला है। कथन 2 गलत है: स्टेपी अपेक्षाकृत शुष्क दक्षिण-पूर्व में, मुख्यतः यूक्रेन और दक्षिणी रूस में है; आयरलैंड और डेनमार्क की जलवायु आर्द्र समुद्री है।",
+   "en": "Statements 1, 3 and 4 are correct: tundra with mosses, lichens and dwarf shrubs occupies the far northern edge of Europe, and to its south the taiga of pine and spruce covers much of Sweden, Finland and northern Russia. Statement 2 is incorrect: the steppe lies in the drier south-east, mainly in Ukraine and southern Russia; Ireland and Denmark have a moist maritime climate."
+  }
+ },
+ {
+  "id": "WG-03-041",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n1. अज़ोर्स (Azores) : पुर्तगाल\n2. शेटलैंड द्वीप समूह (Shetland) : आइसलैंड\n3. कैनरी द्वीप समूह : स्पेन\n4. स्वालबार्ड (Svalbard) : नॉर्वे\nउपर्युक्त में से कौन-सा/से युग्म सही सुमेलित है/हैं?",
+   "en": "Consider the following pairs:\n1. Azores : Portugal\n2. Shetland Islands : Iceland\n3. Canary Islands : Spain\n4. Svalbard : Norway\nWhich of the pairs given above is/are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "युग्म 1, 3 और 4 सही सुमेलित हैं: उत्तरी अटलांटिक का अज़ोर्स द्वीप समूह पुर्तगाल का, उत्तर-पश्चिमी अफ्रीका के तट के निकट का कैनरी द्वीप समूह स्पेन का और आर्कटिक महासागर का स्वालबार्ड नॉर्वे का है। युग्म 2 गलत है: स्कॉटलैंड की मुख्य भूमि के उत्तर-पूर्व में स्थित शेटलैंड द्वीप समूह यूनाइटेड किंगडम का भाग है।",
+   "en": "Pairs 1, 3 and 4 are correctly matched: the Azores, in the North Atlantic, belong to Portugal; the Canary Islands, off north-western Africa, belong to Spain; and Svalbard, in the Arctic Ocean, belongs to Norway. Pair 2 is wrong: the Shetland Islands, north-east of mainland Scotland, belong to the United Kingdom."
+  }
+ },
+ {
+  "id": "WG-03-042",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. ऑस्ट्रिया की स्थल सीमा हंगरी से लगती है।\n2. ऑस्ट्रिया की स्थल सीमा पोलैंड से लगती है।\n3. ऑस्ट्रिया की स्थल सीमा स्लोवेनिया से लगती है।\n4. ऑस्ट्रिया की स्थल सीमा क्रोएशिया से लगती है।\n5. ऑस्ट्रिया की स्थल सीमा इटली से लगती है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. Austria shares a land border with Hungary.\n2. Austria shares a land border with Poland.\n3. Austria shares a land border with Slovenia.\n4. Austria shares a land border with Croatia.\n5. Austria shares a land border with Italy.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3, 4 और 5",
+    "en": "1, 3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 5",
+    "en": "2, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 5",
+    "en": "1, 3 and 5 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "मध्य यूरोप के ऑस्ट्रिया के आठ पड़ोसी हैं: जर्मनी, चेकिया, स्लोवाकिया, हंगरी, स्लोवेनिया, इटली, स्विट्ज़रलैंड और लिकटेंस्टीन, इसलिए कथन 1, 3 और 5 सही हैं। कथन 2 गलत है: ऑस्ट्रिया और पोलैंड के बीच चेकिया और स्लोवाकिया स्थित हैं। कथन 4 गलत है: ऑस्ट्रिया और क्रोएशिया के बीच स्लोवेनिया और हंगरी स्थित हैं।",
+   "en": "Austria, in central Europe, has eight neighbours: Germany, Czechia, Slovakia, Hungary, Slovenia, Italy, Switzerland and Liechtenstein, so statements 1, 3 and 5 are correct. Statement 2 is incorrect: Czechia and Slovakia lie between Austria and Poland. Statement 4 is incorrect: Slovenia and Hungary lie between Austria and Croatia."
+  }
+ },
+ {
+  "id": "WG-03-043",
+  "q": {
+   "hi": "फ्रांस के निम्नलिखित बंदरगाह नगरों में से किसमें भूमध्यसागरीय जलवायु पाई जाती है?",
+   "en": "Which one of the following port cities of France has a Mediterranean climate?"
+  },
+  "o": [
+   {
+    "hi": "ब्रेस्ट (Brest)",
+    "en": "Brest"
+   },
+   {
+    "hi": "मार्सेई (Marseille)",
+    "en": "Marseille"
+   },
+   {
+    "hi": "ले हाव्र (Le Havre)",
+    "en": "Le Havre"
+   },
+   {
+    "hi": "बोर्डो (Bordeaux)",
+    "en": "Bordeaux"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "मार्सेई दक्षिण-पूर्वी फ्रांस में भूमध्य सागर के तट पर है, जहाँ ग्रीष्म ऋतु गर्म एवं शुष्क और शीत ऋतु मृदु एवं वर्षायुक्त होती है। पश्चिमी फ्रांस के बोर्डो और ब्रेस्ट तथा उत्तर में इंग्लिश चैनल के तट का ले हाव्र अटलांटिक से आने वाली पछुआ पवनों के लिए खुले हैं; वहाँ समुद्री जलवायु है और वर्षा वर्ष भर होती है।",
+   "en": "Marseille lies on the Mediterranean coast of south-eastern France and has hot dry summers and mild winters with rain. Bordeaux and Brest in western France and Le Havre on the English Channel in the north are open to the Atlantic westerlies; they have a maritime climate with rain throughout the year."
+  }
+ },
+ {
+  "id": "WG-03-044",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. यूरोप की संपूर्ण मुख्य भूमि उत्तरी गोलार्ध में है।\n2. प्रधान मध्याह्न रेखा यूनाइटेड किंगडम, फ्रांस और स्पेन से होकर गुजरती है।\n3. कर्क रेखा दक्षिणी स्पेन से होकर गुजरती है।\n4. आर्कटिक महासागर यूरोप के उत्तर में स्थित है।\n5. लाल सागर यूरोप को अफ्रीका से अलग करता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. The whole of mainland Europe lies in the Northern Hemisphere.\n2. The Prime Meridian passes through the United Kingdom, France and Spain.\n3. The Tropic of Cancer passes through southern Spain.\n4. The Arctic Ocean lies to the north of Europe.\n5. The Red Sea separates Europe from Africa.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1, 2 और 4 सही हैं: यूरोप की मुख्य भूमि पूरी तरह विषुवत रेखा के उत्तर में है, प्रधान मध्याह्न रेखा यूनाइटेड किंगडम (ग्रीनविच), फ्रांस और स्पेन से गुजरती है और महाद्वीप के उत्तर में आर्कटिक महासागर है। कथन 3 गलत है: कर्क रेखा (23.5° उत्तर) उत्तरी अफ्रीका से गुजरती है, जो मुख्य भूमि स्पेन से काफी दक्षिण में है; स्पेन का दक्षिणी सिरा लगभग 36° उत्तर पर है। कथन 5 गलत है: यूरोप और अफ्रीका के बीच भूमध्य सागर है, जबकि लाल सागर अफ्रीका और एशिया के बीच है।",
+   "en": "Statements 1, 2 and 4 are correct: mainland Europe lies wholly north of the Equator, the Prime Meridian crosses the United Kingdom (at Greenwich), France and Spain, and the Arctic Ocean borders the continent on the north. Statement 3 is incorrect: the Tropic of Cancer (23.5° N) runs through northern Africa, well south of mainland Spain, whose southern tip is at about 36° N. Statement 5 is incorrect: the Mediterranean Sea separates Europe from Africa, while the Red Sea lies between Africa and Asia."
+  }
+ },
+ {
+  "id": "WG-03-045",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. यूरोप की मुख्य भूमि का सबसे पश्चिमी बिंदु काबो दा रोका (Cabo da Roca) स्पेन में है।\n2. यूरोप की मुख्य भूमि का सबसे दक्षिणी बिंदु पुंटा दे तारिफा (Punta de Tarifa) स्पेन में है।\n3. यूरोप की मुख्य भूमि का सबसे उत्तरी बिंदु केप नॉर्डकिन (Cape Nordkinn) फिनलैंड में है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. Cabo da Roca, the westernmost point of mainland Europe, is in Spain.\n2. Punta de Tarifa, the southernmost point of mainland Europe, is in Spain.\n3. Cape Nordkinn, the northernmost point of mainland Europe, is in Finland.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 गलत है: काबो दा रोका यूरोप की मुख्य भूमि का सबसे पश्चिमी बिंदु है, पर यह पुर्तगाल में लिस्बन के निकट है। कथन 2 सही है: दक्षिणी स्पेन का पुंटा दे तारिफा जिब्राल्टर जलडमरूमध्य के पार मोरक्को के सामने स्थित है। कथन 3 गलत है: केप नॉर्डकिन नॉर्वे में है; फिनलैंड का आर्कटिक महासागर पर कोई तट नहीं है।",
+   "en": "Statement 1 is incorrect: Cabo da Roca is the westernmost point of mainland Europe, but it is in Portugal, near Lisbon. Statement 2 is correct: Punta de Tarifa, in southern Spain, faces Morocco across the Strait of Gibraltar. Statement 3 is incorrect: Cape Nordkinn is in Norway; Finland has no coast on the Arctic Ocean."
+  }
+ },
+ {
+  "id": "WG-03-046",
+  "q": {
+   "hi": "निम्नलिखित में से किस देश की स्थल सीमा इटली और हंगरी दोनों से लगती है?",
+   "en": "Which one of the following countries shares a land border with both Italy and Hungary?"
+  },
+  "o": [
+   {
+    "hi": "क्रोएशिया",
+    "en": "Croatia"
+   },
+   {
+    "hi": "स्विट्ज़रलैंड",
+    "en": "Switzerland"
+   },
+   {
+    "hi": "स्लोवेनिया",
+    "en": "Slovenia"
+   },
+   {
+    "hi": "स्लोवाकिया",
+    "en": "Slovakia"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "स्लोवेनिया के पश्चिम में इटली, उत्तर में ऑस्ट्रिया, उत्तर-पूर्व में हंगरी तथा दक्षिण और पूर्व में क्रोएशिया है। क्रोएशिया और स्लोवाकिया की सीमा हंगरी से लगती है पर इटली से नहीं, जबकि स्विट्ज़रलैंड की सीमा इटली से लगती है पर हंगरी से नहीं।",
+   "en": "Slovenia touches Italy on the west, Austria on the north, Hungary on the north-east and Croatia on the south and east. Croatia and Slovakia touch Hungary but not Italy, while Switzerland touches Italy but not Hungary."
+  }
+ },
+ {
+  "id": "WG-03-047",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. रोमानिया की स्थल सीमा सर्बिया से लगती है।\n2. मोल्दोवा रोमानिया और यूक्रेन के बीच स्थित है।\n3. हंगरी की स्थल सीमा बुल्गारिया से लगती है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements:\n1. Romania shares a land border with Serbia.\n2. Moldova lies between Romania and Ukraine.\n3. Hungary shares a land border with Bulgaria.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 3 गलत है: मध्य यूरोप के हंगरी और बाल्कन क्षेत्र के बुल्गारिया की सीमा आपस में नहीं मिलती; इनके बीच रोमानिया और सर्बिया स्थित हैं। कथन 1 सही है: सर्बिया रोमानिया के दक्षिण-पश्चिम में स्थित है। कथन 2 सही है: पूर्वी यूरोप के मोल्दोवा के पश्चिम में रोमानिया और शेष ओर यूक्रेन है।",
+   "en": "Statement 3 is incorrect: Hungary, in central Europe, and Bulgaria, in the Balkan region, do not touch; Romania and Serbia lie between them. Statement 1 is correct: Serbia lies to the south-west of Romania. Statement 2 is correct: Moldova, in eastern Europe, has Romania on its west and Ukraine on its other sides."
+  }
+ },
+ {
+  "id": "WG-03-048",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. डेनमार्क की राजधानी कोपेनहेगन मुख्यतः ज़ीलैंड (Zealand) द्वीप पर स्थित है।\n2. स्वीडन की राजधानी स्टॉकहोम आंशिक रूप से उन द्वीपों पर बसी है जहाँ मालारेन झील (Malaren) बाल्टिक सागर से मिलती है।\n3. नॉर्वे की राजधानी ओस्लो देश के दक्षिण-पूर्वी तट पर एक फियोर्ड के शीर्ष पर स्थित है।\n4. पुर्तगाल की राजधानी लिस्बन टैगस नदी (Tagus) के मुहाने के निकट स्थित है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. Copenhagen, the capital of Denmark, lies mainly on the island of Zealand.\n2. Stockholm, the capital of Sweden, is built partly on islands where Lake Malaren meets the Baltic Sea.\n3. Oslo, the capital of Norway, lies at the head of a fjord on the country's south-eastern coast.\n4. Lisbon, the capital of Portugal, stands near the mouth of the Tagus River.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "चारों कथन सही हैं और चारों राजधानियाँ बंदरगाह भी हैं। कोपेनहेगन ज़ीलैंड द्वीप पर है और इसका एक भाग छोटे अमागेर (Amager) द्वीप पर है; स्टॉकहोम मालारेन झील और बाल्टिक सागर के बीच कई द्वीपों पर फैला है; ओस्लो, ओस्लो फियोर्ड के उत्तरी सिरे पर है; और लिस्बन टैगस नदी के ज्वारनदमुख पर है, जो अटलांटिक महासागर में खुलता है।",
+   "en": "All four statements are correct, and all four capitals are ports. Copenhagen stands on Zealand, with a part on the small island of Amager; Stockholm spreads over several islands between Lake Malaren and the Baltic Sea; Oslo is at the northern end of the Oslo Fjord; and Lisbon is on the Tagus estuary, which opens to the Atlantic Ocean."
+  }
+ },
+ {
+  "id": "WG-03-049",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. ग्रेट ब्रिटेन द्वीप के पूर्वी भाग में पश्चिमी भाग की तुलना में अधिक वर्षा होती है।\n2. स्पेन के मध्य पठार में उत्तर-पश्चिमी तट के गैलिसिया (Galicia) की तुलना में अधिक वर्षा होती है।\n3. नॉर्वे का पश्चिमी तट ओस्लो के आसपास के क्षेत्र से अधिक आर्द्र है, क्योंकि वह पछुआ पवनों के सामने पड़ता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. On the island of Great Britain, the eastern side receives more rain than the western side.\n2. The central plateau of Spain receives more rain than Galicia on the north-western coast.\n3. The western coast of Norway is wetter than the area around Oslo, as it faces the westerlies.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 गलत है: अटलांटिक महासागर से आने वाली पछुआ पवनें अधिकांश वर्षा पश्चिमी उच्चभूमि पर कर देती हैं, इसलिए पूर्वी इंग्लैंड अपेक्षाकृत शुष्क है। कथन 2 गलत है: अटलांटिक की ओर खुला गैलिसिया स्पेन के सर्वाधिक वर्षा वाले भागों में है, जबकि घिरा हुआ मध्य पठार शुष्क है। कथन 3 सही है: नॉर्वे के पवनाभिमुखी पश्चिमी तट पर, जैसे बर्गन में, भारी पर्वतीय वर्षा होती है, जबकि ओस्लो पर्वतों के पवनविमुखी भाग में है।",
+   "en": "Statement 1 is incorrect: the westerlies from the Atlantic Ocean drop most of their rain on the western highlands, so eastern England is the drier side. Statement 2 is incorrect: Galicia, open to the Atlantic, is among the wettest parts of Spain, while the enclosed central plateau is dry. Statement 3 is correct: the windward western coast of Norway, as at Bergen, gets heavy relief rain, while Oslo lies on the leeward side of the mountains."
+  }
+ },
+ {
+  "id": "WG-03-050",
+  "q": {
+   "hi": "निम्नलिखित में से किस देश के तट उत्तरी सागर और बाल्टिक सागर दोनों पर हैं?",
+   "en": "Which one of the following countries has coasts on both the North Sea and the Baltic Sea?"
+  },
+  "o": [
+   {
+    "hi": "जर्मनी",
+    "en": "Germany"
+   },
+   {
+    "hi": "पोलैंड",
+    "en": "Poland"
+   },
+   {
+    "hi": "बेल्जियम",
+    "en": "Belgium"
+   },
+   {
+    "hi": "फिनलैंड",
+    "en": "Finland"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "जर्मनी के उत्तर-पश्चिम में उत्तरी सागर का तट और उत्तर-पूर्व में बाल्टिक सागर का तट है तथा दोनों के बीच जटलैंड प्रायद्वीप है। पोलैंड और फिनलैंड के तट केवल बाल्टिक सागर पर तथा बेल्जियम का तट केवल उत्तरी सागर पर है।",
+   "en": "Germany has a North Sea coast in the north-west and a Baltic Sea coast in the north-east, with the Jutland Peninsula between them. Poland and Finland have coasts only on the Baltic Sea, and Belgium only on the North Sea."
+  }
+ }
+]

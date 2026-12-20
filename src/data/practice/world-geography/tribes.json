@@ -1,0 +1,1502 @@
+[
+ {
+  "id": "WG-09-001",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. तुआरेग (Tuareg) नाइजर, माली और अल्जीरिया जैसे देशों के सहारा और साहेल क्षेत्र में रहते हैं।\n2. तुआरेग परंपरा में चेहरे को आवरण से पुरुष नहीं, बल्कि महिलाएँ ढकती हैं।\n3. तुआरेग भाषा बर्बर (Berber) वर्ग की है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The Tuareg live in the Sahara and Sahel, in countries such as Niger, Mali and Algeria.\n2. In Tuareg tradition, it is the women and not the men who cover the face with a veil.\n3. The Tuareg language belongs to the Berber group.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: तुआरेग अफ्रीका के सहारा और साहेल के पारंपरिक चलवासी पशुपालक और काफिला-व्यापारी हैं। कथन 2 गलत है: तुआरेग परंपरा में वयस्क पुरुष चेहरा ढकने वाली पगड़ी-आवरण पहनते हैं, जबकि महिलाएँ सामान्यतः चेहरा नहीं ढकतीं। कथन 3 सही है: उनकी भाषा अफ्रो-एशियाई परिवार के बर्बर वर्ग की है।",
+   "en": "Statement 1 is correct: the Tuareg are traditionally nomadic herders and caravan traders of the Sahara and Sahel in Africa. Statement 2 is incorrect: in Tuareg tradition adult men wear the turban-veil that covers the face, while women generally do not veil the face. Statement 3 is correct: their language belongs to the Berber group of the Afro-Asiatic family."
+  }
+ },
+ {
+  "id": "WG-09-002",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n1. नेनेट्स (Nenets) : उत्तर-पश्चिमी साइबेरिया का यमाल प्रायद्वीप क्षेत्र\n2. चुक्ची (Chukchi) : उत्तर-पश्चिमी रूस का कोला प्रायद्वीप\n3. याकूत (Yakut/सखा) : साइबेरिया का लीना नदी बेसिन\n4. आइनू (Ainu) : जापान का होक्काइडो द्वीप\nउपर्युक्त में से कौन-से युग्म सही सुमेलित हैं?",
+   "en": "Consider the following pairs:\n1. Nenets : Yamal Peninsula region of north-western Siberia\n2. Chukchi : Kola Peninsula of north-western Russia\n3. Yakut (Sakha) : Lena River basin of Siberia\n4. Ainu : Hokkaido island of Japan\nWhich of the pairs given above are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "युग्म 1, 3 और 4 सही हैं: नेनेट्स उत्तर-पश्चिमी साइबेरिया (रूस) के टुंड्रा में, याकूत पूर्वी साइबेरिया (रूस) के लीना बेसिन में रहते हैं तथा आइनू उत्तरी जापान के होक्काइडो के मूल निवासी हैं। युग्म 2 गलत है: चुक्ची लोग बेरिंग जलडमरूमध्य के पास रूस के सुदूर उत्तर-पूर्वी छोर पर चुक्ची प्रायद्वीप में रहते हैं; कोला प्रायद्वीप के मूल निवासी सामी हैं।",
+   "en": "Pairs 1, 3 and 4 are correctly matched: the Nenets live in the tundra of north-western Siberia (Russia), the Yakut in the Lena basin of eastern Siberia (Russia), and the Ainu are indigenous to Hokkaido in northern Japan. Pair 2 is incorrect: the Chukchi live on the Chukchi Peninsula at the far north-eastern end of Russia, near the Bering Strait; the indigenous people of the Kola Peninsula are the Sami."
+  }
+ },
+ {
+  "id": "WG-09-003",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. दयाक (Dayak) न्यूजीलैंड के मूल निवासी हैं।\n2. अनेक दयाक समूह पारंपरिक रूप से स्थानांतरी कृषि द्वारा पहाड़ी धान उगाते थे।\n3. इबान (Iban) दयाक समूहों में से एक है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements:\n1. The Dayak are the indigenous people of New Zealand.\n2. Many Dayak groups traditionally grew hill rice by shifting cultivation.\n3. The Iban are one of the Dayak groups.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 गलत है: दयाक दक्षिण-पूर्व एशिया के बोर्नियो द्वीप के मूल निवासी हैं, जो इंडोनेशिया, मलेशिया और ब्रुनेई में बँटा है; न्यूजीलैंड के मूल निवासी माओरी हैं। कथन 2 सही है: वन के टुकड़े साफ कर पहाड़ी धान उगाया जाता और फिर भूमि परती छोड़ दी जाती थी। कथन 3 सही है: इबान मुख्यतः बोर्नियो के मलेशियाई भाग सारावाक में रहते हैं।",
+   "en": "Statement 1 is incorrect: the Dayak are indigenous to the island of Borneo in South-East Asia, which is shared by Indonesia, Malaysia and Brunei; the indigenous people of New Zealand are the Maori. Statement 2 is correct: forest plots were cleared, used for hill rice and then left fallow. Statement 3 is correct: the Iban live mainly in Sarawak, the Malaysian part of Borneo."
+  }
+ },
+ {
+  "id": "WG-09-004",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n1. यर्ट (Yurt) : किरगिज़\n2. होगन (Hogan) : नवाहो\n3. इग्लू : मसाई\n4. लॉन्गहाउस (लंबा सामुदायिक घर) : दयाक\n5. बकरी के काले बालों का तंबू : बद्दू\nउपर्युक्त में से कौन-से युग्म सही सुमेलित हैं?",
+   "en": "Consider the following pairs:\n1. Yurt : Kirghiz\n2. Hogan : Navajo\n3. Igloo : Masai\n4. Longhouse : Dayak\n5. Black goat-hair tent : Bedouin\nWhich of the pairs given above are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "1, 2, 3, 4 और 5",
+    "en": "1, 2, 3, 4 and 5"
+   },
+   {
+    "hi": "केवल 3, 4 और 5",
+    "en": "3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 2, 4 और 5",
+    "en": "1, 2, 4 and 5 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "युग्म 1, 2, 4 और 5 सही हैं: नमदे से ढका यर्ट मध्य एशिया के किरगिज़ का, मिट्टी से ढका होगन दक्षिण-पश्चिमी अमेरिका (USA) के नवाहो का, ऊँचे खंभों पर बना लॉन्गहाउस दक्षिण-पूर्व एशिया के बोर्नियो के दयाक का और बकरी के बालों से बुना तंबू अरब के बद्दू लोगों का पारंपरिक आवास है। युग्म 3 गलत है: इग्लू आर्कटिक के इनुइट से संबंधित है, जबकि केन्या और तंजानिया के मसाई पारंपरिक रूप से टहनियों, मिट्टी और गोबर की नीची झोपड़ियाँ बनाते थे।",
+   "en": "Pairs 1, 2, 4 and 5 are correctly matched: the felt-covered yurt belongs to the Kirghiz of Central Asia, the earth-covered hogan to the Navajo of the south-western USA, the raised longhouse to the Dayak of Borneo in South-East Asia, and the woven goat-hair tent to the Bedouin of Arabia. Pair 3 is incorrect: the igloo is linked with the Inuit of the Arctic, while the Masai of Kenya and Tanzania traditionally built low huts of branches, mud and cow dung."
+  }
+ },
+ {
+  "id": "WG-09-005",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. सामी (Sami) लोगों का निवास क्षेत्र उत्तरी नॉर्वे, स्वीडन, फिनलैंड तथा रूस के कोला प्रायद्वीप तक फैला है।\n2. रेंडियर पालन सामी लोगों का एक पारंपरिक व्यवसाय है।\n3. सामी भाषाएँ भारोपीय (इंडो-यूरोपीय) परिवार की स्लाविक शाखा की हैं।\n4. लाव्वू (Lavvu) सामी लोगों का पारंपरिक शंक्वाकार तंबू है।\n5. सामी लोगों को पहले लैप (Lapp) कहा जाता था, जो नाम अब असम्मानजनक माना जाता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The Sami homeland extends across northern Norway, Sweden and Finland and the Kola Peninsula of Russia.\n2. Reindeer herding is a traditional occupation of the Sami.\n3. The Sami languages belong to the Slavic branch of the Indo-European family.\n4. The lavvu is a traditional conical tent of the Sami.\n5. The Sami were earlier called Lapps, a name now considered disrespectful.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "1, 2, 3, 4 और 5",
+    "en": "1, 2, 3, 4 and 5"
+   },
+   {
+    "hi": "केवल 3, 4 और 5",
+    "en": "3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2, 4 और 5",
+    "en": "1, 2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1, 2, 4 और 5 सही हैं: सामी यूरोप के सुदूर उत्तर में रहते हैं, पारंपरिक रूप से रेंडियर पालते हैं, आसानी से ले जाए जा सकने वाले लाव्वू तंबू का प्रयोग करते थे और पुराने नाम \"लैप\" को स्वीकार नहीं करते। कथन 3 गलत है: सामी भाषाएँ यूराल (Uralic) परिवार की हैं, जिसमें फिनिश भाषा भी आती है; वे स्लाविक शाखा की नहीं हैं।",
+   "en": "Statements 1, 2, 4 and 5 are correct: the Sami live in the far north of Europe, traditionally herd reindeer, used the easily moved lavvu tent, and reject the old name Lapp. Statement 3 is incorrect: the Sami languages belong to the Uralic family, to which Finnish also belongs, not to the Slavic branch."
+  }
+ },
+ {
+  "id": "WG-09-006",
+  "q": {
+   "hi": "\"अमाज़िग\" (Amazigh) नाम निम्नलिखित में से कौन-सा समुदाय स्वयं के लिए प्रयोग करता है?",
+   "en": "\"Amazigh\" is the name used for themselves by which of the following peoples?"
+  },
+  "o": [
+   {
+    "hi": "उत्तरी अफ्रीका के बर्बर",
+    "en": "Berbers of North Africa"
+   },
+   {
+    "hi": "न्यूजीलैंड के माओरी",
+    "en": "Maori of New Zealand"
+   },
+   {
+    "hi": "श्रीलंका के वेद्दा",
+    "en": "Veddas of Sri Lanka"
+   },
+   {
+    "hi": "दक्षिणी अफ्रीका के ज़ुलु",
+    "en": "Zulu of southern Africa"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "मोरक्को से मिस्र तक उत्तरी अफ्रीका के मूल निवासी बर्बर स्वयं को अमाज़िग (बहुवचन इमाज़िगेन) कहते हैं। ज़ुलु दक्षिण अफ्रीका में रहते हैं, वेद्दा दक्षिण एशिया के श्रीलंका के मूल निवासी हैं और माओरी ओशिनिया के न्यूजीलैंड के मूल निवासी हैं।",
+   "en": "The Berbers, the indigenous people of North Africa from Morocco to Egypt, call themselves Amazigh (plural Imazighen). The Zulu live in South Africa, the Veddas are an indigenous people of Sri Lanka in South Asia, and the Maori are indigenous to New Zealand in Oceania."
+  }
+ },
+ {
+  "id": "WG-09-007",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. मंगोल लोगों का गेर (Ger) लकड़ी की जालीदार दीवार पर नमदा चढ़ाकर बना गोल और सुवाह्य आवास है।\n2. घोड़ी के दूध से बना किण्वित पेय पारंपरिक मंगोल आहार का भाग है।\n3. पारंपरिक मंगोल जीवन स्टेपी घासभूमि पर पशुचारण पर आधारित था।\n4. आवास को ढकने वाला नमदा भेड़ की ऊन को दबाकर बनाया जाता है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The Mongol ger is a round, portable dwelling with a wooden lattice frame covered with felt.\n2. A fermented drink made from mare's milk is part of traditional Mongol food.\n3. Traditional Mongol life was based on herding animals on the steppe grasslands.\n4. The felt used to cover the dwelling is made by pressing sheep's wool.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "सभी चार",
+    "en": "All four"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "चारों कथन सही हैं। एशिया में मंगोलिया और उत्तरी चीन के मंगोल स्टेपी पर भेड़, बकरी, घोड़े, मवेशी और ऊँट पालते थे। उनका गेर शीघ्र खोलकर दूसरी जगह ले जाया जा सकता है, भेड़ की ऊन दबाकर बना नमदा ठंडी हवाओं से बचाता है और घोड़ी के दूध से बना किण्वित पेय (ऐराग या कुमिस) पारंपरिक ग्रीष्मकालीन पेय है।",
+   "en": "All four statements are correct. The Mongols of Mongolia and northern China in Asia herded sheep, goats, horses, cattle and camels on the steppe. Their ger can be taken down and moved quickly, its felt cover of pressed sheep's wool keeps out cold winds, and fermented mare's milk (airag or kumis) is a traditional summer drink."
+  }
+ },
+ {
+  "id": "WG-09-008",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. मसाई (Masai) मुख्यतः दक्षिणी केन्या और उत्तरी तंजानिया में रहते हैं।\n2. मसाई समाज में मवेशी पारंपरिक रूप से संपत्ति का मुख्य मापदंड हैं।\n3. मत्स्यन पारंपरिक रूप से मसाई लोगों की मुख्य आजीविका थी।\n4. मसाई लोगों की मा (Maa) भाषा नीलोटिक (Nilotic) वर्ग की है।\n5. मसाई बस्ती पारंपरिक रूप से काँटेदार टहनियों की बाड़ से घिरी होती थी।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The Masai live mainly in southern Kenya and northern Tanzania.\n2. Cattle are traditionally the main measure of wealth among the Masai.\n3. Fishing was traditionally the main livelihood of the Masai.\n4. The Maa language of the Masai belongs to the Nilotic group.\n5. A Masai homestead was traditionally enclosed by a fence of thorny branches.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2, 3 और 5",
+    "en": "1, 2, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 3, 4 और 5",
+    "en": "3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 2, 4 और 5",
+    "en": "1, 2, 4 and 5 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1, 2, 4 और 5 सही हैं: मसाई पूर्वी अफ्रीका के सवाना के पशुपालक हैं, नीलोटिक वर्ग की भाषा बोलते हैं और पशुओं को वन्यजीवों से बचाने के लिए बस्ती को काँटेदार बाड़ से घेरते थे। कथन 3 गलत है: उनकी पारंपरिक आजीविका गाय-बैल, भेड़ और बकरी पालन थी, जिसमें दूध प्रमुख भोजन था; मत्स्यन नहीं।",
+   "en": "Statements 1, 2, 4 and 5 are correct: the Masai are cattle herders of the East African savanna, speak a Nilotic language and fenced their homesteads with thorn branches to protect livestock from wild animals. Statement 3 is incorrect: their traditional livelihood was herding cattle, sheep and goats, with milk as a major food, and not fishing."
+  }
+ },
+ {
+  "id": "WG-09-009",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. फुलानी (Fulani) पश्चिम अफ्रीका की साहेल और सवाना पेटी में व्यापक रूप से फैले हैं।\n2. अनेक फुलानी पारंपरिक रूप से अपने मवेशियों के साथ वर्षा ऋतु और शुष्क ऋतु के चरागाहों के बीच आते-जाते हैं।\n3. फुलानी लोगों की भाषा अरबी की एक बोली है।\n4. अधिकांश फुलानी इस्लाम के अनुयायी हैं।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements:\n1. The Fulani are spread widely across the Sahel and savanna belt of West Africa.\n2. Many Fulani traditionally move with their cattle between wet-season and dry-season pastures.\n3. The language of the Fulani is an Arabic dialect.\n4. Most Fulani follow Islam.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1, 2 और 4 सही हैं: फुलानी अफ्रीका में सेनेगल से नाइजीरिया और उससे आगे तक रहते हैं, ऋतु के अनुसार प्रवास वाले मवेशी पालन के लिए जाने जाते हैं और अधिकांश मुस्लिम हैं। कथन 3 गलत है: उनकी भाषा फुला (फुलफुल्दे) नाइजर-कांगो परिवार की है; यह अरबी का रूप नहीं है, जो एक सामी (Semitic) भाषा है।",
+   "en": "Statements 1, 2 and 4 are correct: the Fulani live from Senegal to Nigeria and beyond in Africa, are known for cattle herding with seasonal movement, and are mostly Muslim. Statement 3 is incorrect: their language, Fula (Fulfulde), belongs to the Niger-Congo family and is not a form of Arabic, which is a Semitic language."
+  }
+ },
+ {
+  "id": "WG-09-010",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. इनुइट (Inuit, पहले एस्किमो कहलाते थे) अलास्का, कनाडा और ग्रीनलैंड के आर्कटिक क्षेत्रों के मूल निवासी हैं।\n2. इग्लू बर्फ (हिम) के खंडों से पारंपरिक रूप से बनाया जाने वाला गुंबदाकार आश्रय है।\n3. कयाक (Kayak) बर्फ पर कुत्तों द्वारा खींची जाने वाली पारंपरिक स्लेज है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The Inuit (earlier called Eskimo) are indigenous to the Arctic lands of Alaska, Canada and Greenland.\n2. The igloo is a dome-shaped shelter traditionally built from blocks of snow.\n3. The kayak is a sledge traditionally pulled by dogs over snow.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: इनुइट लोगों का निवास आर्कटिक अलास्का (अमेरिका), उत्तरी कनाडा और ग्रीनलैंड में है। कथन 2 सही है: हिम से बना इग्लू पारंपरिक रूप से शीतकालीन आश्रय था, जिसका उपयोग प्रायः शिकार यात्राओं में होता था। कथन 3 गलत है: कयाक हल्के ढाँचे पर पशु-चर्म मढ़कर बनाई जाने वाली सँकरी, ढकी हुई नाव है; कुत्तों द्वारा खींचा जाने वाला वाहन स्लेज है।",
+   "en": "Statement 1 is correct: the Inuit homeland covers Arctic Alaska (USA), northern Canada and Greenland. Statement 2 is correct: the snow igloo was traditionally a winter shelter, often used on hunting trips. Statement 3 is incorrect: the kayak is a narrow, covered boat traditionally made of animal skin stretched over a light frame; the dog-drawn vehicle is the sledge."
+  }
+ },
+ {
+  "id": "WG-09-011",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. सेमांग (Semang) मलय प्रायद्वीप के वर्षावनों में रहते हैं।\n2. सेमांग लोगों की भाषाएँ ऑस्ट्रोएशियाई (Austroasiatic) परिवार की हैं।\n3. सेमांग पारंपरिक रूप से सिंचित गेहूँ की खेती से जीवनयापन करते थे।\n4. सेमांग पारंपरिक रूप से पत्तों के सरल आश्रयों का प्रयोग करते थे, जिन्हें शीघ्र बनाया और छोड़ा जा सकता था।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The Semang live in the rainforests of the Malay Peninsula.\n2. The Semang languages belong to the Austroasiatic family.\n3. The Semang traditionally lived by growing irrigated wheat.\n4. The Semang traditionally used simple leaf shelters that could be quickly built and left.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1, 2 और 4 सही हैं: सेमांग दक्षिण-पूर्व एशिया में प्रायद्वीपीय मलेशिया और दक्षिणी थाईलैंड के वनों में रहते हैं, ऑस्ट्रोएशियाई परिवार की असलियन (Aslian) शाखा की भाषाएँ बोलते हैं और पारंपरिक रूप से बार-बार पड़ाव बदलते थे, जिसके लिए पत्तों और टहनियों के हल्के आश्रय उपयुक्त थे। कथन 3 गलत है: वे पारंपरिक रूप से वनोपज संग्रह, छोटे जीवों के शिकार और मत्स्यन पर निर्भर थे तथा गेहूँ उष्ण-आर्द्र विषुवतीय वन के अनुकूल नहीं है।",
+   "en": "Statements 1, 2 and 4 are correct: the Semang live in the forests of Peninsular Malaysia and southern Thailand in South-East Asia, speak languages of the Aslian branch of the Austroasiatic family, and traditionally moved camp often, which suited light shelters of leaves and branches. Statement 3 is incorrect: they traditionally lived by gathering forest plants, hunting small animals and fishing, and wheat does not suit the hot, wet equatorial forest."
+  }
+ },
+ {
+  "id": "WG-09-012",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. इनुइट लोग सील और अन्य समुद्री स्तनधारियों के शिकार के लिए पारंपरिक रूप से हार्पून (Harpoon) का प्रयोग करते थे।\n2. टुपिक (Tupik) पत्थर से बना इनुइट लोगों का पारंपरिक शीतकालीन घर है।\n3. उमियाक (Umiak) पारंपरिक रूप से पशु-चर्म से मढ़ी बड़ी खुली नाव है।\n4. इनुइट लोगों का पारंपरिक आहार मुख्यतः ग्रीष्म ऋतु में उगाए गए अनाजों पर आधारित था।\nउपर्युक्त में से कौन-से कथन सही नहीं हैं?",
+   "en": "Consider the following statements:\n1. The Inuit traditionally used the harpoon to hunt seals and other sea mammals.\n2. The tupik is a traditional Inuit winter house built of stone.\n3. The umiak is a large open boat traditionally covered with animal skin.\n4. The traditional Inuit diet was based mainly on cereals grown in summer.\nWhich of the statements given above are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: आर्कटिक उत्तर अमेरिका में सील के शिकार का मुख्य उपकरण हार्पून था। कथन 2 गलत है: टुपिक पशु-चर्म से बना ग्रीष्मकालीन तंबू है, पत्थर का शीतकालीन घर नहीं। कथन 3 सही है: उमियाक एक व्यक्ति वाली कयाक से बड़ी होती है और लोगों तथा सामान को ढोती थी। कथन 4 गलत है: आर्कटिक टुंड्रा में फसलें नहीं उगाई जा सकतीं, इसलिए पारंपरिक आहार मुख्यतः सील, व्हेल, मछली और कैरिबू से मिलता था।",
+   "en": "Statement 1 is correct: the harpoon was the main tool for hunting seals in Arctic North America. Statement 2 is incorrect: the tupik is a summer tent made of animal skins, not a stone winter house. Statement 3 is correct: the umiak is larger than the one-person kayak and carried people and goods. Statement 4 is incorrect: crops cannot be grown in the Arctic tundra, so the traditional diet came mainly from seals, whales, fish and caribou."
+  }
+ },
+ {
+  "id": "WG-09-013",
+  "q": {
+   "hi": "पार्का (Parka), जो पारंपरिक रूप से पशु-चर्म और फर से बना टोपीदार कोट है, किस पर्यावरण के समुदायों में विकसित हुआ?",
+   "en": "The parka, a hooded coat traditionally made of animal skin and fur, developed among peoples of which environment?"
+  },
+  "o": [
+   {
+    "hi": "विषुवतीय वर्षावन",
+    "en": "Equatorial rainforest"
+   },
+   {
+    "hi": "उष्ण मरुस्थल",
+    "en": "Hot desert"
+   },
+   {
+    "hi": "आर्कटिक टुंड्रा",
+    "en": "Arctic tundra"
+   },
+   {
+    "hi": "उष्णकटिबंधीय सवाना",
+    "en": "Tropical savanna"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "पार्का का विकास उत्तर अमेरिका के इनुइट जैसे आर्कटिक समुदायों में हुआ। इसका टोप, चर्म और फर गर्म वायु को रोककर रखते हैं और बर्फीली हवा से बचाते हैं। उष्ण मरुस्थल, विषुवतीय वर्षावन और उष्णकटिबंधीय सवाना में ऐसे हल्के वस्त्र चाहिए जिनसे ऊष्मा बाहर निकल सके।",
+   "en": "The parka developed among Arctic peoples such as the Inuit of North America. Its hood, skin and fur trap warm air and stop icy wind. Hot deserts, equatorial rainforests and tropical savannas need light clothing that allows heat to escape."
+  }
+ },
+ {
+  "id": "WG-09-014",
+  "q": {
+   "hi": "ज़ुलु, शोना और स्वाहिली भाषाएँ किस भाषा वर्ग की हैं?",
+   "en": "Zulu, Shona and Swahili belong to which group of languages?"
+  },
+  "o": [
+   {
+    "hi": "सामी (Semitic)",
+    "en": "Semitic"
+   },
+   {
+    "hi": "बांटू",
+    "en": "Bantu"
+   },
+   {
+    "hi": "बर्बर",
+    "en": "Berber"
+   },
+   {
+    "hi": "तुर्की (Turkic)",
+    "en": "Turkic"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "ये तीनों बांटू भाषाएँ हैं, जो नाइजर-कांगो परिवार की बड़ी शाखा है और मध्य, पूर्वी तथा दक्षिणी अफ्रीका के बड़े भाग में बोली जाती है। सामी वर्ग में अरबी और हिब्रू आती हैं, बर्बर भाषाएँ उत्तरी अफ्रीका में तथा तुर्की वर्ग की भाषाएँ मुख्यतः तुर्किये से साइबेरिया तक बोली जाती हैं।",
+   "en": "All three are Bantu languages, a large branch of the Niger-Congo family spoken over much of central, eastern and southern Africa. Semitic languages include Arabic and Hebrew, Berber languages are spoken in North Africa, and Turkic languages are spoken mainly from Türkiye to Siberia."
+  }
+ },
+ {
+  "id": "WG-09-015",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. किरगिज़ भाषा सामी (Semitic) वर्ग की है।\n2. किरगिज़ लोगों का पारंपरिक निवास क्षेत्र मध्य एशिया की तिएन शान और पामीर उच्चभूमि में है।\n3. किरगिज़ पशुपालक पारंपरिक रूप से अपने पशुओं को शीत ऋतु में ऊँचे पर्वतीय चरागाहों पर और ग्रीष्म ऋतु में घाटियों में रखते थे।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. The Kirghiz language belongs to the Semitic group.\n2. The traditional homeland of the Kirghiz lies in the Tien Shan and Pamir highlands of Central Asia.\n3. Kirghiz herders traditionally kept their animals on high mountain pastures in winter and in the valleys in summer.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 गलत है: किरगिज़ एक तुर्की (Turkic) भाषा है; सामी वर्ग के उदाहरण अरबी और हिब्रू हैं। कथन 2 सही है: किरगिज़ मुख्यतः किर्गिज़स्तान और मध्य एशिया के निकटवर्ती पर्वतीय क्षेत्रों में रहते हैं। कथन 3 गलत है: क्रम उल्टा है; वे ग्रीष्म में, बर्फ पिघलने पर, ऊँचे चरागाहों का उपयोग करते और शीत ऋतु में सुरक्षित घाटियों में लौट आते थे।",
+   "en": "Statement 1 is incorrect: Kirghiz is a Turkic language; Arabic and Hebrew are examples of Semitic languages. Statement 2 is correct: the Kirghiz live mainly in Kyrgyzstan and adjoining mountain lands of Central Asia. Statement 3 is incorrect: the order is reversed; they used high pastures in summer, when the snow had melted, and returned to sheltered valleys for the winter."
+  }
+ },
+ {
+  "id": "WG-09-016",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. बद्दू (Bedouin) दक्षिण-पश्चिम एशिया और उत्तरी अफ्रीका के मरुस्थलों के पारंपरिक अरबी-भाषी चलवासी हैं।\n2. ऊँट उन्हें पारंपरिक रूप से परिवहन, दूध और बाल देता था।\n3. वे पारंपरिक रूप से वर्षा ऋतु में हिम के घरों में रहते थे।\n4. उनका नाम मरुस्थल में रहने से संबंधित अरबी शब्द से बना है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The Bedouin are traditionally Arabic-speaking nomads of the deserts of South-West Asia and North Africa.\n2. The camel traditionally gave them transport, milk and hair.\n3. They traditionally lived in snow houses during the rainy season.\n4. Their name comes from an Arabic word linked with living in the desert.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: बद्दू अरब प्रायद्वीप तथा एशिया और अफ्रीका के निकटवर्ती मरुस्थलीय क्षेत्रों में रहते हैं। कथन 2 सही है: ऊँट लंबे जलविहीन क्षेत्र पार कर सकता है और उनका सबसे मूल्यवान पशु था। कथन 3 गलत है: वे पारंपरिक रूप से आसानी से ले जाए जा सकने वाले तंबुओं में रहते थे; हिम के घर आर्कटिक क्षेत्र से संबंधित हैं। कथन 4 सही है: यह नाम मरुस्थलवासी के अर्थ वाले अरबी शब्द से बना है।",
+   "en": "Statement 1 is correct: the Bedouin live in the Arabian Peninsula and neighbouring desert lands of Asia and Africa. Statement 2 is correct: the camel can cross long waterless stretches and was their most valued animal. Statement 3 is incorrect: they traditionally lived in easily moved tents; snow houses belong to the Arctic. Statement 4 is correct: the name comes from an Arabic word for a dweller of the desert."
+  }
+ },
+ {
+  "id": "WG-09-017",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. आइनू पारंपरिक रूप से मत्स्यन, आखेट और संग्रहण पर निर्भर थे और सैल्मन मछली उनका महत्वपूर्ण भोजन थी।\n2. आइनू भाषा चीनी भाषा की एक बोली है।\n3. आइनू लोगों के पारंपरिक धार्मिक अनुष्ठानों में भालू का विशेष स्थान था।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The Ainu traditionally lived by fishing, hunting and gathering, with salmon as an important food.\n2. The Ainu language is a dialect of Chinese.\n3. The bear had a special place in the traditional religious ceremonies of the Ainu.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "कोई नहीं",
+    "en": "None"
+   },
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "सभी तीन",
+    "en": "All three"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 सही है: उत्तरी जापान (एशिया) के आइनू अपने ठंडे प्रदेश की समृद्ध नदियों, वनों और तटों का उपयोग करते थे। कथन 2 गलत है: आइनू एक स्वतंत्र भाषा है, जिसका चीनी या किसी अन्य भाषा से संबंध सिद्ध नहीं है। कथन 3 सही है: एक प्रमुख अनुष्ठान में भालू को अतिथि-आत्मा के रूप में सम्मान दिया जाता था। अतः दो कथन सही हैं।",
+   "en": "Statement 1 is correct: the Ainu of northern Japan (Asia) used the rich rivers, forests and coasts of their cool homeland. Statement 2 is incorrect: Ainu is a separate language with no proven relation to Chinese or any other language. Statement 3 is correct: the bear was honoured as a visiting spirit in a major ceremony. So two statements are correct."
+  }
+ },
+ {
+  "id": "WG-09-018",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. टुंड्रा के आंतरिक भाग के चुक्ची पारंपरिक रूप से रेंडियर पालते थे।\n2. तटीय चुक्ची पारंपरिक रूप से समुद्री स्तनधारियों का शिकार करते थे।\n3. चुक्ची लोगों का पारंपरिक आवास यारंगा (Yaranga) धूप में सुखाई कच्ची ईंटों का घर है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The inland Chukchi of the tundra traditionally herded reindeer.\n2. The coastal Chukchi traditionally hunted sea mammals.\n3. The yaranga, a traditional Chukchi dwelling, is a house of sun-dried mud bricks.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "कोई नहीं",
+    "en": "None"
+   },
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "सभी तीन",
+    "en": "All three"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 और 2 सही हैं: उत्तर-पूर्वी रूस (एशिया) के चुक्ची पारंपरिक रूप से आंतरिक भाग के रेंडियर पालकों तथा वालरस, सील और व्हेल का शिकार करने वाले तटीय समूहों में बँटे थे। कथन 3 गलत है: यारंगा लकड़ी के ढाँचे पर पशुओं की खाल, मुख्यतः रेंडियर की खाल, मढ़कर बनाया गया तंबू है। अतः दो कथन सही हैं।",
+   "en": "Statements 1 and 2 are correct: the Chukchi of north-eastern Russia (Asia) were traditionally divided into inland reindeer herders and coastal hunters of walrus, seal and whale. Statement 3 is incorrect: the yaranga is a tent with a wooden frame covered by animal skins, chiefly reindeer hides. So two statements are correct."
+  }
+ },
+ {
+  "id": "WG-09-019",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. बुशमैन (सान/San) दक्षिणी अफ्रीका के कालाहारी मरुस्थल और उसके आसपास रहते हैं।\n2. वे पारंपरिक रूप से नहरी सिंचाई से चावल की स्थायी खेती करते थे।\n3. उनकी भाषाएँ \"क्लिक\" ध्वनियों के लिए जानी जाती हैं।\n4. वे पारंपरिक रूप से धनुष और विष-बुझे तीरों से शिकार करते थे।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The Bushmen (San) live in and around the Kalahari Desert of southern Africa.\n2. They traditionally practised settled rice farming with canal irrigation.\n3. Their languages are noted for click sounds.\n4. They traditionally hunted with bows and poisoned arrows.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: सान लोग मुख्यतः बोत्सवाना, नामीबिया और दक्षिण अफ्रीका में, कालाहारी और उसके आसपास रहते हैं। कथन 2 गलत है: वे पारंपरिक रूप से आखेटक-संग्राहक थे, जो कंद, फल और खरबूजे एकत्र करते थे; वे सिंचित चावल की खेती नहीं करते थे। कथन 3 सही है: क्लिक व्यंजन उनकी भाषाओं की प्रसिद्ध विशेषता हैं। कथन 4 सही है: हल्के धनुष और विष-बुझे तीर उनके विशिष्ट शिकार-उपकरण थे।",
+   "en": "Statement 1 is correct: the San live mainly in Botswana, Namibia and South Africa, in and around the Kalahari. Statement 2 is incorrect: they were traditionally hunter-gatherers who collected roots, fruits and melons and did not practise irrigated rice farming. Statement 3 is correct: click consonants are a well-known feature of their languages. Statement 4 is correct: light bows with poisoned arrows were their typical hunting weapons."
+  }
+ },
+ {
+  "id": "WG-09-020",
+  "q": {
+   "hi": "हिम्बा (Himba) समुदाय पारंपरिक रूप से मवेशी पालन तथा त्वचा और बालों पर लाल गेरू का लेप लगाने के लिए जाना जाता है। यह मुख्यतः किस देश के शुष्क उत्तर-पश्चिमी भाग में रहता है?",
+   "en": "The Himba, a people traditionally known for cattle herding and for the red-ochre paste they apply to skin and hair, live mainly in the dry north-west of which country?"
+  },
+  "o": [
+   {
+    "hi": "मिस्र",
+    "en": "Egypt"
+   },
+   {
+    "hi": "नामीबिया",
+    "en": "Namibia"
+   },
+   {
+    "hi": "केन्या",
+    "en": "Kenya"
+   },
+   {
+    "hi": "घाना",
+    "en": "Ghana"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "हिम्बा मुख्यतः दक्षिणी अफ्रीका के देश नामीबिया के उत्तर-पश्चिमी कुनेने (Kunene) क्षेत्र में रहते हैं और कुछ सीमा पार अंगोला में भी। मक्खन की वसा और लाल गेरू का लेप गर्म, शुष्क जलवायु में त्वचा की रक्षा करता है। मिस्र उत्तर-पूर्वी अफ्रीका में, घाना पश्चिम अफ्रीका में और केन्या पूर्वी अफ्रीका में है; इनमें से कोई भी हिम्बा लोगों का निवास क्षेत्र नहीं है।",
+   "en": "The Himba live mainly in the Kunene region of north-western Namibia in southern Africa, and some live across the border in Angola. Their paste of butterfat and red ochre protects the skin in the hot, dry climate. Egypt lies in north-eastern Africa, Ghana in West Africa and Kenya in East Africa, and none of them is the Himba homeland."
+  }
+ },
+ {
+  "id": "WG-09-021",
+  "q": {
+   "hi": "निम्नलिखित में से कौन-सा समुदाय शुष्क पर्यावरण में जीवित रहने के लिए पारंपरिक रूप से शुतुरमुर्ग के अंडों के खोल में पीने का पानी संचित करता था?",
+   "en": "Which of the following peoples traditionally stored drinking water in ostrich eggshells to survive in a dry environment?"
+  },
+  "o": [
+   {
+    "hi": "बुशमैन (सान)",
+    "en": "Bushmen (San)"
+   },
+   {
+    "hi": "पिग्मी",
+    "en": "Pygmies"
+   },
+   {
+    "hi": "सामी",
+    "en": "Sami"
+   },
+   {
+    "hi": "दयाक",
+    "en": "Dayak"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "दक्षिणी अफ्रीका के कालाहारी के सान लोग शुतुरमुर्ग के अंडों के खोल में पानी भरकर उन्हें प्रायः भूमि में दबा देते थे, ताकि शुष्क ऋतु में काम आए। मध्य अफ्रीका के पिग्मी और बोर्नियो (दक्षिण-पूर्व एशिया) के दयाक आर्द्र विषुवतीय वनों में रहते हैं तथा सामी ठंडे उत्तरी यूरोप में, जहाँ शुतुरमुर्ग नहीं पाया जाता।",
+   "en": "The San of the Kalahari in southern Africa filled ostrich eggshells with water and often buried them for use in the dry season. The Pygmies of Central Africa and the Dayak of Borneo (South-East Asia) live in wet equatorial forests, and the Sami live in cold northern Europe, where the ostrich is not found."
+  }
+ },
+ {
+  "id": "WG-09-022",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. अफ्रीका के पिग्मी (Pygmy) समुदाय मुख्यतः कांगो बेसिन के विषुवतीय वनों में रहते हैं।\n2. वे पड़ोसी समुदायों से काफी अधिक औसत कद के लिए जाने जाते हैं।\n3. म्बूती (Mbuti) इतूरी वन (Ituri) का एक पिग्मी समूह है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The Pygmy peoples of Africa live mainly in the equatorial forests of the Congo Basin.\n2. They are known for an average body height well above that of neighbouring peoples.\n3. The Mbuti are a Pygmy group of the Ituri forest.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 सही है: ये वनवासी समुदाय मध्य अफ्रीका के कांगो बेसिन में रहते हैं और पारंपरिक रूप से आखेटक-संग्राहक थे। कथन 2 गलत है: वे कम औसत कद के लिए जाने जाते हैं, अधिक कद के लिए नहीं। कथन 3 सही है: म्बूती लोगों का इतूरी वन कांगो लोकतांत्रिक गणराज्य के उत्तर-पूर्व में है।",
+   "en": "Statement 1 is correct: these forest peoples live in the Congo Basin of Central Africa, where they were traditionally hunter-gatherers. Statement 2 is incorrect: they are known for a short average height, not a tall one. Statement 3 is correct: the Ituri forest of the Mbuti lies in the north-east of the Democratic Republic of the Congo."
+  }
+ },
+ {
+  "id": "WG-09-023",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n1. शोना (Shona) : जिम्बाब्वे\n2. अम्हारा (Amhara) : इथियोपिया\n3. अशांति (Ashanti) : घाना\n4. योरूबा (Yoruba) : मेडागास्कर\n5. इग्बो (Igbo) : मोरक्को\nउपर्युक्त में से कौन-से युग्म सही सुमेलित नहीं हैं?",
+   "en": "Consider the following pairs:\n1. Shona : Zimbabwe\n2. Amhara : Ethiopia\n3. Ashanti : Ghana\n4. Yoruba : Madagascar\n5. Igbo : Morocco\nWhich of the pairs given above are NOT correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 3 और 5",
+    "en": "3 and 5 only"
+   },
+   {
+    "hi": "केवल 4 और 5",
+    "en": "4 and 5 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "युग्म 4 और 5 सही सुमेलित नहीं हैं: योरूबा मुख्यतः दक्षिण-पश्चिमी नाइजीरिया और बेनिन में तथा इग्बो दक्षिण-पूर्वी नाइजीरिया में रहते हैं; ये सभी पश्चिम अफ्रीका में हैं। युग्म 1 सही है: शोना दक्षिणी अफ्रीका के जिम्बाब्वे का प्रमुख समुदाय है। युग्म 2 सही है: अम्हारा पूर्वी अफ्रीका के इथियोपिया की उच्चभूमि में रहते हैं। युग्म 3 सही है: अशांति (असांते) पश्चिम अफ्रीका के घाना में रहते हैं।",
+   "en": "Pairs 4 and 5 are not correctly matched: the Yoruba live mainly in south-western Nigeria and Benin, and the Igbo in south-eastern Nigeria, all in West Africa. Pair 1 is correct: the Shona are the main people of Zimbabwe in southern Africa. Pair 2 is correct: the Amhara live in the highlands of Ethiopia in eastern Africa. Pair 3 is correct: the Ashanti (Asante) live in Ghana in West Africa."
+  }
+ },
+ {
+  "id": "WG-09-024",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. याकूत (सखा) भाषा तुर्की (Turkic) वर्ग की है।\n2. अपने क्षेत्र की कठोर शीत ऋतु के बावजूद याकूत लोग पारंपरिक रूप से घोड़े और मवेशी पालते थे।\n3. घोड़ी के दूध से बना किण्वित पेय कुमिस (Kumis) पारंपरिक याकूत आहार का भाग है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The Yakut (Sakha) language belongs to the Turkic group.\n2. The Yakut traditionally raised horses and cattle in spite of the severe winter of their homeland.\n3. Kumis, a drink of fermented mare's milk, is part of traditional Yakut food.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "तीनों कथन सही हैं। याकूत लोग अधिकांश अन्य तुर्की समुदायों से दूर पूर्वी साइबेरिया में रहते हुए भी तुर्की वर्ग की भाषा बोलते हैं। वे कठोर ठंड सहने वाले घोड़ों और मवेशियों के लिए जाने जाते हैं, जबकि इनसे उत्तर के समुदाय मुख्यतः रेंडियर पालते थे। कुमिस इसी अश्वपालन परंपरा से जुड़ा है, जो एशिया के स्टेपी समुदायों में भी मिलती है।",
+   "en": "All three statements are correct. The Yakut speak a Turkic language although they live in eastern Siberia, far from most other Turkic peoples. They are known for hardy horses and cattle, while peoples farther north mainly herded reindeer. Kumis comes from this horse-keeping tradition, which they share with the peoples of the Asian steppe."
+  }
+ },
+ {
+  "id": "WG-09-025",
+  "q": {
+   "hi": "एंडीज़ के समुदाय पारंपरिक रूप से आलू को \"चूनो\" (Chuño) नामक हल्के, सूखे और वर्षों तक टिकने वाले खाद्य के रूप में सुरक्षित रखते हैं। कौन-सी स्थानीय दशा इस विधि को संभव बनाती है?",
+   "en": "Andean peoples traditionally preserve potatoes as \"chuño\", a light dried food that keeps for years. Which local condition makes this method possible?"
+  },
+  "o": [
+   {
+    "hi": "लगातार भारी हिमपात",
+    "en": "Continuous heavy snowfall"
+   },
+   {
+    "hi": "हिमांक से नीचे ठंडी रातें और उनके बाद शुष्क, धूप वाले दिन",
+    "en": "Freezing nights followed by dry, sunny days"
+   },
+   {
+    "hi": "गर्म और आर्द्र दिन तथा रातें",
+    "en": "Hot and humid days and nights"
+   },
+   {
+    "hi": "वर्षभर घना कोहरा",
+    "en": "Dense fog through the year"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "दक्षिण अमेरिका में पेरू और बोलीविया के ऊँचे पठार पर शीत ऋतु की रातें हिमांक से नीचे चली जाती हैं, जबकि दिन शुष्क और धूप वाले होते हैं। आलू रात में जमते और दिन में पिघलते हैं, फिर दबाकर उनका पानी निकाला जाता और धूप में सुखाया जाता है। गर्म-आर्द्र वायु, लगातार हिमपात या कोहरे में यह प्राकृतिक हिम-शुष्कन संभव नहीं होता।",
+   "en": "On the high plateau of Peru and Bolivia in South America, winter nights fall below freezing while the days are dry and sunny. Potatoes freeze at night, thaw by day, are pressed to remove water and then dried in the sun. Hot humid air, constant snowfall or fog would not allow this natural freeze-drying."
+  }
+ },
+ {
+  "id": "WG-09-026",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. मोरक्को और अल्जीरिया में बर्बर जनसंख्या बड़ी है।\n2. बर्बर लोग उत्तरी अफ्रीका में अरबों के बाद ही पहुँचे।\n3. अल्जीरिया के काबिल (Kabyle) एक बर्बर समुदाय हैं।\n4. एटलस पर्वत के बर्बर ग्रामीण पारंपरिक रूप से खेती के साथ भेड़-बकरी पालन करते थे।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Morocco and Algeria have large Berber populations.\n2. The Berbers arrived in North Africa only after the Arabs did.\n3. The Kabyle of Algeria are a Berber people.\n4. Berber villagers of the Atlas Mountains traditionally combined farming with the rearing of sheep and goats.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1, 3 और 4 सही हैं: बर्बर समूह उत्तरी अफ्रीका में मोरक्को और अल्जीरिया के एटलस तथा अन्य उच्च क्षेत्रों में अधिक हैं, काबिल उत्तरी अल्जीरिया में रहते हैं और खेती के साथ पशुपालन उनकी पारंपरिक पर्वतीय आजीविका है। कथन 2 गलत है: बर्बर उत्तरी अफ्रीका के मूल निवासी हैं और सातवीं शताब्दी के अरब विस्तार से बहुत पहले से वहाँ रहते थे।",
+   "en": "Statements 1, 3 and 4 are correct: Berber groups are concentrated in the Atlas and other highlands of Morocco and Algeria in North Africa, the Kabyle live in northern Algeria, and mixed farming and herding is their traditional mountain livelihood. Statement 2 is incorrect: the Berbers are the indigenous people of North Africa and lived there long before the Arab expansion of the seventh century."
+  }
+ },
+ {
+  "id": "WG-09-027",
+  "q": {
+   "hi": "समुदाय और पारंपरिक आजीविका के निम्नलिखित युग्मों पर विचार कीजिए:\n1. म्यांमार और थाईलैंड के अंडमान सागर तट के मोकेन (Moken) : मत्स्यन और समुद्र से संग्रहण\n2. मध्य एशियाई स्टेपी के कज़ाख (Kazakh) : विषुवतीय वनों में स्थानांतरी कृषि\n3. उत्तरी तंजानिया के हद्ज़ा (Hadza) : आखेट और संग्रहण\n4. फिलीपींस के लूज़ोन द्वीप के इफुगाओ (Ifugao) : पहाड़ी सीढ़ीदार खेतों में धान की खेती\nउपर्युक्त में से कौन-से युग्म सही सुमेलित हैं?",
+   "en": "Consider the following pairs of people and traditional livelihood:\n1. Moken of the Andaman Sea coast of Myanmar and Thailand : fishing and gathering from the sea\n2. Kazakhs of the Central Asian steppe : shifting cultivation in equatorial forest\n3. Hadza of northern Tanzania : hunting and gathering\n4. Ifugao of Luzon in the Philippines : wet rice farming on hill terraces\nWhich of the pairs given above are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "युग्म 1, 3 और 4 सही हैं: दक्षिण-पूर्व एशिया के मोकेन पारंपरिक रूप से वर्ष के बड़े भाग में नावों पर रहते थे, पूर्वी अफ्रीका के हद्ज़ा एयासी झील (Lake Eyasi) के आसपास आखेट तथा कंद, बेर और शहद के संग्रहण पर निर्भर थे और इफुगाओ ने दक्षिण-पूर्व एशिया के लूज़ोन के पर्वतीय ढालों पर धान के सीढ़ीदार खेत बनाए। युग्म 2 गलत है: कज़ाख पारंपरिक रूप से मध्य एशिया की शुष्क घासभूमि पर घोड़े, भेड़ और ऊँट पालने वाले चलवासी पशुपालक थे, जहाँ विषुवतीय वन नहीं हैं।",
+   "en": "Pairs 1, 3 and 4 are correctly matched: the Moken of South-East Asia traditionally lived on boats for much of the year, the Hadza of East Africa lived by hunting and by gathering tubers, berries and honey around Lake Eyasi, and the Ifugao built rice terraces on the mountain slopes of Luzon in South-East Asia. Pair 2 is incorrect: the Kazakhs were traditionally nomadic herders of horses, sheep and camels on the dry grasslands of Central Asia, where there is no equatorial forest."
+  }
+ },
+ {
+  "id": "WG-09-028",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. प्यूब्लो (Pueblo) समुदाय पारंपरिक रूप से स्थायी गाँवों के बिना घूमने वाले बाइसन-शिकारी थे।\n2. बाइसन ग्रेट प्लेन्स के मूल अमेरिकियों को पारंपरिक रूप से मांस, खाल और हड्डी के औजार देता था।\n3. टीपी (Tipi) ग्रेट प्लेन्स के समुदायों का सुवाह्य शंक्वाकार तंबू है।\n4. ग्रेट प्लेन्स के समुदायों ने घोड़ों का उपयोग तभी आरंभ किया जब यूरोपीय उन्हें अमेरिका लाए।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The Pueblo peoples were traditionally wandering bison hunters without permanent villages.\n2. Bison traditionally gave the Native Americans of the Great Plains meat, skins and bone tools.\n3. The tipi is a portable conical tent of the peoples of the Great Plains.\n4. The Plains peoples began using horses only after Europeans brought them to the Americas.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 गलत है: दक्षिण-पश्चिमी संयुक्त राज्य अमेरिका के प्यूब्लो समुदाय मक्का उगाने वाले स्थायी कृषक थे, जो पत्थर और कच्ची ईंट (एडोब) के स्थायी गाँव बनाते थे। कथन 2, 3 और 4 सही हैं: उत्तर अमेरिका के ग्रेट प्लेन्स के समुदायों की अधिकांश आवश्यकताएँ बाइसन से पूरी होती थीं, खाल से ढका टीपी झुंडों के साथ ले जाया जा सकता था और अमेरिका में पहले ही विलुप्त हो चुके घोड़े स्पेनी लोगों के साथ वापस आए।",
+   "en": "Statement 1 is incorrect: the Pueblo peoples of the south-western USA were settled farmers of maize who built permanent villages of stone and adobe. Statements 2, 3 and 4 are correct: the bison supplied most needs of the Plains peoples of North America, the skin-covered tipi could be moved with the herds, and horses, which had died out earlier in the Americas, returned with the Spanish."
+  }
+ },
+ {
+  "id": "WG-09-029",
+  "q": {
+   "hi": "लैटिन अमेरिका में \"मेस्टिज़ो\" (Mestizo) शब्द पारंपरिक रूप से किस वंश के लोगों के लिए प्रयुक्त होता है?",
+   "en": "In Latin America, the term \"mestizo\" traditionally refers to people of which ancestry?"
+  },
+  "o": [
+   {
+    "hi": "पूर्णतः चीनी वंश",
+    "en": "Wholly Chinese"
+   },
+   {
+    "hi": "अरब और इनुइट का मिश्रित वंश",
+    "en": "Mixed Arab and Inuit"
+   },
+   {
+    "hi": "यूरोपीय और मूल अमेरिकी का मिश्रित वंश",
+    "en": "Mixed European and indigenous American"
+   },
+   {
+    "hi": "अफ्रीकी और पॉलिनेशियाई का मिश्रित वंश",
+    "en": "Mixed African and Polynesian"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "स्पेनी उपनिवेशीकरण के बाद यूरोपीय और मूल अमेरिकी मिश्रित वंश के लोग मेस्टिज़ो कहलाए। उत्तर अमेरिका के मैक्सिको और दक्षिण अमेरिका के कोलंबिया जैसे देशों की जनसंख्या में उनका बड़ा भाग है। सूची के अन्य वंश इस शब्द का अर्थ नहीं हैं।",
+   "en": "After Spanish colonisation, people of mixed European and indigenous American ancestry came to be called mestizos. They form a large share of the population in countries such as Mexico in North America and Colombia in South America. The other combinations listed are not what the term means."
+  }
+ },
+ {
+  "id": "WG-09-030",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. माओरी (Maori) लोगों के पूर्वज पॉलिनेशियाई समुद्र-यात्री थे, जो समुद्रगामी नौकाओं से न्यूजीलैंड पहुँचे।\n2. माओरी भाषा उसी परिवार की है जिसकी ऑस्ट्रेलिया की आदिवासी (Aboriginal) भाषाएँ हैं।\n3. हाका (Haka) माओरी लोगों का पारंपरिक आनुष्ठानिक नृत्य है।\n4. मराए (Marae) माओरी समुदाय का पारंपरिक सभा-स्थल है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The ancestors of the Maori were Polynesian voyagers who reached New Zealand in ocean-going canoes.\n2. The Maori language belongs to the same family as the Aboriginal languages of Australia.\n3. The haka is a traditional ceremonial dance of the Maori.\n4. The marae is a traditional Maori community meeting ground.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1, 3 और 4 सही हैं: माओरी ओशिनिया के न्यूजीलैंड का पॉलिनेशियाई समुदाय है, हाका आनुष्ठानिक अवसरों पर किया जाता है और मराए सामुदायिक जीवन का केंद्र है। कथन 2 गलत है: माओरी ऑस्ट्रोनेशियाई परिवार की पॉलिनेशियाई भाषा है, जिसका ऑस्ट्रेलिया की आदिवासी भाषाओं से संबंध नहीं है।",
+   "en": "Statements 1, 3 and 4 are correct: the Maori are the Polynesian people of New Zealand in Oceania, the haka is performed on ceremonial occasions, and the marae is the centre of community life. Statement 2 is incorrect: Maori is a Polynesian language of the Austronesian family, which is not related to the Aboriginal languages of Australia."
+  }
+ },
+ {
+  "id": "WG-09-031",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. मरुस्थलीय समुदायों के ढीले-ढाले वस्त्र शरीर को धूप और उड़ती रेत से बचाते हैं।\n2. हिम का घर भीतर से अपेक्षाकृत गर्म रहता है क्योंकि हिम ऊष्मा का सुचालक है।\n3. आर्द्र दक्षिण-पूर्व एशिया में खंभों पर बने घर बाढ़ और गीली भूमि से बचाव करते हैं।\n4. फर के वस्त्रों की परतें वायु को रोककर आर्कटिक समुदायों को गर्म रखती हैं।\n5. कच्ची ईंटों की मोटी दीवारें उष्ण मरुस्थल के घरों को दिन में अपेक्षाकृत ठंडा रखती हैं।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Loose, flowing clothes of desert peoples protect the body from sun and blowing sand.\n2. A snow house stays warmer inside because snow is a good conductor of heat.\n3. Houses raised on stilts in humid South-East Asia give protection from floods and damp ground.\n4. Layers of fur clothing keep Arctic peoples warm by trapping air.\n5. Thick mud-brick walls keep houses in hot deserts cooler during the day.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "केवल चार",
+    "en": "Only four"
+   },
+   {
+    "hi": "सभी पाँच",
+    "en": "All five"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 2 गलत है: हिम में बहुत-सी वायु फँसी रहती है और वह ऊष्मा का कुचालक अर्थात् अच्छा ऊष्मारोधी है, इसीलिए हिम का घर बाहर की वायु से गर्म रहता है। कथन 1, 3, 4 और 5 सही हैं: ये अफ्रीका और एशिया के उष्ण मरुस्थलों से लेकर दक्षिण-पूर्व एशिया के आर्द्र क्षेत्रों और आर्कटिक तक स्थानीय जलवायु के अनुसार वस्त्र या आवास के अनुकूलन हैं। अतः चार कथन सही हैं।",
+   "en": "Statement 2 is incorrect: snow holds much trapped air and is a poor conductor of heat, that is, a good insulator, which is why a snow house stays warmer than the air outside. Statements 1, 3, 4 and 5 are correct: each is an adaptation of dress or housing to local climate, from the hot deserts of Africa and Asia to the wet lands of South-East Asia and the Arctic. So four statements are correct."
+  }
+ },
+ {
+  "id": "WG-09-032",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. ऋतु-प्रवास (Transhumance) ग्रीष्म और शीत चरागाहों के बीच पशुचारकों और पशुओं का मौसमी आवागमन है।\n2. टुंड्रा के रेंडियर पालक ग्रीष्म में दक्षिण की ओर तथा शीत ऋतु में उत्तर की ओर जाते हैं।\n3. हिमालय के गुज्जर, बकरवाल, गद्दी और भोटिया पारंपरिक रूप से ऋतु-प्रवास करते हैं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Transhumance is the seasonal movement of herders and livestock between summer and winter pastures.\n2. Tundra reindeer herders move southward in summer and northward in winter.\n3. The Gujjar, Bakarwal, Gaddi and Bhotiya of the Himalaya traditionally practise transhumance.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: पर्वतों में इसका अर्थ प्रायः ग्रीष्म में ऊँचे चरागाह और शीत ऋतु में घाटियाँ होता है। कथन 2 गलत है: उत्तरी यूरेशिया के टुंड्रा में पशुचारक ग्रीष्म में उत्तर की ओर जाते हैं, जब वहाँ चरागाह खुलते हैं, और शीत ऋतु में दक्षिण लौटते हैं। कथन 3 सही है: दक्षिण एशिया में भारतीय हिमालय के ये समुदाय मौसमी प्रवास के मानक उदाहरण हैं।",
+   "en": "Statement 1 is correct: in mountains this usually means high pastures in summer and valleys in winter. Statement 2 is incorrect: in the tundra of northern Eurasia the herders move north in summer, when pasture opens up there, and return south in winter. Statement 3 is correct: these communities of the Indian Himalaya in South Asia are standard examples of seasonal movement."
+  }
+ },
+ {
+  "id": "WG-09-033",
+  "q": {
+   "hi": "प्रशांत द्वीपों के समुदायों की पारंपरिक समुद्र-यात्रा के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. नाविक तारों, महासागरीय तरंगों और पक्षियों की उड़ान से दिशा पहचानते थे।\n2. आउटरिगर (Outrigger), अर्थात् नाव के बगल में जुड़ा तैरता लट्ठा, नाव को स्थिर रखने में सहायक होता है।\n3. मार्शल द्वीप के छड़ी-मानचित्र (Stick charts) पर्वतों की ऊँचाई दिखाने के लिए बनाए जाते थे।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about the traditional seafaring of Pacific Island peoples:\n1. Navigators found their way by the stars, ocean swells and the flight of birds.\n2. An outrigger, a float fixed beside the hull, helps to keep a canoe steady.\n3. The stick charts of the Marshall Islands were made to show the heights of mountains.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 3 गलत है: प्रशांत महासागर के निचले प्रवाल द्वीपों वाले मार्शल द्वीप के छड़ी-मानचित्र महासागरीय तरंगों के प्रतिरूप और द्वीपों की स्थिति दिखाते थे, जिन्हें नाविक यात्रा से पहले याद कर लेते थे। कथन 1 सही है: ऐसे प्राकृतिक संकेत बिना यंत्रों के लंबी यात्राओं में मार्गदर्शन करते थे। कथन 2 सही है: आउटरिगर लहरों में सँकरी नाव के पलटने का जोखिम घटाता है।",
+   "en": "Statement 3 is incorrect: the stick charts of the Marshall Islands, low coral islands in the Pacific Ocean, showed the patterns of ocean swells and the positions of islands, and navigators memorised them before a voyage. Statement 1 is correct: such natural signs guided long voyages without instruments. Statement 2 is correct: the outrigger reduces the risk of a narrow canoe overturning in waves."
+  }
+ },
+ {
+  "id": "WG-09-034",
+  "q": {
+   "hi": "खोइखोइ (Khoikhoi) और सान दक्षिणी अफ्रीका के पड़ोसी समुदाय हैं। खोइखोइ की पारंपरिक अर्थव्यवस्था सान लोगों से मुख्यतः किस प्रकार भिन्न थी?",
+   "en": "The Khoikhoi and the San are neighbouring peoples of southern Africa. How did the traditional economy of the Khoikhoi chiefly differ from that of the San?"
+  },
+  "o": [
+   {
+    "hi": "खोइखोइ सिंचित धान उगाते थे",
+    "en": "The Khoikhoi grew irrigated rice"
+   },
+   {
+    "hi": "खोइखोइ भेड़ और मवेशी पालते थे",
+    "en": "The Khoikhoi herded sheep and cattle"
+   },
+   {
+    "hi": "खोइखोइ रबर के बागान लगाते थे",
+    "en": "The Khoikhoi planted rubber"
+   },
+   {
+    "hi": "खोइखोइ रेंडियर पालते थे",
+    "en": "The Khoikhoi herded reindeer"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "वर्तमान दक्षिण अफ्रीका और नामीबिया के खोइखोइ पारंपरिक रूप से भेड़ और मवेशी पालक थे, जबकि सान मुख्यतः आखेटक-संग्राहक थे। रेंडियर ठंडे उत्तरी प्रदेशों में रहता है तथा सिंचित धान और रबर बागान इन दोनों में से किसी के पारंपरिक जीवन का भाग नहीं थे।",
+   "en": "The Khoikhoi of present-day South Africa and Namibia were traditionally herders of sheep and cattle, while the San were mainly hunter-gatherers. Reindeer live in the cold north, and irrigated rice and rubber plantations were not part of the traditional life of either people."
+  }
+ },
+ {
+  "id": "WG-09-035",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. बूमरैंग का प्रयोग ऑस्ट्रेलिया के आदिवासी (Aboriginal) समुदाय पारंपरिक रूप से शिकार के लिए करते थे।\n2. \"ड्रीमिंग\" (Dreamtime) ऑस्ट्रेलियाई आदिवासियों की पारंपरिक मान्यताओं का केंद्र है।\n3. डिजरीडू (Didgeridoo) उत्तरी ऑस्ट्रेलिया के आदिवासियों का वायु-वाद्य है।\n4. यूरोपीय लोगों के आने से पहले ऑस्ट्रेलियाई आदिवासी भेड़ों के बड़े झुंड पालते थे।\n5. ऑस्ट्रेलियाई आदिवासी पारंपरिक रूप से मुख्यतः आखेट, मत्स्यन और संग्रहण से जीवनयापन करते थे।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements:\n1. The boomerang was traditionally used by Aboriginal peoples of Australia for hunting.\n2. The Dreaming (Dreamtime) is central to the traditional beliefs of Aboriginal Australians.\n3. The didgeridoo is a wind instrument of the Aboriginal peoples of northern Australia.\n4. Aboriginal Australians reared large flocks of sheep before Europeans arrived.\n5. Aboriginal Australians traditionally lived mainly by hunting, fishing and gathering.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 1 और 5",
+    "en": "1 and 5 only"
+   },
+   {
+    "hi": "केवल 4",
+    "en": "4 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 4 गलत है: भेड़ ऑस्ट्रेलिया की मूल प्रजाति नहीं है; इसे अठारहवीं शताब्दी के अंत में यूरोपीय बसने वाले लाए। कथन 1, 2, 3 और 5 सही हैं: ऑस्ट्रेलियाई आदिवासी पारंपरिक रूप से पूरे महाद्वीप में आखेट, मत्स्यन और संग्रहण करते थे, बूमरैंग और भाले जैसे उपकरणों का प्रयोग करते थे, \"ड्रीमिंग\" की मान्यताओं को मानते हैं और डिजरीडू ऑस्ट्रेलिया के उत्तरी भाग का वाद्य है।",
+   "en": "Statement 4 is incorrect: sheep are not native to Australia and were brought by European settlers in the late eighteenth century. Statements 1, 2, 3 and 5 are correct: Aboriginal Australians traditionally hunted, fished and gathered over the whole continent, used tools such as the boomerang and spear, follow beliefs of the Dreaming, and the didgeridoo comes from the north of Australia."
+  }
+ },
+ {
+  "id": "WG-09-036",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. सहारा और अरब के मरुस्थलों में ऊँट चलवासी पशुचारकों का महत्वपूर्ण पशु है।\n2. तिब्बत के पठार पर याक पशुचारकों का महत्वपूर्ण पशु है।\n3. आर्कटिक और उप-आर्कटिक यूरेशिया में रेंडियर पशुचारकों का महत्वपूर्ण पशु है।\n4. उष्णकटिबंधीय अफ्रीका में मसाई और फुलानी जैसे पशुचारकों के लिए गाय-बैल महत्वपूर्ण पशु हैं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Camels are important animals of nomadic herders in the Sahara and Arabian deserts.\n2. Yaks are important animals of herders on the Tibetan Plateau.\n3. Reindeer are important animals of herders in Arctic and sub-Arctic Eurasia.\n4. Cattle are important livestock of herders such as the Masai and Fulani in tropical Africa.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "चारों कथन सही हैं और प्रत्येक पशु अपने पर्यावरण के अनुकूल है। ऊँट अफ्रीका और एशिया के मरुस्थलों में लंबे सूखे को सहता है, याक एशिया के तिब्बत पठार की विरल वायु और ठंड को सहता है तथा रेंडियर उत्तरी यूरोप और साइबेरिया में बर्फ के नीचे की लाइकेन खा सकता है। गाय-बैल उष्णकटिबंधीय अफ्रीका की सवाना घास पर पनपते हैं, जहाँ केन्या-तंज़ानिया के मसाई और पश्चिम अफ्रीका के फुलानी पशुचारक हैं।",
+   "en": "All four statements are correct, and each animal suits its environment. The camel stands long dry spells in the deserts of Africa and Asia, the yak stands thin air and cold on the Tibetan Plateau in Asia, and the reindeer can feed on lichen under snow in northern Europe and Siberia. Cattle thrive on the savanna grass of tropical Africa, where the Masai of Kenya and Tanzania and the Fulani of West Africa are cattle herders."
+  }
+ },
+ {
+  "id": "WG-09-037",
+  "q": {
+   "hi": "स्पेन और फ्रांस के पश्चिमी पिरेनीज़ क्षेत्र का कौन-सा समुदाय ऐसी भाषा बोलता है जिसका किसी अन्य जीवित भाषा से संबंध ज्ञात नहीं है?",
+   "en": "Which people of the western Pyrenees region of Spain and France speak a language not known to be related to any other living language?"
+  },
+  "o": [
+   {
+    "hi": "बास्क (Basques)",
+    "en": "Basques"
+   },
+   {
+    "hi": "कैटलन (Catalans)",
+    "en": "Catalans"
+   },
+   {
+    "hi": "ब्रेटन (Bretons)",
+    "en": "Bretons"
+   },
+   {
+    "hi": "वालून (Walloons)",
+    "en": "Walloons"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "बास्क यूरोप में उत्तरी स्पेन और दक्षिण-पश्चिमी फ्रांस में रहते हैं और उनकी भाषा एक एकाकी (Isolate) भाषा है। कैटलन (उत्तर-पूर्वी स्पेन) और वालून लोगों की फ्रेंच (दक्षिणी बेल्जियम) रोमांस भाषाएँ हैं तथा ब्रेटन (उत्तर-पश्चिमी फ्रांस) केल्टिक भाषा है; इसलिए ये तीनों भारोपीय परिवार की हैं।",
+   "en": "The Basques live in northern Spain and south-western France in Europe, and their language is a language isolate. Catalan (north-eastern Spain) and the French of the Walloons (southern Belgium) are Romance languages, and Breton (north-western France) is a Celtic language, so all three belong to the Indo-European family."
+  }
+ },
+ {
+  "id": "WG-09-038",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n1. अरबी : अफ्रो-एशियाई परिवार\n2. हंगेरियाई (मग्यार) : भारोपीय परिवार\n3. मेडागास्कर की मालागासी : ऑस्ट्रोनेशियाई परिवार\n4. फ़ारसी : अफ्रो-एशियाई परिवार\n5. फिनिश : यूराल (Uralic) परिवार\nउपर्युक्त में से कौन-से युग्म सही सुमेलित नहीं हैं?",
+   "en": "Consider the following pairs:\n1. Arabic : Afro-Asiatic family\n2. Hungarian (Magyar) : Indo-European family\n3. Malagasy of Madagascar : Austronesian family\n4. Persian : Afro-Asiatic family\n5. Finnish : Uralic family\nWhich of the pairs given above are NOT correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 5",
+    "en": "2 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 5",
+    "en": "1, 3 and 5 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "युग्म 2 और 4 सही सुमेलित नहीं हैं: मध्य यूरोप की हंगेरियाई भाषा यूराल परिवार की है तथा ईरान की फ़ारसी अरबी-आधारित लिपि में लिखी जाने पर भी भारोपीय परिवार की है। युग्म 1 सही है: अरबी अफ्रो-एशियाई परिवार की सामी भाषा है। युग्म 3 सही है: दक्षिण-पूर्व एशिया से आए लोग ऑस्ट्रोनेशियाई भाषा को अफ्रीका के निकट मेडागास्कर ले गए। युग्म 5 सही है: उत्तरी यूरोप के फिनलैंड की फिनिश भाषा यूराल परिवार की है।",
+   "en": "Pairs 2 and 4 are not correctly matched: Hungarian, spoken in central Europe, belongs to the Uralic family, and Persian, spoken in Iran, belongs to the Indo-European family although it uses an Arabic-based script. Pair 1 is correct: Arabic is a Semitic language of the Afro-Asiatic family. Pair 3 is correct: settlers from South-East Asia carried an Austronesian language to Madagascar, off Africa. Pair 5 is correct: Finnish, spoken in Finland in northern Europe, is Uralic."
+  }
+ },
+ {
+  "id": "WG-09-039",
+  "q": {
+   "hi": "पारंपरिक रूप से मवेशी पालने वाले नीलोटिक समुदाय डिंका (Dinka) और नुएर (Nuer) मुख्यतः किस देश में रहते हैं?",
+   "en": "The Dinka and the Nuer, traditionally cattle-keeping Nilotic peoples, live mainly in which country?"
+  },
+  "o": [
+   {
+    "hi": "मोरक्को",
+    "en": "Morocco"
+   },
+   {
+    "hi": "दक्षिण अफ्रीका",
+    "en": "South Africa"
+   },
+   {
+    "hi": "घाना",
+    "en": "Ghana"
+   },
+   {
+    "hi": "दक्षिण सूडान",
+    "en": "South Sudan"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "डिंका और नुएर मुख्यतः उत्तर-पूर्वी अफ्रीका के दक्षिण सूडान में श्वेत नील के निकट के मैदानों और आर्द्रभूमियों में रहते हैं, जहाँ मवेशी सामाजिक जीवन का केंद्र हैं। दक्षिण अफ्रीका महाद्वीप के दक्षिणी छोर पर, मोरक्को उत्तर-पश्चिम में और घाना पश्चिमी तट पर है; इनमें से कोई भी इन समुदायों का निवास क्षेत्र नहीं है।",
+   "en": "The Dinka and Nuer live mainly in the plains and wetlands along the White Nile in South Sudan, in north-eastern Africa, where cattle are central to social life. South Africa lies at the southern end of Africa, Morocco in the north-west and Ghana on the western coast, and none of them is the homeland of these peoples."
+  }
+ },
+ {
+  "id": "WG-09-040",
+  "q": {
+   "hi": "\"गाउचो\" (Gaucho) पारंपरिक रूप से निम्नलिखित में से किससे संबंधित हैं?",
+   "en": "The \"gauchos\" are traditionally associated with which of the following?"
+  },
+  "o": [
+   {
+    "hi": "दक्षिण अमेरिका के पम्पास में पशु चराना",
+    "en": "Cattle herding on the Pampas of South America"
+   },
+   {
+    "hi": "आर्कटिक महासागर में व्हेल का शिकार",
+    "en": "Whale hunting in the Arctic Ocean"
+   },
+   {
+    "hi": "सहारा में ऊँटों के काफिले",
+    "en": "Camel caravans in the Sahara"
+   },
+   {
+    "hi": "फारस की खाड़ी में मोती निकालना",
+    "en": "Pearl diving in the Persian Gulf"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "गाउचो दक्षिण अमेरिका में अर्जेंटीना, उरुग्वे और दक्षिणी ब्राज़ील के पम्पास घास के मैदानों के कुशल घुड़सवार और पशुचारक हैं। व्हेल का शिकार आर्कटिक के तटीय समुदायों से, ऊँटों के काफिले अफ्रीका के तुआरेग जैसे समुदायों से और मोती निकालना एशिया में अरब के खाड़ी तट से संबंधित है।",
+   "en": "Gauchos are the skilled horsemen and cattle herders of the Pampas grasslands of Argentina, Uruguay and southern Brazil in South America. Whale hunting is linked with Arctic coastal peoples, camel caravans with peoples such as the Tuareg in Africa, and pearl diving with the Gulf coast of Arabia in Asia."
+  }
+ },
+ {
+  "id": "WG-09-041",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. मापुचे लोगों की भाषा मापुदुंगुन (Mapudungun) स्पेनी की एक बोली है।\n2. मापुचे लोगों ने बहुत लंबे समय तक स्पेनी शासन का प्रतिरोध किया।\n3. मापुचे लोगों का पारंपरिक घर रूका (Ruka) हिम-खंडों से बनता था।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. Mapudungun, the Mapuche language, is a dialect of Spanish.\n2. The Mapuche resisted Spanish rule for a very long period.\n3. The traditional Mapuche house, the ruka, was made of blocks of snow.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 गलत है: मापुदुंगुन एक मूल अमेरिकी भाषा है, जो स्पेनी लोगों के आने से पहले से बोली जाती थी। कथन 2 सही है: दक्षिण अमेरिका में दक्षिणी चिली और अर्जेंटीना के मापुचे स्पेनी औपनिवेशिक काल में अधिकांशतः स्वतंत्र बने रहे। कथन 3 गलत है: रूका लकड़ी के खंभों पर घास-फूस या सरकंडे की छाजन वाला घर था।",
+   "en": "Statement 1 is incorrect: Mapudungun is an indigenous American language that was spoken before the Spanish arrived. Statement 2 is correct: the Mapuche of southern Chile and Argentina in South America stayed largely independent throughout the Spanish colonial period. Statement 3 is incorrect: the ruka was a house of wooden poles covered with straw or reeds."
+  }
+ },
+ {
+  "id": "WG-09-042",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n1. मापुचे (Mapuche) : चिली और अर्जेंटीना\n2. क्वेचुआ (Quechua) : पेरू, बोलीविया और इक्वाडोर का एंडीज़ क्षेत्र\n3. इरोक्वॉय (Iroquois) : ब्राज़ील का अमेज़न बेसिन\n4. नवाहो (Navajo) : दक्षिण-पश्चिमी संयुक्त राज्य अमेरिका\n5. आयमारा (Aymara) : टिटिकाका झील क्षेत्र\nउपर्युक्त में से कौन-से युग्म सही सुमेलित हैं?",
+   "en": "Consider the following pairs:\n1. Mapuche : Chile and Argentina\n2. Quechua : Andes of Peru, Bolivia and Ecuador\n3. Iroquois : Amazon Basin of Brazil\n4. Navajo : south-western United States\n5. Aymara : Lake Titicaca region\nWhich of the pairs given above are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3, 4 और 5",
+    "en": "3, 4 and 5 only"
+   },
+   {
+    "hi": "1, 2, 3, 4 और 5",
+    "en": "1, 2, 3, 4 and 5"
+   },
+   {
+    "hi": "केवल 1, 2, 4 और 5",
+    "en": "1, 2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "युग्म 1, 2, 4 और 5 सही हैं: मापुचे, क्वेचुआ और आयमारा दक्षिण अमेरिका के समुदाय हैं, जिनमें आयमारा बोलीविया और पेरू में टिटिकाका झील के आसपास रहते हैं; नवाहो संयुक्त राज्य अमेरिका के एरिज़ोना, न्यू मैक्सिको और यूटा में रहते हैं। युग्म 3 गलत है: इरोक्वॉय उत्तर-पूर्वी उत्तर अमेरिका के, न्यूयॉर्क राज्य और कनाडा के निकटवर्ती भाग के मूल अमेरिकी हैं।",
+   "en": "Pairs 1, 2, 4 and 5 are correctly matched: the Mapuche, Quechua and Aymara are peoples of South America, the Aymara living around Lake Titicaca in Bolivia and Peru, while the Navajo live in Arizona, New Mexico and Utah in the USA. Pair 3 is incorrect: the Iroquois are Native Americans of north-eastern North America, around New York State and the adjoining part of Canada."
+  }
+ },
+ {
+  "id": "WG-09-043",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. पापुआन (Papuan) न्यू गिनी द्वीप के मूल निवासी समुदाय हैं।\n2. सभी पापुआन पारंपरिक रूप से एक ही भाषा की बोलियाँ बोलते हैं।\n3. पारंपरिक पापुआन समाज में ऊँट सबसे मूल्यवान पालतू पशु है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. The Papuans are indigenous peoples of the island of New Guinea.\n2. All Papuans traditionally speak dialects of one single language.\n3. The camel is the most valued livestock animal in traditional Papuan society.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 सही है: दक्षिण-पश्चिमी प्रशांत का न्यू गिनी द्वीप इंडोनेशिया और पापुआ न्यू गिनी में बँटा है। कथन 2 गलत है: इस द्वीप पर अनेक परिवारों की सैकड़ों अलग-अलग भाषाएँ हैं, क्योंकि पर्वतों और वनों ने समूहों को एक-दूसरे से अलग रखा। कथन 3 गलत है: वहाँ सूअर मूल्यवान पशु है, जो भोज और लेन-देन में महत्वपूर्ण है, जबकि भोजन तारो (अरबी) और रतालू जैसी कंद फसलों से मिलता है।",
+   "en": "Statement 1 is correct: New Guinea, in the south-western Pacific, is divided between Indonesia and Papua New Guinea. Statement 2 is incorrect: the island has many hundreds of distinct languages belonging to several families, because mountains and forests kept groups apart. Statement 3 is incorrect: the pig is the valued animal, important in feasts and exchange, while gardens of root crops such as taro and yam supply food."
+  }
+ },
+ {
+  "id": "WG-09-044",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. क्वेचुआ इंका साम्राज्य में प्रशासन की भाषा के रूप में व्यापक रूप से प्रयुक्त होती थी।\n2. एंडीज़ के समुदाय खेती के लिए पारंपरिक रूप से तीव्र ढालों पर सीढ़ीदार खेत बनाते थे।\n3. एंडीज़ के समुदाय पारंपरिक रूप से लामा (Llama) को मुख्यतः हल खींचने के लिए पालते थे।\n4. एंडीज़ में अल्पाका (Alpaca) को पारंपरिक रूप से उसकी महीन ऊन के लिए महत्व दिया जाता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Quechua was widely used as a language of administration in the Inca Empire.\n2. Andean communities traditionally cut terraces on steep slopes for farming.\n3. Andean peoples traditionally kept the llama mainly to pull ploughs.\n4. The alpaca is traditionally valued in the Andes for its fine wool.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1, 2 और 4 सही हैं: क्वेचुआ आज भी दक्षिण अमेरिका के एंडीज़ में बोली जाती है, सीढ़ीदार खेत ढालों पर मृदा अपरदन घटाते और जल रोकते हैं तथा अल्पाका की ऊन गर्म वस्त्रों में काम आती है। कथन 3 गलत है: लामा को मुख्यतः बोझ ढोने के लिए तथा मांस और ऊन के लिए पाला जाता था; वह हल खींचने वाला पशु नहीं था और भूमि पैर से चलाए जाने वाले हल से खोदी जाती थी।",
+   "en": "Statements 1, 2 and 4 are correct: Quechua is still spoken in the Andes of South America, terraces reduce soil loss and hold water on slopes, and alpaca wool is used for warm clothing. Statement 3 is incorrect: the llama was kept chiefly as a pack animal to carry loads, and also for meat and wool; it was not a plough animal, and land was dug with a foot plough."
+  }
+ },
+ {
+  "id": "WG-09-045",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. किकुयू (Kikuyu) पारंपरिक रूप से माउंट केन्या के निकट की उपजाऊ उच्चभूमि के कृषक हैं।\n2. किकुयू भाषा नीलोटिक वर्ग की है।\n3. हौसा (Hausa) मुख्यतः उत्तरी नाइजीरिया और दक्षिणी नाइजर में रहते हैं।\n4. हौसा पारंपरिक रूप से कृषि के साथ-साथ व्यापार और शिल्प के लिए जाने जाते हैं।\n5. हौसा भाषा बांटू वर्ग की है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The Kikuyu are traditionally farmers of the fertile highlands near Mount Kenya.\n2. The Kikuyu language belongs to the Nilotic group.\n3. The Hausa live mainly in northern Nigeria and southern Niger.\n4. The Hausa are traditionally known for trade and crafts as well as farming.\n5. The Hausa language belongs to the Bantu group.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3, 4 और 5",
+    "en": "1, 3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 5",
+    "en": "1, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1, 3 और 4 सही हैं: किकुयू पूर्वी अफ्रीका के केन्या की मध्य उच्चभूमि में खेती करते हैं और पश्चिम अफ्रीका के हौसा कानो जैसे परकोटे वाले बाजार-नगरों, बुनाई, चर्म-शिल्प और रंगाई के लिए जाने जाते हैं। कथन 2 गलत है: किकुयू बांटू वर्ग की भाषा है; इसी क्षेत्र के मसाई नीलोटिक वर्ग की भाषा बोलते हैं। कथन 5 गलत है: हौसा अफ्रो-एशियाई परिवार की चाडिक (Chadic) शाखा की भाषा है।",
+   "en": "Statements 1, 3 and 4 are correct: the Kikuyu farm the central highlands of Kenya in East Africa, and the Hausa of West Africa are known for walled market towns such as Kano, weaving, leather work and dyeing. Statement 2 is incorrect: Kikuyu is a Bantu language; the Masai of the same region speak a Nilotic language. Statement 5 is incorrect: Hausa belongs to the Chadic branch of the Afro-Asiatic family."
+  }
+ },
+ {
+  "id": "WG-09-046",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n1. वेद्दा (Vedda) : श्रीलंका\n2. करेन (Karen) : म्यांमार और थाईलैंड\n3. उइगर (Uyghur) : वियतनाम का मेकांग डेल्टा\n4. कुर्द (Kurds) : तुर्किये, इराक, ईरान और सीरिया के संलग्न भाग\n5. बाटक (Batak) : अरब प्रायद्वीप\nउपर्युक्त में से कौन-से युग्म सही सुमेलित नहीं हैं?",
+   "en": "Consider the following pairs:\n1. Vedda : Sri Lanka\n2. Karen : Myanmar and Thailand\n3. Uyghur : Mekong Delta of Vietnam\n4. Kurds : adjoining parts of Türkiye, Iraq, Iran and Syria\n5. Batak : Arabian Peninsula\nWhich of the pairs given above are NOT correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3 और 5",
+    "en": "3 and 5 only"
+   },
+   {
+    "hi": "केवल 2 और 5",
+    "en": "2 and 5 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "युग्म 3 और 5 सही सुमेलित नहीं हैं: तुर्की वर्ग के उइगर मुख्यतः उत्तर-पश्चिमी चीन के शिनजियांग में रहते हैं और बाटक इंडोनेशिया के उत्तरी सुमात्रा में। युग्म 1 सही है: वेद्दा दक्षिण एशिया के श्रीलंका के मूल निवासी हैं। युग्म 2 सही है: करेन दक्षिण-पूर्व एशिया में म्यांमार और थाईलैंड की पहाड़ियों और मैदानों में रहते हैं। युग्म 4 सही है: पश्चिम एशिया का कुर्द क्षेत्र इन्हीं चार देशों में बँटा है।",
+   "en": "Pairs 3 and 5 are not correctly matched: the Uyghurs, a Turkic people, live mainly in Xinjiang in north-western China, and the Batak live in northern Sumatra in Indonesia. Pair 1 is correct: the Vedda are an indigenous people of Sri Lanka in South Asia. Pair 2 is correct: the Karen live in the hills and plains of Myanmar and Thailand in South-East Asia. Pair 4 is correct: the Kurdish homeland in West Asia is divided among these four countries."
+  }
+ },
+ {
+  "id": "WG-09-047",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. ज़ुलु (Zulu) मुख्यतः दक्षिण अफ्रीका के क्वाज़ुलु-नटाल प्रांत में रहते हैं।\n2. पारंपरिक ज़ुलु बस्ती क्राल (Kraal) में झोपड़ियाँ बीच के पशु-बाड़े के चारों ओर होती थीं।\n3. ज़ुलु पारंपरिक रूप से मवेशी पालते थे, परंतु कोई फसल नहीं उगाते थे।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The Zulu live mainly in the KwaZulu-Natal province of South Africa.\n2. A traditional Zulu homestead (kraal) had huts arranged around a central cattle enclosure.\n3. The Zulu traditionally kept cattle but did not grow any crops.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: क्वाज़ुलु-नटाल दक्षिण अफ्रीका के पूर्वी तट पर है। कथन 2 सही है: मधुमक्खी के छत्ते जैसी झोपड़ियाँ पशु-बाड़े के चारों ओर घेरे में होती थीं, जो मवेशियों के महत्व को दर्शाता है। कथन 3 गलत है: ज़ुलु पारंपरिक रूप से मवेशी पालन के साथ ज्वार और बाद में मक्का जैसी अनाज फसलें भी उगाते थे।",
+   "en": "Statement 1 is correct: KwaZulu-Natal lies on the eastern coast of South Africa. Statement 2 is correct: beehive-shaped huts stood in a ring around the cattle pen, showing the value placed on cattle. Statement 3 is incorrect: the Zulu traditionally combined cattle keeping with growing grain crops such as sorghum and, later, maize."
+  }
+ },
+ {
+  "id": "WG-09-048",
+  "q": {
+   "hi": "कुलिक (Qulliq) पत्थर का दीपक है, जिससे इनुइट पारंपरिक रूप से घर में प्रकाश और गर्मी पाते थे। इसमें मुख्यतः कौन-सा ईंधन जलता था?",
+   "en": "The qulliq, a stone lamp traditionally used by the Inuit to light and warm their homes, chiefly burned which fuel?"
+  },
+  "o": [
+   {
+    "hi": "ताड़ का तेल",
+    "en": "Palm oil"
+   },
+   {
+    "hi": "ऊँट का सूखा गोबर",
+    "en": "Dried camel dung"
+   },
+   {
+    "hi": "सील का तेल या वसा (Blubber)",
+    "en": "Seal oil or blubber"
+   },
+   {
+    "hi": "जैतून का तेल",
+    "en": "Olive oil"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "उत्तर अमेरिका के अधिकांश आर्कटिक क्षेत्र में वृक्ष नहीं होते, इसलिए इनुइट पारंपरिक रूप से सील और अन्य समुद्री स्तनधारियों की वसा जलाते थे, जिसमें बत्ती काई या कॉटनग्रास की होती थी। इस दीपक से पानी के लिए हिम पिघलाया जाता, भोजन पकता और कपड़े भी सुखाए जाते थे। ताड़ आर्द्र उष्णकटिबंध में और जैतून भूमध्यसागरीय जलवायु में उगता है तथा ऊँट शुष्क प्रदेशों का पशु है, इसलिए ये आर्कटिक के ईंधन नहीं थे।",
+   "en": "Trees are absent over most of the Arctic lands of North America, so the Inuit traditionally burned the fat of seals and other sea mammals, with a wick of moss or cottongrass. The lamp also melted snow for water, cooked food and dried clothes. Oil palms grow in the wet tropics, olives in Mediterranean climates and camels belong to dry lands, so these were not Arctic fuels."
+  }
+ },
+ {
+  "id": "WG-09-049",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. चलवासी पशुचारण का मुख्य क्षेत्र उत्तरी अफ्रीका के अटलांटिक तट से अरब होते हुए मंगोलिया और मध्य चीन तक फैला है।\n2. चलवासी पशुचारण पारंपरिक रूप से बाड़ लगे और खंडों में बँटे फार्मों (Ranch) पर किया जाता है।\n3. राजनीतिक सीमाओं का लागू होना चलवासी पशुचारण के ह्रास का एक कारण रहा है।\n4. सरकारों की नई बस्ती (पुनर्वास) योजनाओं ने भी चलवासी पशुचारण को घटाया है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements:\n1. The core region of nomadic herding stretches from the Atlantic shores of North Africa across Arabia into Mongolia and central China.\n2. Nomadic herding is traditionally carried out on fenced ranches divided into plots.\n3. The enforcement of political boundaries has been one reason for the decline of nomadic herding.\n4. New settlement plans of governments have also reduced nomadic herding.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 4",
+    "en": "4 only"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 2 गलत है: बाड़ लगे और खंडों में बँटे फार्म वाणिज्य पशुधन पालन की विशेषता हैं, जैसे अमेरिका महाद्वीपों और ऑस्ट्रेलिया में; चलवासी पशुचारक घास और जल की खोज में खुले चरागाहों पर घूमते हैं। कथन 1 सही है: अफ्रीका और एशिया की यह पेटी मुख्य है; अन्य क्षेत्र यूरेशियाई टुंड्रा और दक्षिणी अफ्रीका के छोटे भाग हैं। कथन 3 और 4 सही हैं: सीमा-नियंत्रण और बसाने की योजनाओं ने मुक्त आवागमन को सीमित किया है।",
+   "en": "Statement 2 is incorrect: fenced ranches divided into plots are a feature of commercial livestock ranching, as in the Americas and Australia, while nomadic herders move over open pasture in search of grass and water. Statement 1 is correct: this belt across Africa and Asia is the main one; others are the Eurasian tundra and small areas of southern Africa. Statements 3 and 4 are correct: border controls and settlement schemes have limited free movement."
+  }
+ },
+ {
+  "id": "WG-09-050",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. यानोमामी (Yanomami) ब्राज़ील-वेनेजुएला सीमा के वनों में रहते हैं।\n2. मैनिओक (कसावा) अनेक अमेज़न समुदायों का पारंपरिक मुख्य भोजन है।\n3. कुछ अमेज़न समुदाय पारंपरिक रूप से फूँक-नली और क्यूरारे (Curare) विष लगी सुइयों से शिकार करते हैं।\n4. झूला (Hammock) अनेक अमेज़न समुदायों का पारंपरिक शयन-स्थान है।\n5. लामा पालन अमेज़न की निम्नभूमि के समुदायों की पारंपरिक मुख्य आजीविका थी।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The Yanomami live in the forests along the Brazil-Venezuela border.\n2. Manioc (cassava) is a traditional staple of many Amazonian peoples.\n3. Some Amazonian peoples traditionally hunt with blowpipes and darts tipped with curare.\n4. The hammock is a traditional sleeping place of many Amazonian peoples.\n5. Herding llamas was the traditional main livelihood of the peoples of the Amazon lowlands.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 4 और 5",
+    "en": "1, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4 only"
+   },
+   {
+    "hi": "1, 2, 3, 4 और 5",
+    "en": "1, 2, 3, 4 and 5"
+   },
+   {
+    "hi": "केवल 2, 3 और 5",
+    "en": "2, 3 and 5 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 से 4 सही हैं: यानोमामी दक्षिण अमेरिका के उत्तरी अमेज़न क्षेत्र का समुदाय है, मैनिओक वन के छोटे साफ किए टुकड़ों पर उगाया जाता है, क्यूरारे पेशियों को शिथिल करने वाला वनस्पति-विष है और झूला सोने वाले को गीली भूमि से ऊपर रखता है। कथन 5 गलत है: लामा ऊँचे और ठंडे एंडीज़ का पशु है, जबकि उष्ण-आर्द्र अमेज़न निम्नभूमि के समुदाय पारंपरिक रूप से स्थानांतरी कृषि, मत्स्यन, आखेट और संग्रहण से जीवनयापन करते थे।",
+   "en": "Statements 1 to 4 are correct: the Yanomami are a people of the northern Amazon region of South America, manioc is grown on small cleared plots, curare is a plant poison that paralyses muscles, and hammocks keep sleepers off the damp ground. Statement 5 is incorrect: the llama is an animal of the high, cool Andes, while the peoples of the hot, wet Amazon lowlands traditionally lived by shifting cultivation, fishing, hunting and gathering."
+  }
+ }
+]

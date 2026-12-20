@@ -1,0 +1,1502 @@
+[
+ {
+  "id": "WG-08-001",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n1. रूर (Ruhr) : जर्मनी\n2. यूराल औद्योगिक प्रदेश (Ural) : रूस\n3. डोनबास (डोनेट्स बेसिन) : यूक्रेन\n4. मिलान–ट्यूरिन–जेनोआ त्रिभुज : स्पेन\nउपर्युक्त में से कौन-सा/से युग्म सुमेलित है/हैं?",
+   "en": "Consider the following pairs:\n1. Ruhr : Germany\n2. Ural industrial region : Russia\n3. Donbas (Donets Basin) : Ukraine\n4. Milan–Turin–Genoa triangle : Spain\nWhich of the pairs given above is/are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "युग्म 1, 2 और 3 सही हैं: रूर पश्चिमी जर्मनी का कोयला-आधारित भारी उद्योग प्रदेश है, रूस का यूराल औद्योगिक प्रदेश लौह अयस्क और अन्य धातुओं के समृद्ध भंडारों पर विकसित हुआ और डोनेट्स बेसिन पूर्वी यूक्रेन का कोयला एवं इस्पात प्रदेश है, जिसका कोयला क्षेत्र पड़ोसी रूस तक भी फैला है। युग्म 4 गलत है: मिलान–ट्यूरिन–जेनोआ औद्योगिक त्रिभुज स्पेन में नहीं, उत्तरी इटली में है।",
+   "en": "Pairs 1, 2 and 3 are correct: the Ruhr is the coal-based heavy industrial region of western Germany, the Ural industrial region of Russia grew on its rich iron ore and other metals, and the Donets Basin is the coal and steel region of eastern Ukraine, whose coalfield also extends into neighbouring Russia. Pair 4 is incorrect: the Milan–Turin–Genoa industrial triangle lies in northern Italy, not in Spain."
+  }
+ },
+ {
+  "id": "WG-08-002",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. रूर प्रदेश के भारी उद्योगों का विकास मुख्यतः स्थानीय कोयले के आधार पर हुआ।\n2. एसेन और डॉर्टमुंड रूर प्रदेश के प्रमुख नगर हैं।\n3. रूर के इस्पात संयंत्रों ने लौह अयस्क की अपनी पूरी आवश्यकता स्थानीय खानों से पूरी की और अयस्क का आयात नहीं किया।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements:\n1. The heavy industry of the Ruhr region grew mainly on the basis of its local coal.\n2. Essen and Dortmund are important cities of the Ruhr region.\n3. The steel plants of the Ruhr met their entire iron ore need from local mines and did not import ore.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: पश्चिमी जर्मनी के रूर प्रदेश के विशाल कोयला भंडारों ने लोहा, इस्पात और रसायन उद्योगों को आकर्षित किया। कथन 2 सही है: जर्मनी के एसेन और डॉर्टमुंड इसी प्रदेश के कोयला एवं इस्पात नगर के रूप में विकसित हुए। कथन 3 गलत है: स्थानीय लौह अयस्क अपर्याप्त था, इसलिए रूर मुख्यतः आयातित अयस्क पर निर्भर रहा, जैसे स्वीडन से राइन जलमार्ग के रास्ते लाया गया अयस्क।",
+   "en": "Statement 1 is correct: the thick coal deposits of the Ruhr (western Germany) attracted iron, steel and chemical industries. Statement 2 is correct: Essen and Dortmund, both in Germany, grew as coal and steel cities of this region. Statement 3 is incorrect: local iron ore was inadequate, so the Ruhr depended largely on imported ore, for example from Sweden, brought in through the Rhine waterway."
+  }
+ },
+ {
+  "id": "WG-08-003",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n1. केहिन (Keihin) : टोक्यो–योकोहामा\n2. हानशिन (Hanshin) : नागोया\n3. चुक्यो (Chukyo) : ओसाका–कोबे\n4. किताक्यूशू (Kitakyushu) : क्यूशू द्वीप\nउपर्युक्त में से कौन-सा/से युग्म सुमेलित है/हैं?",
+   "en": "Consider the following pairs:\n1. Keihin : Tokyo–Yokohama\n2. Hanshin : Nagoya\n3. Chukyo : Osaka–Kobe\n4. Kitakyushu : Kyushu island\nWhich of the pairs given above is/are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "ये चारों जापान के औद्योगिक प्रदेश हैं। युग्म 1 और 4 सही हैं: केहिन टोक्यो–योकोहामा की पट्टी है और लोहा-इस्पात का पुराना केंद्र किताक्यूशू, क्यूशू द्वीप के उत्तर में स्थित है। युग्म 2 और 3 गलत हैं, क्योंकि ये आपस में बदल दिए गए हैं: हानशिन ओसाका–कोबे का प्रदेश है, जबकि चुक्यो नागोया के आसपास का प्रदेश है जो ऑटोमोबाइल के लिए प्रसिद्ध है।",
+   "en": "All four are industrial regions of Japan. Pairs 1 and 4 are correct: Keihin is the Tokyo–Yokohama belt, and Kitakyushu, an old iron and steel centre, lies in the north of Kyushu island. Pairs 2 and 3 are incorrect because they are interchanged: Hanshin is the Osaka–Kobe region, while Chukyo is the region around Nagoya, known for automobiles."
+  }
+ },
+ {
+  "id": "WG-08-004",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n1. डेट्रॉइट : ऑटोमोबाइल\n2. पिट्सबर्ग : लोहा-इस्पात\n3. एक्रॉन (Akron) : रबर टायर\n4. सिएटल : वायुयान\n5. हॉलीवुड : जहाज निर्माण\nउपर्युक्त में से कौन-सा/से युग्म सुमेलित है/हैं?",
+   "en": "Consider the following pairs:\n1. Detroit : Automobiles\n2. Pittsburgh : Iron and steel\n3. Akron : Rubber tyres\n4. Seattle : Aircraft\n5. Hollywood : Shipbuilding\nWhich of the pairs given above is/are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 5",
+    "en": "1, 2 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 3, 4 और 5",
+    "en": "2, 3, 4 and 5 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "ये सभी स्थान संयुक्त राज्य अमेरिका में हैं। युग्म 1 से 4 सही हैं: डेट्रॉइट (मिशिगन) ऑटोमोबाइल, पिट्सबर्ग (पेंसिल्वेनिया) लोहा-इस्पात, एक्रॉन (ओहायो) रबर टायर और सिएटल (वाशिंगटन राज्य) वायुयान निर्माण के लिए प्रसिद्ध हुए। युग्म 5 गलत है: लॉस एंजिल्स (कैलिफोर्निया) का हॉलीवुड फिल्म उद्योग के लिए जाना जाता है।",
+   "en": "All these places are in the USA. Pairs 1 to 4 are correct: Detroit (Michigan) became famous for automobiles, Pittsburgh (Pennsylvania) for iron and steel, Akron (Ohio) for rubber tyres and Seattle (Washington State) for aircraft. Pair 5 is incorrect: Hollywood, in Los Angeles (California), is known for the film industry."
+  }
+ },
+ {
+  "id": "WG-08-005",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. सिलिकॉन वैली कैलिफोर्निया में सैन फ्रांसिस्को के निकट स्थित है।\n2. इसका विकास वहाँ कोयले और लौह अयस्क के विशाल स्थानीय भंडारों के कारण हुआ।\n3. स्टैनफोर्ड विश्वविद्यालय की निकटता ने इसके विकास में सहायता की।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. Silicon Valley is located in California, close to San Francisco.\n2. It developed there because of large local deposits of coal and iron ore.\n3. The nearness of Stanford University helped its growth.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 सही है: सिलिकॉन वैली संयुक्त राज्य अमेरिका के कैलिफोर्निया राज्य में सैन फ्रांसिस्को के ठीक दक्षिण में है। कथन 2 गलत है: यहाँ के इलेक्ट्रॉनिकी और सॉफ्टवेयर उद्योग ज्ञान-आधारित हैं, इनका विकास कोयले या लौह अयस्क पर नहीं हुआ। कथन 3 सही है: स्टैनफोर्ड विश्वविद्यालय के वैज्ञानिकों, कुशल कर्मियों और अनुसंधान ने उच्च प्रौद्योगिकी कंपनियों को यहाँ केंद्रित होने में मदद की।",
+   "en": "Statement 1 is correct: Silicon Valley lies in California (USA), just south of San Francisco. Statement 2 is incorrect: its electronics and software industries are knowledge-based and did not grow on coal or iron ore. Statement 3 is correct: scientists, skilled workers and research from Stanford University helped high-technology firms to cluster there."
+  }
+ },
+ {
+  "id": "WG-08-006",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n1. लियों (Lyon) : रेशमी वस्त्र\n2. शेफील्ड (Sheffield) : सूती वस्त्र\n3. लीड्स (Leeds) : ऊनी वस्त्र\nउपर्युक्त में से कौन-सा/से युग्म सुमेलित है/हैं?",
+   "en": "Consider the following pairs:\n1. Lyon : Silk textiles\n2. Sheffield : Cotton textiles\n3. Leeds : Woollen textiles\nWhich of the pairs given above is/are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "युग्म 1 सही है: फ्रांस का लियों लंबे समय से रेशम उद्योग के लिए प्रसिद्ध रहा है। युग्म 2 गलत है: इंग्लैंड का शेफील्ड इस्पात और कटलरी (छुरी-काँटे) के लिए प्रसिद्ध है; इंग्लैंड का प्रसिद्ध सूती वस्त्र नगर मैनचेस्टर है। युग्म 3 सही है: इंग्लैंड के यॉर्कशायर का लीड्स ऊनी वस्त्र उद्योग का प्रमुख केंद्र रहा है।",
+   "en": "Pair 1 is correct: Lyon in France has long been famous for silk. Pair 2 is incorrect: Sheffield in England is famous for steel and cutlery; the classic cotton textile city of England is Manchester. Pair 3 is correct: Leeds in Yorkshire, England, was a leading woollen textile centre."
+  }
+ },
+ {
+  "id": "WG-08-007",
+  "q": {
+   "hi": "लंकाशायर (इंग्लैंड) के सूती वस्त्र उद्योग के विकास के दौरान आयातित कच्ची कपास का मुख्य प्रवेश द्वार कौन-सा बंदरगाह था?",
+   "en": "During the growth of the cotton textile industry of Lancashire (England), which port was the main entry point for imported raw cotton?"
+  },
+  "o": [
+   {
+    "hi": "साउथैम्प्टन",
+    "en": "Southampton"
+   },
+   {
+    "hi": "डोवर",
+    "en": "Dover"
+   },
+   {
+    "hi": "न्यूकैसल",
+    "en": "Newcastle"
+   },
+   {
+    "hi": "लिवरपूल",
+    "en": "Liverpool"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "इंग्लैंड के उत्तर-पश्चिमी तट पर लंकाशायर के निकट स्थित लिवरपूल में अमेरिका और अन्य क्षेत्रों से कच्ची कपास आती थी और यहीं से तैयार वस्त्र बाहर जाता था। आर्द्र जलवायु, मृदु जल और स्थानीय कोयले ने भी मैनचेस्टर-केंद्रित इस उद्योग को सहायता दी। साउथैम्प्टन और डोवर इंग्लैंड के दक्षिणी तट पर हैं, जबकि उत्तर-पूर्व का न्यूकैसल कोयला निर्यात के लिए जाना जाता था।",
+   "en": "Liverpool, on the north-west coast of England close to Lancashire, received raw cotton from America and other regions and sent out finished cloth. The humid climate, soft water and local coal also helped the industry centred on Manchester. Southampton and Dover lie on the south coast of England, and Newcastle, in the north-east, was known for exporting coal."
+  }
+ },
+ {
+  "id": "WG-08-008",
+  "q": {
+   "hi": "संयुक्त राज्य अमेरिका के महान झील (Great Lakes) औद्योगिक प्रदेश के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. इसके इस्पात संयंत्रों को लौह अयस्क मेसाबी रेंज (Mesabi Range) से प्राप्त हुआ।\n2. कोकिंग कोयला अप्लेशियन कोयला क्षेत्रों से प्राप्त हुआ।\n3. झीलों ने भारी अयस्क के लिए सस्ता जल परिवहन उपलब्ध कराया।\n4. इस प्रदेश का प्रमुख इस्पात नगर गैरी (Gary) ओंटारियो झील के तट पर स्थित है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about the Great Lakes industrial region of the USA:\n1. Iron ore for its steel plants was obtained from the Mesabi Range.\n2. Coking coal was obtained from the Appalachian coalfields.\n3. The lakes provided cheap water transport for bulky ore.\n4. Gary, a major steel city of this region, stands on the shore of Lake Ontario.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1, 2 और 3 सही हैं: मेसाबी रेंज (मिनेसोटा, अमेरिका) का लौह अयस्क झीलों के रास्ते सस्ते में पहुँचता था और उसे अप्लेशियन क्षेत्र (पूर्वी अमेरिका) का कोकिंग कोयला मिल जाता था। कथन 4 गलत है: गैरी अमेरिका के इंडियाना राज्य में मिशिगन झील के दक्षिणी सिरे पर है, ओंटारियो झील पर नहीं।",
+   "en": "Statements 1, 2 and 3 are correct: iron ore from the Mesabi Range (Minnesota, USA) moved cheaply over the lakes and met coking coal from the Appalachians (eastern USA). Statement 4 is incorrect: Gary lies in Indiana (USA) at the southern end of Lake Michigan, not on Lake Ontario."
+  }
+ },
+ {
+  "id": "WG-08-009",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. सीमेंट संयंत्र प्रायः चूना पत्थर के भंडारों के निकट लगाए जाते हैं, क्योंकि निर्माण के दौरान चूना पत्थर का भार घटता है।\n2. चीनी मिलें गन्ने के खेतों के निकट लगाई जाती हैं, क्योंकि कटाई के बाद गन्ने में सुक्रोज तेजी से घटता है।\n3. सूत बनाने पर कच्ची कपास का अधिकांश भार नष्ट हो जाता है।\n4. स्वच्छंद (Footloose) उद्योगों को भार-ह्रास वाले कच्चे माल के स्रोत पर ही स्थापित करना पड़ता है।\n5. पेट्रोलियम शोधनशालाएँ उन बंदरगाहों पर स्थापित की जा सकती हैं जहाँ आयातित कच्चा तेल पहुँचता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. Cement plants are generally set up near limestone deposits because limestone loses weight during manufacture.\n2. Sugar mills are located near cane fields because harvested cane quickly loses sucrose.\n3. Raw cotton loses most of its weight when it is made into yarn.\n4. Footloose industries must be located at the source of a weight-losing raw material.\n5. Petroleum refineries can be located at ports where imported crude oil arrives.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 5",
+    "en": "1, 2 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 और 2 सही हैं: चूना पत्थर भार-ह्रास वाला पदार्थ है और कटे गन्ने में सुक्रोज तेजी से घटता है, इसलिए ये दोनों उद्योग कच्चे माल के निकट रहते हैं। कथन 3 गलत है: ओटी हुई कपास लगभग शुद्ध कच्चा माल है और कताई में उसका भार बहुत कम घटता है, इसलिए मिलें बाजार के निकट भी हो सकती हैं। कथन 4 गलत है: स्वच्छंद उद्योग किसी भार-ह्रास वाले कच्चे माल पर निर्भर नहीं होते और अनेक स्थानों पर लगाए जा सकते हैं। कथन 5 सही है: रॉटरडैम (नीदरलैंड) जैसे तटीय केंद्रों की शोधनशालाएँ आयातित कच्चे तेल का शोधन करती हैं।",
+   "en": "Statements 1 and 2 are correct: limestone is a weight-losing material and cut cane loses sucrose quickly, so both industries stay near the raw material. Statement 3 is incorrect: ginned cotton is close to a pure raw material and loses little weight in spinning, so mills can also be near markets. Statement 4 is incorrect: footloose industries do not depend on any weight-losing raw material and can be set up at many places. Statement 5 is correct: coastal refineries, such as those at Rotterdam (Netherlands), process imported crude."
+  }
+ },
+ {
+  "id": "WG-08-010",
+  "q": {
+   "hi": "'रस्ट बेल्ट' (Rust Belt) शब्द का प्रयोग संयुक्त राज्य अमेरिका के किस प्रदेश के लिए किया जाता है?",
+   "en": "The term 'Rust Belt' is used for which of the following regions of the USA?"
+  },
+  "o": [
+   {
+    "hi": "एरिजोना और यूटा का ताँबा खनन प्रदेश",
+    "en": "Copper mining region of Arizona and Utah"
+   },
+   {
+    "hi": "टेक्सास और लुइसियाना का तेल उत्पादक खाड़ी तट",
+    "en": "Oil-producing Gulf Coast of Texas and Louisiana"
+   },
+   {
+    "hi": "महान झीलों और उत्तर-पूर्व का पुराना भारी उद्योग प्रदेश",
+    "en": "Old heavy industrial region of the Great Lakes and the north-east"
+   },
+   {
+    "hi": "प्रशांत तट का इलेक्ट्रॉनिकी प्रदेश",
+    "en": "Electronics region of the Pacific coast"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "रस्ट बेल्ट महान झीलों और उत्तर-पूर्वी अमेरिका का पुराना इस्पात, कोयला और ऑटोमोबाइल प्रदेश है, जिसमें पिट्सबर्ग, क्लीवलैंड और डेट्रॉइट आते हैं। विदेशी प्रतिस्पर्धा और उद्योगों के अन्यत्र स्थानांतरण के कारण 1970 के दशक से यहाँ के अनेक कारखाने बंद हुए। नए उद्योगों का विकास अमेरिका के दक्षिणी और पश्चिमी 'सन बेल्ट' (Sun Belt) में हुआ।",
+   "en": "The Rust Belt is the old steel, coal and automobile region around the Great Lakes and the north-eastern USA, including Pittsburgh, Cleveland and Detroit. Many of its factories closed from the 1970s onwards because of foreign competition and the shift of industry elsewhere. Newer industries grew in the southern and western 'Sun Belt' of the USA."
+  }
+ },
+ {
+  "id": "WG-08-011",
+  "q": {
+   "hi": "ताँबा खनन क्षेत्र और देश के निम्नलिखित युग्मों पर विचार कीजिए:\n1. चुक्वीकामाटा (Chuquicamata) : चिली\n2. एल टेनिएंटे (El Teniente) : पेरू\n3. कॉपरबेल्ट (Copperbelt) : जाम्बिया\n4. बिंघम कैनियन (Bingham Canyon) : संयुक्त राज्य अमेरिका\nउपर्युक्त में से कौन-सा/से युग्म सुमेलित है/हैं?",
+   "en": "Consider the following pairs of copper mining areas and countries:\n1. Chuquicamata : Chile\n2. El Teniente : Peru\n3. Copperbelt : Zambia\n4. Bingham Canyon : USA\nWhich of the pairs given above is/are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "ये चारों नाम ताँबा खनन से जुड़े हैं। युग्म 1 सही है: चुक्वीकामाटा उत्तरी चिली के अटाकामा क्षेत्र की विशाल ताँबा खान है। युग्म 2 गलत है: एल टेनिएंटे भी चिली में है, पेरू में नहीं। युग्म 3 सही है: कॉपरबेल्ट अफ्रीका के जाम्बिया में है और कांगो लोकतांत्रिक गणराज्य तक फैली है। युग्म 4 सही है: बिंघम कैनियन अमेरिका के यूटा राज्य की खुली ताँबा खान है।",
+   "en": "All four names are linked with copper mining. Pair 1 is correct: Chuquicamata is a huge copper mine in the Atacama region of northern Chile. Pair 2 is incorrect: El Teniente is also in Chile, not in Peru. Pair 3 is correct: the Copperbelt lies in Zambia and continues into the Democratic Republic of the Congo in Africa. Pair 4 is correct: Bingham Canyon is an open-pit copper mine in Utah, USA."
+  }
+ },
+ {
+  "id": "WG-08-012",
+  "q": {
+   "hi": "हीरा खनन केंद्र और देश के निम्नलिखित युग्मों पर विचार कीजिए:\n1. किम्बर्ले : दक्षिण अफ्रीका\n2. मिर्नी (Mirny, याकूतिया) : रूस\n3. ज्वानेंग (Jwaneng) : नामीबिया\nउपर्युक्त में से कौन-सा/से युग्म सुमेलित नहीं है/हैं?",
+   "en": "Consider the following pairs of diamond mining centres and countries:\n1. Kimberley : South Africa\n2. Mirny (Yakutia) : Russia\n3. Jwaneng : Namibia\nWhich of the pairs given above is/are NOT correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "ये तीनों स्थान हीरा खनन के लिए प्रसिद्ध हैं। युग्म 1 सही है: किम्बर्ले दक्षिण अफ्रीका का ऐतिहासिक हीरा नगर है। युग्म 2 सही है: मीर पाइप (Mir pipe) वाला मिर्नी रूस के याकूतिया (साइबेरिया) में है। युग्म 3 सही नहीं है: ज्वानेंग बोत्सवाना की समृद्ध हीरा खान है, नामीबिया की नहीं।",
+   "en": "All three are places known for diamond mining. Pair 1 is correct: Kimberley is the historic diamond city of South Africa. Pair 2 is correct: Mirny, with the Mir pipe, is in Yakutia (Siberia), Russia. Pair 3 is not correct: Jwaneng is a rich diamond mine in Botswana, not Namibia."
+  }
+ },
+ {
+  "id": "WG-08-013",
+  "q": {
+   "hi": "लौह अयस्क क्षेत्र और देश के निम्नलिखित युग्मों पर विचार कीजिए:\n1. पिलबारा (Pilbara) : ऑस्ट्रेलिया\n2. काराजास (Carajas) : ब्राजील\n3. किरुना (Kiruna) : नॉर्वे\n4. लैब्राडोर ट्रफ (Labrador Trough) : कनाडा\n5. क्रिवोय रोग (Krivoy Rog) : पोलैंड\nउपर्युक्त में से कौन-सा/से युग्म सुमेलित है/हैं?",
+   "en": "Consider the following pairs of iron ore regions and countries:\n1. Pilbara : Australia\n2. Carajas : Brazil\n3. Kiruna : Norway\n4. Labrador Trough : Canada\n5. Kryvyi Rih (Krivoy Rog) : Poland\nWhich of the pairs given above is/are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2, 4 और 5",
+    "en": "1, 2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "ये पाँचों लौह अयस्क के क्षेत्र हैं। युग्म 1, 2 और 4 सही हैं: पिलबारा पश्चिमी ऑस्ट्रेलिया में, काराजास उत्तरी ब्राजील के पारा राज्य में और लैब्राडोर ट्रफ पूर्वी कनाडा में है। युग्म 3 गलत है: किरुना उत्तरी स्वीडन में है, यद्यपि इसका अयस्क नॉर्वे के नार्विक बंदरगाह से निर्यात होता है। युग्म 5 गलत है: क्रिवोय रोग यूक्रेन में है।",
+   "en": "All five are iron ore regions. Pairs 1, 2 and 4 are correct: Pilbara is in Western Australia, Carajas is in the state of Para in northern Brazil, and the Labrador Trough is in eastern Canada. Pair 3 is incorrect: Kiruna is in northern Sweden, although its ore is exported through the Norwegian port of Narvik. Pair 5 is incorrect: Krivoy Rog is in Ukraine."
+  }
+ },
+ {
+  "id": "WG-08-014",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. अधिकांश बॉक्साइट भंडार उष्ण एवं आर्द्र जलवायु में शैलों के तीव्र अपक्षय और निक्षालन (Leaching) से बनते हैं।\n2. पश्चिम अफ्रीका के गिनी का बोके (Boke) क्षेत्र बॉक्साइट के लिए प्रसिद्ध है।\n3. क्वींसलैंड (ऑस्ट्रेलिया) का वाइपा (Weipa) बॉक्साइट खनन केंद्र है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. Most bauxite deposits form by intense weathering and leaching of rocks in a hot and humid climate.\n2. The Boke region of Guinea in West Africa is known for bauxite.\n3. Weipa, in Queensland (Australia), is a bauxite mining centre.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "तीनों कथन सही हैं। उष्ण एवं आर्द्र जलवायु में सिलिका और अन्य घुलनशील पदार्थ बह जाते हैं तथा जलयोजित एल्युमिनियम ऑक्साइड शेष रहते हैं, जिनसे लैटेराइटी बॉक्साइट बनता है। उत्तर-पश्चिमी गिनी (पश्चिम अफ्रीका) का बोके और क्वींसलैंड (उत्तर-पूर्वी ऑस्ट्रेलिया) के केप यॉर्क प्रायद्वीप का वाइपा प्रसिद्ध बॉक्साइट क्षेत्र हैं। बॉक्साइट एल्युमिनियम का प्रमुख अयस्क है।",
+   "en": "All three statements are correct. In hot, wet climates silica and other soluble matter are washed out and hydrated aluminium oxides remain, which form lateritic bauxite. Boke, in north-western Guinea (West Africa), and Weipa, on the Cape York Peninsula of Queensland (north-eastern Australia), are well-known bauxite areas. Bauxite is the chief ore of aluminium."
+  }
+ },
+ {
+  "id": "WG-08-015",
+  "q": {
+   "hi": "कोयला क्षेत्र और देश के निम्नलिखित युग्मों पर विचार कीजिए:\n1. ऊपरी साइलेशिया (Upper Silesia) : पोलैंड\n2. कारागांडा (Karaganda) : मंगोलिया\n3. विटबैंक (Witbank/eMalahleni) : जाम्बिया\nउपर्युक्त में से कौन-सा/से युग्म सुमेलित है/हैं?",
+   "en": "Consider the following pairs of coalfields and countries:\n1. Upper Silesia : Poland\n2. Karaganda : Mongolia\n3. Witbank (eMalahleni) : Zambia\nWhich of the pairs given above is/are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "ये तीनों कोयला क्षेत्र हैं। युग्म 1 सही है: ऊपरी साइलेशिया कोयला क्षेत्र का मुख्य भाग दक्षिणी पोलैंड में कातोवित्से (Katowice) के आसपास है। युग्म 2 गलत है: कारागांडा मध्य कजाकिस्तान में है। युग्म 3 गलत है: विटबैंक, जिसे अब ईमालाहलेनी कहते हैं, दक्षिण अफ्रीका के मपुमलंगा (Mpumalanga) प्रांत में है।",
+   "en": "All three are coalfields. Pair 1 is correct: the main part of the Upper Silesian coalfield is in southern Poland, around Katowice. Pair 2 is incorrect: Karaganda is in central Kazakhstan. Pair 3 is incorrect: Witbank, now called eMalahleni, is in the Mpumalanga province of South Africa."
+  }
+ },
+ {
+  "id": "WG-08-016",
+  "q": {
+   "hi": "चिली साल्टपीटर (Chile saltpetre) कहलाने वाला प्राकृतिक सोडियम नाइट्रेट किस मरुस्थल से निकाला जाता रहा है?",
+   "en": "Natural sodium nitrate, known as Chile saltpetre, has been mined from which desert?"
+  },
+  "o": [
+   {
+    "hi": "नामिब मरुस्थल",
+    "en": "Namib Desert"
+   },
+   {
+    "hi": "थार मरुस्थल",
+    "en": "Thar Desert"
+   },
+   {
+    "hi": "गोबी मरुस्थल",
+    "en": "Gobi Desert"
+   },
+   {
+    "hi": "अटाकामा मरुस्थल",
+    "en": "Atacama Desert"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "चिली साल्टपीटर दक्षिण अमेरिका के उत्तरी चिली में स्थित अटाकामा मरुस्थल से मिलता है। अत्यधिक शुष्कता के कारण यह अति घुलनशील लवण भूमि में बचा रहा। उर्वरक और विस्फोटक बनाने के लिए इसका बड़े पैमाने पर निर्यात हुआ, बाद में कृत्रिम अमोनिया ने इसका महत्व घटा दिया। नामिब दक्षिण-पश्चिमी अफ्रीका में, थार भारत और पाकिस्तान में तथा गोबी मंगोलिया और चीन में है।",
+   "en": "Chile saltpetre comes from the Atacama Desert of northern Chile in South America. The extreme dryness allowed this highly soluble salt to survive in the ground. It was exported on a large scale for fertiliser and explosives until synthetic ammonia reduced its importance. The Namib is in south-western Africa, the Thar in India and Pakistan, and the Gobi in Mongolia and China."
+  }
+ },
+ {
+  "id": "WG-08-017",
+  "q": {
+   "hi": "कांगो लोकतांत्रिक गणराज्य का कटंगा (Katanga) क्षेत्र किन दो खनिजों के लिए सर्वाधिक प्रसिद्ध है?",
+   "en": "The Katanga region of the Democratic Republic of the Congo is best known for which pair of minerals?"
+  },
+  "o": [
+   {
+    "hi": "बॉक्साइट और निकल",
+    "en": "Bauxite and nickel"
+   },
+   {
+    "hi": "फॉस्फेट और पोटाश",
+    "en": "Phosphate and potash"
+   },
+   {
+    "hi": "ताँबा और कोबाल्ट",
+    "en": "Copper and cobalt"
+   },
+   {
+    "hi": "लौह अयस्क और पारा",
+    "en": "Iron ore and mercury"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "मध्य अफ्रीका के कांगो लोकतांत्रिक गणराज्य के दक्षिण-पूर्व में स्थित कटंगा ताँबे और कोबाल्ट से समृद्ध है। यह उसी खनिज पट्टी का उत्तरी भाग है जो जाम्बिया तक जाती है। कोबाल्ट ताँबे के साथ प्राप्त होता है और इसका उपयोग पुनः आवेशित होने वाली बैटरियों तथा विशेष मिश्रधातुओं में होता है। लुबुम्बाशी और कोलवेजी यहाँ के प्रमुख खनन नगर हैं।",
+   "en": "Katanga, in the south-east of the Democratic Republic of the Congo in Central Africa, is rich in copper and cobalt. It is the northern part of the same mineral belt that continues into Zambia. Cobalt is recovered along with copper and is used in rechargeable batteries and special alloys. Lubumbashi and Kolwezi are its main mining cities."
+  }
+ },
+ {
+  "id": "WG-08-018",
+  "q": {
+   "hi": "स्थानांतरी कृषि के स्थानीय नाम और देश/क्षेत्र के निम्नलिखित युग्मों पर विचार कीजिए:\n1. लदांग (Ladang) : इंडोनेशिया और मलेशिया\n2. मिल्पा (Milpa) : मेडागास्कर\n3. रोका (Roca) : ब्राजील\n4. चेना (Chena) : श्रीलंका\n5. रे (Ray) : नाइजीरिया\nउपर्युक्त में से कौन-सा/से युग्म सुमेलित नहीं है/हैं?",
+   "en": "Consider the following pairs of local names of shifting cultivation and countries/regions:\n1. Ladang : Indonesia and Malaysia\n2. Milpa : Madagascar\n3. Roca : Brazil\n4. Chena : Sri Lanka\n5. Ray : Nigeria\nWhich of the pairs given above is/are NOT correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 3 और 5",
+    "en": "3 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 2 और 5",
+    "en": "2 and 5 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "ये पाँचों स्थानांतरी कृषि (Shifting cultivation) के स्थानीय नाम हैं। युग्म 1, 3 और 4 सही हैं: लदांग इंडोनेशिया और मलेशिया में, रोका ब्राजील में और चेना श्रीलंका में प्रचलित नाम है। युग्म 2 सही नहीं है: मिल्पा मेक्सिको और मध्य अमेरिका का नाम है, अफ्रीका के मेडागास्कर का नहीं, जहाँ इसे तावी (Tavy) कहते हैं। युग्म 5 सही नहीं है: रे दक्षिण-पूर्व एशिया के वियतनाम का नाम है, नाइजीरिया का नहीं।",
+   "en": "All five are local names of shifting cultivation. Pairs 1, 3 and 4 are correct: ladang is used in Indonesia and Malaysia, roca in Brazil and chena in Sri Lanka. Pair 2 is not correct: milpa is the name used in Mexico and Central America, not in Madagascar (Africa), where it is called tavy. Pair 5 is not correct: ray is the name used in Vietnam (South-East Asia), not in Nigeria."
+  }
+ },
+ {
+  "id": "WG-08-019",
+  "q": {
+   "hi": "बागानी कृषि (Plantation agriculture) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. यह सामान्यतः बड़े बागानों में एक ही फसल उगाने पर आधारित होती है।\n2. इसकी उपज मुख्यतः किसान के अपने परिवार के उपभोग के लिए होती है।\n3. ब्राजील के बड़े कॉफी बागानों को फजेंडा (Fazenda) कहा जाता है।\n4. मलेशिया में रबर के बागान ब्रिटिश काल में विकसित हुए।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about plantation agriculture:\n1. It is generally based on a single crop grown on large estates.\n2. Its produce is meant mainly for the cultivator's own family.\n3. The large coffee estates of Brazil are called fazendas.\n4. Rubber plantations in Malaysia were developed under the British.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: बागान बड़े क्षेत्र पर एक फसली कृषि है, जिसमें अधिक पूँजी, श्रम और अच्छे परिवहन की आवश्यकता होती है। कथन 2 गलत है: चाय, कॉफी और रबर जैसी बागानी फसलें बिक्री और निर्यात के लिए उगाई जाती हैं, पारिवारिक उपभोग के लिए नहीं। कथन 3 सही है: फजेंडा दक्षिण अमेरिका के ब्राजील के कॉफी बागान हैं। कथन 4 सही है: अंग्रेजों ने दक्षिण-पूर्व एशिया के मलेशिया में रबर के बागान विकसित किए।",
+   "en": "Statement 1 is correct: plantations are large monoculture estates needing much capital, labour and good transport. Statement 2 is incorrect: plantation crops such as tea, coffee and rubber are grown for sale and export, not for family consumption. Statement 3 is correct: fazendas are the coffee estates of Brazil in South America. Statement 4 is correct: the British developed rubber plantations in Malaysia in South-East Asia."
+  }
+ },
+ {
+  "id": "WG-08-020",
+  "q": {
+   "hi": "विस्तृत वाणिज्यिक अनाज कृषि के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. यह मुख्यतः मध्य अक्षांशों के आंतरिक अर्ध-शुष्क घास के मैदानों में की जाती है।\n2. गेहूँ इसकी प्रमुख फसल है।\n3. इसमें प्रति हेक्टेयर उपज अधिक किंतु प्रति व्यक्ति उपज कम होती है।\n4. जुताई से कटाई तक अधिकांश कार्य यंत्रों से होते हैं।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about extensive commercial grain cultivation:\n1. It is practised mainly in the semi-arid interior grasslands of the mid-latitudes.\n2. Wheat is its principal crop.\n3. Its yield per hectare is high but its yield per person is low.\n4. Most operations from ploughing to harvesting are mechanised.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1, 2 और 4 सही हैं: यह कृषि उत्तर अमेरिका के प्रेयरी, यूरेशिया के स्टेपी और अर्जेंटीना के पम्पास जैसे क्षेत्रों में होती है, जहाँ बहुत बड़े खेतों में यंत्रों से गेहूँ उगाया जाता है। कथन 3 गलत है, क्योंकि इसमें तथ्य उलट दिया गया है: प्रति हेक्टेयर उपज कम होती है, परंतु कम लोगों द्वारा विशाल क्षेत्र पर खेती करने से प्रति व्यक्ति उपज अधिक होती है।",
+   "en": "Statements 1, 2 and 4 are correct: this farming is found in areas such as the Prairies of North America, the Steppes of Eurasia and the Pampas of Argentina, where wheat is grown with machines on very large farms. Statement 3 is incorrect because it reverses the fact: yield per hectare is low, but yield per person is high as few workers farm a vast area."
+  }
+ },
+ {
+  "id": "WG-08-021",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. प्राकृतिक रबर उष्ण एवं आर्द्र विषुवतीय जलवायु में सबसे अच्छा उगता है।\n2. रबर का वृक्ष मूलतः अमेजन बेसिन का है।\n3. चाय उस समतल भूमि पर सबसे अच्छी उगती है जहाँ जड़ों में पानी भरा रहता है।\n4. अरेबिका कॉफी मूलतः इथियोपिया की उच्चभूमि की है।\n5. कोत दिव्वार (आइवरी कोस्ट) और घाना प्रसिद्ध कोको उत्पादक देश हैं।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. Natural rubber grows best in a hot and wet equatorial climate.\n2. The rubber tree is a native of the Amazon basin.\n3. Tea grows best on flat land where water stands around its roots.\n4. Arabica coffee is native to the Ethiopian highlands.\n5. Cote d'Ivoire and Ghana are well-known cocoa-growing countries.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2, 4 और 5",
+    "en": "1, 2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 5",
+    "en": "2, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 3, 4 और 5",
+    "en": "1, 3, 4 and 5 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 और 2 सही हैं: रबर को वर्षभर उच्च तापमान और वर्षा चाहिए तथा इसका वृक्ष दक्षिण अमेरिका के अमेजन बेसिन से आया है। कथन 3 गलत है: चाय को पर्याप्त वर्षा किंतु अच्छे जल निकास वाली भूमि चाहिए, इसलिए इसे ढालों पर उगाया जाता है; रुका हुआ पानी इसकी जड़ों को हानि पहुँचाता है। कथन 4 सही है: अरेबिका कॉफी पूर्वी अफ्रीका के इथियोपिया की उच्चभूमि से आई है। कथन 5 सही है: दोनों देश पश्चिम अफ्रीका में हैं, जो प्रमुख कोको क्षेत्र है।",
+   "en": "Statements 1 and 2 are correct: rubber needs high temperature and rain through the year, and its tree came from the Amazon basin of South America. Statement 3 is incorrect: tea needs plenty of rain but well-drained land, so it is grown on slopes; standing water damages its roots. Statement 4 is correct: Arabica coffee comes from the highlands of Ethiopia in East Africa. Statement 5 is correct: both countries lie in West Africa, a major cocoa region."
+  }
+ },
+ {
+  "id": "WG-08-022",
+  "q": {
+   "hi": "कृषि भूगोल में 'ट्रक फार्मिंग' (Truck farming) से क्या अभिप्राय है?",
+   "en": "In agricultural geography, 'truck farming' refers to:"
+  },
+  "o": [
+   {
+    "hi": "चलते वाहनों पर पशुपालन",
+    "en": "Rearing of cattle on moving vehicles"
+   },
+   {
+    "hi": "नगरीय बाजारों के लिए सब्जियों की विशेषीकृत खेती",
+    "en": "Specialised growing of vegetables for urban markets"
+   },
+   {
+    "hi": "राजमार्गों के किनारे इमारती वृक्ष उगाना",
+    "en": "Growing of timber trees along highways"
+   },
+   {
+    "hi": "भारी ट्रकों की सहायता से बड़े पैमाने पर गेहूँ की खेती",
+    "en": "Large-scale wheat growing with heavy trucks"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "ट्रक फार्मिंग नगरों में बिक्री के लिए सब्जियों की विशेषीकृत खेती है। ऐसे खेतों की बाजार से दूरी प्रायः उस दूरी से जोड़ी जाती है जिसे ट्रक रातभर में तय कर सके, ताकि उपज ताजी पहुँचे। यह उत्तर-पूर्वी अमेरिका और उत्तर-पश्चिमी यूरोप के नगरीय-औद्योगिक केंद्रों के निकट अधिक विकसित है।",
+   "en": "Truck farming is the specialised cultivation of vegetables for sale in towns and cities. The distance of such farms from the market is usually linked to the distance a truck can cover overnight, so that the produce arrives fresh. It is well developed near the urban-industrial centres of the north-eastern USA and north-west Europe."
+  }
+ },
+ {
+  "id": "WG-08-023",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. ग्रैंड बैंक्स मत्स्य क्षेत्र न्यूफाउंडलैंड के तट के निकट स्थित है।\n2. डॉगर बैंक उत्तरी सागर का मत्स्य क्षेत्र है।\n3. एल नीनो (El Niño) से पेरू तट पर एंकोवी (Anchovy) मछली की पकड़ बढ़ जाती है।\n4. उथले महाद्वीपीय मग्नतट मछलियों से समृद्ध होते हैं, क्योंकि सूर्य का प्रकाश और पोषक तत्व प्लवक (Plankton) की वृद्धि में सहायक होते हैं।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements:\n1. The Grand Banks fishing ground lies off the coast of Newfoundland.\n2. Dogger Bank is a fishing ground of the North Sea.\n3. El Niño increases the anchovy catch off the coast of Peru.\n4. Shallow continental shelves are rich in fish because sunlight and nutrients support plankton.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: ग्रैंड बैंक्स कनाडा के न्यूफाउंडलैंड के निकट है, जहाँ ठंडी और गर्म धाराएँ मिलती हैं। कथन 2 सही है: डॉगर बैंक उत्तरी सागर में ग्रेट ब्रिटेन और मुख्य भूमि उत्तर-पश्चिमी यूरोप के बीच का उथला तट है। कथन 3 गलत है: एल नीनो से पेरू (दक्षिण अमेरिका) के तट पर गर्म जल आता है और पोषक तत्वों वाले ठंडे जल का ऊपर उठना कमजोर पड़ता है, इसलिए एंकोवी की पकड़ घटती है। कथन 4 सही है: प्लवक समुद्री खाद्य शृंखला का आधार है और उथले, प्रकाशित जल में खूब पनपता है।",
+   "en": "Statement 1 is correct: the Grand Banks lie off Newfoundland (Canada), where cold and warm currents meet. Statement 2 is correct: Dogger Bank is a shallow bank in the North Sea, between Great Britain and mainland north-west Europe. Statement 3 is incorrect: El Niño brings warm water and weakens the upwelling of cold, nutrient-rich water off Peru (South America), so the anchovy catch falls. Statement 4 is correct: plankton is the base of the marine food chain and thrives in shallow, sunlit water."
+  }
+ },
+ {
+  "id": "WG-08-024",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n1. ट्रांस-साइबेरियन रेलमार्ग : मॉस्को–व्लादिवोस्तोक\n2. ओरिएंट एक्सप्रेस (ऐतिहासिक मार्ग) : लंदन–मैड्रिड\n3. इंडियन पैसिफिक (Indian Pacific) : सिडनी–पर्थ\nउपर्युक्त में से कौन-सा/से युग्म सुमेलित है/हैं?",
+   "en": "Consider the following pairs:\n1. Trans-Siberian Railway : Moscow–Vladivostok\n2. Orient Express (historic route) : London–Madrid\n3. Indian Pacific : Sydney–Perth\nWhich of the pairs given above is/are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "युग्म 1 सही है: ट्रांस-साइबेरियन रेलमार्ग यूरोपीय रूस के मॉस्को को रूस के प्रशांत तट पर स्थित व्लादिवोस्तोक से जोड़ता है। युग्म 2 गलत है: ऐतिहासिक ओरिएंट एक्सप्रेस पेरिस (फ्रांस) और इस्तांबुल (तुर्किये) के बीच चलती थी। युग्म 3 सही है: इंडियन पैसिफिक रेलगाड़ी ऑस्ट्रेलिया में पूर्व के सिडनी और पश्चिम के पर्थ के बीच चलकर प्रशांत और हिंद महासागर के तटों को जोड़ती है।",
+   "en": "Pair 1 is correct: the Trans-Siberian Railway links Moscow in European Russia with Vladivostok on Russia's Pacific coast. Pair 2 is incorrect: the historic Orient Express ran between Paris (France) and Istanbul (Turkiye). Pair 3 is correct: the Indian Pacific train crosses Australia between Sydney in the east and Perth in the west, linking the Pacific and Indian Ocean coasts."
+  }
+ },
+ {
+  "id": "WG-08-025",
+  "q": {
+   "hi": "ताजारा (TAZARA) रेलमार्ग स्थलरुद्ध जाम्बिया के ताँबा क्षेत्र को किस बंदरगाह से जोड़ता है?",
+   "en": "The TAZARA railway links the copper region of landlocked Zambia with which port?"
+  },
+  "o": [
+   {
+    "hi": "बेइरा",
+    "en": "Beira"
+   },
+   {
+    "hi": "दार-ए-सलाम",
+    "en": "Dar es Salaam"
+   },
+   {
+    "hi": "डरबन",
+    "en": "Durban"
+   },
+   {
+    "hi": "मोम्बासा",
+    "en": "Mombasa"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "ताजारा, अर्थात तंजानिया–जाम्बिया रेलमार्ग, जाम्बिया के कपिरी मपोशी (Kapiri Mposhi) से तंजानिया के हिंद महासागरीय बंदरगाह दार-ए-सलाम तक जाता है। इसे 1970 के दशक में चीन की सहायता से बनाया गया, ताकि जाम्बिया के ताँबे को रोडेशिया या दक्षिण अफ्रीका से होकर न जाना पड़े। मोम्बासा केन्या में, बेइरा मोजाम्बिक में और डरबन दक्षिण अफ्रीका में है।",
+   "en": "TAZARA, the Tanzania–Zambia railway, runs from Kapiri Mposhi in Zambia to Dar es Salaam, the Indian Ocean port of Tanzania. It was built with Chinese help in the 1970s to give Zambia an outlet for copper that did not pass through Rhodesia or South Africa. Mombasa is in Kenya, Beira in Mozambique and Durban in South Africa."
+  }
+ },
+ {
+  "id": "WG-08-026",
+  "q": {
+   "hi": "ऑटोमोबाइल नगर और देश के निम्नलिखित युग्मों पर विचार कीजिए:\n1. ट्यूरिन (Turin) : इटली\n2. वोल्फ्सबर्ग (Wolfsburg) : ऑस्ट्रिया\n3. गोथेनबर्ग (Gothenburg) : नॉर्वे\n4. उल्सान (Ulsan) : दक्षिण कोरिया\n5. टोयोटा सिटी : जापान\nउपर्युक्त में से कौन-सा/से युग्म सुमेलित है/हैं?",
+   "en": "Consider the following pairs of automobile cities and countries:\n1. Turin : Italy\n2. Wolfsburg : Austria\n3. Gothenburg : Norway\n4. Ulsan : South Korea\n5. Toyota City : Japan\nWhich of the pairs given above is/are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 4 और 5",
+    "en": "1, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 5",
+    "en": "1, 3 and 5 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "ये पाँचों नगर मोटर वाहन निर्माण के लिए प्रसिद्ध हैं। युग्म 1, 4 और 5 सही हैं: ट्यूरिन उत्तरी इटली में फिएट का केंद्र है, दक्षिण कोरिया के उल्सान में हुंडई का कारखाना है और टोयोटा सिटी जापान के आइची प्रांत में है। युग्म 2 गलत है: फॉक्सवैगन का केंद्र वोल्फ्सबर्ग जर्मनी में है। युग्म 3 गलत है: वोल्वो का केंद्र गोथेनबर्ग स्वीडन में है।",
+   "en": "All five cities are known for motor vehicle manufacture. Pairs 1, 4 and 5 are correct: Turin is the home of Fiat in northern Italy, Ulsan has the Hyundai works in South Korea, and Toyota City is in Aichi, Japan. Pair 2 is incorrect: Wolfsburg, the home of Volkswagen, is in Germany. Pair 3 is incorrect: Gothenburg, the home of Volvo, is in Sweden."
+  }
+ },
+ {
+  "id": "WG-08-027",
+  "q": {
+   "hi": "रूस से संबंधित निम्नलिखित युग्मों पर विचार कीजिए:\n1. मैग्नीटोगोर्स्क (Magnitogorsk) : लोहा-इस्पात\n2. इवानोवो (Ivanovo) : सूती वस्त्र\n3. तुला (Tula) : हथियार एवं धातु सामग्री\n4. कुजनेत्स्क बेसिन (Kuznetsk Basin) : कोयला\nउपर्युक्त में से कितने युग्म सुमेलित हैं?",
+   "en": "Consider the following pairs relating to Russia:\n1. Magnitogorsk : Iron and steel\n2. Ivanovo : Cotton textiles\n3. Tula : Arms and metal goods\n4. Kuznetsk Basin : Coal\nHow many of the above pairs are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "सभी चार",
+    "en": "All four"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "ये चारों स्थान रूस में हैं और चारों युग्म सही हैं। दक्षिणी यूराल का मैग्नीटोगोर्स्क समृद्ध लौह अयस्क के पास इस्पात नगर के रूप में विकसित हुआ। मॉस्को के उत्तर-पूर्व का इवानोवो सूती वस्त्र का पुराना केंद्र है। मॉस्को के दक्षिण का तुला हथियार और धातु उद्योग के लिए प्रसिद्ध है। दक्षिण-पश्चिमी साइबेरिया का कुजनेत्स्क बेसिन (कुजबास) कोयले और भारी उद्योग का बड़ा प्रदेश है।",
+   "en": "All four places are in Russia and all four pairs are correct. Magnitogorsk, in the southern Urals, grew as a steel city beside rich iron ore. Ivanovo, north-east of Moscow, is the old cotton textile centre. Tula, south of Moscow, is known for arms and metalworking. The Kuznetsk Basin (Kuzbass), in south-western Siberia, is a great coal and heavy industry region."
+  }
+ },
+ {
+  "id": "WG-08-028",
+  "q": {
+   "hi": "लोहा-इस्पात केंद्र और देश के निम्नलिखित युग्मों पर विचार कीजिए:\n1. आनशान (Anshan) : चीन\n2. पोहांग (Pohang) : दक्षिण कोरिया\n3. बर्मिंघम (अलबामा) : संयुक्त राज्य अमेरिका\n4. डुइसबर्ग (Duisburg) : फ्रांस\n5. वोल्टा रेडोंडा (Volta Redonda) : अर्जेंटीना\nउपर्युक्त में से कौन-सा/से युग्म सुमेलित नहीं है/हैं?",
+   "en": "Consider the following pairs of iron and steel centres and countries:\n1. Anshan : China\n2. Pohang : South Korea\n3. Birmingham (Alabama) : USA\n4. Duisburg : France\n5. Volta Redonda : Argentina\nWhich of the pairs given above is/are NOT correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   },
+   {
+    "hi": "केवल 4 और 5",
+    "en": "4 and 5 only"
+   },
+   {
+    "hi": "केवल 3 और 5",
+    "en": "3 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "ये पाँचों लोहा-इस्पात के केंद्र हैं। युग्म 1, 2 और 3 सही हैं: आनशान उत्तर-पूर्वी चीन के लियाओनिंग प्रांत में, पोहांग दक्षिण कोरिया के पूर्वी तट पर और अलबामा का बर्मिंघम दक्षिणी अमेरिका (USA) का पुराना इस्पात नगर है। युग्म 4 सही नहीं है: डुइसबर्ग पश्चिमी जर्मनी में रूर और राइन के संगम पर है। युग्म 5 सही नहीं है: वोल्टा रेडोंडा ब्राजील के रियो डी जेनेरियो राज्य में है।",
+   "en": "All five are iron and steel centres. Pairs 1, 2 and 3 are correct: Anshan is in Liaoning in north-east China, Pohang is on the east coast of South Korea, and Birmingham in Alabama is the old steel city of the southern USA. Pair 4 is not correct: Duisburg is in western Germany, where the Ruhr meets the Rhine. Pair 5 is not correct: Volta Redonda is in the state of Rio de Janeiro, Brazil."
+  }
+ },
+ {
+  "id": "WG-08-029",
+  "q": {
+   "hi": "स्विट्जरलैंड के उद्योगों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. घड़ी उद्योग परंपरागत रूप से जूरा (Jura) क्षेत्र और उसके आसपास केंद्रित है।\n2. इसके उद्योगों का विकास मुख्यतः कोयले और लौह अयस्क के विशाल घरेलू भंडारों पर हुआ।\n3. बासेल (Basel) रसायन एवं औषधि उद्योग का महत्वपूर्ण केंद्र है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about the industries of Switzerland:\n1. The watch industry is traditionally concentrated in and around the Jura region.\n2. Its industry developed mainly on large domestic reserves of coal and iron ore.\n3. Basel is an important centre of the chemical and pharmaceutical industry.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: घड़ी निर्माण पश्चिमी स्विट्जरलैंड के जूरा क्षेत्र में, जिनेवा से बासेल की ओर केंद्रित है। कथन 2 गलत है: यूरोप का स्विट्जरलैंड कोयले और लौह अयस्क में निर्धन है, इसलिए उसने घड़ी और उपकरण जैसी वस्तुओं में विशेषज्ञता पाई जिनमें कम कच्चा माल, उच्च कौशल और जलविद्युत लगती है। कथन 3 सही है: उत्तर-पश्चिमी स्विट्जरलैंड में राइन के तट पर स्थित बासेल रसायन और औषधि उद्योग का अग्रणी केंद्र है।",
+   "en": "Statement 1 is correct: watchmaking is concentrated in the Jura region of western Switzerland, from Geneva towards Basel. Statement 2 is incorrect: Switzerland (Europe) is poor in coal and iron ore, so it specialised in goods such as watches and instruments that use little raw material, high skill and hydroelectricity. Statement 3 is correct: Basel, on the Rhine in north-western Switzerland, is a leading chemical and pharmaceutical centre."
+  }
+ },
+ {
+  "id": "WG-08-030",
+  "q": {
+   "hi": "लुगदी एवं कागज उद्योग के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. शंकुधारी वनों की मुलायम लकड़ी इस उद्योग का प्रमुख कच्चा माल है।\n2. लुगदी मिलें प्रायः वनों के निकट होती हैं, क्योंकि लकड़ी भारी होती है और प्रसंस्करण में उसका भार घटता है।\n3. फिनलैंड, स्वीडन और कनाडा में लुगदी एवं कागज उद्योग सुविकसित है।\n4. अखबारी कागज मुख्यतः सागौन और आबनूस की लकड़ी से बनाया जाता है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about the pulp and paper industry:\n1. Softwood from coniferous forests is the major raw material of the industry.\n2. Pulp mills are usually located near forests because wood is bulky and loses weight in processing.\n3. Finland, Sweden and Canada have well-developed pulp and paper industries.\n4. Newsprint is made mainly from teak and ebony.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 4",
+    "en": "4 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 सही है: स्प्रूस, चीड़ और फर जैसी मुलायम शंकुधारी लकड़ी से लुगदी आसानी से बनती है और इसके रेशे लंबे होते हैं। कथन 2 सही है: लकड़ी भार-ह्रास वाला कच्चा माल है, इसलिए मिलें वनों और जल के निकट रहती हैं। कथन 3 सही है: फिनलैंड और स्वीडन (उत्तरी यूरोप) तथा कनाडा (उत्तर अमेरिका) में विशाल शंकुधारी वन और जलविद्युत उपलब्ध हैं। कथन 4 गलत है: अखबारी कागज मुख्यतः मुलायम लकड़ी की लुगदी और पुनर्चक्रित कागज से बनता है; सागौन और आबनूस कठोर उष्णकटिबंधीय लकड़ियाँ हैं जो फर्नीचर आदि में काम आती हैं।",
+   "en": "Statement 1 is correct: soft coniferous woods such as spruce, pine and fir are easily pulped and have long fibres. Statement 2 is correct: wood is a weight-losing raw material, so mills stay near forests and water. Statement 3 is correct: Finland and Sweden (northern Europe) and Canada (North America) have large coniferous forests and hydroelectricity. Statement 4 is incorrect: newsprint is made chiefly from softwood pulp and recycled paper; teak and ebony are hard tropical timbers used for furniture and similar goods."
+  }
+ },
+ {
+  "id": "WG-08-031",
+  "q": {
+   "hi": "उच्च प्रौद्योगिकी केंद्र और उनकी अवस्थिति के निम्नलिखित युग्मों पर विचार कीजिए:\n1. सुकुबा साइंस सिटी (Tsukuba) : दक्षिण कोरिया\n2. सोफिया एंटीपोलिस (Sophia Antipolis) : फ्रांस\n3. रूट 128 (Route 128) : बोस्टन क्षेत्र, संयुक्त राज्य अमेरिका\n4. सिलिकॉन ग्लेन (Silicon Glen) : स्कॉटलैंड\nउपर्युक्त में से कितने युग्म सुमेलित हैं?",
+   "en": "Consider the following pairs of high-technology clusters and their location:\n1. Tsukuba Science City : South Korea\n2. Sophia Antipolis : France\n3. Route 128 : Boston region, USA\n4. Silicon Glen : Scotland\nHow many of the above pairs are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "सभी चार",
+    "en": "All four"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "तीन युग्म सही हैं। युग्म 1 गलत है: सुकुबा साइंस सिटी जापान में टोक्यो के उत्तर-पूर्व में है। युग्म 2 सही है: सोफिया एंटीपोलिस दक्षिणी फ्रांस में नीस (Nice) के निकट प्रौद्योगिकी पार्क है। युग्म 3 सही है: रूट 128 उत्तर-पूर्वी अमेरिका में बोस्टन के चारों ओर की उच्च प्रौद्योगिकी पट्टी है। युग्म 4 सही है: सिलिकॉन ग्लेन मध्य स्कॉटलैंड (यूनाइटेड किंगडम) की इलेक्ट्रॉनिकी पट्टी का नाम है।",
+   "en": "Three pairs are correct. Pair 1 is incorrect: Tsukuba Science City is in Japan, north-east of Tokyo. Pair 2 is correct: Sophia Antipolis is a technology park near Nice in southern France. Pair 3 is correct: Route 128 is the high-technology belt around Boston in the north-eastern USA. Pair 4 is correct: Silicon Glen is the name of the electronics belt of central Scotland (United Kingdom)."
+  }
+ },
+ {
+  "id": "WG-08-032",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n1. एंटवर्प (बेल्जियम) : हीरा तराशी एवं व्यापार\n2. हवाना (क्यूबा) : सिगार\n3. ग्रास (Grasse, फ्रांस) : इत्र\n4. सोलिंगन (Solingen, जर्मनी) : वाइन\n5. मुरानो (Murano, इटली) : इस्पात की पटरियाँ\nउपर्युक्त में से कौन-सा/से युग्म सुमेलित है/हैं?",
+   "en": "Consider the following pairs:\n1. Antwerp (Belgium) : Diamond cutting and trade\n2. Havana (Cuba) : Cigars\n3. Grasse (France) : Perfumes\n4. Solingen (Germany) : Wine\n5. Murano (Italy) : Steel rails\nWhich of the pairs given above is/are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 5",
+    "en": "2, 3 and 5 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "युग्म 1, 2 और 3 सही हैं: बेल्जियम का एंटवर्प प्रसिद्ध हीरा केंद्र है, कैरेबियन देश क्यूबा का हवाना हाथ से बने सिगार के लिए और दक्षिणी फ्रांस का ग्रास इत्र के लिए जाना जाता है। युग्म 4 गलत है: पश्चिमी जर्मनी का सोलिंगन चाकू, कैंची और अन्य कटलरी के लिए प्रसिद्ध है। युग्म 5 गलत है: इटली के वेनिस का द्वीप समूह मुरानो काँच के लिए प्रसिद्ध है।",
+   "en": "Pairs 1, 2 and 3 are correct: Antwerp in Belgium is a famous diamond centre, Havana in Cuba (Caribbean) is known for hand-made cigars, and Grasse in southern France for perfumes. Pair 4 is incorrect: Solingen in western Germany is famous for knives, scissors and other cutlery. Pair 5 is incorrect: Murano, an island group in Venice (Italy), is famous for glass."
+  }
+ },
+ {
+  "id": "WG-08-033",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. साओ पाउलो ब्राजील का प्रमुख औद्योगिक केंद्र है।\n2. मॉन्टेरे (Monterrey) मेक्सिको के लोहा-इस्पात केंद्र के रूप में प्रसिद्ध है।\n3. मेडेलिन (Medellin) पेरू का वस्त्र उद्योग केंद्र है।\n4. अल-महल्ला अल-कुबरा मिस्र का सूती वस्त्र केंद्र है।\n5. माक्विलाडोरा (Maquiladora) मेक्सिको में अमेरिकी सीमा के निकट विकसित निर्यात हेतु संयोजन (Assembly) कारखाने हैं।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. Sao Paulo is the leading industrial centre of Brazil.\n2. Monterrey is known as an iron and steel centre of Mexico.\n3. Medellin is a textile centre of Peru.\n4. El-Mahalla El-Kubra is a cotton textile centre of Egypt.\n5. Maquiladoras are export assembly factories that developed in Mexico near the US border.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3 और 5",
+    "en": "1, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 3, 4 और 5",
+    "en": "2, 3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 2, 4 और 5",
+    "en": "1, 2, 4 and 5 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 और 2 सही हैं: दक्षिण-पूर्वी ब्राजील (दक्षिण अमेरिका) का साओ पाउलो और उत्तर-पूर्वी मेक्सिको का मॉन्टेरे प्रमुख औद्योगिक नगर हैं। कथन 3 गलत है: वस्त्र नगर मेडेलिन पेरू में नहीं, कोलंबिया में है। कथन 4 सही है: अल-महल्ला अल-कुबरा मिस्र (अफ्रीका) के नील डेल्टा में है। कथन 5 सही है: मेक्सिको के माक्विलाडोरा कारखाने सस्ते श्रम से आयातित पुर्जों को जोड़ते हैं और तैयार माल मुख्यतः अमेरिका को निर्यात करते हैं।",
+   "en": "Statements 1 and 2 are correct: Sao Paulo in south-eastern Brazil (South America) and Monterrey in north-eastern Mexico are major industrial cities. Statement 3 is incorrect: Medellin, the textile city, is in Colombia, not Peru. Statement 4 is correct: El-Mahalla El-Kubra lies in the Nile Delta of Egypt (Africa). Statement 5 is correct: maquiladoras in Mexico assemble imported parts with cheaper labour and export the goods, mainly to the USA."
+  }
+ },
+ {
+  "id": "WG-08-034",
+  "q": {
+   "hi": "ब्रिटेन के नगर और उनके प्रसिद्ध (पारंपरिक) उद्योग के निम्नलिखित युग्मों पर विचार कीजिए:\n1. स्टोक-ऑन-ट्रेंट (Stoke-on-Trent) : मृत्तिका शिल्प (पॉटरी)\n2. बेलफास्ट (Belfast) : लिनन\n3. डंडी (Dundee) : जूट\n4. मिडिल्सब्रो (Middlesbrough) : लोहा-इस्पात\n5. नॉर्थैम्प्टन (Northampton) : जूते\nउपर्युक्त में से कौन-सा/से युग्म सुमेलित है/हैं?",
+   "en": "Consider the following pairs of British cities and the industries for which they became famous:\n1. Stoke-on-Trent : Pottery\n2. Belfast : Linen\n3. Dundee : Jute\n4. Middlesbrough : Iron and steel\n5. Northampton : Footwear\nWhich of the pairs given above is/are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 5",
+    "en": "2, 3 and 5 only"
+   },
+   {
+    "hi": "1, 2, 3, 4 और 5",
+    "en": "1, 2, 3, 4 and 5"
+   },
+   {
+    "hi": "केवल 1, 3, 4 और 5",
+    "en": "1, 3, 4 and 5 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "ये पाँचों स्थान यूनाइटेड किंगडम में हैं और पाँचों युग्म सही हैं। इंग्लैंड के स्टैफर्डशायर का स्टोक-ऑन-ट्रेंट 'द पॉटरीज' क्षेत्र का केंद्र है। बेलफास्ट (उत्तरी आयरलैंड) लिनन तथा जहाज निर्माण के लिए प्रसिद्ध रहा। डंडी (स्कॉटलैंड) में बंगाल से लाए गए जूट का प्रसंस्करण होता था। टीज नदी पर स्थित मिडिल्सब्रो (उत्तर-पूर्वी इंग्लैंड) लोहा-इस्पात से और नॉर्थैम्प्टन (इंग्लैंड) जूता उद्योग से विकसित हुआ।",
+   "en": "All five places are in the United Kingdom and all five pairs are correct. Stoke-on-Trent in Staffordshire (England) is the centre of 'the Potteries'. Belfast (Northern Ireland) was famous for linen and also for shipbuilding. Dundee (Scotland) processed jute brought from Bengal. Middlesbrough on the Tees (north-east England) grew on iron and steel, and Northampton (England) on boots and shoes."
+  }
+ },
+ {
+  "id": "WG-08-035",
+  "q": {
+   "hi": "लॉरेन (Lorraine) क्षेत्र, जिसका इस्पात उद्योग स्थानीय 'मिनेट' (Minette) लौह अयस्क पर विकसित हुआ, किस देश में है?",
+   "en": "The Lorraine region, whose steel industry grew on local 'minette' iron ore, lies in which country?"
+  },
+  "o": [
+   {
+    "hi": "फ्रांस",
+    "en": "France"
+   },
+   {
+    "hi": "स्विट्जरलैंड",
+    "en": "Switzerland"
+   },
+   {
+    "hi": "बेल्जियम",
+    "en": "Belgium"
+   },
+   {
+    "hi": "जर्मनी",
+    "en": "Germany"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "लॉरेन उत्तर-पूर्वी फ्रांस में जर्मनी, लक्जमबर्ग और बेल्जियम की सीमा के निकट है। इसका निम्न श्रेणी का, फॉस्फोरस युक्त मिनेट अयस्क 19वीं सदी के उत्तरार्ध में क्षारीय (थॉमस) प्रक्रम विकसित होने के बाद इस्पात के लिए उपयोगी बना। मेट्ज (Metz) और नैंसी (Nancy) इस क्षेत्र के प्रमुख नगर हैं।",
+   "en": "Lorraine is in north-eastern France, near the borders of Germany, Luxembourg and Belgium. Its low-grade, phosphorus-rich minette ore became useful for steel after the basic (Thomas) process was developed in the late 19th century. Metz and Nancy are important cities of the region."
+  }
+ },
+ {
+  "id": "WG-08-036",
+  "q": {
+   "hi": "आइसलैंड में बॉक्साइट का खनन नहीं होता, फिर भी वहाँ एल्युमिनियम के बड़े प्रगालक (Smelter) हैं। इसका मुख्य कारण क्या है?",
+   "en": "Iceland has no bauxite mining, yet it has large aluminium smelters. What is the main reason?"
+  },
+  "o": [
+   {
+    "hi": "कोकिंग कोयले के समृद्ध स्थानीय भंडार",
+    "en": "Rich local deposits of coking coal"
+   },
+   {
+    "hi": "एल्युमिनियम का विशाल घरेलू बाजार",
+    "en": "Large domestic market for aluminium"
+   },
+   {
+    "hi": "सस्ती जलविद्युत और भूतापीय ऊर्जा",
+    "en": "Cheap hydroelectric and geothermal power"
+   },
+   {
+    "hi": "प्रचुर और सस्ता श्रम",
+    "en": "Abundant and cheap labour"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "एलुमिना से विद्युत अपघटन द्वारा एल्युमिनियम निकालने में बहुत अधिक बिजली लगती है, इसलिए प्रगालक सस्ती ऊर्जा वाले स्थानों पर लगाए जाते हैं। उत्तरी अटलांटिक के द्वीपीय देश आइसलैंड में जलविद्युत और भूतापीय ऊर्जा प्रचुर है और वह प्रगलन के लिए एलुमिना आयात करता है। वहाँ की जनसंख्या कम है, इसलिए श्रम या घरेलू बाजार इसका कारण नहीं है, और वहाँ कोयले के उल्लेखनीय भंडार भी नहीं हैं।",
+   "en": "Extracting aluminium from alumina by electrolysis consumes a very large amount of electricity, so smelters are drawn to places with cheap power. Iceland, an island country in the North Atlantic, has plentiful hydroelectric and geothermal energy and imports alumina for smelting. It has a small population, so neither labour nor the home market explains the industry, and it has no significant coal deposits."
+  }
+ },
+ {
+  "id": "WG-08-037",
+  "q": {
+   "hi": "स्वर्ण खनन क्षेत्र और देश के निम्नलिखित युग्मों पर विचार कीजिए:\n1. विटवाटर्सरैंड (Witwatersrand) : दक्षिण अफ्रीका\n2. कालगूर्ली (Kalgoorlie) : ऑस्ट्रेलिया\n3. मुरुनताउ (Muruntau) : कजाकिस्तान\n4. यानाकोचा (Yanacocha) : पेरू\n5. क्लोंडाइक (Klondike) : कनाडा\nउपर्युक्त में से कौन-सा/से युग्म सुमेलित है/हैं?",
+   "en": "Consider the following pairs of gold mining areas and countries:\n1. Witwatersrand : South Africa\n2. Kalgoorlie : Australia\n3. Muruntau : Kazakhstan\n4. Yanacocha : Peru\n5. Klondike : Canada\nWhich of the pairs given above is/are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 3, 4 और 5",
+    "en": "2, 3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2, 4 और 5",
+    "en": "1, 2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "ये पाँचों स्वर्ण के लिए प्रसिद्ध हैं। युग्म 1, 2, 4 और 5 सही हैं: विटवाटर्सरैंड दक्षिण अफ्रीका में जोहान्सबर्ग के निकट, कालगूर्ली पश्चिमी ऑस्ट्रेलिया में, यानाकोचा उत्तरी पेरू के एंडीज में और 1890 के दशक की 'गोल्ड रश' वाला क्लोंडाइक कनाडा के युकोन क्षेत्र में है, अलास्का में नहीं। युग्म 3 गलत है: विशाल खुली स्वर्ण खान मुरुनताउ उज्बेकिस्तान के किजिलकुम मरुस्थल में है।",
+   "en": "All five are known for gold. Pairs 1, 2, 4 and 5 are correct: the Witwatersrand is near Johannesburg in South Africa, Kalgoorlie is in Western Australia, Yanacocha is in the Andes of northern Peru, and Klondike, site of the 1890s gold rush, is in the Yukon territory of Canada, not in Alaska. Pair 3 is incorrect: Muruntau, a giant open-pit gold mine, is in the Kyzylkum Desert of Uzbekistan."
+  }
+ },
+ {
+  "id": "WG-08-038",
+  "q": {
+   "hi": "तेल क्षेत्र और देश के निम्नलिखित युग्मों पर विचार कीजिए:\n1. घावर (Ghawar) : सऊदी अरब\n2. बुर्गन (Burgan) : कुवैत\n3. किरकुक (Kirkuk) : ईरान\n4. माराकाइबो (Maracaibo) बेसिन : वेनेजुएला\n5. दाचिंग (Daqing) : जापान\nउपर्युक्त में से कौन-सा/से युग्म सुमेलित है/हैं?",
+   "en": "Consider the following pairs of oil regions and countries:\n1. Ghawar : Saudi Arabia\n2. Burgan : Kuwait\n3. Kirkuk : Iran\n4. Maracaibo basin : Venezuela\n5. Daqing : Japan\nWhich of the pairs given above is/are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "ये पाँचों तेल उत्पादक क्षेत्र हैं। युग्म 1, 2 और 4 सही हैं: घावर पूर्वी सऊदी अरब में, बुर्गन कुवैत में और माराकाइबो बेसिन उत्तर-पश्चिमी वेनेजुएला (दक्षिण अमेरिका) में है। युग्म 3 गलत है: किरकुक उत्तरी इराक में है। युग्म 5 गलत है: दाचिंग उत्तर-पूर्वी चीन के हेइलोंगजियांग प्रांत में है।",
+   "en": "All five are oil-producing areas. Pairs 1, 2 and 4 are correct: Ghawar is in eastern Saudi Arabia, Burgan in Kuwait, and the Maracaibo basin in north-western Venezuela (South America). Pair 3 is incorrect: Kirkuk is in northern Iraq. Pair 5 is incorrect: Daqing is in Heilongjiang province in north-east China."
+  }
+ },
+ {
+  "id": "WG-08-039",
+  "q": {
+   "hi": "खनन क्षेत्र और उनके प्रसिद्ध खनिज के निम्नलिखित युग्मों पर विचार कीजिए:\n1. सडबरी (Sudbury, कनाडा) : निकल\n2. किंटा घाटी (Kinta Valley, मलेशिया) : टिन\n3. ब्रोकन हिल (Broken Hill, ऑस्ट्रेलिया) : बॉक्साइट\n4. बुशवेल्ड कॉम्प्लेक्स (Bushveld Complex, दक्षिण अफ्रीका) : प्लेटिनम\n5. अल्मादेन (Almaden, स्पेन) : पारा\nउपर्युक्त में से कौन-सा/से युग्म सुमेलित है/हैं?",
+   "en": "Consider the following pairs of mining areas and the minerals for which they are known:\n1. Sudbury (Canada) : Nickel\n2. Kinta Valley (Malaysia) : Tin\n3. Broken Hill (Australia) : Bauxite\n4. Bushveld Complex (South Africa) : Platinum\n5. Almaden (Spain) : Mercury\nWhich of the pairs given above is/are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 4 और 5",
+    "en": "1, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2, 4 और 5",
+    "en": "1, 2, 4 and 5 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "युग्म 1, 2, 4 और 5 सही हैं: ओंटारियो (कनाडा) का सडबरी निकल और ताँबे के लिए, मलेशिया में इपोह के आसपास की किंटा घाटी अपनी ऐतिहासिक टिन खानों के लिए, दक्षिण अफ्रीका का बुशवेल्ड कॉम्प्लेक्स प्लेटिनम और क्रोमियम के लिए तथा स्पेन का अल्मादेन पारे (सिनेबार) की ऐतिहासिक खानों के लिए प्रसिद्ध है। युग्म 3 गलत है: न्यू साउथ वेल्स (ऑस्ट्रेलिया) का ब्रोकन हिल बॉक्साइट नहीं, चाँदी, सीसा और जस्ता के लिए प्रसिद्ध है।",
+   "en": "Pairs 1, 2, 4 and 5 are correct: Sudbury in Ontario (Canada) is known for nickel and copper, the Kinta Valley around Ipoh in Malaysia for its historic tin mines, the Bushveld Complex of South Africa for platinum and chromium, and Almaden in Spain for its historic mercury (cinnabar) mines. Pair 3 is incorrect: Broken Hill in New South Wales (Australia) is famous for silver, lead and zinc, not bauxite."
+  }
+ },
+ {
+  "id": "WG-08-040",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. अथाबास्का तेल रेत (Oil sands) क्षेत्र कनाडा के अल्बर्टा में है।\n2. नामीबिया का रोसिंग (Rossing) यूरेनियम खनन के लिए प्रसिद्ध है।\n3. मोरक्को का खूरीबगा (Khouribga) फॉस्फेट खनन के लिए प्रसिद्ध है।\n4. यूरेनियम के लिए प्रसिद्ध आर्लिट (Arlit) नाइजीरिया में स्थित है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The Athabasca oil sands are located in Alberta, Canada.\n2. Rossing in Namibia is known for uranium mining.\n3. Khouribga in Morocco is known for phosphate mining.\n4. Arlit, known for uranium, is located in Nigeria.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "सभी चार",
+    "en": "All four"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "तीन कथन सही हैं। कथन 1 सही है: पश्चिमी कनाडा के अल्बर्टा की अथाबास्का तेल रेत में भारी बिटुमेन मिलता है। कथन 2 सही है: रोसिंग नामीबिया (अफ्रीका) के नामिब मरुस्थल की बड़ी यूरेनियम खान है। कथन 3 सही है: खूरीबगा मोरक्को (उत्तरी अफ्रीका) में है, जो फॉस्फेट से अत्यंत समृद्ध देश है। कथन 4 गलत है: आर्लिट नाइजीरिया में नहीं, नाइजर के उत्तर में है।",
+   "en": "Three statements are correct. Statement 1 is correct: the Athabasca oil sands of Alberta, in western Canada, contain heavy bitumen. Statement 2 is correct: Rossing is a large uranium mine in the Namib Desert of Namibia (Africa). Statement 3 is correct: Khouribga lies in Morocco (North Africa), a country very rich in phosphate. Statement 4 is incorrect: Arlit is in the north of Niger, not in Nigeria."
+  }
+ },
+ {
+  "id": "WG-08-041",
+  "q": {
+   "hi": "दक्षिण अमेरिका का 'लिथियम त्रिभुज' (Lithium Triangle), जो लिथियम से समृद्ध लवणीय मैदानों के लिए प्रसिद्ध है, किन तीन देशों में फैला है?",
+   "en": "The 'Lithium Triangle' of South America, known for lithium-rich salt flats, is shared by which three countries?"
+  },
+  "o": [
+   {
+    "hi": "चिली, पेरू और कोलंबिया",
+    "en": "Chile, Peru and Colombia"
+   },
+   {
+    "hi": "अर्जेंटीना, बोलीविया और चिली",
+    "en": "Argentina, Bolivia and Chile"
+   },
+   {
+    "hi": "अर्जेंटीना, उरुग्वे और पराग्वे",
+    "en": "Argentina, Uruguay and Paraguay"
+   },
+   {
+    "hi": "ब्राजील, पेरू और इक्वाडोर",
+    "en": "Brazil, Peru and Ecuador"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "लिथियम त्रिभुज एंडीज की ऊँचाइयों में वहाँ है जहाँ अर्जेंटीना, बोलीविया और चिली मिलते हैं। लिथियम सालार डी उयूनी (बोलीविया), सालार डी अटाकामा (चिली) और सालार डेल होम्ब्रे मुएर्तो (अर्जेंटीना) जैसे लवणीय मैदानों के नीचे के खारे जल (Brine) में घुला रहता है। लिथियम पुनः आवेशित होने वाली बैटरियों का प्रमुख पदार्थ है।",
+   "en": "The Lithium Triangle lies in the high Andes where Argentina, Bolivia and Chile meet. Lithium is dissolved in the brine below salt flats such as Salar de Uyuni (Bolivia), Salar de Atacama (Chile) and Salar del Hombre Muerto (Argentina). Lithium is a key material for rechargeable batteries."
+  }
+ },
+ {
+  "id": "WG-08-042",
+  "q": {
+   "hi": "भूमध्यसागरीय कृषि के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. अंगूर की खेती (Viticulture) इस कृषि की विशेषता है।\n2. यह मृदु आर्द्र शीत ऋतु और उष्ण शुष्क ग्रीष्म ऋतु वाले प्रदेशों में की जाती है।\n3. यह मध्य चिली और दक्षिण अफ्रीका के दक्षिण-पश्चिमी भाग में भी पाई जाती है।\n4. जैतून और खट्टे (Citrus) फल इस कृषि की महत्वपूर्ण फसलें हैं।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about Mediterranean agriculture:\n1. Cultivation of grapes (viticulture) is a speciality of this farming.\n2. It is practised in regions with mild, wet winters and hot, dry summers.\n3. It is also found in central Chile and the south-western part of South Africa.\n4. Olives and citrus fruits are important crops of this farming.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "चारों कथन सही हैं। भूमध्यसागरीय कृषि शीतकालीन वर्षा और शुष्क ग्रीष्म वाले प्रदेशों की अति विशिष्ट वाणिज्यिक कृषि है। भूमध्य सागर के आसपास के देशों के अतिरिक्त यह कैलिफोर्निया (अमेरिका), मध्य चिली (दक्षिण अमेरिका), दक्षिण अफ्रीका के दक्षिण-पश्चिमी केप क्षेत्र और दक्षिणी ऑस्ट्रेलिया में मिलती है। अंगूर, जैतून, अंजीर और खट्टे फल इसकी विशिष्ट फसलें हैं।",
+   "en": "All four statements are correct. Mediterranean agriculture is a highly specialised commercial farming of lands with winter rain and dry summers. Besides the countries around the Mediterranean Sea, it is found in California (USA), central Chile (South America), the south-western Cape of South Africa and southern Australia. Grapes, olives, figs and citrus fruits are its typical crops."
+  }
+ },
+ {
+  "id": "WG-08-043",
+  "q": {
+   "hi": "वाणिज्यिक डेयरी कृषि के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. इसमें वर्षभर श्रम की आवश्यकता होती है, क्योंकि पशुओं को नियमित रूप से चारा देना और दुहना पड़ता है।\n2. उत्तर-पश्चिमी यूरोप इसके प्रमुख क्षेत्रों में से एक है।\n3. प्रशीतन (Refrigeration) और पाश्चुरीकरण ने उस दूरी को घटा दिया है जहाँ तक डेयरी उत्पाद भेजे जा सकते हैं।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about commercial dairy farming:\n1. It needs labour throughout the year because animals must be fed and milked regularly.\n2. North-western Europe is one of its major regions.\n3. Refrigeration and pasteurisation have reduced the distance to which dairy products can be supplied.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: फसल उत्पादन के विपरीत डेयरी कृषि में कोई अवकाश ऋतु नहीं होती और यह श्रम तथा पूँजी दोनों में गहन है। कथन 2 सही है: उत्तर-पश्चिमी यूरोप, कनाडा सहित उत्तर-पूर्वी अमेरिका और न्यूजीलैंड सहित दक्षिण-पूर्वी ऑस्ट्रेलिया इसके मुख्य क्षेत्र हैं। कथन 3 गलत है: प्रशीतन, पाश्चुरीकरण और बेहतर परिवहन ने वह दूरी और अवधि बढ़ा दी है जिसमें डेयरी उत्पाद भेजे जा सकते हैं।",
+   "en": "Statement 1 is correct: dairy farming has no off-season, unlike crop farming, and is both labour- and capital-intensive. Statement 2 is correct: north-western Europe, Canada with the north-eastern USA, and south-eastern Australia with New Zealand are its main regions. Statement 3 is incorrect: refrigeration, pasteurisation and better transport have increased the distance and time over which dairy products can be supplied."
+  }
+ },
+ {
+  "id": "WG-08-044",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. कपास को लंबी पाला-रहित वर्धन अवधि की आवश्यकता होती है।\n2. संयुक्त राज्य अमेरिका की पारंपरिक कपास पेटी कनाडा की सीमा के साथ स्थित है।\n3. मिस्र में कपास मुख्यतः बिना सिंचाई के, वर्षा के आधार पर उगाई जाती है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. Cotton needs a long frost-free growing period.\n2. The traditional Cotton Belt of the USA lies along the Canadian border.\n3. Cotton in Egypt is grown mainly on rainfall, without irrigation.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: कपास को लगभग 200 या अधिक पाला-रहित दिन तथा पकते समय गर्म और धूप वाला मौसम चाहिए। कथन 2 गलत है: अमेरिका की कपास पेटी कैरोलिना से टेक्सास तक दक्षिणी राज्यों में है; कनाडा के निकट का ठंडा उत्तरी भाग इसके लिए अनुपयुक्त है। कथन 3 गलत है: मिस्र (उत्तर-पूर्वी अफ्रीका) लगभग वर्षाहीन है, इसलिए उसकी प्रसिद्ध लंबे रेशे वाली कपास नील नदी की सिंचाई से उगाई जाती है।",
+   "en": "Statement 1 is correct: cotton needs about 200 or more frost-free days with a warm, sunny ripening season. Statement 2 is incorrect: the Cotton Belt of the USA lies in the southern states, from the Carolinas to Texas; the colder north near Canada is unsuitable. Statement 3 is incorrect: Egypt (north-eastern Africa) is almost rainless, so its famous long-staple cotton is grown with irrigation from the Nile."
+  }
+ },
+ {
+  "id": "WG-08-045",
+  "q": {
+   "hi": "सामूहिक कृषि व्यवस्था और देश के निम्नलिखित युग्मों पर विचार कीजिए:\n1. कोलखोज (Kolkhoz) : सोवियत संघ\n2. किबुत्ज (Kibbutz) : मिस्र\n3. उजामा (Ujamaa) : तंजानिया\nउपर्युक्त में से कौन-सा/से युग्म सुमेलित नहीं है/हैं?",
+   "en": "Consider the following pairs of collective farming systems and countries:\n1. Kolkhoz : Soviet Union\n2. Kibbutz : Egypt\n3. Ujamaa : Tanzania\nWhich of the pairs given above is/are NOT correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "ये तीनों सामूहिक या सामुदायिक कृषि के रूप हैं। युग्म 1 सही है: कोलखोज पूर्व सोवियत संघ का सामूहिक फार्म था। युग्म 2 सही नहीं है: किबुत्ज पश्चिम एशिया के इजराइल की सामुदायिक कृषि बस्ती है, मिस्र की नहीं। युग्म 3 सही है: उजामा पूर्वी अफ्रीका के तंजानिया में 1960 के दशक में आरंभ ग्राम-आधारित सहकारी कृषि कार्यक्रम था।",
+   "en": "All three are forms of collective or community farming. Pair 1 is correct: the kolkhoz was the collective farm of the former Soviet Union. Pair 2 is not correct: the kibbutz is a community farm settlement of Israel (West Asia), not of Egypt. Pair 3 is correct: ujamaa was the village-based cooperative farming programme of Tanzania (East Africa) started in the 1960s."
+  }
+ },
+ {
+  "id": "WG-08-046",
+  "q": {
+   "hi": "संयुक्त राज्य अमेरिका की 'मक्का पेटी' (Corn Belt) निम्नलिखित में से किन राज्यों पर केंद्रित है?",
+   "en": "The 'Corn Belt' of the USA is centred on which of the following states?"
+  },
+  "o": [
+   {
+    "hi": "आयोवा और इलिनॉय",
+    "en": "Iowa and Illinois"
+   },
+   {
+    "hi": "मेन और वर्मोंट",
+    "en": "Maine and Vermont"
+   },
+   {
+    "hi": "एरिजोना और नेवाडा",
+    "en": "Arizona and Nevada"
+   },
+   {
+    "hi": "फ्लोरिडा और जॉर्जिया",
+    "en": "Florida and Georgia"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "मक्का पेटी अमेरिका के मध्य-पश्चिम (Midwest) में है और आयोवा तथा इलिनॉय इसके केंद्र में हैं। उपजाऊ मिट्टी, गर्म-आर्द्र ग्रीष्म ऋतु और लगभग समतल भूमि मक्का के अनुकूल हैं। मक्का का बड़ा भाग गाय-बैल और सूअरों के चारे में प्रयुक्त होता है तथा इसके साथ फसल चक्र में सोयाबीन उगाई जाती है। फ्लोरिडा और जॉर्जिया गर्म दक्षिण-पूर्व में हैं, एरिजोना और नेवाडा अधिकतर मरुस्थलीय हैं, जबकि मेन और वर्मोंट ठंडे उत्तर-पूर्वी राज्य हैं।",
+   "en": "The Corn Belt lies in the Midwest of the USA, with Iowa and Illinois at its centre. Fertile soils, warm moist summers and fairly level land favour maize. Much of the maize is used as feed for cattle and pigs, and soybean is grown in rotation with it. Florida and Georgia are in the warm south-east, Arizona and Nevada are largely desert, and Maine and Vermont are cool north-eastern states."
+  }
+ },
+ {
+  "id": "WG-08-047",
+  "q": {
+   "hi": "'एस्टान्सिया' (Estancia) कहलाने वाले बड़े पशुपालन फार्म किस देश की विशेषता हैं?",
+   "en": "Large livestock ranches called 'estancias' are typical of which country?"
+  },
+  "o": [
+   {
+    "hi": "कनाडा",
+    "en": "Canada"
+   },
+   {
+    "hi": "ऑस्ट्रेलिया",
+    "en": "Australia"
+   },
+   {
+    "hi": "केन्या",
+    "en": "Kenya"
+   },
+   {
+    "hi": "अर्जेंटीना",
+    "en": "Argentina"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "एस्टान्सिया अर्जेंटीना के गाय-बैल और भेड़ों के बड़े पशुपालन फार्म हैं, जो विशेषकर पम्पास घास के मैदान और पेटागोनिया में मिलते हैं; यह शब्द दक्षिण अमेरिका के पड़ोसी देश उरुग्वे में भी प्रचलित है। रेलमार्गों और प्रशीतित जहाजों से इनके विकास में सहायता मिली, जिनसे मांस यूरोप भेजा जाता था। ऑस्ट्रेलिया में ऐसे बड़े फार्म 'स्टेशन' और उत्तर अमेरिका में 'रैंच' कहलाते हैं।",
+   "en": "Estancias are the large cattle and sheep ranches of Argentina, especially on the Pampas grassland and in Patagonia; the term is also used in neighbouring Uruguay in South America. Their development was helped by railways and refrigerated ships, which carried meat to Europe. In Australia similar large holdings are called 'stations', and in North America 'ranches'."
+  }
+ },
+ {
+  "id": "WG-08-048",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. पश्चिम से पूर्व की ओर जाते हुए ट्रांस-साइबेरियन रेलमार्ग पर क्रमशः ओम्स्क, नोवोसिबिर्स्क और इरकुत्स्क आते हैं।\n2. ट्रांस-साइबेरियन रेलमार्ग अपनी पूरी लंबाई में इकहरी और गैर-विद्युतीकृत लाइन है।\n3. बैकाल–अमूर मेनलाइन (Baikal–Amur Mainline) ट्रांस-साइबेरियन रेलमार्ग के दक्षिण में चलती है।\n4. ट्रांस-मंगोलियन लाइन ट्रांस-साइबेरियन रेलमार्ग को उलानबटोर होते हुए बीजिंग से जोड़ती है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Travelling from west to east, the Trans-Siberian Railway passes Omsk, Novosibirsk and Irkutsk in that order.\n2. The Trans-Siberian Railway is a single-track, non-electrified line along its whole length.\n3. The Baikal–Amur Mainline runs to the south of the Trans-Siberian Railway.\n4. The Trans-Mongolian line connects the Trans-Siberian Railway with Beijing through Ulaanbaatar.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "सभी चार",
+    "en": "All four"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "दो कथन सही हैं। कथन 1 सही है: ओम्स्क, नोवोसिबिर्स्क और इरकुत्स्क रूस के साइबेरियाई नगर हैं, जो पश्चिम से पूर्व इसी क्रम में हैं। कथन 2 गलत है: यह विद्युतीकृत, दोहरी लाइन वाला मुख्य रेलमार्ग है। कथन 3 गलत है: बैकाल–अमूर मेनलाइन ट्रांस-साइबेरियन लाइन के उत्तर में चलती है और रूस की बैकाल झील के उत्तरी सिरे से गुजरती है। कथन 4 सही है: यह शाखा उलान-उदे (रूस) के निकट से निकलकर मंगोलिया के उलानबटोर होते हुए चीन के बीजिंग पहुँचती है।",
+   "en": "Two statements are correct. Statement 1 is correct: Omsk, Novosibirsk and Irkutsk are Siberian cities of Russia lying in this order from west to east. Statement 2 is incorrect: it is an electrified, double-track trunk line. Statement 3 is incorrect: the Baikal–Amur Mainline runs to the north of the Trans-Siberian line, passing the northern end of Lake Baikal in Russia. Statement 4 is correct: the branch leaves near Ulan-Ude (Russia), crosses Mongolia through Ulaanbaatar and reaches Beijing in China."
+  }
+ },
+ {
+  "id": "WG-08-049",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. पनामा और कोलंबिया के बीच का डेरियन गैप (Darien Gap) पैन-अमेरिकन राजमार्ग की निरंतरता को तोड़ता है।\n2. ऑस्ट्रेलिया का स्टुअर्ट राजमार्ग डार्विन से दक्षिण की ओर एलिस स्प्रिंग्स होते हुए जाता है।\n3. ट्रांस-अलास्का पाइपलाइन प्रूडो खाड़ी (Prudhoe Bay) से वाल्डेज (Valdez) बंदरगाह तक तेल ले जाती है।\n4. बाकू–तिब्लिसी–जेहान (Baku–Tbilisi–Ceyhan) पाइपलाइन काला सागर के तट पर समाप्त होती है।\n5. अलास्का राजमार्ग पूरी तरह संयुक्त राज्य अमेरिका के भीतर है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements:\n1. The Darien Gap, between Panama and Colombia, breaks the continuity of the Pan-American Highway.\n2. The Stuart Highway of Australia runs south from Darwin through Alice Springs.\n3. The Trans-Alaska Pipeline carries oil from Prudhoe Bay to the port of Valdez.\n4. The Baku–Tbilisi–Ceyhan pipeline ends on the Black Sea coast.\n5. The Alaska Highway lies entirely within the USA.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3, 4 और 5",
+    "en": "3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 4 और 5",
+    "en": "4 and 5 only"
+   },
+   {
+    "hi": "केवल 1 और 5",
+    "en": "1 and 5 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1, 2 और 3 सही हैं: वनाच्छादित डेरियन गैप पनामा और कोलंबिया के बीच है, स्टुअर्ट राजमार्ग डार्विन से पोर्ट ऑगस्टा तक मध्य ऑस्ट्रेलिया को पार करता है और ट्रांस-अलास्का पाइपलाइन आर्कटिक तट को अलास्का (अमेरिका) के दक्षिणी तट के वाल्डेज से जोड़ती है। कथन 4 गलत है: जेहान तुर्किये के भूमध्य सागरीय तट पर है; यह पाइपलाइन बाकू (अजरबैजान) से शुरू होकर तिब्लिसी (जॉर्जिया) से गुजरती है। कथन 5 गलत है: अलास्का राजमार्ग ब्रिटिश कोलंबिया के डॉसन क्रीक से शुरू होता है और अलास्का में प्रवेश से पहले अधिकतर कनाडा से गुजरता है।",
+   "en": "Statements 1, 2 and 3 are correct: the forested Darien Gap lies between Panama and Colombia, the Stuart Highway crosses central Australia from Darwin to Port Augusta, and the Trans-Alaska Pipeline links the Arctic coast with Valdez on the southern coast of Alaska (USA). Statement 4 is incorrect: Ceyhan is on the Mediterranean coast of Turkiye; the pipeline starts from Baku (Azerbaijan) and passes Tbilisi (Georgia). Statement 5 is incorrect: the Alaska Highway begins at Dawson Creek in British Columbia and runs mostly through Canada before entering Alaska."
+  }
+ },
+ {
+  "id": "WG-08-050",
+  "q": {
+   "hi": "परंपरागत रूप से 'वृहद् ट्रंक मार्ग' (Big Trunk Route) कहलाने वाला समुद्री मार्ग किन दो प्रदेशों को जोड़ता है?",
+   "en": "The ocean route traditionally called the 'Big Trunk Route' connects which two regions?"
+  },
+  "o": [
+   {
+    "hi": "पूर्वी अफ्रीका और पश्चिमी भारत",
+    "en": "East Africa and western India"
+   },
+   {
+    "hi": "पूर्वी ऑस्ट्रेलिया और पश्चिमी दक्षिण अमेरिका",
+    "en": "Eastern Australia and western South America"
+   },
+   {
+    "hi": "उत्तर-पूर्वी संयुक्त राज्य अमेरिका और उत्तर-पश्चिमी यूरोप",
+    "en": "North-eastern USA and north-western Europe"
+   },
+   {
+    "hi": "पश्चिमी यूरोप और पश्चिम अफ्रीका",
+    "en": "Western Europe and West Africa"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "उत्तरी अटलांटिक समुद्री मार्ग को परंपरागत रूप से वृहद् ट्रंक मार्ग कहा जाता है। यह दो अत्यधिक औद्योगिक प्रदेशों, उत्तर-पूर्वी अमेरिका (उत्तर अमेरिका) और उत्तर-पश्चिमी यूरोप, को जोड़ता है। न्यूयॉर्क (अमेरिका), रॉटरडैम (नीदरलैंड) और लंदन (यूनाइटेड किंगडम) जैसे बंदरगाह इस पर हैं और दोनों तटों पर उन्नत पत्तन सुविधाएँ हैं।",
+   "en": "The North Atlantic sea route is traditionally called the Big Trunk Route. It links the two highly industrialised regions of north-eastern USA (North America) and north-western Europe. Ports such as New York (USA), Rotterdam (Netherlands) and London (United Kingdom) lie on it, and both coasts have advanced port facilities."
+  }
+ }
+]

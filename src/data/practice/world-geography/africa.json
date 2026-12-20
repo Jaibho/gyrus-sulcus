@@ -1,0 +1,1502 @@
+[
+ {
+  "id": "WG-02-001",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. भूमध्य रेखा (Equator) अफ्रीका से होकर गुजरती है।\n2. अफ्रीका एकमात्र ऐसा महाद्वीप है जिससे कर्क रेखा और मकर रेखा दोनों गुजरती हैं।\n3. प्रधान मध्याह्न रेखा (Prime Meridian) अफ्रीका के पश्चिमी भाग से गुजरती है।\n4. अफ्रीका के स्थल क्षेत्र का अधिकांश भाग भूमध्य रेखा के दक्षिण में स्थित है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. The Equator passes through Africa.\n2. Africa is the only continent crossed by both the Tropic of Cancer and the Tropic of Capricorn.\n3. The Prime Meridian passes through the western part of Africa.\n4. The larger part of Africa's land area lies south of the Equator.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1, 2 और 3 सही हैं: भूमध्य रेखा अफ्रीका के मध्य से, दोनों अयन रेखाएँ इसके उत्तरी एवं दक्षिणी भागों से तथा प्रधान मध्याह्न रेखा घाना जैसे पश्चिमी अफ्रीकी देशों से गुजरती है। कथन 4 गलत है: अफ्रीका उत्तर में बहुत अधिक चौड़ा है, इसलिए इसका अधिकांश स्थल भाग भूमध्य रेखा के उत्तर में है।",
+   "en": "Statements 1, 2 and 3 are correct: the Equator crosses the middle of Africa, the two tropics cross its northern and southern parts, and the Prime Meridian passes through West African countries such as Ghana. Statement 4 is incorrect: Africa is much broader in the north, so the larger part of its land lies north of the Equator."
+  }
+ },
+ {
+  "id": "WG-02-002",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. कर्क रेखा अल्जीरिया, लीबिया और मिस्र से गुजरती है।\n2. मकर रेखा ज़िम्बाब्वे से गुजरती है।\n3. मकर रेखा मेडागास्कर से गुजरती है।\n4. कर्क रेखा ट्यूनीशिया से गुजरती है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements:\n1. The Tropic of Cancer passes through Algeria, Libya and Egypt.\n2. The Tropic of Capricorn passes through Zimbabwe.\n3. The Tropic of Capricorn passes through Madagascar.\n4. The Tropic of Cancer passes through Tunisia.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 और 3 सही हैं: कर्क रेखा उत्तरी अफ्रीका के अल्जीरिया, लीबिया और मिस्र से तथा मकर रेखा हिंद महासागर में स्थित मेडागास्कर के दक्षिणी भाग से गुजरती है। कथन 2 गलत है: ज़िम्बाब्वे मकर रेखा के ठीक उत्तर में है; यह रेखा नामीबिया, बोत्सवाना, दक्षिण अफ्रीका और मोज़ाम्बिक से गुजरती है। कथन 4 गलत है: उत्तरी अफ्रीका का ट्यूनीशिया पूर्णतः कर्क रेखा के उत्तर में स्थित है।",
+   "en": "Statements 1 and 3 are correct: the Tropic of Cancer crosses Algeria, Libya and Egypt in North Africa, and the Tropic of Capricorn crosses southern Madagascar in the Indian Ocean. Statement 2 is incorrect: Zimbabwe lies just north of the Tropic of Capricorn, which passes through Namibia, Botswana, South Africa and Mozambique. Statement 4 is incorrect: Tunisia in North Africa lies wholly north of the Tropic of Cancer."
+  }
+ },
+ {
+  "id": "WG-02-003",
+  "q": {
+   "hi": "निम्नलिखित देशों पर विचार कीजिए:\n1. जिबूती\n2. इरिट्रिया\n3. रवांडा\n4. सोमालिया\n5. इथियोपिया\nउपर्युक्त में से कौन-से देश 'अफ्रीका के सींग' (Horn of Africa) का निर्माण करते हैं?",
+   "en": "Consider the following countries:\n1. Djibouti\n2. Eritrea\n3. Rwanda\n4. Somalia\n5. Ethiopia\nWhich of the above countries form the 'Horn of Africa'?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2, 4 और 5",
+    "en": "1, 2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 3, 4 और 5",
+    "en": "1, 3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 4 और 5",
+    "en": "1, 4 and 5 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "अफ्रीका का सींग (Horn of Africa) महाद्वीप का उत्तर-पूर्वी निकला हुआ भाग है, जो अरब सागर और अदन की खाड़ी की ओर है। इसमें इथियोपिया, इरिट्रिया, जिबूती और सोमालिया आते हैं, अतः 1, 2, 4 और 5 सही हैं। रवांडा पूर्वी अफ्रीका के महान झील क्षेत्र का स्थलरुद्ध देश है और सींग क्षेत्र से दूर है।",
+   "en": "The Horn of Africa is the north-eastern projection of the continent towards the Arabian Sea and the Gulf of Aden. Ethiopia, Eritrea, Djibouti and Somalia make it up, so 1, 2, 4 and 5 are right. Rwanda is a landlocked country of the East African Great Lakes region, well away from the Horn."
+  }
+ },
+ {
+  "id": "WG-02-004",
+  "q": {
+   "hi": "प्रधान मध्याह्न रेखा (0° देशांतर) निम्नलिखित में से किस अफ्रीकी देश से होकर गुजरती है?",
+   "en": "Through which one of the following African countries does the Prime Meridian (0° longitude) pass?"
+  },
+  "o": [
+   {
+    "hi": "घाना",
+    "en": "Ghana"
+   },
+   {
+    "hi": "नाइजीरिया",
+    "en": "Nigeria"
+   },
+   {
+    "hi": "सेनेगल",
+    "en": "Senegal"
+   },
+   {
+    "hi": "कैमरून",
+    "en": "Cameroon"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "अफ्रीका में प्रधान मध्याह्न रेखा अल्जीरिया, माली, बुर्किना फासो, टोगो और घाना से गुजरती है; घाना में यह राजधानी अक्रा के निकट से निकलती है। पश्चिमी अफ्रीका का नाइजीरिया और मध्य अफ्रीका का कैमरून पूर्णतः इसके पूर्व में हैं, जबकि पश्चिमी अफ्रीका का सेनेगल पूर्णतः इसके पश्चिम में है।",
+   "en": "The Prime Meridian passes through Algeria, Mali, Burkina Faso, Togo and Ghana in Africa, and in Ghana it passes near the capital, Accra. Nigeria in West Africa and Cameroon in Central Africa lie wholly east of it, while Senegal in West Africa lies wholly west of it."
+  }
+ },
+ {
+  "id": "WG-02-005",
+  "q": {
+   "hi": "'मगरेब' (Maghreb) क्षेत्र के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. मोरक्को, अल्जीरिया और ट्यूनीशिया मगरेब का भाग हैं।\n2. 'मगरेब' शब्द अरबी भाषा का है और इसका आशय पश्चिम अर्थात सूर्यास्त के स्थान से है।\n3. मिस्र 'अरब मगरेब संघ' (Arab Maghreb Union) का सदस्य है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "With reference to the 'Maghreb' region, consider the following statements:\n1. Morocco, Algeria and Tunisia are part of the Maghreb.\n2. The word 'Maghreb' comes from Arabic and refers to the west, the place of sunset.\n3. Egypt is a member of the Arab Maghreb Union.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: उत्तर-पश्चिमी अफ्रीका के ये तीन देश मगरेब का मुख्य भाग हैं। कथन 2 सही है: इस अरबी शब्द का अर्थ पश्चिम या सूर्यास्त की भूमि है। कथन 3 गलत है: अरब मगरेब संघ में अल्जीरिया, लीबिया, मॉरितानिया, मोरक्को और ट्यूनीशिया हैं; उत्तर-पूर्वी अफ्रीका का मिस्र इसका सदस्य नहीं है।",
+   "en": "Statement 1 is correct: these three countries of north-western Africa are the core of the Maghreb. Statement 2 is correct: the Arabic word means the west or the land where the sun sets. Statement 3 is incorrect: the Arab Maghreb Union consists of Algeria, Libya, Mauritania, Morocco and Tunisia; Egypt, in north-eastern Africa, is not a member."
+  }
+ },
+ {
+  "id": "WG-02-006",
+  "q": {
+   "hi": "गाम्बिया (The Gambia) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. यह अफ्रीकी मुख्य भूमि पर क्षेत्रफल की दृष्टि से सबसे छोटा देश है।\n2. इसका एकमात्र स्थलीय पड़ोसी देश सेनेगल है।\n3. इसकी राजधानी बिसाऊ है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "With reference to The Gambia, consider the following statements:\n1. It is the smallest country by area on the African mainland.\n2. Its only land neighbour is Senegal.\n3. Its capital is Bissau.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 और 2 सही हैं: पश्चिमी अफ्रीका का गाम्बिया अफ्रीकी मुख्य भूमि का सबसे छोटा देश है और अटलांटिक तट को छोड़कर यह हर ओर से सेनेगल से घिरा है। कथन 3 गलत है: गाम्बिया की राजधानी बांजुल (Banjul) है; बिसाऊ पश्चिमी अफ्रीका के ही दूसरे देश गिनी-बिसाऊ की राजधानी है।",
+   "en": "Statements 1 and 2 are correct: The Gambia in West Africa is the smallest country of the African mainland, and Senegal surrounds it on every side except the Atlantic coast. Statement 3 is incorrect: the capital of The Gambia is Banjul; Bissau is the capital of Guinea-Bissau, another West African country."
+  }
+ },
+ {
+  "id": "WG-02-007",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. ट्यूनीशिया की स्थलीय सीमा केवल अल्जीरिया और लीबिया से लगती है।\n2. चाड की सीमा लीबिया से लगती है।\n3. नाइजीरिया की सीमा बुर्किना फासो से लगती है।\n4. केन्या की सीमा रवांडा से लगती है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. Algeria and Libya are the only countries that share a land border with Tunisia.\n2. Chad shares a border with Libya.\n3. Nigeria shares a border with Burkina Faso.\n4. Kenya shares a border with Rwanda.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: उत्तरी अफ्रीका के ट्यूनीशिया के पश्चिम में अल्जीरिया और दक्षिण-पूर्व में लीबिया है। कथन 2 सही है: लीबिया चाड का उत्तरी पड़ोसी है। कथन 3 गलत है: पश्चिमी अफ्रीका के नाइजीरिया की सीमा बेनिन, नाइजर, चाड और कैमरून से लगती है; नाइजीरिया और बुर्किना फासो के बीच नाइजर एवं बेनिन हैं। कथन 4 गलत है: पूर्वी अफ्रीका में केन्या और रवांडा के बीच युगांडा एवं तंजानिया स्थित हैं।",
+   "en": "Statement 1 is correct: Tunisia in North Africa has Algeria to its west and Libya to its south-east. Statement 2 is correct: Libya is Chad's northern neighbour. Statement 3 is incorrect: Nigeria in West Africa borders Benin, Niger, Chad and Cameroon; Niger and Benin separate it from Burkina Faso. Statement 4 is incorrect: in East Africa, Uganda and Tanzania lie between Kenya and Rwanda."
+  }
+ },
+ {
+  "id": "WG-02-008",
+  "q": {
+   "hi": "निम्नलिखित में से किस देश की सीमा इथियोपिया से नहीं लगती है?",
+   "en": "Which one of the following countries does NOT share a border with Ethiopia?"
+  },
+  "o": [
+   {
+    "hi": "युगांडा",
+    "en": "Uganda"
+   },
+   {
+    "hi": "दक्षिण सूडान",
+    "en": "South Sudan"
+   },
+   {
+    "hi": "केन्या",
+    "en": "Kenya"
+   },
+   {
+    "hi": "जिबूती",
+    "en": "Djibouti"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "अफ्रीका के सींग में स्थित इथियोपिया की सीमा इरिट्रिया, जिबूती, सोमालिया, केन्या, दक्षिण सूडान और सूडान से लगती है। युगांडा पूर्वी अफ्रीका में इथियोपिया के दक्षिण-पश्चिम में है, पर दोनों के बीच केन्या और दक्षिण सूडान स्थित हैं।",
+   "en": "Ethiopia in the Horn of Africa is bordered by Eritrea, Djibouti, Somalia, Kenya, South Sudan and Sudan. Uganda is in East Africa to the south-west of Ethiopia, but Kenya and South Sudan lie between the two."
+  }
+ },
+ {
+  "id": "WG-02-009",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. क्षेत्रफल की दृष्टि से अल्जीरिया अफ्रीका का सबसे बड़ा देश है।\n2. नाइजीरिया अफ्रीका का सर्वाधिक जनसंख्या वाला देश है।\n3. क्षेत्रफल की दृष्टि से सेशेल्स अफ्रीका का सबसे छोटा देश है।\n4. मिस्र का संपूर्ण भू-भाग अफ्रीका महाद्वीप में स्थित है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. Algeria is the largest African country by area.\n2. Nigeria is the most populous country of Africa.\n3. Seychelles is the smallest African country by area.\n4. The whole territory of Egypt lies within Africa.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: 2011 में सूडान से दक्षिण सूडान के अलग होने के बाद उत्तरी अफ्रीका का अल्जीरिया सबसे बड़ा देश बन गया। कथन 2 सही है: पश्चिमी अफ्रीका के नाइजीरिया की जनसंख्या सर्वाधिक है। कथन 3 सही है: हिंद महासागर का द्वीपीय देश सेशेल्स सबसे छोटा है। कथन 4 गलत है: मिस्र एक अंतरमहाद्वीपीय देश है, क्योंकि इसका सिनाई प्रायद्वीप एशिया में स्थित है।",
+   "en": "Statement 1 is correct: Algeria in North Africa became the largest country after South Sudan separated from Sudan in 2011. Statement 2 is correct: Nigeria in West Africa has the largest population. Statement 3 is correct: Seychelles, an island country in the Indian Ocean, is the smallest. Statement 4 is incorrect: Egypt is a transcontinental country, because its Sinai Peninsula lies in Asia."
+  }
+ },
+ {
+  "id": "WG-02-010",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. इरिट्रिया के स्वतंत्र होने पर इथियोपिया स्थलरुद्ध देश बन गया।\n2. दक्षिण सूडान एक स्थलरुद्ध देश है।\n3. मध्य अफ्रीकी गणराज्य का तट गिनी की खाड़ी पर है।\n4. युगांडा की समुद्र तक सीधी पहुँच नहीं है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Ethiopia became landlocked when Eritrea became independent.\n2. South Sudan is a landlocked country.\n3. The Central African Republic has a coast on the Gulf of Guinea.\n4. Uganda has no direct access to the sea.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "सभी चार",
+    "en": "All four"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "तीन कथन सही हैं। कथन 1 सही है: 1993 में इरिट्रिया के स्वतंत्र होने पर अफ्रीका के सींग में स्थित इथियोपिया का लाल सागर तट समाप्त हो गया। कथन 2 और 4 सही हैं: पूर्वी अफ्रीका के दक्षिण सूडान और युगांडा का कोई समुद्र तट नहीं है। कथन 3 गलत है: मध्य अफ्रीकी गणराज्य भी स्थलरुद्ध है; इसके और अटलांटिक तट के बीच कैमरून एवं कांगो गणराज्य स्थित हैं।",
+   "en": "Three statements are correct. Statement 1 is correct: Ethiopia in the Horn of Africa lost its Red Sea coast when Eritrea became independent in 1993. Statements 2 and 4 are correct: South Sudan and Uganda in East Africa have no coast. Statement 3 is incorrect: the Central African Republic is also landlocked; Cameroon and the Republic of the Congo lie between it and the Atlantic side."
+  }
+ },
+ {
+  "id": "WG-02-011",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. काबो वर्डे अटलांटिक महासागर में सेनेगल के पश्चिम में स्थित है।\n2. साओ टोमे और प्रिंसिपे गिनी की खाड़ी में स्थित है।\n3. मॉरीशस मेडागास्कर के पश्चिम में स्थित है।\n4. कोमोरोस अटलांटिक महासागर में स्थित है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements:\n1. Cabo Verde lies in the Atlantic Ocean, west of Senegal.\n2. São Tomé and Príncipe lies in the Gulf of Guinea.\n3. Mauritius lies to the west of Madagascar.\n4. Comoros lies in the Atlantic Ocean.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 4",
+    "en": "4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 और 2 सही हैं: काबो वर्डे तथा साओ टोमे और प्रिंसिपे अफ्रीका के अटलांटिक पक्ष के द्वीपीय देश हैं। कथन 3 गलत है: मॉरीशस हिंद महासागर में मेडागास्कर के पूर्व में स्थित है। कथन 4 गलत है: कोमोरोस हिंद महासागर में उत्तरी मोज़ाम्बिक और मेडागास्कर के बीच स्थित है।",
+   "en": "Statements 1 and 2 are correct: Cabo Verde and São Tomé and Príncipe are island countries on the Atlantic side of Africa. Statement 3 is incorrect: Mauritius lies to the east of Madagascar in the Indian Ocean. Statement 4 is incorrect: Comoros lies in the Indian Ocean, between northern Mozambique and Madagascar."
+  }
+ },
+ {
+  "id": "WG-02-012",
+  "q": {
+   "hi": "अफ्रीका के हिंद महासागरीय तट पर स्थित देशों का उत्तर से दक्षिण की ओर सही क्रम निम्नलिखित में से कौन-सा है?",
+   "en": "Which one of the following is the correct north-to-south order of the countries on the Indian Ocean coast of Africa?"
+  },
+  "o": [
+   {
+    "hi": "मोज़ाम्बिक – तंजानिया – केन्या – सोमालिया",
+    "en": "Mozambique – Tanzania – Kenya – Somalia"
+   },
+   {
+    "hi": "सोमालिया – केन्या – तंजानिया – मोज़ाम्बिक",
+    "en": "Somalia – Kenya – Tanzania – Mozambique"
+   },
+   {
+    "hi": "सोमालिया – तंजानिया – केन्या – मोज़ाम्बिक",
+    "en": "Somalia – Tanzania – Kenya – Mozambique"
+   },
+   {
+    "hi": "केन्या – सोमालिया – मोज़ाम्बिक – तंजानिया",
+    "en": "Kenya – Somalia – Mozambique – Tanzania"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "इन चारों में अफ्रीका के सींग का सोमालिया सबसे उत्तर में है। उसके दक्षिण में पूर्वी अफ्रीका के केन्या और फिर तंजानिया हैं, जिनके बाद मोज़ाम्बिक आता है, जिसका तट मेडागास्कर के सामने है। मोज़ाम्बिक के बाद दक्षिण अफ्रीका आता है।",
+   "en": "Somalia in the Horn of Africa is the northernmost of the four. South of it lie Kenya and then Tanzania in East Africa, followed by Mozambique, whose coast faces Madagascar. South Africa comes after Mozambique."
+  }
+ },
+ {
+  "id": "WG-02-013",
+  "q": {
+   "hi": "तंजानिया के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. इसका निर्माण टांगानिका और ज़ांज़ीबार के विलय से हुआ।\n2. दार-ए-सलाम इसकी आधिकारिक राजधानी है।\n3. इसकी स्थलीय सीमा सोमालिया से लगती है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "With reference to Tanzania, consider the following statements:\n1. It was formed by the union of Tanganyika and Zanzibar.\n2. Dar es Salaam is its official capital.\n3. It shares a land border with Somalia.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 सही है: 1964 में टांगानिका और ज़ांज़ीबार द्वीपों का विलय हुआ और दोनों नामों से तंजानिया नाम बना। कथन 2 गलत है: देश के आंतरिक भाग में स्थित डोडोमा (Dodoma) आधिकारिक राजधानी है; दार-ए-सलाम सबसे बड़ा नगर और मुख्य बंदरगाह है। कथन 3 गलत है: अफ्रीका के पूर्वी तट पर तंजानिया और सोमालिया के बीच केन्या स्थित है।",
+   "en": "Statement 1 is correct: Tanganyika and the islands of Zanzibar united in 1964, and the name Tanzania was made from the two names. Statement 2 is incorrect: Dodoma, in the interior, is the official capital; Dar es Salaam is the largest city and main port. Statement 3 is incorrect: Kenya lies between Tanzania and Somalia on the eastern coast of Africa."
+  }
+ },
+ {
+  "id": "WG-02-014",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए (देश : राजधानी):\n1. रवांडा : किगाली\n2. बुरुंडी : गितेगा (Gitega)\n3. मलावी : लुसाका\n4. ज़िम्बाब्वे : हरारे\nउपर्युक्त में से कितने युग्म सही सुमेलित हैं?",
+   "en": "Consider the following pairs (Country : Capital):\n1. Rwanda : Kigali\n2. Burundi : Gitega\n3. Malawi : Lusaka\n4. Zimbabwe : Harare\nHow many of the pairs given above are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "सभी चार",
+    "en": "All four"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "तीन युग्म सही सुमेलित हैं। पूर्वी अफ्रीका में रवांडा की राजधानी किगाली और बुरुंडी की राजनीतिक राजधानी गितेगा है (बुजुम्बुरा उसका आर्थिक केंद्र है), जबकि दक्षिणी अफ्रीका के ज़िम्बाब्वे की राजधानी हरारे है। युग्म 3 गलत है: मलावी की राजधानी लिलोंग्वे है; लुसाका उसके पश्चिमी पड़ोसी ज़ाम्बिया की राजधानी है।",
+   "en": "Three pairs are correctly matched. Kigali is the capital of Rwanda and Gitega is the political capital of Burundi in East Africa (Bujumbura is its economic centre), and Harare is the capital of Zimbabwe in Southern Africa. Pair 3 is incorrect: the capital of Malawi is Lilongwe; Lusaka is the capital of its western neighbour Zambia."
+  }
+ },
+ {
+  "id": "WG-02-015",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए (साहेल का देश : राजधानी):\n1. माली : बमाको\n2. नाइजर : एन'जामेना (N'Djamena)\n3. चाड : नियामे (Niamey)\n4. मॉरितानिया : नुआकशॉट (Nouakchott)\n5. बुर्किना फासो : वागाडूगू (Ouagadougou)\nउपर्युक्त में से कौन-से युग्म सही सुमेलित नहीं हैं?",
+   "en": "Consider the following pairs (Sahel country : Capital):\n1. Mali : Bamako\n2. Niger : N'Djamena\n3. Chad : Niamey\n4. Mauritania : Nouakchott\n5. Burkina Faso : Ouagadougou\nWhich of the pairs given above are NOT correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 3 और 5",
+    "en": "2, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 4 और 5",
+    "en": "1, 4 and 5 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "युग्म 1, 4 और 5 सही हैं: पश्चिमी साहेल में स्थित माली, मॉरितानिया और बुर्किना फासो की राजधानियाँ क्रमशः बमाको, नुआकशॉट और वागाडूगू हैं। युग्म 2 और 3 आपस में बदल दिए गए हैं: नाइजर की राजधानी नियामे और उसके पूर्वी पड़ोसी चाड की राजधानी एन'जामेना है।",
+   "en": "Pairs 1, 4 and 5 are correct: Bamako, Nouakchott and Ouagadougou are the capitals of Mali, Mauritania and Burkina Faso, all in the western Sahel. Pairs 2 and 3 are interchanged: the capital of Niger is Niamey and the capital of Chad, its eastern neighbour, is N'Djamena."
+  }
+ },
+ {
+  "id": "WG-02-016",
+  "q": {
+   "hi": "निम्नलिखित में से अफ्रीका की कौन-सी राजधानी भूमध्य सागर के तट पर स्थित है?",
+   "en": "Which one of the following African capitals is situated on the coast of the Mediterranean Sea?"
+  },
+  "o": [
+   {
+    "hi": "नुआकशॉट (Nouakchott)",
+    "en": "Nouakchott"
+   },
+   {
+    "hi": "रबात",
+    "en": "Rabat"
+   },
+   {
+    "hi": "त्रिपोली",
+    "en": "Tripoli"
+   },
+   {
+    "hi": "खार्तूम",
+    "en": "Khartoum"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "उत्तरी अफ्रीका के लीबिया की राजधानी त्रिपोली भूमध्य सागर के तट पर स्थित है। मोरक्को की राजधानी रबात और मॉरितानिया की राजधानी नुआकशॉट दोनों अटलांटिक तट पर हैं। सूडान की राजधानी खार्तूम उत्तर-पूर्वी अफ्रीका का आंतरिक नगर है।",
+   "en": "Tripoli, the capital of Libya in North Africa, stands on the Mediterranean coast. Rabat, the capital of Morocco, and Nouakchott, the capital of Mauritania, are both on the Atlantic coast. Khartoum, the capital of Sudan, is an inland city in north-eastern Africa."
+  }
+ },
+ {
+  "id": "WG-02-017",
+  "q": {
+   "hi": "अफ्रीका में भूमध्यसागरीय प्रकार की जलवायु के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. इसमें अधिकांश वर्षा ग्रीष्म ऋतु में होती है।\n2. यह महाद्वीप के उत्तर-पश्चिमी तट के साथ-साथ केप टाउन के आसपास भी पाई जाती है।\n3. दक्षिण अफ्रीका के पूर्वी तट पर स्थित डरबन में यह जलवायु पाई जाती है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "With reference to the Mediterranean type of climate in Africa, consider the following statements:\n1. It receives most of its rainfall in summer.\n2. It is found around Cape Town as well as on the north-western coast of the continent.\n3. Durban, on the eastern coast of South Africa, has this climate.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 गलत है: भूमध्यसागरीय जलवायु में पछुआ पवनों से शीत ऋतु में वर्षा होती है और ग्रीष्म ऋतु शुष्क रहती है। कथन 2 सही है: यह उत्तर में मोरक्को, अल्जीरिया और ट्यूनीशिया के तटों पर तथा दक्षिण अफ्रीका के दक्षिण-पश्चिम में केप टाउन के आसपास पाई जाती है। कथन 3 गलत है: डरबन की जलवायु आर्द्र उपोष्ण है, जहाँ अधिकांश वर्षा ग्रीष्म ऋतु में होती है।",
+   "en": "Statement 1 is incorrect: the Mediterranean climate has wet winters, brought by the westerlies, and dry summers. Statement 2 is correct: it occurs on the coasts of Morocco, Algeria and Tunisia in the north and around Cape Town in south-western South Africa. Statement 3 is incorrect: Durban has a humid subtropical climate with most of its rain in summer."
+  }
+ },
+ {
+  "id": "WG-02-018",
+  "q": {
+   "hi": "अफ्रीका की सवाना पेटी के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. यह भूमध्यरेखीय वर्षावन और गर्म मरुस्थलों से लगे शुष्क क्षेत्रों के बीच स्थित है।\n2. यहाँ वर्षा मुख्यतः शीत ऋतु में होती है।\n3. वर्षावन से मरुस्थल की ओर जाने पर वृक्ष कम और घास छोटी होती जाती है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "With reference to the savanna belt of Africa, consider the following statements:\n1. It lies between the equatorial rainforest and the dry lands bordering the hot deserts.\n2. Its rainfall comes mainly in the winter season.\n3. Trees become fewer and grass shorter as one moves away from the rainforest towards the desert.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: अफ्रीका में सवाना कांगो वर्षावन के चारों ओर चौड़ी पेटी के रूप में नाइजीरिया, केन्या, तंजानिया और ज़ाम्बिया जैसे देशों में फैला है। कथन 2 गलत है: यहाँ वर्षा गर्म ग्रीष्म ऋतु में होती है और शीत ऋतु शुष्क रहती है। कथन 3 सही है: मरुस्थल की ओर वर्षा घटती है, इसलिए अनेक वृक्षों वाली लंबी घास के स्थान पर छोटी घास और बिखरे काँटेदार वृक्ष मिलते हैं।",
+   "en": "Statement 1 is correct: in Africa the savanna forms a broad belt around the Congo rainforest, in countries such as Nigeria, Kenya, Tanzania and Zambia. Statement 2 is incorrect: rain comes in the hot summer season and the winter is dry. Statement 3 is correct: rainfall falls off towards the desert, so tall grass with many trees gives way to short grass with scattered thorny trees."
+  }
+ },
+ {
+  "id": "WG-02-019",
+  "q": {
+   "hi": "अफ्रीका के 'वेल्ड' (Veld) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. यह एक शीतोष्ण घास का मैदान है।\n2. यह मुख्यतः दक्षिण अफ्रीका के आंतरिक पठार पर पाया जाता है।\n3. यहाँ अधिकांश वर्षा शीत ऋतु में होती है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "With reference to the 'Veld' of Africa, consider the following statements:\n1. It is a temperate grassland.\n2. It is found mainly on the interior plateau of South Africa.\n3. It receives most of its rain in winter.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 और 2 सही हैं: वेल्ड अफ्रीका का शीतोष्ण घास का मैदान है, जो दक्षिण अफ्रीका के ऊँचे आंतरिक पठार पर फैला है; इसके ऊँचे भाग को हाई वेल्ड (Highveld) कहते हैं। कथन 3 गलत है: यहाँ अधिकांश वर्षा गर्म ग्रीष्म महीनों में हिंद महासागर की ओर से आने वाली आर्द्र वायु से होती है और शीत ऋतु शुष्क रहती है।",
+   "en": "Statements 1 and 2 are correct: the Veld is the temperate grassland of Africa, spread over the high interior plateau of South Africa; its high part is called the Highveld. Statement 3 is incorrect: most rain comes in the warm summer months from the Indian Ocean side, and the winter is dry."
+  }
+ },
+ {
+  "id": "WG-02-020",
+  "q": {
+   "hi": "अल्जीरिया के भूमध्यसागरीय तट से दक्षिण की ओर कांगो बेसिन तक वनस्पति पेटियों का सही क्रम निम्नलिखित में से कौन-सा है?",
+   "en": "Which one of the following is the correct sequence of vegetation belts from the Mediterranean coast of Algeria southwards to the Congo Basin?"
+  },
+  "o": [
+   {
+    "hi": "भूमध्यसागरीय झाड़ियाँ – सवाना – मरुस्थल – साहेल – वर्षावन",
+    "en": "Mediterranean scrub – savanna – desert – Sahel – rainforest"
+   },
+   {
+    "hi": "भूमध्यसागरीय झाड़ियाँ – मरुस्थल – साहेल – सवाना – वर्षावन",
+    "en": "Mediterranean scrub – desert – Sahel – savanna – rainforest"
+   },
+   {
+    "hi": "भूमध्यसागरीय झाड़ियाँ – साहेल – मरुस्थल – वर्षावन – सवाना",
+    "en": "Mediterranean scrub – Sahel – desert – rainforest – savanna"
+   },
+   {
+    "hi": "मरुस्थल – भूमध्यसागरीय झाड़ियाँ – सवाना – साहेल – वर्षावन",
+    "en": "Desert – Mediterranean scrub – savanna – Sahel – rainforest"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "अल्जीरिया के उत्तरी तट पर शीतकालीन वर्षा वाली भूमध्यसागरीय वनस्पति मिलती है। उसके दक्षिण में सहारा मरुस्थल है और फिर भूमध्य रेखा की ओर वर्षा लगातार बढ़ती जाती है: पहले नाइजर एवं चाड में अर्ध-शुष्क साहेल, फिर सवाना और अंत में मध्य अफ्रीका के कांगो बेसिन का वर्षावन आता है।",
+   "en": "The northern coast of Algeria has Mediterranean vegetation watered by winter rain. South of it lies the Sahara, and then rainfall increases steadily towards the Equator: first the semi-arid Sahel across Niger and Chad, then the savanna, and finally the rainforest of the Congo Basin in Central Africa."
+  }
+ },
+ {
+  "id": "WG-02-021",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए (जंतु : प्राकृतिक आवास):\n1. गेलाडा (Gelada) : इथियोपिया की उच्चभूमि\n2. अफ्रीकी पेंगुइन : दक्षिण अफ्रीका और नामीबिया के तट\n3. ऐडैक्स (Addax) : कांगो बेसिन का वर्षावन\n4. बोनोबो (Bonobo) : सहारा मरुस्थल\nउपर्युक्त में से कौन-से युग्म सही सुमेलित हैं?",
+   "en": "Consider the following pairs (Animal : Natural home):\n1. Gelada : Highlands of Ethiopia\n2. African penguin : Coasts of South Africa and Namibia\n3. Addax : Rainforest of the Congo Basin\n4. Bonobo : Sahara Desert\nWhich of the pairs given above are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "युग्म 1 और 2 सही हैं: गेलाडा इथियोपिया की उच्चभूमि का घास खाने वाला बंदर है और अफ्रीकी पेंगुइन दक्षिण अफ्रीका एवं नामीबिया के ठंडे तटों पर प्रजनन करता है। युग्म 3 और 4 आपस में बदल दिए गए हैं: ऐडैक्स उत्तरी अफ्रीका के सहारा का मरुस्थलीय मृग है, जबकि बोनोबो मध्य अफ्रीका के कांगो लोकतांत्रिक गणराज्य के वर्षावन का कपि है।",
+   "en": "Pairs 1 and 2 are correct: the gelada is a grass-eating monkey of the Ethiopian highlands, and the African penguin breeds on the cool coasts of South Africa and Namibia. Pairs 3 and 4 are interchanged: the addax is a desert antelope of the Sahara in North Africa, while the bonobo is an ape of the rainforest of the Democratic Republic of the Congo in Central Africa."
+  }
+ },
+ {
+  "id": "WG-02-022",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए (पुराना नाम : वर्तमान नाम):\n1. उत्तरी रोडेशिया : ज़िम्बाब्वे\n2. दक्षिणी रोडेशिया : ज़ाम्बिया\n3. न्यासालैंड : मलावी\n4. बेचुआनालैंड : बोत्सवाना\n5. बासुतोलैंड : लेसोथो\nउपर्युक्त में से कौन-से युग्म सही सुमेलित नहीं हैं?",
+   "en": "Consider the following pairs (Old name : Present name):\n1. Northern Rhodesia : Zimbabwe\n2. Southern Rhodesia : Zambia\n3. Nyasaland : Malawi\n4. Bechuanaland : Botswana\n5. Basutoland : Lesotho\nWhich of the pairs given above are NOT correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 5",
+    "en": "2 and 5 only"
+   },
+   {
+    "hi": "केवल 3, 4 और 5",
+    "en": "3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "युग्म 3, 4 और 5 सही हैं: न्यासालैंड अब मलावी, बेचुआनालैंड अब बोत्सवाना और बासुतोलैंड अब लेसोथो है। युग्म 1 और 2 आपस में बदल दिए गए हैं: उत्तरी रोडेशिया ज़ाम्बिया बना और दक्षिणी रोडेशिया ज़िम्बाब्वे बना। ये पाँचों अफ्रीका के दक्षिणी भाग में ब्रिटिश शासन वाले क्षेत्र थे।",
+   "en": "Pairs 3, 4 and 5 are correct: Nyasaland is now Malawi, Bechuanaland is Botswana and Basutoland is Lesotho. Pairs 1 and 2 are interchanged: Northern Rhodesia became Zambia and Southern Rhodesia became Zimbabwe. All five were British-ruled territories in the southern part of Africa."
+  }
+ },
+ {
+  "id": "WG-02-023",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए (नगर का पुराना नाम : वर्तमान नाम):\n1. सैलिसबरी : हरारे\n2. लियोपोल्डविल : किंशासा\n3. लॉरेंसो मार्क्स (Lourenço Marques) : लुआंडा\n4. फोर्ट लामी : एन'जामेना (N'Djamena)\nउपर्युक्त में से कौन-से युग्म सही सुमेलित हैं?",
+   "en": "Consider the following pairs (Old name of city : Present name):\n1. Salisbury : Harare\n2. Léopoldville : Kinshasa\n3. Lourenço Marques : Luanda\n4. Fort-Lamy : N'Djamena\nWhich of the pairs given above are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "युग्म 1, 2 और 4 सही हैं: सैलिसबरी अब ज़िम्बाब्वे की राजधानी हरारे है, लियोपोल्डविल अब कांगो लोकतांत्रिक गणराज्य की राजधानी किंशासा है और फोर्ट लामी अब चाड की राजधानी एन'जामेना है। युग्म 3 गलत है: लॉरेंसो मार्क्स हिंद महासागर तट पर स्थित मोज़ाम्बिक की राजधानी मापुतो का पुराना नाम है; लुआंडा अटलांटिक तट पर स्थित अंगोला की राजधानी है।",
+   "en": "Pairs 1, 2 and 4 are correct: Salisbury is now Harare, the capital of Zimbabwe; Léopoldville is now Kinshasa, the capital of the Democratic Republic of the Congo; and Fort-Lamy is now N'Djamena, the capital of Chad. Pair 3 is incorrect: Lourenço Marques is the old name of Maputo, the capital of Mozambique on the Indian Ocean coast; Luanda is the capital of Angola on the Atlantic coast."
+  }
+ },
+ {
+  "id": "WG-02-024",
+  "q": {
+   "hi": "जिस क्षेत्र को पहले फ्रेंच सोमालीलैंड (French Somaliland) कहा जाता था, वह वर्तमान में किस नाम से जाना जाता है?",
+   "en": "The territory once called French Somaliland is now known as:"
+  },
+  "o": [
+   {
+    "hi": "बेनिन",
+    "en": "Benin"
+   },
+   {
+    "hi": "सोमालिया",
+    "en": "Somalia"
+   },
+   {
+    "hi": "इरिट्रिया",
+    "en": "Eritrea"
+   },
+   {
+    "hi": "जिबूती",
+    "en": "Djibouti"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "फ्रेंच सोमालीलैंड, जिसे बाद में अफार और इस्सा का फ्रांसीसी क्षेत्र कहा गया, 1977 में जिबूती के नाम से स्वतंत्र हुआ। इरिट्रिया इटली का उपनिवेश था और सोमालिया का निर्माण 1960 में ब्रिटिश एवं इतालवी सोमाली क्षेत्रों के विलय से हुआ; ये तीनों अफ्रीका के सींग में हैं। पश्चिमी अफ्रीका का बेनिन पहले दाहोमी कहलाता था।",
+   "en": "French Somaliland, later called the French Territory of the Afars and the Issas, became independent as Djibouti in 1977. Eritrea was an Italian colony, and Somalia was formed in 1960 by the union of the British and Italian Somali territories; all three are in the Horn of Africa. Benin in West Africa was earlier called Dahomey."
+  }
+ },
+ {
+  "id": "WG-02-025",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए (बंदरगाह नगर : किस पर स्थित):\n1. सिकंदरिया (Alexandria) : भूमध्य सागर\n2. पोर्ट सूडान : भूमध्य सागर\n3. कासाब्लांका : भूमध्य सागर\n4. दार-ए-सलाम : हिंद महासागर\nउपर्युक्त में से कौन-से युग्म सही सुमेलित हैं?",
+   "en": "Consider the following pairs (Port city : Located on):\n1. Alexandria : Mediterranean Sea\n2. Port Sudan : Mediterranean Sea\n3. Casablanca : Mediterranean Sea\n4. Dar es Salaam : Indian Ocean\nWhich of the pairs given above are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "युग्म 1 और 4 सही हैं: सिकंदरिया भूमध्य सागर पर मिस्र का और दार-ए-सलाम हिंद महासागर पर तंजानिया का बंदरगाह है। युग्म 2 गलत है: सूडान का पोर्ट सूडान लाल सागर पर स्थित है। युग्म 3 गलत है: मोरक्को का कासाब्लांका अटलांटिक महासागर पर स्थित है, यद्यपि मोरक्को का एक तट भूमध्य सागर पर भी है।",
+   "en": "Pairs 1 and 4 are correct: Alexandria is Egypt's port on the Mediterranean Sea and Dar es Salaam is Tanzania's port on the Indian Ocean. Pair 2 is incorrect: Port Sudan in Sudan is on the Red Sea. Pair 3 is incorrect: Casablanca in Morocco is on the Atlantic Ocean, although Morocco also has a Mediterranean coast."
+  }
+ },
+ {
+  "id": "WG-02-026",
+  "q": {
+   "hi": "निम्नलिखित अफ्रीकी देशों पर विचार कीजिए:\n1. गैबॉन (Gabon)\n2. इथियोपिया\n3. युगांडा\n4. सोमालिया\n5. तंजानिया\nभूमध्य रेखा उपर्युक्त में से किन देशों से होकर गुजरती है?",
+   "en": "Consider the following African countries:\n1. Gabon\n2. Ethiopia\n3. Uganda\n4. Somalia\n5. Tanzania\nThrough which of the above countries does the Equator pass?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 5",
+    "en": "1, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "अफ्रीकी मुख्य भूमि पर भूमध्य रेखा गैबॉन, कांगो गणराज्य, कांगो लोकतांत्रिक गणराज्य, युगांडा, केन्या और सोमालिया से गुजरती है। अतः 1, 3 और 4 सही हैं। अफ्रीका के सींग में स्थित इथियोपिया पूर्णतः भूमध्य रेखा के उत्तर में है और पूर्वी अफ्रीका का तंजानिया पूर्णतः इसके दक्षिण में है।",
+   "en": "On the African mainland the Equator passes through Gabon, the Republic of the Congo, the Democratic Republic of the Congo, Uganda, Kenya and Somalia. So 1, 3 and 4 are right. Ethiopia in the Horn of Africa lies wholly north of the Equator, and Tanzania in East Africa lies wholly south of it."
+  }
+ },
+ {
+  "id": "WG-02-027",
+  "q": {
+   "hi": "अफ्रीका की मुख्य भूमि के चरम बिंदुओं के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. इसका सबसे दक्षिणी बिंदु उत्तमाशा अंतरीप (Cape of Good Hope) है।\n2. इसका सबसे पश्चिमी बिंदु सेनेगल में है।\n3. इसका सबसे पूर्वी बिंदु सोमालिया में है।\n4. इसका सबसे उत्तरी बिंदु ट्यूनीशिया में है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "With reference to the extreme points of the mainland of Africa, consider the following statements:\n1. The southernmost point is the Cape of Good Hope.\n2. The westernmost point lies in Senegal.\n3. The easternmost point lies in Somalia.\n4. The northernmost point lies in Tunisia.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 गलत है: अफ्रीकी मुख्य भूमि का सबसे दक्षिणी बिंदु अगुलहास अंतरीप (Cape Agulhas) है; यह और उत्तमाशा अंतरीप दोनों दक्षिण अफ्रीका में हैं, पर अगुलहास अधिक दक्षिण में है। कथन 2 सही है: सबसे पश्चिमी बिंदु सेनेगल में डकार के पास केप वर्डे प्रायद्वीप पर है। कथन 3 सही है: सोमालिया का रास हाफून सबसे पूर्वी बिंदु है। कथन 4 सही है: ट्यूनीशिया का रास एंजेला (रास बेन सक्का) सबसे उत्तरी बिंदु है।",
+   "en": "Statement 1 is incorrect: the southernmost point of mainland Africa is Cape Agulhas; it and the Cape of Good Hope are both in South Africa, but Agulhas lies further south. Statement 2 is correct: the westernmost point is on the Cape Verde peninsula near Dakar, Senegal. Statement 3 is correct: Ras Hafun in Somalia is the easternmost point. Statement 4 is correct: Ras Angela (Ras ben Sakka) in Tunisia is the northernmost point."
+  }
+ },
+ {
+  "id": "WG-02-028",
+  "q": {
+   "hi": "अफ्रीका के 'साहेल' (Sahel) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. यह उत्तर में सहारा और दक्षिण में सवाना के बीच स्थित एक अर्ध-शुष्क पेटी है।\n2. यह अफ्रीका के आर-पार अटलांटिक महासागर से लाल सागर तक फैली है।\n3. इसमें वर्षा दक्षिण से उत्तर की ओर बढ़ती जाती है।\n4. माली, नाइजर और चाड के कुछ भाग इसमें स्थित हैं।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "With reference to the 'Sahel' of Africa, consider the following statements:\n1. It is a semi-arid belt between the Sahara in the north and the savanna in the south.\n2. It stretches across Africa from the Atlantic Ocean to the Red Sea.\n3. Rainfall in it increases from south to north.\n4. Parts of Mali, Niger and Chad lie in it.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 और 2 सही हैं: साहेल अटलांटिक तट से लाल सागर तक फैली अर्ध-शुष्क संक्रमण पेटी है। कथन 3 गलत है: वर्षा दक्षिण से उत्तर की ओर, अर्थात सहारा की ओर, घटती जाती है। कथन 4 सही है: पश्चिमी अफ्रीका के माली और नाइजर तथा मध्य अफ्रीका के चाड से होकर साहेल पेटी गुजरती है।",
+   "en": "Statements 1 and 2 are correct: the Sahel is a semi-arid transition belt running from the Atlantic coast to the Red Sea. Statement 3 is incorrect: rainfall decreases from south to north, towards the Sahara. Statement 4 is correct: Mali and Niger in West Africa and Chad in Central Africa all have a Sahel belt across them."
+  }
+ },
+ {
+  "id": "WG-02-029",
+  "q": {
+   "hi": "निम्नलिखित में से कौन-सा देश केवल एक ही अन्य देश के भू-भाग से पूरी तरह घिरा हुआ है?",
+   "en": "Which one of the following countries is completely surrounded by the territory of just one other country?"
+  },
+  "o": [
+   {
+    "hi": "लेसोथो",
+    "en": "Lesotho"
+   },
+   {
+    "hi": "रवांडा",
+    "en": "Rwanda"
+   },
+   {
+    "hi": "एस्वातिनी",
+    "en": "Eswatini"
+   },
+   {
+    "hi": "गाम्बिया",
+    "en": "The Gambia"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "दक्षिणी अफ्रीका का लेसोथो पूरी तरह दक्षिण अफ्रीका गणराज्य से घिरा हुआ देश (Enclave) है। दक्षिणी अफ्रीका का ही एस्वातिनी दक्षिण अफ्रीका और मोज़ाम्बिक दोनों को स्पर्श करता है। पश्चिमी अफ्रीका का गाम्बिया स्थल पर सेनेगल से घिरा है, पर उसका अटलांटिक तट है; पूर्वी अफ्रीका के रवांडा के चार पड़ोसी हैं: युगांडा, तंजानिया, बुरुंडी और कांगो लोकतांत्रिक गणराज्य।",
+   "en": "Lesotho, in Southern Africa, is an enclave completely surrounded by South Africa. Eswatini, also in Southern Africa, touches both South Africa and Mozambique. The Gambia in West Africa is bounded by Senegal on land but has an Atlantic coast, and Rwanda in East Africa has four neighbours: Uganda, Tanzania, Burundi and the Democratic Republic of the Congo."
+  }
+ },
+ {
+  "id": "WG-02-030",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए (देश : अफ्रीका का प्रदेश):\n1. बुरुंडी : दक्षिणी अफ्रीका\n2. टोगो : पश्चिमी अफ्रीका\n3. ट्यूनीशिया : उत्तरी अफ्रीका\n4. गैबॉन : मध्य अफ्रीका\n5. एस्वातिनी (Eswatini) : पश्चिमी अफ्रीका\nउपर्युक्त में से कौन-से युग्म सही सुमेलित नहीं हैं?",
+   "en": "Consider the following pairs (Country : Region of Africa):\n1. Burundi : Southern Africa\n2. Togo : West Africa\n3. Tunisia : North Africa\n4. Gabon : Central Africa\n5. Eswatini : West Africa\nWhich of the pairs given above are NOT correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 4 और 5",
+    "en": "4 and 5 only"
+   },
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 5",
+    "en": "2, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 1 और 5",
+    "en": "1 and 5 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "युग्म 2, 3 और 4 सही हैं: टोगो पश्चिमी अफ्रीका के गिनी की खाड़ी तट पर, ट्यूनीशिया उत्तरी अफ्रीका के भूमध्यसागरीय तट पर तथा गैबॉन मध्य अफ्रीका के अटलांटिक तट पर है। युग्म 1 गलत है: बुरुंडी रवांडा और तंजानिया के पास पूर्वी अफ्रीका में है। युग्म 5 गलत है: एस्वातिनी दक्षिणी अफ्रीका में, दक्षिण अफ्रीका गणराज्य और मोज़ाम्बिक के बीच स्थित है।",
+   "en": "Pairs 2, 3 and 4 are correct: Togo is on the Gulf of Guinea coast of West Africa, Tunisia is on the Mediterranean coast of North Africa, and Gabon is on the Atlantic coast of Central Africa. Pair 1 is incorrect: Burundi is in East Africa, beside Rwanda and Tanzania. Pair 5 is incorrect: Eswatini is in Southern Africa, between South Africa and Mozambique."
+  }
+ },
+ {
+  "id": "WG-02-031",
+  "q": {
+   "hi": "निम्नलिखित देशों पर विचार कीजिए:\n1. बोत्सवाना\n2. ज़ाम्बिया\n3. मोज़ाम्बिक\n4. ज़िम्बाब्वे\n5. अंगोला\nउपर्युक्त में से किन देशों की स्थलीय सीमा दक्षिण अफ्रीका से लगती है?",
+   "en": "Consider the following countries:\n1. Botswana\n2. Zambia\n3. Mozambique\n4. Zimbabwe\n5. Angola\nWhich of the above countries share a land border with South Africa?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3, 4 और 5",
+    "en": "3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "दक्षिण अफ्रीका की सीमा नामीबिया, बोत्सवाना, ज़िम्बाब्वे, मोज़ाम्बिक, एस्वातिनी और लेसोथो से लगती है। अतः 1, 3 और 4 सही हैं। दक्षिणी अफ्रीका के ज़ाम्बिया और दक्षिण अफ्रीका के बीच ज़िम्बाब्वे एवं बोत्सवाना स्थित हैं, जबकि अटलांटिक तट पर स्थित अंगोला और दक्षिण अफ्रीका के बीच नामीबिया है।",
+   "en": "South Africa shares its borders with Namibia, Botswana, Zimbabwe, Mozambique, Eswatini and Lesotho. So 1, 3 and 4 are right. Zambia, in Southern Africa, is separated from South Africa by Zimbabwe and Botswana, and Angola, on the Atlantic coast, is separated from it by Namibia."
+  }
+ },
+ {
+  "id": "WG-02-032",
+  "q": {
+   "hi": "निम्नलिखित देशों पर विचार कीजिए:\n1. अंगोला\n2. कैमरून\n3. ज़ाम्बिया\n4. रवांडा\n5. केन्या\nउपर्युक्त में से किन देशों की सीमा कांगो लोकतांत्रिक गणराज्य से लगती है?",
+   "en": "Consider the following countries:\n1. Angola\n2. Cameroon\n3. Zambia\n4. Rwanda\n5. Kenya\nWhich of the above countries share a border with the Democratic Republic of the Congo?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 4 और 5",
+    "en": "1, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "मध्य अफ्रीका के कांगो लोकतांत्रिक गणराज्य की सीमा कांगो गणराज्य, मध्य अफ्रीकी गणराज्य, दक्षिण सूडान, युगांडा, रवांडा, बुरुंडी, तंजानिया (टांगानिका झील के पार), ज़ाम्बिया और अंगोला से लगती है। अतः 1, 3 और 4 सही हैं। मध्य अफ्रीका के कैमरून और इसके बीच मध्य अफ्रीकी गणराज्य एवं कांगो गणराज्य हैं, जबकि पूर्वी अफ्रीका के केन्या और इसके बीच युगांडा है।",
+   "en": "The Democratic Republic of the Congo in Central Africa shares borders with the Republic of the Congo, the Central African Republic, South Sudan, Uganda, Rwanda, Burundi, Tanzania (across Lake Tanganyika), Zambia and Angola. So 1, 3 and 4 are right. Cameroon in Central Africa is separated from it by the Central African Republic and the Republic of the Congo, and Kenya in East Africa is separated from it by Uganda."
+  }
+ },
+ {
+  "id": "WG-02-033",
+  "q": {
+   "hi": "गिनी की खाड़ी के तट पर स्थित देशों का पश्चिम से पूर्व की ओर सही क्रम निम्नलिखित में से कौन-सा है?",
+   "en": "Which one of the following is the correct order of the countries on the Gulf of Guinea coast from west to east?"
+  },
+  "o": [
+   {
+    "hi": "घाना – कोट डी आइवर (Côte d'Ivoire) – बेनिन – टोगो",
+    "en": "Ghana – Côte d'Ivoire – Benin – Togo"
+   },
+   {
+    "hi": "कोट डी आइवर (Côte d'Ivoire) – घाना – टोगो – बेनिन",
+    "en": "Côte d'Ivoire – Ghana – Togo – Benin"
+   },
+   {
+    "hi": "बेनिन – टोगो – घाना – कोट डी आइवर (Côte d'Ivoire)",
+    "en": "Benin – Togo – Ghana – Côte d'Ivoire"
+   },
+   {
+    "hi": "कोट डी आइवर (Côte d'Ivoire) – टोगो – घाना – बेनिन",
+    "en": "Côte d'Ivoire – Togo – Ghana – Benin"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "ये चारों पश्चिमी अफ्रीका के देश हैं। तट के साथ पूर्व की ओर चलने पर क्रमशः कोट डी आइवर, घाना, टोगो और बेनिन आते हैं तथा बेनिन के बाद नाइजीरिया आता है। टोगो और बेनिन उत्तर-दक्षिण दिशा में फैली सँकरी पट्टियाँ हैं, जो घाना और नाइजीरिया के बीच स्थित हैं।",
+   "en": "All four are West African countries. Going east along the coast one meets Côte d'Ivoire, Ghana, Togo and Benin, and after Benin comes Nigeria. Togo and Benin are narrow north–south strips lying between Ghana and Nigeria."
+  }
+ },
+ {
+  "id": "WG-02-034",
+  "q": {
+   "hi": "निम्नलिखित अफ्रीकी देशों पर विचार कीजिए:\n1. ज़ाम्बिया\n2. मलावी\n3. टोगो\n4. बुर्किना फासो\n5. मॉरितानिया\nउपर्युक्त में से कौन-से देश स्थलरुद्ध (Landlocked) हैं?",
+   "en": "Consider the following African countries:\n1. Zambia\n2. Malawi\n3. Togo\n4. Burkina Faso\n5. Mauritania\nWhich of the above countries are landlocked?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 4 और 5",
+    "en": "1, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "दक्षिण-पूर्वी अफ्रीका के ज़ाम्बिया एवं मलावी तथा पश्चिमी अफ्रीका के बुर्किना फासो का कोई समुद्र तट नहीं है, अतः 1, 2 और 4 सही हैं। पश्चिमी अफ्रीका के टोगो का गिनी की खाड़ी पर छोटा-सा तट है और उत्तर-पश्चिमी अफ्रीका के मॉरितानिया का तट अटलांटिक महासागर पर है।",
+   "en": "Zambia and Malawi in south-eastern Africa and Burkina Faso in West Africa have no sea coast, so 1, 2 and 4 are right. Togo in West Africa has a short coast on the Gulf of Guinea, and Mauritania in north-western Africa has a coast on the Atlantic Ocean."
+  }
+ },
+ {
+  "id": "WG-02-035",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए (द्वीपीय देश : राजधानी):\n1. मेडागास्कर : अंतानानारिवो (Antananarivo)\n2. कोमोरोस : मोरोनी\n3. काबो वर्डे (Cabo Verde) : प्राया\n4. सेशेल्स : पोर्ट लुई\n5. मॉरीशस : विक्टोरिया\nउपर्युक्त में से कौन-से युग्म सही सुमेलित हैं?",
+   "en": "Consider the following pairs (Island country : Capital):\n1. Madagascar : Antananarivo\n2. Comoros : Moroni\n3. Cabo Verde : Praia\n4. Seychelles : Port Louis\n5. Mauritius : Victoria\nWhich of the pairs given above are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 4 और 5",
+    "en": "4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 5",
+    "en": "1, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "युग्म 1, 2 और 3 सही हैं: अंतानानारिवो, मोरोनी और प्राया क्रमशः हिंद महासागर के मेडागास्कर एवं कोमोरोस तथा अटलांटिक महासागर के काबो वर्डे की राजधानियाँ हैं। युग्म 4 और 5 आपस में बदल दिए गए हैं: सेशेल्स की राजधानी विक्टोरिया और मॉरीशस की राजधानी पोर्ट लुई है; दोनों देश हिंद महासागर में हैं।",
+   "en": "Pairs 1, 2 and 3 are correct: Antananarivo, Moroni and Praia are the capitals of Madagascar and Comoros in the Indian Ocean and of Cabo Verde in the Atlantic. Pairs 4 and 5 are interchanged: the capital of Seychelles is Victoria and the capital of Mauritius is Port Louis; both countries are in the Indian Ocean."
+  }
+ },
+ {
+  "id": "WG-02-036",
+  "q": {
+   "hi": "मेडागास्कर के वन्यजीव एवं वनस्पति के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. लीमर (Lemur) इस द्वीप के विशिष्ट मूल जंतु हैं।\n2. इसके वनों में शेर (सिंह) और हाथी प्राकृतिक रूप से पाए जाते हैं।\n3. इस द्वीप पर बाओबाब (Baobab) वृक्ष प्राकृतिक रूप से उगते हैं।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "With reference to the wildlife and vegetation of Madagascar, consider the following statements:\n1. Lemurs are the characteristic native animals of the island.\n2. Lions and elephants are found naturally in its forests.\n3. Baobab trees grow naturally on the island.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: लीमर मेडागास्कर के मूल प्राइमेट हैं; यह दक्षिण-पूर्वी अफ्रीका के पास हिंद महासागर में स्थित द्वीपीय देश है। कथन 2 गलत है: अफ्रीकी मुख्य भूमि से लंबे समय तक अलग रहने के कारण यहाँ शेर, हाथी और जिराफ प्राकृतिक रूप से नहीं मिलते। कथन 3 सही है: बाओबाब की कई प्रजातियाँ इस द्वीप की मूल प्रजातियाँ हैं।",
+   "en": "Statement 1 is correct: lemurs are primates native to Madagascar, an island country in the Indian Ocean off south-eastern Africa. Statement 2 is incorrect: long isolation from the African mainland means that lions, elephants and giraffes do not occur naturally there. Statement 3 is correct: several baobab species are native to the island."
+  }
+ },
+ {
+  "id": "WG-02-037",
+  "q": {
+   "hi": "स्थलरुद्ध इथियोपिया अपना अधिकांश समुद्री व्यापार किस पड़ोसी देश के बंदरगाह के माध्यम से करता है?",
+   "en": "Landlocked Ethiopia carries on most of its sea-borne trade through the port of which neighbouring country?"
+  },
+  "o": [
+   {
+    "hi": "युगांडा",
+    "en": "Uganda"
+   },
+   {
+    "hi": "मिस्र",
+    "en": "Egypt"
+   },
+   {
+    "hi": "दक्षिण सूडान",
+    "en": "South Sudan"
+   },
+   {
+    "hi": "जिबूती",
+    "en": "Djibouti"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "जिबूती अफ्रीका के सींग में अदन की खाड़ी के पास तट पर स्थित है और सड़क एवं विद्युत रेलमार्ग इसके बंदरगाह को अदीस अबाबा से जोड़ते हैं। पूर्वी अफ्रीका के दक्षिण सूडान और युगांडा स्वयं स्थलरुद्ध हैं। उत्तरी अफ्रीका के मिस्र के पास बंदरगाह हैं, पर वह इथियोपिया का पड़ोसी नहीं है।",
+   "en": "Djibouti lies on the coast of the Horn of Africa beside the Gulf of Aden, and a road and an electric railway link its port with Addis Ababa. South Sudan and Uganda in East Africa are themselves landlocked. Egypt in North Africa has ports but is not a neighbour of Ethiopia."
+  }
+ },
+ {
+  "id": "WG-02-038",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए (देश : राजधानी):\n1. नाइजीरिया : लागोस\n2. कोट डी आइवर (Côte d'Ivoire) : यामुसुक्रो (Yamoussoukro)\n3. मोरक्को : कासाब्लांका\n4. घाना : अक्रा\n5. केन्या : मोम्बासा\nउपर्युक्त में से कौन-से युग्म सही सुमेलित हैं?",
+   "en": "Consider the following pairs (Country : Capital):\n1. Nigeria : Lagos\n2. Côte d'Ivoire : Yamoussoukro\n3. Morocco : Casablanca\n4. Ghana : Accra\n5. Kenya : Mombasa\nWhich of the pairs given above are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 3 और 5",
+    "en": "3 and 5 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "युग्म 2 और 4 सही हैं: पश्चिमी अफ्रीका में कोट डी आइवर की आधिकारिक राजधानी यामुसुक्रो और घाना की राजधानी अक्रा है। युग्म 1 गलत है: पश्चिमी अफ्रीका के नाइजीरिया की राजधानी अबुजा है। युग्म 3 गलत है: उत्तरी अफ्रीका के मोरक्को की राजधानी रबात है। युग्म 5 गलत है: पूर्वी अफ्रीका के केन्या की राजधानी नैरोबी है। लागोस, कासाब्लांका और मोम्बासा इन देशों के बड़े बंदरगाह नगर हैं।",
+   "en": "Pairs 2 and 4 are correct: Yamoussoukro is the official capital of Côte d'Ivoire and Accra is the capital of Ghana, both in West Africa. Pair 1 is incorrect: the capital of Nigeria in West Africa is Abuja. Pair 3 is incorrect: the capital of Morocco in North Africa is Rabat. Pair 5 is incorrect: the capital of Kenya in East Africa is Nairobi. Lagos, Casablanca and Mombasa are large port cities of these countries."
+  }
+ },
+ {
+  "id": "WG-02-039",
+  "q": {
+   "hi": "दक्षिण अफ्रीका की राजधानियों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. प्रिटोरिया प्रशासनिक (कार्यपालिका) राजधानी है।\n2. केप टाउन विधायी राजधानी है।\n3. ब्लोमफोंटेन (Bloemfontein) न्यायिक राजधानी है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "With reference to the capitals of South Africa, consider the following statements:\n1. Pretoria is the administrative (executive) capital.\n2. Cape Town is the legislative capital.\n3. Bloemfontein is the judicial capital.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "तीनों कथन सही हैं। दक्षिण अफ्रीका में राजधानी के कार्य तीन नगरों में बँटे हैं: सरकार का मुख्यालय प्रिटोरिया में, संसद केप टाउन में और सर्वोच्च अपील न्यायालय ब्लोमफोंटेन में है। इसका सबसे बड़ा नगर जोहान्सबर्ग इन तीन राजधानियों में शामिल नहीं है।",
+   "en": "All three statements are correct. South Africa divides its capital functions among three cities: the government is seated in Pretoria, Parliament sits in Cape Town and the Supreme Court of Appeal sits in Bloemfontein. Johannesburg, its largest city, is not one of the three capitals."
+  }
+ },
+ {
+  "id": "WG-02-040",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए (देश : राजधानी):\n1. नामीबिया : विंडहोक (Windhoek)\n2. बोत्सवाना : गाबोरोन (Gaborone)\n3. मोज़ाम्बिक : मापुतो\n4. अंगोला : लुआंडा\nउपर्युक्त में से कितने युग्म सही सुमेलित हैं?",
+   "en": "Consider the following pairs (Country : Capital):\n1. Namibia : Windhoek\n2. Botswana : Gaborone\n3. Mozambique : Maputo\n4. Angola : Luanda\nHow many of the pairs given above are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "सभी चार",
+    "en": "All four"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "चारों युग्म सही सुमेलित हैं। विंडहोक नामीबिया के आंतरिक भाग में, गाबोरोन स्थलरुद्ध बोत्सवाना के दक्षिण-पूर्व में दक्षिण अफ्रीका की सीमा के निकट, मापुतो मोज़ाम्बिक के हिंद महासागरीय तट पर और लुआंडा अंगोला के अटलांटिक तट पर स्थित है। ये सभी देश अफ्रीका के दक्षिणी भाग में हैं।",
+   "en": "All four pairs are correctly matched. Windhoek is in the interior of Namibia, Gaborone is in the south-east of landlocked Botswana near the South African border, Maputo is on the Indian Ocean coast of Mozambique and Luanda is on the Atlantic coast of Angola. All these countries are in the southern part of Africa."
+  }
+ },
+ {
+  "id": "WG-02-041",
+  "q": {
+   "hi": "उत्तरी अफ्रीका की जलवायु पेटियाँ मोटे तौर पर उसी क्रम में दक्षिणी अफ्रीका में भी दोहराई जाती हैं। इसका मुख्य कारण क्या है?",
+   "en": "The climatic belts of northern Africa are broadly repeated in the same sequence in southern Africa. What is the main reason for this?"
+  },
+  "o": [
+   {
+    "hi": "प्रधान मध्याह्न रेखा का महाद्वीप से गुजरना",
+    "en": "The Prime Meridian passes through the continent"
+   },
+   {
+    "hi": "महाद्वीप का उत्तर और दक्षिण में समान रूप से चौड़ा होना",
+    "en": "The continent is equally broad in the north and the south"
+   },
+   {
+    "hi": "इसके सभी तटों पर एक जैसी महासागरीय धाराओं का बहना",
+    "en": "The same ocean currents flow along all its coasts"
+   },
+   {
+    "hi": "भूमध्य रेखा का महाद्वीप के लगभग मध्य से गुजरना",
+    "en": "The Equator crosses nearly the middle of the continent"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "भूमध्य रेखा अफ्रीका को इस प्रकार बाँटती है कि यह उत्तर में ट्यूनीशिया में लगभग 37° उ. तक और दक्षिण में दक्षिण अफ्रीका में लगभग 35° द. तक फैला है। इसलिए भूमध्यरेखीय, सवाना, गर्म मरुस्थलीय और भूमध्यसागरीय पेटियाँ दोनों ओर एक ही क्रम में मिलती हैं। प्रधान मध्याह्न रेखा का संबंध देशांतर एवं समय से है, जलवायु से नहीं; अफ्रीका उत्तर में बहुत अधिक चौड़ा है और इसके तटों पर गर्म एवं ठंडी दोनों प्रकार की धाराएँ बहती हैं।",
+   "en": "The Equator divides Africa so that it extends to about 37° N in Tunisia and about 35° S in South Africa. Hence the equatorial, savanna, hot desert and Mediterranean belts occur on both sides in the same order. The Prime Meridian affects longitude and time, not climate; Africa is much broader in the north; and the currents along its coasts include both warm and cold ones."
+  }
+ },
+ {
+  "id": "WG-02-042",
+  "q": {
+   "hi": "मध्य कांगो बेसिन की भूमध्यरेखीय जलवायु के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. यहाँ वर्ष भर तापमान ऊँचा रहता है और वार्षिक तापांतर कम होता है।\n2. यहाँ की अधिकांश वर्षा संवहनीय (Convectional) प्रकार की होती है।\n3. यहाँ छह से आठ महीने की लंबी शुष्क ऋतु होती है।\n4. यहाँ की प्राकृतिक वनस्पति सघन चौड़ी पत्ती वाले सदाबहार वन हैं।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "With reference to the equatorial climate of the central Congo Basin, consider the following statements:\n1. Temperature remains high throughout the year and its annual range is small.\n2. Much of the rainfall is of the convectional type.\n3. There is a long dry season of six to eight months.\n4. The natural vegetation is dense broad-leaved evergreen forest.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 और 2 सही हैं: मध्य अफ्रीका का मध्य कांगो बेसिन भूमध्य रेखा पर स्थित है, इसलिए यह वर्ष भर गर्म रहता है और गर्म वायु के ऊपर उठने से संवहनीय वर्षा होती है। कथन 3 गलत है: यहाँ वर्ष भर वर्षा होती है और लंबी शुष्क ऋतु नहीं होती; लंबी शुष्क ऋतु सवाना की विशेषता है। कथन 4 सही है: ऊष्मा और निरंतर नमी से यहाँ सघन सदाबहार वर्षावन पनपते हैं।",
+   "en": "Statements 1 and 2 are correct: the central Congo Basin in Central Africa lies on the Equator, so it is hot all the year and heated air rises to give convectional rain. Statement 3 is incorrect: rain falls throughout the year and there is no long dry season; a long dry season is a feature of the savanna. Statement 4 is correct: heat and constant moisture support dense evergreen rainforest."
+  }
+ },
+ {
+  "id": "WG-02-043",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. मेडागास्कर का पूर्वी भाग पश्चिमी भाग से अधिक आर्द्र है, क्योंकि यह दक्षिण-पूर्वी व्यापारिक पवनों के सामने पड़ता है।\n2. भूमध्य रेखा के निकट होने पर भी नैरोबी की जलवायु सुहावनी है, क्योंकि इसके पास से ठंडी महासागरीय धारा बहती है।\n3. नामीबिया के तट पर वर्ष भर भारी वर्षा होती है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements:\n1. The eastern side of Madagascar is wetter than the western side because it faces the south-east trade winds.\n2. Nairobi has a mild climate in spite of being near the Equator because a cold ocean current flows beside it.\n3. The coast of Namibia receives heavy rainfall throughout the year.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 सही है: मेडागास्कर में आर्द्र दक्षिण-पूर्वी व्यापारिक पवनें पूर्वी ढालों पर ऊपर उठकर भारी वर्षा करती हैं, जिससे पश्चिमी भाग अपेक्षाकृत शुष्क रह जाता है। कथन 2 गलत है: नैरोबी केन्या का आंतरिक नगर है और इसकी सुहावनी जलवायु का कारण लगभग 1,700 मी. की ऊँचाई है। कथन 3 गलत है: दक्षिण-पश्चिमी अफ्रीका में नामीबिया का तट अत्यंत शुष्क है, जिसका एक कारण ठंडी बेंगुएला धारा है।",
+   "en": "Statement 1 is correct: in Madagascar the moist south-east trades rise over the eastern slopes and give heavy rain there, leaving the west drier. Statement 2 is incorrect: Nairobi is an inland city of Kenya, and its mild climate is due to its altitude of about 1,700 m. Statement 3 is incorrect: the Namibian coast in south-western Africa is extremely dry, partly because of the cold Benguela Current."
+  }
+ },
+ {
+  "id": "WG-02-044",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. ओकापी (Okapi) कांगो लोकतांत्रिक गणराज्य के वर्षावनों का मूल जंतु है।\n2. पर्वतीय गोरिल्ला उन उच्चभूमि वनों में रहते हैं जहाँ रवांडा, युगांडा और कांगो लोकतांत्रिक गणराज्य मिलते हैं।\n3. बाघ पूर्वी अफ्रीका के सवाना में प्राकृतिक रूप से पाए जाते हैं।\n4. ज़ेब्रा और जिराफ सवाना के विशिष्ट जंतु हैं।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. The okapi is native to the rainforests of the Democratic Republic of the Congo.\n2. Mountain gorillas live in the highland forests where Rwanda, Uganda and the Democratic Republic of the Congo meet.\n3. Tigers are found naturally in the savannas of East Africa.\n4. Zebras and giraffes are typical animals of the savanna.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: जिराफ का संबंधी ओकापी मध्य अफ्रीका के वनों में रहने वाला जंतु है। कथन 2 सही है: पर्वतीय गोरिल्ला केवल पूर्वी-मध्य अफ्रीका के इन्हीं उच्चभूमि वनों में बचे हैं। कथन 3 गलत है: वन्य बाघ केवल एशिया में मिलते हैं; अफ्रीकी सवाना की बड़ी बिल्लियाँ शेर, तेंदुआ और चीता हैं। कथन 4 सही है: केन्या और तंजानिया जैसे देशों के सवाना में ज़ेब्रा और जिराफ घास एवं वृक्षों की पत्तियाँ खाते हैं।",
+   "en": "Statement 1 is correct: the okapi, a relative of the giraffe, is a forest animal of Central Africa. Statement 2 is correct: mountain gorillas survive only in these highland forests of east-central Africa. Statement 3 is incorrect: wild tigers live only in Asia; the big cats of the African savanna are the lion, leopard and cheetah. Statement 4 is correct: zebras and giraffes feed on the grass and trees of the savanna in countries such as Kenya and Tanzania."
+  }
+ },
+ {
+  "id": "WG-02-045",
+  "q": {
+   "hi": "सवाना में विल्डबीस्ट (Wildebeest) और ज़ेब्रा का प्रसिद्ध वार्षिक प्रवास किन दो देशों के बीच होता है?",
+   "en": "The well-known yearly migration of wildebeest and zebras across the savanna takes place between which two countries?"
+  },
+  "o": [
+   {
+    "hi": "तंजानिया और केन्या",
+    "en": "Tanzania and Kenya"
+   },
+   {
+    "hi": "गैबॉन और कैमरून",
+    "en": "Gabon and Cameroon"
+   },
+   {
+    "hi": "मिस्र और सूडान",
+    "en": "Egypt and Sudan"
+   },
+   {
+    "hi": "नाइजीरिया और नाइजर",
+    "en": "Nigeria and Niger"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "पूर्वी अफ्रीका में विशाल झुंड वर्षा और ताज़ी घास की खोज में तंजानिया के सेरेंगेटी मैदानों और केन्या के मसाई मारा के बीच आते-जाते हैं। पश्चिमी अफ्रीका का नाइजर तथा उत्तर-पूर्वी अफ्रीका के मिस्र एवं सूडान अधिकतर शुष्क क्षेत्र हैं, जबकि मध्य अफ्रीका के गैबॉन और कैमरून में विस्तृत वर्षावन हैं, जो ऐसे चरने वाले झुंडों के अनुकूल नहीं हैं।",
+   "en": "Huge herds follow the rains and fresh grass between the Serengeti plains of Tanzania and the Masai Mara of Kenya in East Africa. Niger in West Africa and Egypt and Sudan in north-eastern Africa are largely dry lands, while Gabon and Cameroon in Central Africa have extensive rainforest, which does not suit such grazing herds."
+  }
+ },
+ {
+  "id": "WG-02-046",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए (पुराना नाम : वर्तमान नाम):\n1. गोल्ड कोस्ट : घाना\n2. अपर वोल्टा : बुर्किना फासो\n3. दाहोमी (Dahomey) : टोगो\n4. अबीसीनिया : इथियोपिया\nउपर्युक्त में से कौन-से युग्म सही सुमेलित हैं?",
+   "en": "Consider the following pairs (Old name : Present name):\n1. Gold Coast : Ghana\n2. Upper Volta : Burkina Faso\n3. Dahomey : Togo\n4. Abyssinia : Ethiopia\nWhich of the pairs given above are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "युग्म 1, 2 और 4 सही हैं: गोल्ड कोस्ट 1957 में स्वतंत्र होने पर घाना बना, अपर वोल्टा ने 1984 में बुर्किना फासो नाम अपनाया और अबीसीनिया अफ्रीका के सींग में स्थित इथियोपिया का पुराना नाम है। युग्म 3 गलत है: दाहोमी टोगो के पूर्वी पड़ोसी बेनिन का पुराना नाम है। घाना, बुर्किना फासो, बेनिन और टोगो सभी पश्चिमी अफ्रीका में हैं।",
+   "en": "Pairs 1, 2 and 4 are correct: Gold Coast became Ghana at independence in 1957, Upper Volta took the name Burkina Faso in 1984, and Abyssinia is the old name of Ethiopia in the Horn of Africa. Pair 3 is incorrect: Dahomey is the old name of Benin, the eastern neighbour of Togo. Ghana, Burkina Faso, Benin and Togo are all in West Africa."
+  }
+ },
+ {
+  "id": "WG-02-047",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. स्वाज़ीलैंड ने 2018 में अपना नाम बदलकर एस्वातिनी कर लिया।\n2. ज़ैरे (Zaire) कांगो गणराज्य का पुराना नाम है, जिसकी राजधानी ब्राज़ाविल है।\n3. नामीबिया को पहले दक्षिण-पश्चिम अफ्रीका (South West Africa) कहा जाता था।\n4. दक्षिण सूडान 2011 में सूडान से अलग हुआ।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. Swaziland changed its name to Eswatini in 2018.\n2. Zaire is the former name of the Republic of the Congo, whose capital is Brazzaville.\n3. Namibia was earlier known as South West Africa.\n4. South Sudan separated from Sudan in 2011.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 सही है: एस्वातिनी दक्षिणी अफ्रीका का एक छोटा राजतंत्र है। कथन 2 गलत है: ज़ैरे 1971 से 1997 तक मध्य अफ्रीका के कांगो लोकतांत्रिक गणराज्य का नाम था, जिसकी राजधानी किंशासा है। कथन 3 सही है: दक्षिण-पश्चिम अफ्रीका 1990 में नामीबिया के रूप में स्वतंत्र हुआ। कथन 4 सही है: दक्षिण सूडान जुलाई 2011 में पूर्वी अफ्रीका का स्वतंत्र देश बना।",
+   "en": "Statement 1 is correct: Eswatini is a small kingdom in Southern Africa. Statement 2 is incorrect: Zaire was the name, from 1971 to 1997, of the Democratic Republic of the Congo in Central Africa, whose capital is Kinshasa. Statement 3 is correct: South West Africa became independent as Namibia in 1990. Statement 4 is correct: South Sudan became an independent country of East Africa in July 2011."
+  }
+ },
+ {
+  "id": "WG-02-048",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए (बंदरगाह : देश):\n1. मोम्बासा : केन्या\n2. बेइरा (Beira) : मोज़ाम्बिक\n3. डरबन : नामीबिया\n4. डकार : सेनेगल\n5. वाल्विस बे (Walvis Bay) : अंगोला\nउपर्युक्त में से कौन-से युग्म सही सुमेलित हैं?",
+   "en": "Consider the following pairs (Port : Country):\n1. Mombasa : Kenya\n2. Beira : Mozambique\n3. Durban : Namibia\n4. Dakar : Senegal\n5. Walvis Bay : Angola\nWhich of the pairs given above are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 3 और 5",
+    "en": "3 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2, 4 और 5",
+    "en": "1, 2, 4 and 5 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "युग्म 1, 2 और 4 सही हैं: केन्या का मोम्बासा और मोज़ाम्बिक का बेइरा हिंद महासागर की ओर के बंदरगाह हैं तथा सेनेगल का डकार पश्चिमी अफ्रीका का अटलांटिक बंदरगाह है। युग्म 3 गलत है: डरबन दक्षिण अफ्रीका का हिंद महासागरीय बंदरगाह है। युग्म 5 गलत है: वाल्विस बे अंगोला के दक्षिणी पड़ोसी नामीबिया का प्रमुख अटलांटिक बंदरगाह है।",
+   "en": "Pairs 1, 2 and 4 are correct: Mombasa in Kenya and Beira in Mozambique are ports on the Indian Ocean side, and Dakar in Senegal is an Atlantic port of West Africa. Pair 3 is incorrect: Durban is an Indian Ocean port of South Africa. Pair 5 is incorrect: Walvis Bay is the chief Atlantic port of Namibia, the southern neighbour of Angola."
+  }
+ },
+ {
+  "id": "WG-02-049",
+  "q": {
+   "hi": "अफ्रीका के नगरों का उत्तर से दक्षिण की ओर सही क्रम निम्नलिखित में से कौन-सा है?",
+   "en": "Which one of the following is the correct order of African cities from north to south?"
+  },
+  "o": [
+   {
+    "hi": "खार्तूम – काहिरा – अदीस अबाबा – हरारे – नैरोबी",
+    "en": "Khartoum – Cairo – Addis Ababa – Harare – Nairobi"
+   },
+   {
+    "hi": "काहिरा – खार्तूम – अदीस अबाबा – नैरोबी – हरारे",
+    "en": "Cairo – Khartoum – Addis Ababa – Nairobi – Harare"
+   },
+   {
+    "hi": "काहिरा – खार्तूम – नैरोबी – अदीस अबाबा – हरारे",
+    "en": "Cairo – Khartoum – Nairobi – Addis Ababa – Harare"
+   },
+   {
+    "hi": "काहिरा – अदीस अबाबा – खार्तूम – नैरोबी – हरारे",
+    "en": "Cairo – Addis Ababa – Khartoum – Nairobi – Harare"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "काहिरा (मिस्र) लगभग 30° उ., खार्तूम (सूडान) लगभग 15.6° उ. और अदीस अबाबा (इथियोपिया) लगभग 9° उ. अक्षांश पर स्थित है। नैरोबी (केन्या) भूमध्य रेखा के थोड़ा दक्षिण में लगभग 1.3° द. पर और हरारे (ज़िम्बाब्वे) लगभग 17.8° द. पर स्थित है।",
+   "en": "Cairo (Egypt) lies at about 30° N, Khartoum (Sudan) at about 15.6° N and Addis Ababa (Ethiopia) at about 9° N. Nairobi (Kenya) is just south of the Equator at about 1.3° S, and Harare (Zimbabwe) is at about 17.8° S."
+  }
+ },
+ {
+  "id": "WG-02-050",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. नैरोबी हिंद महासागर के तट पर स्थित है।\n2. अबुजा से पहले नाइजीरिया की राजधानी लागोस थी।\n3. केप टाउन दक्षिण अफ्रीका के दक्षिण-पश्चिमी भाग में स्थित है।\n4. खार्तूम लाल सागर पर स्थित एक बंदरगाह है।\n5. जोहान्सबर्ग दक्षिण अफ्रीका का एक समुद्री बंदरगाह है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. Nairobi is situated on the coast of the Indian Ocean.\n2. Lagos was the capital of Nigeria before Abuja.\n3. Cape Town lies in the south-western part of South Africa.\n4. Khartoum is a port on the Red Sea.\n5. Johannesburg is a seaport of South Africa.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 3 और 5",
+    "en": "2, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 5",
+    "en": "1, 2 and 5 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 गलत है: नैरोबी केन्या की आंतरिक उच्चभूमि में है; तटीय नगर मोम्बासा है। कथन 2 सही है: पश्चिमी अफ्रीका के नाइजीरिया की राजधानी 1991 में लागोस से अबुजा स्थानांतरित की गई। कथन 3 सही है: केप टाउन दक्षिण अफ्रीका के दक्षिण-पश्चिम में अटलांटिक की ओर स्थित है। कथन 4 गलत है: खार्तूम सूडान का आंतरिक नगर है, जहाँ नीली और श्वेत नील नदियाँ मिलती हैं। कथन 5 गलत है: जोहान्सबर्ग दक्षिण अफ्रीका के ऊँचे पठार पर स्थित आंतरिक नगर है।",
+   "en": "Statement 1 is incorrect: Nairobi lies in the interior highlands of Kenya; Mombasa is the coastal city. Statement 2 is correct: the capital of Nigeria in West Africa was shifted from Lagos to Abuja in 1991. Statement 3 is correct: Cape Town is on the Atlantic side of south-western South Africa. Statement 4 is incorrect: Khartoum is an inland city of Sudan where the Blue and White Nile meet. Statement 5 is incorrect: Johannesburg is an inland city on the high plateau of South Africa."
+  }
+ }
+]

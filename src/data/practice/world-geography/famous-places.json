@@ -1,0 +1,1502 @@
+[
+ {
+  "id": "WG-10-001",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n1. पेट्रा (Petra) : जॉर्डन\n2. माचू पिच्चू (Machu Picchu) : बोलीविया\n3. चिचेन इट्ज़ा (Chichen Itza) : मेक्सिको\nउपर्युक्त में से कौन-सा/से युग्म सही सुमेलित है/हैं?",
+   "en": "Consider the following pairs:\n1. Petra : Jordan\n2. Machu Picchu : Bolivia\n3. Chichen Itza : Mexico\nWhich of the pairs given above is/are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "युग्म 1 सही है: चट्टानों को काटकर बनाया गया नगर पेट्रा पश्चिम एशिया के जॉर्डन में है। युग्म 2 गलत है: इंका सभ्यता का स्थल माचू पिच्चू दक्षिण अमेरिका के पेरू में एंडीज़ पर्वत पर है। युग्म 3 सही है: माया सभ्यता का यह नगर उत्तर अमेरिका के मेक्सिको में युकाटन प्रायद्वीप पर है।",
+   "en": "Pair 1 is correct: the rock-cut city of Petra is in Jordan in West Asia. Pair 2 is incorrect: the Inca site of Machu Picchu is in the Andes of Peru, South America. Pair 3 is correct: this Maya city is on the Yucatan Peninsula of Mexico, North America."
+  }
+ },
+ {
+  "id": "WG-10-002",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n1. अंकोरवाट (Angkor Wat) : कंबोडिया\n2. बोरोबुदुर (Borobudur) : थाईलैंड\n3. श्वेडागोन पैगोडा (Shwedagon Pagoda) : म्यांमार\n4. पोटाला महल (Potala Palace) : मंगोलिया\nउपर्युक्त में से कौन-सा/से युग्म सही सुमेलित है/हैं?",
+   "en": "Consider the following pairs:\n1. Angkor Wat : Cambodia\n2. Borobudur : Thailand\n3. Shwedagon Pagoda : Myanmar\n4. Potala Palace : Mongolia\nWhich of the pairs given above is/are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "युग्म 1 सही है: अंकोरवाट दक्षिण-पूर्व एशिया के कंबोडिया में है। युग्म 2 गलत है: बोरोबुदुर थाईलैंड में नहीं, इंडोनेशिया में है। युग्म 3 सही है: यह म्यांमार के यांगून नगर में है। युग्म 4 गलत है: पोटाला महल तिब्बत (चीन) के ल्हासा में है।",
+   "en": "Pair 1 is correct: Angkor Wat is in Cambodia, South-East Asia. Pair 2 is incorrect: Borobudur is in Indonesia, not Thailand. Pair 3 is correct: it stands in the city of Yangon in Myanmar. Pair 4 is incorrect: the Potala Palace is in Lhasa, Tibet (China)."
+  }
+ },
+ {
+  "id": "WG-10-003",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. बोरोबुदुर जावा द्वीप पर स्थित एक बौद्ध स्मारक है।\n2. उसी द्वीप पर स्थित प्रंबनन (Prambanan) एक हिंदू मंदिर परिसर है।\n3. अंकोरवाट मूल रूप से विष्णु मंदिर के रूप में बनाया गया था।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. Borobudur is a Buddhist monument on the island of Java.\n2. Prambanan, on the same island, is a Hindu temple complex.\n3. Angkor Wat was originally built as a temple of Vishnu.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: बोरोबुदुर इंडोनेशिया के मध्य जावा में स्तूप जैसा विशाल बौद्ध स्मारक है। कथन 2 सही है: इंडोनेशिया के जावा का प्रंबनन परिसर ब्रह्मा, विष्णु और शिव को समर्पित है। कथन 3 सही है: कंबोडिया का अंकोरवाट 12वीं शताब्दी में विष्णु मंदिर के रूप में बना और बाद में बौद्ध उपासना स्थल बन गया।",
+   "en": "Statement 1 is correct: Borobudur is a huge Buddhist stupa-like monument in central Java, Indonesia. Statement 2 is correct: Prambanan in Java, Indonesia, is dedicated to Brahma, Vishnu and Shiva. Statement 3 is correct: Angkor Wat in Cambodia was built as a Vishnu temple in the 12th century and later became a Buddhist shrine."
+  }
+ },
+ {
+  "id": "WG-10-004",
+  "q": {
+   "hi": "निम्नलिखित में से कौन-सा 2007 में घोषित 'विश्व के नए सात आश्चर्यों' में शामिल नहीं है?",
+   "en": "Which one of the following is NOT among the 'New Seven Wonders of the World' declared in 2007?"
+  },
+  "o": [
+   {
+    "hi": "कोलोसियम (Colosseum)",
+    "en": "Colosseum"
+   },
+   {
+    "hi": "चीन की महान दीवार",
+    "en": "Great Wall of China"
+   },
+   {
+    "hi": "पेट्रा (Petra)",
+    "en": "Petra"
+   },
+   {
+    "hi": "अंकोरवाट (Angkor Wat)",
+    "en": "Angkor Wat"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कंबोडिया का अंकोरवाट इस सूची में नहीं है। सात आश्चर्य हैं: महान दीवार (चीन), पेट्रा (जॉर्डन), क्राइस्ट द रिडीमर (ब्राज़ील), माचू पिच्चू (पेरू), चिचेन इट्ज़ा (मेक्सिको), कोलोसियम (रोम, इटली) और ताजमहल (भारत)।",
+   "en": "Angkor Wat in Cambodia is not in the list. The seven are the Great Wall (China), Petra (Jordan), Christ the Redeemer (Brazil), Machu Picchu (Peru), Chichen Itza (Mexico), the Colosseum (Rome, Italy) and the Taj Mahal (India)."
+  }
+ },
+ {
+  "id": "WG-10-005",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n1. लालिबेला (Lalibela) के शैलकृत गिरजाघर : इथियोपिया\n2. मेरोए (Meroe) के पिरामिड : सूडान\n3. कार्थेज (Carthage) के खंडहर : मोरक्को\n4. टिम्बकटू (Timbuktu) की जिंगारेबेर मस्जिद (Djinguereber Mosque) : नाइजर\n5. अबू सिंबल (Abu Simbel) के मंदिर : मिस्र\nउपर्युक्त में से कौन-सा/से युग्म सही सुमेलित नहीं है/हैं?",
+   "en": "Consider the following pairs:\n1. Rock-hewn churches of Lalibela : Ethiopia\n2. Pyramids of Meroe : Sudan\n3. Ruins of Carthage : Morocco\n4. Djinguereber Mosque of Timbuktu : Niger\n5. Abu Simbel temples : Egypt\nWhich of the pairs given above is/are NOT correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3, 4 और 5",
+    "en": "3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 3 और 5",
+    "en": "3 and 5 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "युग्म 1 सही है: लालिबेला के गिरजाघर पूर्वी अफ्रीका के इथियोपिया में हैं। युग्म 2 सही है: प्राचीन कुश राज्य का नगर मेरोए सूडान में है। युग्म 3 गलत है: कार्थेज उत्तरी अफ्रीका के ट्यूनीशिया में है। युग्म 4 गलत है: टिम्बकटू पश्चिमी अफ्रीका के माली में है। युग्म 5 सही है: अबू सिंबल के मंदिर दक्षिणी मिस्र में हैं।",
+   "en": "Pair 1 is correct: the churches of Lalibela are in Ethiopia, East Africa. Pair 2 is correct: Meroe, a city of the ancient Kingdom of Kush, is in Sudan. Pair 3 is incorrect: Carthage is in Tunisia, North Africa. Pair 4 is incorrect: Timbuktu is in Mali, West Africa. Pair 5 is correct: the Abu Simbel temples are in southern Egypt."
+  }
+ },
+ {
+  "id": "WG-10-006",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n1. इफ़िसस (Ephesus) का आर्टेमिस मंदिर : तुर्किये\n2. रोड्स की विशाल मूर्ति (Colossus of Rhodes) : यूनान\n3. अलेक्ज़ेंड्रिया का प्रकाश स्तंभ : लीबिया\nउपर्युक्त में से कौन-सा/से युग्म सही सुमेलित है/हैं?",
+   "en": "Consider the following pairs:\n1. Temple of Artemis at Ephesus : Türkiye\n2. Colossus of Rhodes : Greece\n3. Lighthouse of Alexandria : Libya\nWhich of the pairs given above is/are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "युग्म 1 सही है: इफ़िसस का स्थल पश्चिमी तुर्किये में है। युग्म 2 सही है: रोड्स यूरोप के देश यूनान का एक द्वीप है। युग्म 3 गलत है: अलेक्ज़ेंड्रिया अफ्रीका के मिस्र का भूमध्यसागरीय पत्तन है।",
+   "en": "Pair 1 is correct: the site of Ephesus lies in western Türkiye. Pair 2 is correct: Rhodes is an island of Greece in Europe. Pair 3 is incorrect: Alexandria is a Mediterranean port of Egypt, Africa."
+  }
+ },
+ {
+  "id": "WG-10-007",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. गीज़ा का महान पिरामिड प्राचीन विश्व के सात आश्चर्यों में से एकमात्र है जो आज भी खड़ा है।\n2. हैलिकारनासस का मकबरा (Mausoleum at Halicarnassus) वर्तमान तुर्किये में था।\n3. इन्हीं आश्चर्यों में से एक, ज़्यूस की मूर्ति, एथेंस में थी।\n4. गीज़ा के पिरामिड नील नदी के पश्चिम में स्थित हैं।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. The Great Pyramid of Giza is the only one of the Seven Wonders of the Ancient World that still stands.\n2. The Mausoleum at Halicarnassus stood in present-day Türkiye.\n3. The Statue of Zeus, one of these wonders, stood at Athens.\n4. The pyramids of Giza lie to the west of the Nile.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 सही है: शेष छह में से कोई भी आश्चर्य आज नहीं बचा है। कथन 2 सही है: हैलिकारनासस आज का बोडरम नगर है, जो तुर्किये में है। कथन 3 गलत है: यह मूर्ति एथेंस में नहीं, यूनान के ओलंपिया में थी। कथन 4 सही है: गीज़ा मिस्र में काहिरा के सामने, नील के पश्चिमी ओर है।",
+   "en": "Statement 1 is correct: none of the other six survives today. Statement 2 is correct: Halicarnassus is the modern town of Bodrum in Türkiye. Statement 3 is incorrect: the statue stood at Olympia in Greece, not at Athens. Statement 4 is correct: Giza is on the western side of the Nile, opposite Cairo in Egypt."
+  }
+ },
+ {
+  "id": "WG-10-008",
+  "q": {
+   "hi": "प्रीह विहियर (Preah Vihear) का प्राचीन हिंदू मंदिर किन दो देशों के बीच सीमा विवाद का कारण रहा है?",
+   "en": "The ancient Hindu temple of Preah Vihear has been the cause of a border dispute between which two countries?"
+  },
+  "o": [
+   {
+    "hi": "लाओस और वियतनाम",
+    "en": "Laos and Vietnam"
+   },
+   {
+    "hi": "म्यांमार और थाईलैंड",
+    "en": "Myanmar and Thailand"
+   },
+   {
+    "hi": "मलेशिया और इंडोनेशिया",
+    "en": "Malaysia and Indonesia"
+   },
+   {
+    "hi": "कंबोडिया और थाईलैंड",
+    "en": "Cambodia and Thailand"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "प्रीह विहियर दक्षिण-पूर्व एशिया में कंबोडिया–थाईलैंड सीमा पर डांगरेक पर्वत की एक खड़ी चट्टान पर बना शिव मंदिर है। 1962 में अंतरराष्ट्रीय न्यायालय ने मंदिर को कंबोडिया का माना, पर आसपास के क्षेत्र पर विवाद चलता रहा।",
+   "en": "Preah Vihear is a Shiva temple on a cliff of the Dangrek Mountains on the Cambodia–Thailand border in South-East Asia. In 1962 the International Court of Justice ruled that the temple belongs to Cambodia, but the dispute over the area near it continued."
+  }
+ },
+ {
+  "id": "WG-10-009",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n1. सगरादा फ़मिलिया (Sagrada Familia) : बार्सिलोना\n2. ब्रैंडेनबर्ग गेट (Brandenburg Gate) : वियना\n3. पार्थेनन (Parthenon) : एथेंस\n4. लिटिल मरमेड (Little Mermaid) की मूर्ति : कोपेनहेगन\nउपर्युक्त में से कौन-सा/से युग्म सही सुमेलित है/हैं?",
+   "en": "Consider the following pairs:\n1. Sagrada Familia : Barcelona\n2. Brandenburg Gate : Vienna\n3. Parthenon : Athens\n4. Little Mermaid statue : Copenhagen\nWhich of the pairs given above is/are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "युग्म 1 सही है: गौदी द्वारा अभिकल्पित यह गिरजाघर स्पेन के बार्सिलोना में है। युग्म 2 गलत है: ब्रैंडेनबर्ग गेट जर्मनी के बर्लिन में है; वियना ऑस्ट्रिया में है। युग्म 3 सही है: पार्थेनन यूनान के एथेंस में एक्रोपोलिस पहाड़ी पर है। युग्म 4 सही है: यह मूर्ति डेनमार्क के कोपेनहेगन में समुद्र तट पर है।",
+   "en": "Pair 1 is correct: this church designed by Gaudi is in Barcelona, Spain. Pair 2 is incorrect: the Brandenburg Gate is in Berlin, Germany; Vienna is in Austria. Pair 3 is correct: the Parthenon stands on the Acropolis of Athens, Greece. Pair 4 is correct: this statue is on the waterfront of Copenhagen, Denmark."
+  }
+ },
+ {
+  "id": "WG-10-010",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. अलहम्ब्रा (Alhambra) महल स्पेन के ग्रेनाडा में है।\n2. हागिया सोफ़िया (Hagia Sophia) यूनान के एथेंस में है।\n3. इटली की प्रसिद्ध झुकी हुई मीनार रोम में है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. The Alhambra palace is in Granada, Spain.\n2. Hagia Sophia is in Athens, Greece.\n3. The famous Leaning Tower of Italy is in Rome.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: अलहम्ब्रा दक्षिणी स्पेन के ग्रेनाडा में मूर शासकों का महल एवं किला है। कथन 2 गलत है: हागिया सोफ़िया तुर्किये के इस्तांबुल में है। कथन 3 गलत है: झुकी हुई मीनार इटली के पीसा नगर में है।",
+   "en": "Statement 1 is correct: the Alhambra is a palace and fort of the Moorish rulers at Granada in southern Spain. Statement 2 is incorrect: Hagia Sophia is in Istanbul, Türkiye. Statement 3 is incorrect: the Leaning Tower is in the city of Pisa, Italy."
+  }
+ },
+ {
+  "id": "WG-10-011",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n1. एफिल टॉवर, पेरिस : सीन (Seine)\n2. टॉवर ब्रिज, लंदन : टेम्स (Thames)\n3. चार्ल्स ब्रिज, प्राग : डेन्यूब\n4. पोंते वेक्कियो (Ponte Vecchio), फ्लोरेंस : आर्नो (Arno)\n5. कोलोन कैथेड्रल, कोलोन : एल्ब (Elbe)\nउपर्युक्त में से कौन-सा/से युग्म सही सुमेलित है/हैं?",
+   "en": "Consider the following pairs:\n1. Eiffel Tower, Paris : Seine\n2. Tower Bridge, London : Thames\n3. Charles Bridge, Prague : Danube\n4. Ponte Vecchio, Florence : Arno\n5. Cologne Cathedral, Cologne : Elbe\nWhich of the pairs given above is/are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 5",
+    "en": "2, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2, 4 और 5",
+    "en": "1, 2, 4 and 5 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "युग्म 1 सही है: एफिल टॉवर फ्रांस के पेरिस में सीन नदी के किनारे है। युग्म 2 सही है: टॉवर ब्रिज यूनाइटेड किंगडम के लंदन में टेम्स नदी पर बना है। युग्म 3 गलत है: चार्ल्स ब्रिज चेकिया के प्राग में व्ल्तावा (Vltava) नदी पर है। युग्म 4 सही है: यह पुराना पुल इटली के फ्लोरेंस में आर्नो नदी पर है। युग्म 5 गलत है: जर्मनी का कोलोन नगर एल्ब पर नहीं, राइन नदी पर बसा है।",
+   "en": "Pair 1 is correct: the Eiffel Tower stands beside the Seine in Paris, France. Pair 2 is correct: Tower Bridge crosses the Thames in London, United Kingdom. Pair 3 is incorrect: Charles Bridge crosses the Vltava in Prague, Czechia. Pair 4 is correct: this old bridge crosses the Arno in Florence, Italy. Pair 5 is incorrect: Cologne in Germany stands on the Rhine, not the Elbe."
+  }
+ },
+ {
+  "id": "WG-10-012",
+  "q": {
+   "hi": "'फॉरबिडन सिटी' (Forbidden City) नामक महल परिसर किस नगर में स्थित है?",
+   "en": "The palace complex known as the 'Forbidden City' is located in which city?"
+  },
+  "o": [
+   {
+    "hi": "सियोल",
+    "en": "Seoul"
+   },
+   {
+    "hi": "क्योटो",
+    "en": "Kyoto"
+   },
+   {
+    "hi": "बीजिंग",
+    "en": "Beijing"
+   },
+   {
+    "hi": "हनोई",
+    "en": "Hanoi"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "चीन के बीजिंग में स्थित फॉरबिडन सिटी मिंग और चिंग राजवंश के सम्राटों का महल था। सामान्य लोग बिना अनुमति इसमें प्रवेश नहीं कर सकते थे, इसी से इसका यह नाम पड़ा।",
+   "en": "The Forbidden City in Beijing, China, was the palace of the Ming and Qing emperors. Common people could not enter it without permission, which explains its name."
+  }
+ },
+ {
+  "id": "WG-10-013",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. चेन ब्रिज (Chain Bridge) डेन्यूब नदी के आर-पार बुडा और पेस्ट को जोड़ता है।\n2. मॉस्को का क्रेमलिन मोस्क्वा (Moskva) नदी के तट पर है।\n3. हर्मिटेज संग्रहालय (Hermitage Museum) वोल्गा नदी के तट पर है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. The Chain Bridge links Buda and Pest across the Danube.\n2. The Moscow Kremlin stands on the bank of the Moskva River.\n3. The Hermitage Museum stands on the bank of the Volga River.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: डेन्यूब के आमने-सामने के तटों पर बसे बुडा और पेस्ट से हंगरी की राजधानी बुडापेस्ट बनी है। कथन 2 सही है: रूस के मॉस्को में क्रेमलिन मोस्क्वा नदी के किनारे है। कथन 3 गलत है: हर्मिटेज रूस के सेंट पीटर्सबर्ग में नेवा (Neva) नदी के तट पर है।",
+   "en": "Statement 1 is correct: Buda and Pest, on opposite banks of the Danube, form Budapest, the capital of Hungary. Statement 2 is correct: the Kremlin overlooks the Moskva River in Moscow, Russia. Statement 3 is incorrect: the Hermitage stands on the Neva River in St Petersburg, Russia."
+  }
+ },
+ {
+  "id": "WG-10-014",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n1. स्टोनहेंज (Stonehenge) : आयरलैंड\n2. जायंट्स कॉज़वे (Giant's Causeway) : उत्तरी आयरलैंड\n3. मोहर की चट्टानें (Cliffs of Moher) : स्कॉटलैंड\n4. बिग बेन (Big Ben) : लंदन\nउपर्युक्त में से कितने युग्म सही सुमेलित हैं?",
+   "en": "Consider the following pairs:\n1. Stonehenge : Ireland\n2. Giant's Causeway : Northern Ireland\n3. Cliffs of Moher : Scotland\n4. Big Ben : London\nHow many of the above pairs are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "सभी चार",
+    "en": "All four"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "युग्म 1 गलत है: स्टोनहेंज यूनाइटेड किंगडम के इंग्लैंड में है। युग्म 2 सही है: बेसाल्ट के ये स्तंभ यूनाइटेड किंगडम के उत्तरी आयरलैंड के तट पर हैं। युग्म 3 गलत है: ये समुद्री चट्टानें आयरलैंड गणराज्य के पश्चिमी तट पर हैं। युग्म 4 सही है: बिग बेन यूनाइटेड किंगडम के लंदन में संसद भवन का प्रसिद्ध घंटा एवं घड़ी की मीनार है।",
+   "en": "Pair 1 is incorrect: Stonehenge is in England, United Kingdom. Pair 2 is correct: these basalt columns are on the coast of Northern Ireland, United Kingdom. Pair 3 is incorrect: these sea cliffs are on the west coast of the Republic of Ireland. Pair 4 is correct: Big Ben is the great bell and clock tower at the Parliament in London, United Kingdom."
+  }
+ },
+ {
+  "id": "WG-10-015",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n1. टिकल (Tikal) : ग्वाटेमाला\n2. तेओतिहुआकान (Teotihuacan) : मेक्सिको\n3. नाज़्का रेखाएँ (Nazca Lines) : चिली\n4. तिवानाकू (Tiwanaku) : बोलीविया\nउपर्युक्त में से कौन-सा/से युग्म सही सुमेलित नहीं है/हैं?",
+   "en": "Consider the following pairs:\n1. Tikal : Guatemala\n2. Teotihuacan : Mexico\n3. Nazca Lines : Chile\n4. Tiwanaku : Bolivia\nWhich of the pairs given above is/are NOT correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "युग्म 1 सही है: टिकल मध्य अमेरिका के ग्वाटेमाला के वनों में स्थित माया नगर है। युग्म 2 सही है: सूर्य पिरामिड वाला तेओतिहुआकान मेक्सिको में मेक्सिको सिटी के निकट है। युग्म 3 गलत है: भूमि पर बनी ये विशाल आकृतियाँ दक्षिण अमेरिका के दक्षिणी पेरू के मरुस्थल में हैं। युग्म 4 सही है: तिवानाकू के खंडहर दक्षिण अमेरिका के बोलीविया में टिटिकाका झील के निकट हैं।",
+   "en": "Pair 1 is correct: Tikal is a Maya city in the forests of Guatemala, Central America. Pair 2 is correct: Teotihuacan, with its Pyramid of the Sun, is near Mexico City in Mexico. Pair 3 is incorrect: these giant ground drawings are in the desert of southern Peru, South America. Pair 4 is correct: the Tiwanaku ruins are near Lake Titicaca in Bolivia, South America."
+  }
+ },
+ {
+  "id": "WG-10-016",
+  "q": {
+   "hi": "गौतम बुद्ध के जन्मस्थान के रूप में पूजित लुंबिनी आज किस देश में है?",
+   "en": "Lumbini, revered as the birthplace of Gautama Buddha, lies in which country today?"
+  },
+  "o": [
+   {
+    "hi": "नेपाल",
+    "en": "Nepal"
+   },
+   {
+    "hi": "भारत",
+    "en": "India"
+   },
+   {
+    "hi": "भूटान",
+    "en": "Bhutan"
+   },
+   {
+    "hi": "श्रीलंका",
+    "en": "Sri Lanka"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "लुंबिनी नेपाल के तराई मैदान में भारतीय सीमा के निकट है और यहाँ सम्राट अशोक का स्तंभ है। बुद्ध के जीवन से जुड़े अन्य तीन प्रमुख स्थल बोधगया, सारनाथ और कुशीनगर भारत में हैं।",
+   "en": "Lumbini is in the Terai plain of Nepal, close to the Indian border, and has a pillar of Emperor Ashoka. Bodh Gaya, Sarnath and Kushinagar, the other three main places of the Buddha's life, are in India."
+  }
+ },
+ {
+  "id": "WG-10-017",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. स्टैच्यू ऑफ लिबर्टी न्यूयॉर्क बंदरगाह के एक द्वीप पर स्थित है।\n2. माउंट रशमोर (Mount Rushmore), जिस पर अमेरिका के चार राष्ट्रपतियों के चेहरे उकेरे गए हैं, दक्षिण डकोटा में है।\n3. गोल्डन गेट ब्रिज लॉस एंजिल्स में है।\n4. सीएन टॉवर (CN Tower) वैंकूवर में है।\n5. क्राइस्ट द रिडीमर (Christ the Redeemer) की मूर्ति कोरकोवाडो (Corcovado) पर्वत पर है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. The Statue of Liberty stands on an island in New York Harbor.\n2. Mount Rushmore, with the carved faces of four US Presidents, is in South Dakota.\n3. The Golden Gate Bridge is in Los Angeles.\n4. The CN Tower is in Vancouver.\n5. The statue of Christ the Redeemer stands on Mount Corcovado.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 5",
+    "en": "1, 2 and 5 only"
+   },
+   {
+    "hi": "केवल 3, 4 और 5",
+    "en": "3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2, 4 और 5",
+    "en": "1, 2, 4 and 5 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: यह संयुक्त राज्य अमेरिका के न्यूयॉर्क में लिबर्टी द्वीप पर है। कथन 2 सही है: यह संयुक्त राज्य अमेरिका के दक्षिण डकोटा राज्य की ब्लैक हिल्स में है। कथन 3 गलत है: यह पुल संयुक्त राज्य अमेरिका के सैन फ्रांसिस्को में है। कथन 4 गलत है: सीएन टॉवर कनाडा के टोरंटो में है। कथन 5 सही है: कोरकोवाडो पर्वत ब्राज़ील के रियो डी जनेरियो नगर में है।",
+   "en": "Statement 1 is correct: it stands on Liberty Island at New York, USA. Statement 2 is correct: it lies in the Black Hills of South Dakota, USA. Statement 3 is incorrect: the bridge is at San Francisco, USA. Statement 4 is incorrect: the CN Tower is in Toronto, Canada. Statement 5 is correct: Corcovado rises above the city of Rio de Janeiro, Brazil."
+  }
+ },
+ {
+  "id": "WG-10-018",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n1. पर्सेपोलिस (Persepolis) : ईरान\n2. पाल्मायरा (Palmyra) : इराक\n3. बालबेक (Baalbek) : लेबनान\nउपर्युक्त में से कौन-सा/से युग्म सही सुमेलित नहीं है/हैं?",
+   "en": "Consider the following pairs:\n1. Persepolis : Iran\n2. Palmyra : Iraq\n3. Baalbek : Lebanon\nWhich of the pairs given above is/are NOT correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "युग्म 1 सही है: हखामनी साम्राज्य की औपचारिक राजधानी पर्सेपोलिस ईरान में है। युग्म 2 गलत है: मरूद्यान नगर पाल्मायरा पश्चिम एशिया के सीरिया में है। युग्म 3 सही है: बालबेक के रोमन मंदिर लेबनान की बेका घाटी में हैं।",
+   "en": "Pair 1 is correct: Persepolis, the ceremonial capital of the Achaemenid Empire, is in Iran. Pair 2 is incorrect: the oasis city of Palmyra is in Syria, West Asia. Pair 3 is correct: the Roman temples of Baalbek are in the Bekaa Valley of Lebanon."
+  }
+ },
+ {
+  "id": "WG-10-019",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n1. रेगिस्तान चौक (Registan Square) : समरकंद, उज़्बेकिस्तान\n2. टेराकोटा सेना (Terracotta Army) : शीआन (Xi'an), चीन\n3. बामियान घाटी : अफगानिस्तान\n4. सिगिरिया (Sigiriya) शैल दुर्ग : मालदीव\nउपर्युक्त में से कौन-सा/से युग्म सही सुमेलित नहीं है/हैं?",
+   "en": "Consider the following pairs:\n1. Registan Square : Samarkand, Uzbekistan\n2. Terracotta Army : Xi'an, China\n3. Bamiyan Valley : Afghanistan\n4. Sigiriya rock fortress : Maldives\nWhich of the pairs given above is/are NOT correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 4",
+    "en": "4 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "युग्म 1 सही है: तीन मदरसों से घिरा रेगिस्तान चौक मध्य एशिया के उज़्बेकिस्तान के समरकंद में है। युग्म 2 सही है: मिट्टी की यह सेना चीन में शीआन के निकट सम्राट किन शी हुआंग के मकबरे की रक्षा के लिए बनाई गई थी। युग्म 3 सही है: अफगानिस्तान का बामियान विशाल बुद्ध प्रतिमाओं के लिए प्रसिद्ध था, जिन्हें 2001 में नष्ट कर दिया गया। युग्म 4 गलत है: सिगिरिया दक्षिण एशिया के श्रीलंका में है।",
+   "en": "Pair 1 is correct: the Registan, framed by three madrasas, is in Samarkand, Uzbekistan, Central Asia. Pair 2 is correct: the clay army guards the tomb of Emperor Qin Shi Huang near Xi'an, China. Pair 3 is correct: Bamiyan in Afghanistan was known for giant Buddha statues, destroyed in 2001. Pair 4 is incorrect: Sigiriya is in Sri Lanka, South Asia."
+  }
+ },
+ {
+  "id": "WG-10-020",
+  "q": {
+   "hi": "आल्प्स के निकट पहाड़ी पर बना प्रसिद्ध महल नॉयश्वानस्टाइन (Neuschwanstein Castle) किस देश में है?",
+   "en": "Neuschwanstein Castle, a famous hilltop palace near the Alps, is located in which country?"
+  },
+  "o": [
+   {
+    "hi": "पोलैंड",
+    "en": "Poland"
+   },
+   {
+    "hi": "स्विट्ज़रलैंड",
+    "en": "Switzerland"
+   },
+   {
+    "hi": "फ्रांस",
+    "en": "France"
+   },
+   {
+    "hi": "जर्मनी",
+    "en": "Germany"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "नॉयश्वानस्टाइन महल यूरोप के जर्मनी के दक्षिणी राज्य बवेरिया में है। इसे 19वीं शताब्दी में बवेरिया के राजा लुडविग द्वितीय के लिए बनाया गया था।",
+   "en": "Neuschwanstein Castle is in Bavaria, the southern state of Germany in Europe. It was built in the 19th century for King Ludwig II of Bavaria."
+  }
+ },
+ {
+  "id": "WG-10-021",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n1. हा लोंग खाड़ी (Ha Long Bay) : वियतनाम\n2. पामुक्कले (Pamukkale) की सीढ़ीनुमा संरचनाएँ : तुर्किये\n3. सालार दे उयुनी (Salar de Uyuni) : बोलीविया\n4. ग्रेट ब्लू होल (Great Blue Hole) : बेलीज़\n5. प्लिटविस झीलें (Plitvice Lakes) : क्रोएशिया\nउपर्युक्त में से कौन-सा/से युग्म सही सुमेलित है/हैं?",
+   "en": "Consider the following pairs:\n1. Ha Long Bay : Vietnam\n2. Pamukkale terraces : Türkiye\n3. Salar de Uyuni : Bolivia\n4. Great Blue Hole : Belize\n5. Plitvice Lakes : Croatia\nWhich of the pairs given above is/are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "1, 2, 3, 4 और 5",
+    "en": "1, 2, 3, 4 and 5"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 3, 4 और 5",
+    "en": "1, 3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "युग्म 1 सही है: चूना पत्थर के द्वीपों वाली यह खाड़ी दक्षिण-पूर्व एशिया के उत्तरी वियतनाम में है। युग्म 2 सही है: गर्म जल के झरनों से बनी ये सफेद सीढ़ियाँ पश्चिमी तुर्किये में हैं। युग्म 3 सही है: नमक का यह विशाल मैदान दक्षिण अमेरिका के बोलीविया के अल्टिप्लानो पर है। युग्म 4 सही है: यह वृत्ताकार समुद्री विलय-रंध्र मध्य अमेरिका के बेलीज़ के तट के पास है। युग्म 5 सही है: जलप्रपातों से जुड़ी ये सीढ़ीनुमा झीलें यूरोप के क्रोएशिया में हैं।",
+   "en": "Pair 1 is correct: this bay of limestone islands is in northern Vietnam, South-East Asia. Pair 2 is correct: these white terraces made by hot springs are in western Türkiye. Pair 3 is correct: this great salt flat is on the Altiplano of Bolivia, South America. Pair 4 is correct: this circular marine sinkhole is off the coast of Belize, Central America. Pair 5 is correct: these terraced lakes joined by waterfalls are in Croatia, Europe."
+  }
+ },
+ {
+  "id": "WG-10-022",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. टेबल माउंटेन (Table Mountain) से केप टाउन नगर दिखाई देता है।\n2. शैल-स्तंभों पर बने मेटेओरा (Meteora) के मठ इटली में हैं।\n3. ज्वालामुखीय भू-दृश्य और लावा सुरंगों के लिए प्रसिद्ध जेजू (Jeju) जापान का द्वीप है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Table Mountain overlooks the city of Cape Town.\n2. The monasteries of Meteora, built on rock pillars, are in Italy.\n3. Jeju, known for its volcanic landscape and lava tubes, is an island of Japan.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "सभी तीन",
+    "en": "All three"
+   },
+   {
+    "hi": "कोई नहीं",
+    "en": "None"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: समतल शिखर वाला यह पर्वत दक्षिण अफ्रीका के केप टाउन के ठीक ऊपर उठा हुआ है। कथन 2 गलत है: मेटेओरा यूरोप के यूनान में है। कथन 3 गलत है: जेजू द्वीप पूर्वी एशिया के दक्षिण कोरिया का है।",
+   "en": "Statement 1 is correct: this flat-topped mountain rises above Cape Town, South Africa. Statement 2 is incorrect: Meteora is in Greece, Europe. Statement 3 is incorrect: Jeju Island belongs to South Korea, East Asia."
+  }
+ },
+ {
+  "id": "WG-10-023",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. मोआई (Moai) नामक विशाल पाषाण मूर्तियाँ चिली के अधिकार वाले एक द्वीप पर हैं।\n2. मोआई मूर्तियों वाला द्वीप अटलांटिक महासागर में है।\n3. गैलापागोस (Galápagos) राष्ट्रीय उद्यान इक्वाडोर का है।\n4. गैलापागोस में चार्ल्स डार्विन के अवलोकनों ने उन्हें विकासवाद का सिद्धांत बनाने में सहायता दी।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. The giant stone statues called Moai are found on an island that belongs to Chile.\n2. The island of the Moai lies in the Atlantic Ocean.\n3. The Galápagos National Park belongs to Ecuador.\n4. Charles Darwin's observations in the Galápagos helped him to form his theory of evolution.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 सही है: मोआई मूर्तियाँ ईस्टर द्वीप (Rapa Nui) पर हैं, जो चिली का है। कथन 2 गलत है: चिली का ईस्टर द्वीप दक्षिण-पूर्वी प्रशांत महासागर में है। कथन 3 सही है: गैलापागोस द्वीपसमूह दक्षिण अमेरिकी देश इक्वाडोर का भाग है। कथन 4 सही है: डार्विन एचएमएस बीगल की यात्रा के दौरान इक्वाडोर के इन द्वीपों पर आए और यहाँ की फिंच चिड़ियों तथा कछुओं का अध्ययन किया।",
+   "en": "Statement 1 is correct: the Moai are on Easter Island (Rapa Nui), which belongs to Chile. Statement 2 is incorrect: Easter Island of Chile lies in the south-eastern Pacific Ocean. Statement 3 is correct: the Galápagos Islands are a part of Ecuador, South America. Statement 4 is correct: Darwin visited these islands of Ecuador during the voyage of HMS Beagle and studied their finches and tortoises."
+  }
+ },
+ {
+  "id": "WG-10-024",
+  "q": {
+   "hi": "निम्नलिखित में से कौन-सा स्मारकों का पश्चिम से पूर्व की ओर सही क्रम है?",
+   "en": "Which one of the following is the correct order of the monuments from west to east?"
+  },
+  "o": [
+   {
+    "hi": "एफिल टॉवर – स्टोनहेंज – कोलोसियम – पार्थेनन",
+    "en": "Eiffel Tower – Stonehenge – Colosseum – Parthenon"
+   },
+   {
+    "hi": "स्टोनहेंज – कोलोसियम – एफिल टॉवर – पार्थेनन",
+    "en": "Stonehenge – Colosseum – Eiffel Tower – Parthenon"
+   },
+   {
+    "hi": "स्टोनहेंज – एफिल टॉवर – कोलोसियम – पार्थेनन",
+    "en": "Stonehenge – Eiffel Tower – Colosseum – Parthenon"
+   },
+   {
+    "hi": "स्टोनहेंज – एफिल टॉवर – पार्थेनन – कोलोसियम",
+    "en": "Stonehenge – Eiffel Tower – Parthenon – Colosseum"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "इंग्लैंड का स्टोनहेंज प्रधान मध्याह्न रेखा से थोड़ा पश्चिम में है। फ्रांस के पेरिस का एफिल टॉवर लगभग 2° पूर्व, इटली के रोम का कोलोसियम लगभग 12° पूर्व और यूनान के एथेंस का पार्थेनन लगभग 24° पूर्व देशांतर पर है।",
+   "en": "Stonehenge in England lies slightly west of the Prime Meridian. The Eiffel Tower in Paris, France, is at about 2°E, the Colosseum in Rome, Italy, at about 12°E and the Parthenon in Athens, Greece, at about 24°E."
+  }
+ },
+ {
+  "id": "WG-10-025",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n1. पेट्रोनास टॉवर्स (Petronas Towers) : कुआलालंपुर\n2. बुर्ज खलीफ़ा (Burj Khalifa) : अबू धाबी\n3. मरलायन (Merlion) : सिंगापुर\n4. एटोमियम (Atomium) : ब्रुसेल्स\n5. तोपकापी महल (Topkapi Palace) : अंकारा\nउपर्युक्त में से कौन-सा/से युग्म सही सुमेलित है/हैं?",
+   "en": "Consider the following pairs:\n1. Petronas Towers : Kuala Lumpur\n2. Burj Khalifa : Abu Dhabi\n3. Merlion : Singapore\n4. Atomium : Brussels\n5. Topkapi Palace : Ankara\nWhich of the pairs given above is/are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 3, 4 और 5",
+    "en": "1, 3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 5",
+    "en": "2, 3 and 5 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "युग्म 1 सही है: ये जुड़वाँ मीनारें मलेशिया के कुआलालंपुर में हैं। युग्म 2 गलत है: बुर्ज खलीफ़ा संयुक्त अरब अमीरात के दुबई में है। युग्म 3 सही है: शेर के सिर और मछली के शरीर वाला मरलायन दक्षिण-पूर्व एशिया के सिंगापुर का प्रतीक है। युग्म 4 सही है: लोहे के क्रिस्टल के विशाल रूप जैसा एटोमियम बेल्जियम के ब्रुसेल्स में है। युग्म 5 गलत है: उस्मानी सुल्तानों का यह महल तुर्किये के इस्तांबुल में है।",
+   "en": "Pair 1 is correct: these twin towers are in Kuala Lumpur, Malaysia. Pair 2 is incorrect: the Burj Khalifa is in Dubai, United Arab Emirates. Pair 3 is correct: the Merlion, with a lion's head and a fish's body, is the symbol of Singapore, South-East Asia. Pair 4 is correct: the Atomium, shaped like a magnified iron crystal, is in Brussels, Belgium. Pair 5 is incorrect: this palace of the Ottoman sultans is in Istanbul, Türkiye."
+  }
+ },
+ {
+  "id": "WG-10-026",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n1. सेरेनगेटी (Serengeti) राष्ट्रीय उद्यान : तंज़ानिया\n2. क्रूगर (Kruger) राष्ट्रीय उद्यान : दक्षिण अफ्रीका\n3. एटोशा (Etosha) राष्ट्रीय उद्यान : बोत्सवाना\n4. विरुंगा (Virunga) राष्ट्रीय उद्यान : कांगो लोकतांत्रिक गणराज्य\nउपर्युक्त में से कौन-सा/से युग्म सही सुमेलित है/हैं?",
+   "en": "Consider the following pairs:\n1. Serengeti National Park : Tanzania\n2. Kruger National Park : South Africa\n3. Etosha National Park : Botswana\n4. Virunga National Park : Democratic Republic of the Congo\nWhich of the pairs given above is/are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "युग्म 1 सही है: विल्डबीस्ट के प्रवास के लिए प्रसिद्ध सेरेनगेटी पूर्वी अफ्रीका के तंज़ानिया में है। युग्म 2 सही है: क्रूगर दक्षिण अफ्रीका के उत्तर-पूर्वी भाग में है। युग्म 3 गलत है: विशाल लवण पटल के चारों ओर फैला एटोशा दक्षिणी अफ्रीका के नामीबिया में है। युग्म 4 सही है: विरुंगा अफ्रीका के कांगो लोकतांत्रिक गणराज्य की पूर्वी सीमा पर है।",
+   "en": "Pair 1 is correct: Serengeti, famous for the wildebeest migration, is in Tanzania, East Africa. Pair 2 is correct: Kruger is in north-eastern South Africa. Pair 3 is incorrect: Etosha, built around a large salt pan, is in Namibia, southern Africa. Pair 4 is correct: Virunga is on the eastern border of the Democratic Republic of the Congo, Africa."
+  }
+ },
+ {
+  "id": "WG-10-027",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. 1872 में स्थापित येलोस्टोन (Yellowstone) को विश्व का पहला राष्ट्रीय उद्यान माना जाता है।\n2. येलोस्टोन का अधिकांश भाग व्योमिंग (Wyoming) राज्य में है।\n3. 'ओल्ड फेथफुल' (Old Faithful) गीज़र योसेमिटी (Yosemite) राष्ट्रीय उद्यान में है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. Yellowstone, set up in 1872, is regarded as the world's first national park.\n2. The larger part of Yellowstone lies in the state of Wyoming.\n3. The geyser 'Old Faithful' is in Yosemite National Park.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: संयुक्त राज्य अमेरिका का येलोस्टोन राष्ट्रीय उद्यान घोषित होने वाला पहला क्षेत्र था। कथन 2 सही है: इसका अधिकांश भाग व्योमिंग में और छोटे भाग संयुक्त राज्य अमेरिका के ही मोंटाना तथा इडाहो में हैं। कथन 3 गलत है: ओल्ड फेथफुल संयुक्त राज्य अमेरिका के येलोस्टोन राष्ट्रीय उद्यान में है।",
+   "en": "Statement 1 is correct: Yellowstone in the USA was the first area to be declared a national park. Statement 2 is correct: it lies mostly in Wyoming, with small parts in Montana and Idaho, USA. Statement 3 is incorrect: Old Faithful is in Yellowstone National Park, USA."
+  }
+ },
+ {
+  "id": "WG-10-028",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n1. बैन्फ़ (Banff) राष्ट्रीय उद्यान : कनाडा\n2. एवरग्लेड्स (Everglades) राष्ट्रीय उद्यान : कैलिफोर्निया\n3. टोरेस डेल पाइने (Torres del Paine) राष्ट्रीय उद्यान : चिली\n4. कोमोडो (Komodo) राष्ट्रीय उद्यान : इंडोनेशिया\n5. चितवन (Chitwan) राष्ट्रीय उद्यान : भूटान\nउपर्युक्त में से कौन-सा/से युग्म सही सुमेलित नहीं है/हैं?",
+   "en": "Consider the following pairs:\n1. Banff National Park : Canada\n2. Everglades National Park : California\n3. Torres del Paine National Park : Chile\n4. Komodo National Park : Indonesia\n5. Chitwan National Park : Bhutan\nWhich of the pairs given above is/are NOT correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 5",
+    "en": "2 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "युग्म 1 सही है: बैन्फ़ कनाडा के अल्बर्टा प्रांत में रॉकी पर्वत पर है। युग्म 2 गलत है: एवरग्लेड्स आर्द्रभूमि संयुक्त राज्य अमेरिका के फ्लोरिडा में है। युग्म 3 सही है: ग्रेनाइट शिखरों और हिमनदों वाला यह उद्यान दक्षिण अमेरिका के दक्षिणी चिली में है। युग्म 4 सही है: कोमोडो ड्रैगन का यह आवास दक्षिण-पूर्व एशिया के इंडोनेशिया में है। युग्म 5 गलत है: एक सींग वाले गैंडे के लिए प्रसिद्ध चितवन दक्षिण एशिया के नेपाल में है।",
+   "en": "Pair 1 is correct: Banff is in the Rocky Mountains of Alberta, Canada. Pair 2 is incorrect: the Everglades wetland is in Florida, USA. Pair 3 is correct: this park of granite peaks and glaciers is in southern Chile, South America. Pair 4 is correct: this home of the Komodo dragon is in Indonesia, South-East Asia. Pair 5 is incorrect: Chitwan, known for the one-horned rhinoceros, is in Nepal, South Asia."
+  }
+ },
+ {
+  "id": "WG-10-029",
+  "q": {
+   "hi": "मेसन–डिक्सन रेखा (Mason–Dixon Line) ऐतिहासिक रूप से संयुक्त राज्य अमेरिका के किन दो राज्यों के बीच की सीमा है?",
+   "en": "The Mason–Dixon Line is historically the boundary between which two states of the USA?"
+  },
+  "o": [
+   {
+    "hi": "टेक्सास और लुइज़ियाना",
+    "en": "Texas and Louisiana"
+   },
+   {
+    "hi": "जॉर्जिया और फ्लोरिडा",
+    "en": "Georgia and Florida"
+   },
+   {
+    "hi": "पेंसिल्वेनिया और मैरीलैंड",
+    "en": "Pennsylvania and Maryland"
+   },
+   {
+    "hi": "कैलिफोर्निया और नेवादा",
+    "en": "California and Nevada"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "चार्ल्स मेसन और जेरेमिया डिक्सन ने 18वीं शताब्दी में पूर्वी संयुक्त राज्य अमेरिका में पेंसिल्वेनिया और मैरीलैंड की सीमा तय करने के लिए इस रेखा का सर्वेक्षण किया था। बाद में यह उत्तर के दास-प्रथा मुक्त राज्यों और दक्षिण के दास-प्रथा वाले राज्यों के बीच प्रतीकात्मक विभाजन बन गई।",
+   "en": "The line was surveyed in the 18th century by Charles Mason and Jeremiah Dixon to settle the boundary of Pennsylvania and Maryland in the eastern USA. Later it became the symbolic division between the free states of the North and the slave states of the South."
+  }
+ },
+ {
+  "id": "WG-10-030",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. पर्वतीय गोरिल्ला का आवास ब्विंडी (Bwindi) राष्ट्रीय उद्यान युगांडा में है।\n2. पर्वतीय गोरिल्ला के लिए ही प्रसिद्ध वॉल्केनोज़ (Volcanoes) राष्ट्रीय उद्यान रवांडा में है।\n3. सेरेनगेटी से सटा मसाई मारा (Masai Mara) आरक्षित क्षेत्र युगांडा में है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements:\n1. Bwindi National Park, a home of the mountain gorilla, is in Uganda.\n2. Volcanoes National Park, also known for mountain gorillas, is in Rwanda.\n3. The Masai Mara reserve, which adjoins the Serengeti, is in Uganda.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: ब्विंडी राष्ट्रीय उद्यान अफ्रीका के युगांडा के दक्षिण-पश्चिम में है। कथन 2 सही है: यह अफ्रीका के रवांडा के उत्तर-पश्चिम में विरुंगा पर्वत पर है। कथन 3 गलत है: मसाई मारा पूर्वी अफ्रीका के केन्या में है।",
+   "en": "Statement 1 is correct: Bwindi Impenetrable National Park is in south-western Uganda, Africa. Statement 2 is correct: it is in north-western Rwanda, Africa, in the Virunga Mountains. Statement 3 is incorrect: Masai Mara is in Kenya, East Africa."
+  }
+ },
+ {
+  "id": "WG-10-031",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n1. ग्रैंड कैन्यन (Grand Canyon) राष्ट्रीय उद्यान : एरिज़ोना\n2. योसेमिटी (Yosemite) राष्ट्रीय उद्यान : कैलिफोर्निया\n3. कनाइमा (Canaima) राष्ट्रीय उद्यान : कोलंबिया\n4. मानू (Manu) राष्ट्रीय उद्यान : पेरू\n5. वुड बफ़ेलो (Wood Buffalo) राष्ट्रीय उद्यान : कनाडा\nउपर्युक्त में से कौन-सा/से युग्म सही सुमेलित है/हैं?",
+   "en": "Consider the following pairs:\n1. Grand Canyon National Park : Arizona\n2. Yosemite National Park : California\n3. Canaima National Park : Colombia\n4. Manu National Park : Peru\n5. Wood Buffalo National Park : Canada\nWhich of the pairs given above is/are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3, 4 और 5",
+    "en": "3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2, 4 और 5",
+    "en": "1, 2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2, 3 और 5",
+    "en": "1, 2, 3 and 5 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "युग्म 1 सही है: ग्रैंड कैन्यन संयुक्त राज्य अमेरिका के एरिज़ोना में है। युग्म 2 सही है: योसेमिटी संयुक्त राज्य अमेरिका के कैलिफोर्निया में सिएरा नेवादा पर्वत पर है। युग्म 3 गलत है: कनाइमा, जहाँ एंजेल जलप्रपात है, दक्षिण अमेरिका के वेनेज़ुएला में है। युग्म 4 सही है: मानू दक्षिण अमेरिका के पेरू में एंडीज़ से अमेज़न के निचले मैदान तक फैला है। युग्म 5 सही है: यह कनाडा के अल्बर्टा और नॉर्थवेस्ट टेरिटरीज़ में फैला है।",
+   "en": "Pair 1 is correct: the Grand Canyon is in Arizona, USA. Pair 2 is correct: Yosemite is in the Sierra Nevada of California, USA. Pair 3 is incorrect: Canaima, where Angel Falls is located, is in Venezuela, South America. Pair 4 is correct: Manu stretches from the Andes to the Amazon lowland in Peru, South America. Pair 5 is correct: it lies in Alberta and the Northwest Territories of Canada."
+  }
+ },
+ {
+  "id": "WG-10-032",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n1. उगते सूर्य का देश : जापान\n2. प्रातःकालीन शांति का देश : वियतनाम\n3. वज्र ड्रैगन का देश (Land of the Thunder Dragon) : भूटान\n4. सफेद हाथियों का देश : थाईलैंड\n5. स्वर्ण पैगोडा का देश : मलेशिया\nउपर्युक्त में से कौन-सा/से युग्म सही सुमेलित है/हैं?",
+   "en": "Consider the following pairs:\n1. Land of the Rising Sun : Japan\n2. Land of the Morning Calm : Vietnam\n3. Land of the Thunder Dragon : Bhutan\n4. Land of White Elephants : Thailand\n5. Land of Golden Pagodas : Malaysia\nWhich of the pairs given above is/are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3, 4 और 5",
+    "en": "1, 3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 5",
+    "en": "1, 2 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 3, 4 और 5",
+    "en": "3, 4 and 5 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "युग्म 1 सही है: यह पूर्वी एशिया के जापान का प्रसिद्ध उपनाम है। युग्म 2 गलत है: यह उपनाम पूर्वी एशिया के कोरिया का है; परीक्षाओं में इसे दक्षिण कोरिया के लिए पूछा जाता है। युग्म 3 सही है: दक्षिण एशिया का भूटान स्वयं को द्रुक युल अर्थात वज्र ड्रैगन का देश कहता है। युग्म 4 सही है: सफेद हाथी दक्षिण-पूर्व एशिया के थाईलैंड का राजसी प्रतीक है। युग्म 5 गलत है: यह दक्षिण-पूर्व एशिया के म्यांमार का उपनाम है।",
+   "en": "Pair 1 is correct: this is the well-known name of Japan in East Asia. Pair 2 is incorrect: this name is used for Korea in East Asia, and in exams for South Korea. Pair 3 is correct: Bhutan in South Asia calls itself Druk Yul, the land of the thunder dragon. Pair 4 is correct: the white elephant is a royal symbol of Thailand, South-East Asia. Pair 5 is incorrect: this is the name of Myanmar, South-East Asia."
+  }
+ },
+ {
+  "id": "WG-10-033",
+  "q": {
+   "hi": "संयुक्त राष्ट्र के किस प्रमुख अंग का मुख्यालय न्यूयॉर्क के बाहर है?",
+   "en": "Which principal organ of the United Nations has its seat outside New York?"
+  },
+  "o": [
+   {
+    "hi": "आर्थिक एवं सामाजिक परिषद",
+    "en": "Economic and Social Council"
+   },
+   {
+    "hi": "महासभा",
+    "en": "General Assembly"
+   },
+   {
+    "hi": "सुरक्षा परिषद",
+    "en": "Security Council"
+   },
+   {
+    "hi": "अंतरराष्ट्रीय न्यायालय",
+    "en": "International Court of Justice"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "अंतरराष्ट्रीय न्यायालय यूरोप के नीदरलैंड के हेग (The Hague) नगर के पीस पैलेस में स्थित है। महासभा और सुरक्षा परिषद जैसे अन्य प्रमुख अंग संयुक्त राज्य अमेरिका के न्यूयॉर्क में हैं।",
+   "en": "The International Court of Justice sits in the Peace Palace at The Hague in the Netherlands, Europe. The other principal organs, such as the General Assembly and the Security Council, are based in New York, USA."
+  }
+ },
+ {
+  "id": "WG-10-034",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n1. यूरोप का अखाड़ा (Cockpit of Europe) : बेल्जियम\n2. यूरोप का क्रीड़ास्थल (Playground of Europe) : स्विट्ज़रलैंड\n3. हज़ार झीलों का देश : डेनमार्क\nउपर्युक्त में से कौन-सा/से युग्म सही सुमेलित है/हैं?",
+   "en": "Consider the following pairs:\n1. Cockpit of Europe : Belgium\n2. Playground of Europe : Switzerland\n3. Land of a Thousand Lakes : Denmark\nWhich of the pairs given above is/are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "युग्म 1 सही है: वाटरलू सहित यूरोप के अनेक युद्ध बेल्जियम की भूमि पर लड़े गए। युग्म 2 सही है: स्विट्ज़रलैंड आल्प्स के दृश्यों और शीतकालीन खेलों के कारण पर्यटकों को आकर्षित करता है। युग्म 3 गलत है: यह उत्तरी यूरोप के फिनलैंड का उपनाम है, जहाँ हिमनदों से बनी बहुत-सी झीलें हैं।",
+   "en": "Pair 1 is correct: many European battles, including Waterloo, were fought on the soil of Belgium. Pair 2 is correct: Switzerland draws tourists to its Alpine scenery and winter sports. Pair 3 is incorrect: this is the name of Finland in northern Europe, which has many lakes formed by glaciers."
+  }
+ },
+ {
+  "id": "WG-10-035",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n1. शाश्वत नगर (Eternal City) : रोम\n2. पवनों का नगर (Windy City) : शिकागो\n3. ग्रेनाइट का नगर (Granite City) : एडिनबर्ग\n4. स्वप्निल मीनारों का नगर (City of Dreaming Spires) : कैम्ब्रिज\nउपर्युक्त में से कौन-सा/से युग्म सही सुमेलित नहीं है/हैं?",
+   "en": "Consider the following pairs:\n1. Eternal City : Rome\n2. Windy City : Chicago\n3. Granite City : Edinburgh\n4. City of Dreaming Spires : Cambridge\nWhich of the pairs given above is/are NOT correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "युग्म 1 सही है: शाश्वत नगर इटली की राजधानी रोम को कहते हैं। युग्म 2 सही है: पवनों का नगर संयुक्त राज्य अमेरिका में मिशिगन झील के तट पर बसे शिकागो को कहते हैं। युग्म 3 गलत है: ग्रेनाइट का नगर यूनाइटेड किंगडम के स्कॉटलैंड के एबरडीन (Aberdeen) को कहते हैं, जहाँ अनेक भवन धूसर ग्रेनाइट से बने हैं। युग्म 4 गलत है: यह यूनाइटेड किंगडम के इंग्लैंड के विश्वविद्यालय नगर ऑक्सफोर्ड का उपनाम है।",
+   "en": "Pair 1 is correct: the Eternal City is Rome, the capital of Italy. Pair 2 is correct: the Windy City is Chicago, on Lake Michigan in the USA. Pair 3 is incorrect: the Granite City is Aberdeen in Scotland, United Kingdom, where many buildings are of grey granite. Pair 4 is incorrect: this is the name of the university city of Oxford in England, United Kingdom."
+  }
+ },
+ {
+  "id": "WG-10-036",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. नॉर्वे को 'अर्धरात्रि के सूर्य का देश' कहते हैं क्योंकि इसका उत्तरी भाग आर्कटिक वृत्त के पार है।\n2. उत्तरी नॉर्वे में अर्धरात्रि का सूर्य दिसंबर में दिखाई देता है।\n3. 'उगते सूर्य का देश' नाम का संबंध चीन के पूर्व में जापान की स्थिति से है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. Norway is called the 'Land of the Midnight Sun' because its northern part lies beyond the Arctic Circle.\n2. The midnight Sun is seen in northern Norway in December.\n3. The name 'Land of the Rising Sun' is linked to Japan's position to the east of China.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 सही है: यूरोप के नॉर्वे में आर्कटिक वृत्त के उत्तर के स्थानों पर ग्रीष्म में आधी रात को भी सूर्य दिखता है। कथन 2 गलत है: यह जून के आसपास दिखता है; दिसंबर में नॉर्वे के सुदूर उत्तर में ध्रुवीय रात्रि होती है। कथन 3 सही है: चीन से देखने पर सूर्य जापान की दिशा से उगता है और निहोन नाम का अर्थ 'सूर्य का उद्गम' है।",
+   "en": "Statement 1 is correct: places in Norway (Europe) north of the Arctic Circle see the Sun even at midnight in summer. Statement 2 is incorrect: it is seen around June; in December the far north of Norway has the polar night. Statement 3 is correct: seen from China, the Sun rises in the direction of Japan, and the name Nihon means 'origin of the Sun'."
+  }
+ },
+ {
+  "id": "WG-10-037",
+  "q": {
+   "hi": "निम्नलिखित में से किस संगठन का मुख्यालय जिनेवा में नहीं है?",
+   "en": "Which one of the following organisations does NOT have its headquarters in Geneva?"
+  },
+  "o": [
+   {
+    "hi": "विश्व व्यापार संगठन",
+    "en": "World Trade Organization"
+   },
+   {
+    "hi": "अंतरराष्ट्रीय समुद्री संगठन",
+    "en": "International Maritime Organization"
+   },
+   {
+    "hi": "विश्व स्वास्थ्य संगठन",
+    "en": "World Health Organization"
+   },
+   {
+    "hi": "विश्व मौसम विज्ञान संगठन",
+    "en": "World Meteorological Organization"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "अंतरराष्ट्रीय समुद्री संगठन का मुख्यालय यूनाइटेड किंगडम के लंदन में है। विश्व स्वास्थ्य संगठन, विश्व व्यापार संगठन और विश्व मौसम विज्ञान संगठन तीनों स्विट्ज़रलैंड के जिनेवा में हैं।",
+   "en": "The International Maritime Organization has its headquarters in London, United Kingdom. The World Health Organization, the World Trade Organization and the World Meteorological Organization are all in Geneva, Switzerland."
+  }
+ },
+ {
+  "id": "WG-10-038",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n1. हज़ार पहाड़ियों का देश : रवांडा\n2. अफ्रीका का मोती (Pearl of Africa) : युगांडा\n3. आकाश में बसा राज्य (Kingdom in the Sky) : लेसोथो\n4. लौंग का द्वीप (Island of Cloves) : ज़ांज़ीबार\nउपर्युक्त में से कितने युग्म सही सुमेलित हैं?",
+   "en": "Consider the following pairs:\n1. Land of a Thousand Hills : Rwanda\n2. Pearl of Africa : Uganda\n3. Kingdom in the Sky : Lesotho\n4. Island of Cloves : Zanzibar\nHow many of the above pairs are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "सभी चार",
+    "en": "All four"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "युग्म 1 सही है: यह पहाड़ी स्थलरुद्ध देश पूर्व-मध्य अफ्रीका में है। युग्म 2 सही है: पूर्वी अफ्रीका के युगांडा का यह नाम विंस्टन चर्चिल ने लोकप्रिय बनाया। युग्म 3 सही है: दक्षिण अफ्रीका से घिरा लेसोथो ऐसा राज्य है जिसका पूरा क्षेत्र उच्चभूमि है। युग्म 4 सही है: ज़ांज़ीबार पूर्वी अफ्रीका के तंज़ानिया का भाग है और लंबे समय से लौंग के बागानों के लिए प्रसिद्ध है।",
+   "en": "Pair 1 is correct: this hilly landlocked country is in East-Central Africa. Pair 2 is correct: this name of Uganda, East Africa, was made popular by Winston Churchill. Pair 3 is correct: Lesotho, surrounded by South Africa, is a kingdom whose whole territory is highland. Pair 4 is correct: Zanzibar is a part of Tanzania, East Africa, long known for its clove plantations."
+  }
+ },
+ {
+  "id": "WG-10-039",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n1. एड्रियाटिक की रानी (Queen of the Adriatic) : नेपल्स\n2. आँसुओं का द्वार (Gate of Tears) : बाब-अल-मंदेब\n3. भूमध्य सागर की कुंजी : जिब्राल्टर\n4. हेरिंग पॉन्ड (Herring Pond) : अटलांटिक महासागर\n5. पन्ना द्वीप (Emerald Isle) : आइसलैंड\nउपर्युक्त में से कौन-सा/से युग्म सही सुमेलित है/हैं?",
+   "en": "Consider the following pairs:\n1. Queen of the Adriatic : Naples\n2. Gate of Tears : Bab-el-Mandeb\n3. Key to the Mediterranean : Gibraltar\n4. Herring Pond : Atlantic Ocean\n5. Emerald Isle : Iceland\nWhich of the pairs given above is/are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 3, 4 और 5",
+    "en": "2, 3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 5",
+    "en": "1, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "युग्म 1 गलत है: यह एड्रियाटिक तट पर बसे नहरों के नगर वेनिस (इटली) का उपनाम है; नेपल्स इटली के टायरेनियन तट पर है। युग्म 2 सही है: एशिया के यमन तथा अफ्रीका के जिबूती और इरिट्रिया के बीच के इस जलडमरूमध्य के अरबी नाम का यही अर्थ है। युग्म 3 सही है: यूरोप में आइबेरियन प्रायद्वीप के दक्षिणी सिरे पर स्थित जिब्राल्टर इस सागर के पश्चिमी प्रवेश द्वार को नियंत्रित करता है। युग्म 4 सही है: यह यूरोप और उत्तर अमेरिका के बीच के उत्तरी अटलांटिक का विनोदपूर्ण नाम है। युग्म 5 गलत है: पन्ना द्वीप यूरोप के आयरलैंड को कहते हैं, जिसका नाम उसकी हरियाली के कारण पड़ा।",
+   "en": "Pair 1 is incorrect: this is the name of Venice, Italy, the city of canals on the Adriatic; Naples is on the Tyrrhenian coast of Italy. Pair 2 is correct: this is the meaning of the Arabic name of the strait between Yemen in Asia and Djibouti and Eritrea in Africa. Pair 3 is correct: Gibraltar, at the southern tip of the Iberian Peninsula in Europe, commands the western entrance of the sea. Pair 4 is correct: it is a humorous name for the North Atlantic, between Europe and North America. Pair 5 is incorrect: the Emerald Isle is Ireland in Europe, named for its green countryside."
+  }
+ },
+ {
+  "id": "WG-10-040",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. अफ्रीका को 'अंध महाद्वीप' (Dark Continent) कहा गया क्योंकि इसका आंतरिक भाग लंबे समय तक यूरोपवासियों के लिए लगभग अज्ञात था।\n2. 'नील नदी का वरदान' कहा जाने वाला देश इथियोपिया है।\n3. न्यूज़ीलैंड को 'लंबे सफेद बादल का देश' कहते हैं।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. Africa was called the 'Dark Continent' because its interior was long little known to Europeans.\n2. The country called the 'Gift of the Nile' is Ethiopia.\n3. New Zealand is called the 'Land of the Long White Cloud'.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: यह नाम 19वीं शताब्दी की खोज यात्राओं से पहले अफ्रीका के आंतरिक भाग के बारे में यूरोपवासियों की अनभिज्ञता से पड़ा। कथन 2 गलत है: यह उपनाम अफ्रीका के मिस्र का है, जिसकी कृषि नील नदी पर निर्भर है। कथन 3 सही है: यह ओशिनिया के न्यूज़ीलैंड के माओरी नाम 'आओतेआरोआ' (Aotearoa) का प्रचलित अर्थ है।",
+   "en": "Statement 1 is correct: the name arose from European ignorance of the interior of Africa before the 19th-century explorations. Statement 2 is incorrect: the phrase is used for Egypt in Africa, whose farming depends on the Nile. Statement 3 is correct: this is the usual meaning given to Aotearoa, the Maori name of New Zealand in Oceania."
+  }
+ },
+ {
+  "id": "WG-10-041",
+  "q": {
+   "hi": "स्थल पर स्थित विश्व का सबसे बड़ा राष्ट्रीय उद्यान निम्नलिखित में से कहाँ है?",
+   "en": "The world's largest national park on land is located in which of the following?"
+  },
+  "o": [
+   {
+    "hi": "कनाडा",
+    "en": "Canada"
+   },
+   {
+    "hi": "ब्राज़ील",
+    "en": "Brazil"
+   },
+   {
+    "hi": "ग्रीनलैंड",
+    "en": "Greenland"
+   },
+   {
+    "hi": "दक्षिण अफ्रीका",
+    "en": "South Africa"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "नॉर्थईस्ट ग्रीनलैंड राष्ट्रीय उद्यान स्थल पर स्थित सबसे बड़ा राष्ट्रीय उद्यान है। यह ग्रीनलैंड के हिमाच्छादित उत्तर-पूर्वी भाग में फैला है; ग्रीनलैंड उत्तर अमेरिका में स्थित डेनमार्क का क्षेत्र है। यहाँ कस्तूरी बैल (Musk ox) और ध्रुवीय भालू मिलते हैं।",
+   "en": "Northeast Greenland National Park is the largest national park on land. It covers the ice-covered north-east of Greenland, a territory of Denmark that lies in North America, and is home to the musk ox and the polar bear."
+  }
+ },
+ {
+  "id": "WG-10-042",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. रेडक्लिफ रेखा भारत और चीन को अलग करने के लिए खींची गई थी।\n2. सर सिरिल रेडक्लिफ पंजाब और बंगाल दोनों के सीमा आयोगों के अध्यक्ष थे।\n3. डूरंड रेखा पर 1893 में ब्रिटिश भारत और अफगानिस्तान के बीच सहमति हुई थी।\n4. 1913–14 के शिमला सम्मेलन से जुड़ी मैकमोहन रेखा भारत–चीन सीमा के पूर्वी क्षेत्र से संबंधित है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. The Radcliffe Line was drawn to separate India and China.\n2. Sir Cyril Radcliffe headed the boundary commissions of both Punjab and Bengal.\n3. The Durand Line was agreed in 1893 between British India and Afghanistan.\n4. The McMahon Line, linked to the Simla Convention of 1913–14, relates to the eastern sector of the India–China boundary.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 गलत है: यह 1947 में भारत और पाकिस्तान (पूर्वी पाकिस्तान अर्थात वर्तमान बांग्लादेश सहित) को अलग करने के लिए खींची गई थी। कथन 2 सही है: भारत विभाजन के समय वे दोनों आयोगों के अध्यक्ष थे। कथन 3 सही है: इसका नाम सर मॉर्टिमर डूरंड पर है, जिन्होंने अफगानिस्तान के अमीर के साथ समझौता किया था। कथन 4 सही है: भारत इस रेखा को अरुणाचल प्रदेश, जो भारत का भाग है, के साथ लगी सीमा मानता है।",
+   "en": "Statement 1 is incorrect: it was drawn in 1947 to separate India and Pakistan, including East Pakistan, now Bangladesh. Statement 2 is correct: he was the chairman of both commissions at the partition of India. Statement 3 is correct: it is named after Sir Mortimer Durand, who signed the agreement with the Amir of Afghanistan. Statement 4 is correct: India treats this line as the boundary along Arunachal Pradesh, which is a part of India."
+  }
+ },
+ {
+  "id": "WG-10-043",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n1. 38वीं समानांतर रेखा : उत्तर कोरिया और दक्षिण कोरिया\n2. 17वीं समानांतर रेखा : पूर्व उत्तरी वियतनाम और दक्षिणी वियतनाम\n3. 49वीं समानांतर रेखा : संयुक्त राज्य अमेरिका और मेक्सिको\n4. मैजिनो रेखा (Maginot Line) : फ्रांस और जर्मनी\n5. ओडर–नीसे रेखा (Oder–Neisse Line) : जर्मनी और चेकिया\nउपर्युक्त में से कौन-सा/से युग्म सही सुमेलित है/हैं?",
+   "en": "Consider the following pairs:\n1. 38th Parallel : North Korea and South Korea\n2. 17th Parallel : former North Vietnam and South Vietnam\n3. 49th Parallel : USA and Mexico\n4. Maginot Line : France and Germany\n5. Oder–Neisse Line : Germany and Czechia\nWhich of the pairs given above is/are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 5",
+    "en": "2, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2, 4 और 5",
+    "en": "1, 2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "युग्म 1 सही है: कोरियाई युद्ध से पहले यह पूर्वी एशिया के दोनों कोरिया को विभाजित करती थी। युग्म 2 सही है: इसने 1954 से एकीकरण तक दक्षिण-पूर्व एशिया के वियतनाम को विभाजित रखा। युग्म 3 गलत है: यह उत्तर अमेरिका में संयुक्त राज्य अमेरिका और कनाडा की सीमा का लंबा भाग बनाती है। युग्म 4 सही है: फ्रांस ने द्वितीय विश्व युद्ध से पहले यूरोप में जर्मनी से लगी अपनी सीमा पर यह किलेबंदी की थी। युग्म 5 गलत है: ओडर और नीसे नदियों के साथ चलने वाली यह रेखा यूरोप में जर्मनी और पोलैंड की सीमा है।",
+   "en": "Pair 1 is correct: it divided the two Koreas of East Asia before the Korean War. Pair 2 is correct: it divided Vietnam in South-East Asia from 1954 until reunification. Pair 3 is incorrect: it forms a long part of the boundary between the USA and Canada in North America. Pair 4 is correct: France built these forts along its border with Germany in Europe before the Second World War. Pair 5 is incorrect: this line along the Oder and Neisse rivers is the boundary of Germany and Poland in Europe."
+  }
+ },
+ {
+  "id": "WG-10-044",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. कर्ज़न रेखा (Curzon Line) फिनलैंड और स्वीडन के बीच सीमा के रूप में प्रस्तावित की गई थी।\n2. मैनरहाइम रेखा (Mannerheim Line) सोवियत संघ के विरुद्ध फिनलैंड द्वारा बनाई गई रक्षा पंक्ति थी।\n3. सिगफ्रीड रेखा (Siegfried Line) जर्मनी ने अपनी पश्चिमी सीमा पर बनाई थी।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements:\n1. The Curzon Line was proposed as a boundary between Finland and Sweden.\n2. The Mannerheim Line was a line of defence built by Finland against the Soviet Union.\n3. The Siegfried Line was built by Germany along its western border.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 गलत है: यह प्रथम विश्व युद्ध के बाद यूरोप में पोलैंड और सोवियत रूस के बीच सीमा के रूप में प्रस्तावित थी। कथन 2 सही है: यह करेलिया स्थलडमरूमध्य पर बनी थी, जो तब उत्तरी यूरोप के फिनलैंड का भाग था। कथन 3 सही है: जर्मनी ने इसे 1930 के दशक में पश्चिमी यूरोप में फ्रांस की किलेबंदी के सामने बनाया था।",
+   "en": "Statement 1 is incorrect: it was proposed after the First World War as a boundary between Poland and Soviet Russia in Europe. Statement 2 is correct: it was built on the Karelian Isthmus, then a part of Finland in northern Europe. Statement 3 is correct: Germany built it in the 1930s, facing the French line of forts in western Europe."
+  }
+ },
+ {
+  "id": "WG-10-045",
+  "q": {
+   "hi": "सक्रिय ज्वालामुखी और विशाल हिमनद साथ-साथ होने के कारण किस देश को 'आग और बर्फ का देश' (Land of Fire and Ice) कहते हैं?",
+   "en": "Which country is called the 'Land of Fire and Ice' because active volcanoes and large glaciers occur there side by side?"
+  },
+  "o": [
+   {
+    "hi": "फिनलैंड",
+    "en": "Finland"
+   },
+   {
+    "hi": "जापान",
+    "en": "Japan"
+   },
+   {
+    "hi": "स्विट्ज़रलैंड",
+    "en": "Switzerland"
+   },
+   {
+    "hi": "आइसलैंड",
+    "en": "Iceland"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "यूरोप का द्वीपीय देश आइसलैंड मध्य-अटलांटिक कटक पर स्थित है, इसलिए यहाँ सक्रिय ज्वालामुखी और गीज़र हैं। उच्च अक्षांश और भारी हिमपात के कारण यहाँ वत्नायोकुल (Vatnajökull) जैसे विशाल हिमनद भी हैं।",
+   "en": "Iceland, an island country of Europe, lies on the Mid-Atlantic Ridge and so has active volcanoes and geysers. Its high latitude and heavy snowfall also give it large ice caps such as Vatnajökull."
+  }
+ },
+ {
+  "id": "WG-10-046",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n1. 141° पश्चिम देशांतर : उत्तर में अलास्का–कनाडा सीमा का अधिकांश भाग\n2. 22° उत्तर अक्षांश : लीबिया–चाड सीमा का अधिकांश भाग\n3. 25° पूर्व देशांतर : मिस्र–लीबिया सीमा का अधिकांश भाग\n4. 141° पूर्व देशांतर : इंडोनेशिया–पापुआ न्यू गिनी सीमा का अधिकांश भाग\nउपर्युक्त में से कितने युग्म सही सुमेलित हैं?",
+   "en": "Consider the following pairs:\n1. 141°W meridian : most of the Alaska–Canada boundary in the north\n2. 22°N parallel : most of the Libya–Chad boundary\n3. 25°E meridian : most of the Egypt–Libya boundary\n4. 141°E meridian : most of the Indonesia–Papua New Guinea boundary\nHow many of the above pairs are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "सभी चार",
+    "en": "All four"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "युग्म 1 सही है: यह उत्तर अमेरिका में आर्कटिक महासागर से दक्षिण की ओर अलास्का (संयुक्त राज्य अमेरिका) और युकोन (कनाडा) के बीच चलती है। युग्म 2 गलत है: 22° उत्तर अक्षांश अफ्रीका में मिस्र–सूडान सीमा का अधिकांश भाग बनाता है। युग्म 3 सही है: उत्तरी अफ्रीका के इन दोनों देशों की सीमा अधिकतर 25° पूर्व देशांतर के साथ चलती है। युग्म 4 सही है: फ्लाई नदी के एक छोटे मोड़ को छोड़कर यह न्यू गिनी द्वीप को इंडोनेशिया और पापुआ न्यू गिनी में बाँटता है।",
+   "en": "Pair 1 is correct: it runs from the Arctic Ocean southwards between Alaska (USA) and Yukon (Canada) in North America. Pair 2 is incorrect: 22°N forms most of the Egypt–Sudan boundary in Africa. Pair 3 is correct: the boundary of these two North African countries follows 25°E for most of its length. Pair 4 is correct: it divides the island of New Guinea between Indonesia and Papua New Guinea, except for a short bend along the Fly River."
+  }
+ },
+ {
+  "id": "WG-10-047",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. 1945 में कोरिया के सोवियत और अमेरिकी अधिकार क्षेत्रों को अलग करने के लिए 38वीं समानांतर रेखा चुनी गई थी।\n2. दोनों कोरिया के बीच की वर्तमान रेखा 1953 के युद्धविराम से तय हुई और यह 38वीं समानांतर रेखा के ठीक साथ नहीं चलती।\n3. पनमुनजोम (Panmunjom), जहाँ युद्धविराम वार्ता हुई थी, विसैन्यीकृत क्षेत्र (DMZ) में है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. In 1945 the 38th Parallel was chosen to separate the Soviet and American occupation zones of Korea.\n2. The present line between the two Koreas was fixed by the armistice of 1953 and does not follow the 38th Parallel exactly.\n3. Panmunjom, where the armistice talks were held, lies in the Demilitarized Zone.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: जापान के आत्मसमर्पण के बाद पूर्वी एशिया के कोरिया के उत्तर में सोवियत और दक्षिण में अमेरिकी सेनाएँ रहीं। कथन 2 सही है: सैन्य सीमांकन रेखा 38वीं समानांतर रेखा को तिरछा काटती है। कथन 3 सही है: पनमुनजोम उत्तर कोरिया और दक्षिण कोरिया के बीच के विसैन्यीकृत क्षेत्र में है।",
+   "en": "Statement 1 is correct: after the surrender of Japan, Soviet forces held the north and US forces the south of Korea, East Asia. Statement 2 is correct: the Military Demarcation Line cuts across the 38th Parallel at an angle. Statement 3 is correct: Panmunjom is in the Demilitarized Zone between North Korea and South Korea."
+  }
+ },
+ {
+  "id": "WG-10-048",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n1. यूनेस्को (UNESCO) : पेरिस\n2. खाद्य एवं कृषि संगठन (FAO) : जिनेवा\n3. अंतरराष्ट्रीय परमाणु ऊर्जा एजेंसी (IAEA) : वियना\n4. संयुक्त राष्ट्र पर्यावरण कार्यक्रम (UNEP) : नैरोबी\n5. अंतरराष्ट्रीय नागर विमानन संगठन (ICAO) : मॉन्ट्रियल\nउपर्युक्त में से कौन-सा/से युग्म सही सुमेलित है/हैं?",
+   "en": "Consider the following pairs:\n1. UNESCO : Paris\n2. FAO : Geneva\n3. IAEA : Vienna\n4. UNEP : Nairobi\n5. ICAO : Montreal\nWhich of the pairs given above is/are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3, 4 और 5",
+    "en": "1, 3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 5",
+    "en": "2, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "युग्म 1 सही है: यूनेस्को का मुख्यालय फ्रांस के पेरिस में है। युग्म 2 गलत है: खाद्य एवं कृषि संगठन का मुख्यालय इटली के रोम में है; जिनेवा स्विट्ज़रलैंड में है। युग्म 3 सही है: इस एजेंसी का मुख्यालय ऑस्ट्रिया के वियना में है। युग्म 4 सही है: इसका मुख्यालय अफ्रीका के केन्या के नैरोबी में है। युग्म 5 सही है: इस संगठन का मुख्यालय कनाडा के मॉन्ट्रियल में है।",
+   "en": "Pair 1 is correct: UNESCO has its headquarters in Paris, France. Pair 2 is incorrect: the Food and Agriculture Organization is in Rome, Italy; Geneva is in Switzerland. Pair 3 is correct: the International Atomic Energy Agency is in Vienna, Austria. Pair 4 is correct: the UN Environment Programme is in Nairobi, Kenya, Africa. Pair 5 is correct: the International Civil Aviation Organization is in Montreal, Canada."
+  }
+ },
+ {
+  "id": "WG-10-049",
+  "q": {
+   "hi": "यूरोपीय बाइसन के आवास के रूप में प्रसिद्ध बियालोविएज़ा वन (Białowieża Forest) किन दो देशों की सीमा के आर-पार फैला है?",
+   "en": "The Białowieża Forest, a famous home of the European bison, extends across the border of which two countries?"
+  },
+  "o": [
+   {
+    "hi": "पोलैंड और बेलारूस",
+    "en": "Poland and Belarus"
+   },
+   {
+    "hi": "नॉर्वे और स्वीडन",
+    "en": "Norway and Sweden"
+   },
+   {
+    "hi": "जर्मनी और फ्रांस",
+    "en": "Germany and France"
+   },
+   {
+    "hi": "रोमानिया और बुल्गारिया",
+    "en": "Romania and Bulgaria"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "बियालोविएज़ा वन पूर्वी यूरोप में पोलैंड–बेलारूस सीमा के दोनों ओर है और दोनों देशों ने इसमें राष्ट्रीय उद्यान बनाए हैं। यह यूरोप के प्राचीन मैदानी वनों के बचे हुए अंतिम बड़े भागों में से एक है।",
+   "en": "The Białowieża Forest lies in eastern Europe on both sides of the Poland–Belarus border, and both countries have made national parks in it. It is one of the last large remains of the primeval lowland forest of Europe."
+  }
+ },
+ {
+  "id": "WG-10-050",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n1. आसियान (ASEAN) : जकार्ता\n2. इस्लामिक सहयोग संगठन (OIC) : रियाद\n3. सार्क (SAARC) : कोलंबो\n4. बिम्सटेक (BIMSTEC) : ढाका\n5. अफ्रीकी संघ (African Union) : अदीस अबाबा\nउपर्युक्त में से कौन-सा/से युग्म सही सुमेलित नहीं है/हैं?",
+   "en": "Consider the following pairs:\n1. ASEAN : Jakarta\n2. Organisation of Islamic Cooperation : Riyadh\n3. SAARC : Colombo\n4. BIMSTEC : Dhaka\n5. African Union : Addis Ababa\nWhich of the pairs given above is/are NOT correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 5",
+    "en": "2, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "युग्म 1 सही है: आसियान का सचिवालय इंडोनेशिया के जकार्ता में है। युग्म 2 गलत है: इसका मुख्यालय सऊदी अरब के जेद्दा में है; रियाद में खाड़ी सहयोग परिषद का मुख्यालय है। युग्म 3 गलत है: सार्क का सचिवालय नेपाल के काठमांडू में है; कोलंबो श्रीलंका में है। युग्म 4 सही है: बिम्सटेक का सचिवालय बांग्लादेश के ढाका में है। युग्म 5 सही है: अफ्रीकी संघ का मुख्यालय इथियोपिया के अदीस अबाबा में है।",
+   "en": "Pair 1 is correct: the ASEAN Secretariat is in Jakarta, Indonesia. Pair 2 is incorrect: its headquarters are in Jeddah, Saudi Arabia; Riyadh hosts the Gulf Cooperation Council. Pair 3 is incorrect: the SAARC Secretariat is in Kathmandu, Nepal; Colombo is in Sri Lanka. Pair 4 is correct: the BIMSTEC Secretariat is in Dhaka, Bangladesh. Pair 5 is correct: the African Union has its headquarters in Addis Ababa, Ethiopia."
+  }
+ }
+]

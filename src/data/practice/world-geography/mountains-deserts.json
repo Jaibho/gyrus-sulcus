@@ -1,0 +1,1502 @@
+[
+ {
+  "id": "WG-06-001",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए (श्रेणी : सर्वोच्च शिखर):\n1. एटलस पर्वत : माउंट टूबकल (Toubkal)\n2. पिरेनीज : एनेटो (Aneto)\n3. रॉकी पर्वत : माउंट मिशेल (Mitchell)\n4. अप्लेशियन : माउंट एल्बर्ट (Elbert)\nउपर्युक्त में से कितने युग्म सही सुमेलित हैं?",
+   "en": "Consider the following pairs (Range : Highest peak):\n1. Atlas Mountains : Mount Toubkal\n2. Pyrenees : Aneto\n3. Rocky Mountains : Mount Mitchell\n4. Appalachians : Mount Elbert\nHow many of the above pairs are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "सभी चार",
+    "en": "All four"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "युग्म 1 और 2 सही हैं: टूबकल मोरक्को में और एनेटो स्पेन में है। युग्म 3 और 4 आपस में बदल दिए गए हैं: रॉकी का सर्वोच्च शिखर कोलोराडो (USA) का माउंट एल्बर्ट है और अप्लेशियन का सर्वोच्च शिखर उत्तरी कैरोलिना (USA) का माउंट मिशेल है। अतः केवल दो युग्म सही सुमेलित हैं।",
+   "en": "Pairs 1 and 2 are correct: Toubkal is in Morocco and Aneto is in Spain. Pairs 3 and 4 are interchanged: the highest peak of the Rockies is Mount Elbert in Colorado (USA), and that of the Appalachians is Mount Mitchell in North Carolina (USA). So only two pairs are correctly matched."
+  }
+ },
+ {
+  "id": "WG-06-002",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. तप्त स्थल (Hotspot) ज्वालामुखी केवल प्लेट सीमाओं पर ही मिलते हैं।\n2. हवाई का मौना लोआ गाढ़े, चिपचिपे लावा से बना तीव्र ढाल वाला मिश्रित शंकु है।\n3. हवाई द्वीप प्रशांत प्लेट के एक तप्त स्थल के ऊपर से खिसकने से बने हैं।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. Hotspot volcanoes occur only along plate boundaries.\n2. Mauna Loa of Hawaii is a steep-sided composite cone built by thick, sticky lava.\n3. The Hawaiian Islands formed as the Pacific Plate moved over a hotspot.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 गलत है: तप्त स्थल प्लेट के भीतरी भाग में भी हो सकते हैं, जैसे हवाई (USA) प्रशांत प्लेट के मध्य में है। कथन 2 गलत है: मौना लोआ पतले, तरल बेसाल्टी लावा से बना मंद ढाल वाला चौड़ा शील्ड ज्वालामुखी है। कथन 3 सही है: तप्त स्थल के ऊपर प्लेट के खिसकने से द्वीपों की शृंखला बनी, जिसमें तप्त स्थल से दूर जाने पर द्वीप अधिक पुराने मिलते हैं।",
+   "en": "Statement 1 is incorrect: hotspots can lie well inside a plate, as Hawaii (USA) does in the middle of the Pacific Plate. Statement 2 is incorrect: Mauna Loa is a broad shield volcano with gentle slopes, built by thin, fluid basaltic lava. Statement 3 is correct: the movement of the plate over a hotspot produced a chain of islands that become older away from it."
+  }
+ },
+ {
+  "id": "WG-06-003",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए (स्थलाकृति : प्लेट सीमा का प्रकार):\n1. सैन एंड्रियास भ्रंश : रूपांतर (Transform) सीमा\n2. मध्य-अटलांटिक कटक : अपसारी (Divergent) सीमा\n3. पूर्वी अफ्रीकी भ्रंश : अभिसारी (Convergent) सीमा\n4. हिमालय : अभिसारी (Convergent) सीमा\nउपर्युक्त में से कितने युग्म सही सुमेलित हैं?",
+   "en": "Consider the following pairs (Feature : Type of plate boundary):\n1. San Andreas Fault : Transform boundary\n2. Mid-Atlantic Ridge : Divergent boundary\n3. East African Rift : Convergent boundary\n4. Himalayas : Convergent boundary\nHow many of the above pairs are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "सभी चार",
+    "en": "All four"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "युग्म 1, 2 और 4 सही हैं: कैलिफोर्निया (USA) के सैन एंड्रियास भ्रंश पर प्लेटें एक-दूसरे के बगल से खिसकती हैं, मध्य-अटलांटिक कटक पर दूर हटती हैं और एशिया के हिमालय क्षेत्र में टकराती हैं। युग्म 3 गलत है: पूर्वी अफ्रीकी भ्रंश एक अपसारी क्षेत्र है, जहाँ अफ्रीका महाद्वीप खिंचकर अलग हो रहा है। अतः केवल तीन युग्म सही सुमेलित हैं।",
+   "en": "Pairs 1, 2 and 4 are correct: plates slide past each other along the San Andreas Fault in California (USA), move apart at the Mid-Atlantic Ridge, and collide in the Himalayas of Asia. Pair 3 is wrong: the East African Rift is a divergent zone where the African continent is being pulled apart. So only three pairs are correctly matched."
+  }
+ },
+ {
+  "id": "WG-06-004",
+  "q": {
+   "hi": "एशिया की इन पर्वत श्रेणियों का उत्तर से दक्षिण की ओर सही क्रम निम्नलिखित में से कौन-सा है?",
+   "en": "Which one of the following is the correct north to south order of these mountain ranges of Asia?"
+  },
+  "o": [
+   {
+    "hi": "अल्ताई – तियान शान – कुनलुन – हिमालय",
+    "en": "Altai – Tien Shan – Kunlun – Himalayas"
+   },
+   {
+    "hi": "अल्ताई – कुनलुन – तियान शान – हिमालय",
+    "en": "Altai – Kunlun – Tien Shan – Himalayas"
+   },
+   {
+    "hi": "कुनलुन – तियान शान – अल्ताई – हिमालय",
+    "en": "Kunlun – Tien Shan – Altai – Himalayas"
+   },
+   {
+    "hi": "तियान शान – अल्ताई – कुनलुन – हिमालय",
+    "en": "Tien Shan – Altai – Kunlun – Himalayas"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "अल्ताई सबसे उत्तर में है, जहाँ रूस, मंगोलिया, चीन और कज़ाख़स्तान मिलते हैं। इसके दक्षिण में किर्गिज़स्तान और उत्तर-पश्चिमी चीन का तियान शान है, फिर चीन में तिब्बत के पठार के उत्तरी किनारे पर कुनलुन है। हिमालय सबसे दक्षिण में, पठार के दक्षिणी किनारे पर है।",
+   "en": "The Altai lies farthest north, where Russia, Mongolia, China and Kazakhstan meet. South of it is the Tien Shan of Kyrgyzstan and north-western China, and then the Kunlun on the northern edge of the Tibetan Plateau in China. The Himalayas lie farthest south, along the southern edge of the plateau."
+  }
+ },
+ {
+  "id": "WG-06-005",
+  "q": {
+   "hi": "किस स्थानीय पवन को \"हिमभक्षी\" (Snow eater) कहा जाता है और जो सर्दियों में उत्तर अमेरिकी प्रेयरी के पशुपालकों के लिए लाभदायक है?",
+   "en": "Which local wind is called the \"snow eater\" and is useful to the ranchers of the North American Prairies in winter?"
+  },
+  "o": [
+   {
+    "hi": "मिस्ट्रल",
+    "en": "Mistral"
+   },
+   {
+    "hi": "ब्लिज़ार्ड",
+    "en": "Blizzard"
+   },
+   {
+    "hi": "बोरा",
+    "en": "Bora"
+   },
+   {
+    "hi": "चिनूक",
+    "en": "Chinook"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "चिनूक गर्म एवं शुष्क पवन है, जो USA और कनाडा में रॉकी पर्वत के पूर्वी ढालों से उतरती है। यह बर्फ को शीघ्र पिघला देती है, जिससे सर्दियों में पशुओं के लिए चरागाह खुले रहते हैं। ब्लिज़ार्ड, मिस्ट्रल (फ्रांस) और बोरा (एड्रियाटिक तट) ठंडी पवनें हैं।",
+   "en": "The Chinook is a warm, dry wind that descends the eastern slopes of the Rockies in the USA and Canada. It melts the snow quickly and keeps pastures open for cattle in winter. The Blizzard, the Mistral (France) and the Bora (Adriatic coast) are cold winds."
+  }
+ },
+ {
+  "id": "WG-06-006",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए (पर्वत श्रेणी : स्थिति):\n1. पिरेनीज : फ्रांस और स्पेन के बीच\n2. काकेशस : काला सागर और कैस्पियन सागर के बीच\n3. एपेनाइन : बाल्कन प्रायद्वीप\n4. कार्पेथियन : आइबेरियन प्रायद्वीप\n5. क्योलेन (Kjolen) पर्वत : नॉर्वे और स्वीडन\nउपर्युक्त में से कौन-से युग्म सही सुमेलित हैं?",
+   "en": "Consider the following pairs (Mountain range : Location):\n1. Pyrenees : Between France and Spain\n2. Caucasus : Between the Black Sea and the Caspian Sea\n3. Apennines : Balkan Peninsula\n4. Carpathians : Iberian Peninsula\n5. Kjolen Mountains : Norway and Sweden\nWhich of the pairs given above are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2, 3 और 5",
+    "en": "1, 2, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 5",
+    "en": "1, 2 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "युग्म 1, 2 और 5 सही हैं: पिरेनीज फ्रांस और स्पेन को अलग करता है, काकेशस काला सागर से कैस्पियन सागर तक फैला है और क्योलेन श्रेणी नॉर्वे-स्वीडन सीमा के साथ है। युग्म 3 गलत है: एपेनाइन इटली प्रायद्वीप की रीढ़ है। युग्म 4 गलत है: कार्पेथियन मध्य एवं पूर्वी यूरोप में स्लोवाकिया, यूक्रेन और रोमानिया जैसे देशों से होकर चाप के आकार में फैला है।",
+   "en": "Pairs 1, 2 and 5 are correct: the Pyrenees separate France and Spain, the Caucasus stretches from the Black Sea to the Caspian Sea, and the Kjolen range runs along the Norway-Sweden border. Pair 3 is wrong: the Apennines form the backbone of the Italian Peninsula. Pair 4 is wrong: the Carpathians form an arc in Central and Eastern Europe, through countries such as Slovakia, Ukraine and Romania."
+  }
+ },
+ {
+  "id": "WG-06-007",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. फॉन (Foehn) इसलिए गर्म हो जाती है क्योंकि पवनविमुख ढाल पर उतरते समय वायु संपीडित होती है।\n2. यह आल्प्स की उत्तरी घाटियों, जैसे स्विट्ज़रलैंड और ऑस्ट्रिया, में प्रसिद्ध है।\n3. यह बर्फ पिघलाती है और अंगूर के पकने में सहायक होती है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The Foehn becomes warm because air is compressed as it descends the leeward slope.\n2. It is well known in the northern valleys of the Alps, as in Switzerland and Austria.\n3. It melts snow and helps grapes to ripen.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "तीनों कथन सही हैं। वायु आल्प्स के पवनाभिमुख ढाल पर अपनी नमी खो देती है और फिर उतरते समय संपीडन से रुद्धोष्म (Adiabatic) रूप से गर्म होती है। इसलिए यह स्विट्ज़रलैंड, ऑस्ट्रिया और दक्षिणी जर्मनी की उत्तरी आल्पीय घाटियों में गर्म एवं शुष्क पवन के रूप में पहुँचती है। इस गर्मी से बर्फ पिघलती है, चरागाह जल्दी खुल जाते हैं और अंगूर पकने में सहायता मिलती है।",
+   "en": "All three statements are correct. The air loses its moisture on the windward side of the Alps and then warms adiabatically by compression while descending. It therefore reaches the northern Alpine valleys of Switzerland, Austria and southern Germany as a warm, dry wind. This warmth melts snow, opens pastures early and helps grapes to ripen."
+  }
+ },
+ {
+  "id": "WG-06-008",
+  "q": {
+   "hi": "एंडीज में अनेक सक्रिय ज्वालामुखी हैं, पर हिमालय में लगभग नहीं हैं। इसका मुख्य कारण क्या है?",
+   "en": "The Andes have many active volcanoes, but the Himalayas have almost none. What is the main reason?"
+  },
+  "o": [
+   {
+    "hi": "हिमालय दो महाद्वीपीय प्लेटों के टकराव का क्षेत्र है",
+    "en": "The Himalayas are a collision zone of two continental plates"
+   },
+   {
+    "hi": "हिमालय अपसारी प्लेट सीमा पर स्थित है",
+    "en": "The Himalayas lie on a divergent plate boundary"
+   },
+   {
+    "hi": "हिमालय किसी भी प्लेट सीमा से दूर स्थित है",
+    "en": "The Himalayas lie far from any plate boundary"
+   },
+   {
+    "hi": "हिमालय एंडीज से बहुत अधिक पुराना है",
+    "en": "The Himalayas are much older than the Andes"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "दक्षिण अमेरिका में महासागरीय नाज़्का प्लेट महाद्वीप के नीचे धँसती है और क्षेपण से जुड़े गलन से एंडीज के ज्वालामुखियों को मैग्मा मिलता है। हिमालय में भारतीय और यूरेशियाई, दो महाद्वीपीय प्लेटें टकराती हैं। महाद्वीपीय भूपर्पटी हल्की और मोटी होती है और पर्याप्त गहराई तक नहीं धँसती, इसलिए भूपर्पटी वलित होकर मोटी हो जाती है और बहुत कम मैग्मा सतह तक पहुँच पाता है।",
+   "en": "In South America the oceanic Nazca Plate sinks under the continent, and the melting linked with subduction feeds the volcanoes of the Andes. In the Himalayas two continental plates, the Indian and the Eurasian, collide. Continental crust is light and thick and does not sink deep enough, so the crust is folded and thickened and little magma reaches the surface."
+  }
+ },
+ {
+  "id": "WG-06-009",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. सहारा पश्चिम में अटलांटिक महासागर से पूर्व में लाल सागर तक फैला है।\n2. अहग्गर (होग्गर) और तिबेस्ती सहारा के भीतर स्थित उच्चभूमियाँ हैं।\n3. सहारा की पूरी सतह बालू के टीलों से ढकी है।\n4. एटलस पर्वत इसके दक्षिणी किनारे पर स्थित हैं।\nउपर्युक्त में से कौन-से कथन सही नहीं हैं?",
+   "en": "Consider the following statements:\n1. The Sahara stretches from the Atlantic Ocean in the west to the Red Sea in the east.\n2. The Ahaggar (Hoggar) and Tibesti are highlands within the Sahara.\n3. The whole surface of the Sahara is covered by sand dunes.\n4. The Atlas Mountains lie along its southern margin.\nWhich of the statements given above are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: सहारा उत्तरी अफ्रीका में अटलांटिक से लाल सागर तक फैला है। कथन 2 सही है: अहग्गर अल्जीरिया में और तिबेस्ती मुख्यतः चाड में है। कथन 3 गलत है: रेतीले अर्ग (Erg) केवल एक भाग में हैं; शेष अधिकांश भाग पथरीला हमादा और बजरीयुक्त रेग है। कथन 4 गलत है: एटलस पर्वत (मोरक्को, अल्जीरिया, ट्यूनीशिया) इसके उत्तर-पश्चिमी किनारे पर हैं, जबकि दक्षिण में साहेल है।",
+   "en": "Statement 1 is correct: the Sahara spans North Africa from the Atlantic to the Red Sea. Statement 2 is correct: the Ahaggar is in Algeria and Tibesti is mainly in Chad. Statement 3 is incorrect: sandy ergs cover only a part; much of it is rocky hamada and gravelly reg. Statement 4 is incorrect: the Atlas Mountains (Morocco, Algeria, Tunisia) lie on its north-western margin, while the Sahel lies to the south."
+  }
+ },
+ {
+  "id": "WG-06-010",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. एंडीज समुद्र तल से ऊपर स्थित विश्व की सबसे लंबी पर्वत श्रेणी है।\n2. यह दक्षिण अमेरिका के पश्चिमी किनारे के साथ-साथ फैली है।\n3. इसका निर्माण वहाँ हुआ है जहाँ नाज़्का प्लेट दक्षिण अमेरिकी प्लेट के नीचे धँसती है।\n4. यह ब्राज़ील और पैराग्वे से होकर गुजरती है।\n5. कोटोपैक्सी और चिम्बोराज़ो ज्वालामुखी इक्वाडोर के एंडीज में स्थित हैं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The Andes are the longest mountain range above sea level.\n2. They run along the western margin of South America.\n3. They were formed where the Nazca Plate sinks beneath the South American Plate.\n4. They pass through Brazil and Paraguay.\n5. The volcanoes Cotopaxi and Chimborazo lie in the Andes of Ecuador.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 3, 4 और 5",
+    "en": "1, 3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2, 3 और 5",
+    "en": "1, 2, 3 and 5 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1, 2, 3 और 5 सही हैं: एंडीज दक्षिण अमेरिका के पश्चिमी तट के साथ क्षेपण क्षेत्र (Subduction zone) के ऊपर फैली है, इसी कारण इक्वाडोर में कोटोपैक्सी और चिम्बोराज़ो जैसे ज्वालामुखी हैं। कथन 4 गलत है: एंडीज वेनेजुएला, कोलंबिया, इक्वाडोर, पेरू, बोलीविया, चिली और अर्जेंटीना से होकर गुजरती है, ब्राज़ील या पैराग्वे से नहीं।",
+   "en": "Statements 1, 2, 3 and 5 are correct: the Andes stretch along the west coast of South America above a subduction zone, which also explains Ecuador's volcanoes Cotopaxi and Chimborazo. Statement 4 is incorrect: the Andes pass through Venezuela, Colombia, Ecuador, Peru, Bolivia, Chile and Argentina, not through Brazil or Paraguay."
+  }
+ },
+ {
+  "id": "WG-06-011",
+  "q": {
+   "hi": "तट के समानांतर पर्वत श्रेणियों के समुद्र में डूबने से बने, तट के समानांतर लंबे द्वीप किस तट की विशेषता हैं?",
+   "en": "Long islands lying parallel to the shore, formed when ranges parallel to the coast were drowned by the sea, are typical of which coast?"
+  },
+  "o": [
+   {
+    "hi": "नॉर्वे का फियॉर्ड तट",
+    "en": "Fjord coast of Norway"
+   },
+   {
+    "hi": "क्रोएशिया का डालमेशियन तट",
+    "en": "Dalmatian coast of Croatia"
+   },
+   {
+    "hi": "नामीबिया का स्केलेटन तट",
+    "en": "Skeleton Coast of Namibia"
+   },
+   {
+    "hi": "भारत का कोरोमंडल तट",
+    "en": "Coromandel Coast of India"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "एड्रियाटिक सागर के किनारे क्रोएशिया के डालमेशियन तट पर पर्वत श्रेणियाँ तट के समानांतर हैं। समुद्र तल बढ़ने पर घाटियाँ लंबे जलमार्ग बन गईं और कटक द्वीपों की कतारें बन गए। नॉर्वे के तट पर स्थल के भीतर तक घुसी जलमग्न हिमनदीय घाटियाँ हैं, जबकि स्केलेटन और कोरोमंडल तट पर ऐसी डूबी हुई समानांतर श्रेणियाँ नहीं हैं।",
+   "en": "On the Dalmatian coast of Croatia, along the Adriatic Sea, the mountain ranges run parallel to the shore. When the sea rose, the valleys became long channels and the ridges became lines of islands. The coast of Norway has drowned glacial valleys that cut into the land, while the Skeleton and Coromandel coasts have no such drowned parallel ranges."
+  }
+ },
+ {
+  "id": "WG-06-012",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए (पठार : देश):\n1. कोलोराडो पठार : संयुक्त राज्य अमेरिका\n2. मैसिफ सेंट्रल : स्पेन\n3. अनातोलिया का पठार : तुर्किये\n4. मेसेटा पठार : इटली\nउपर्युक्त में से कौन-से युग्म सही सुमेलित नहीं हैं?",
+   "en": "Consider the following pairs (Plateau : Country):\n1. Colorado Plateau : USA\n2. Massif Central : Spain\n3. Anatolian Plateau : Turkiye\n4. Meseta Plateau : Italy\nWhich of the pairs given above are NOT correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "युग्म 1 और 3 सही हैं: कोलोराडो पठार दक्षिण-पश्चिमी USA में और अनातोलिया का पठार तुर्किये में है। युग्म 2 गलत है: मैसिफ सेंट्रल दक्षिण-मध्य फ्रांस में है। युग्म 4 गलत है: मेसेटा स्पेन का विशाल मध्यवर्ती पठार है।",
+   "en": "Pairs 1 and 3 are correct: the Colorado Plateau is in the south-western USA and the Anatolian Plateau is in Turkiye. Pair 2 is wrong: the Massif Central is in south-central France. Pair 4 is wrong: the Meseta is the large central plateau of Spain."
+  }
+ },
+ {
+  "id": "WG-06-013",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. हिमालय, एंडीज और रॉकी नवीन वलित पर्वत हैं।\n2. अप्लेशियन प्राचीन वलित पर्वत हैं, जो लंबे अपरदन के कारण नीचे हो गए हैं।\n3. नवीन वलित पर्वतों के शिखर सामान्यतः प्राचीन वलित पर्वतों से नीचे और ढाल मंद होते हैं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The Himalayas, the Andes and the Rockies are young fold mountains.\n2. The Appalachians are old fold mountains that have been lowered by long erosion.\n3. Young fold mountains generally have lower peaks and gentler slopes than old fold mountains.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: हिमालय (एशिया), एंडीज (दक्षिण अमेरिका) और रॉकी (उत्तर अमेरिका) नवीन वलित पर्वत हैं। कथन 2 सही है: पूर्वी उत्तर अमेरिका के अप्लेशियन बहुत पुराने हैं और घिस चुके हैं। कथन 3 गलत है: नवीन वलित पर्वतों के शिखर ऊँचे व नुकीले तथा ढाल तीव्र होते हैं, जबकि प्राचीन पर्वत नीचे और गोलाकार होते हैं।",
+   "en": "Statement 1 is correct: the Himalayas (Asia), the Andes (South America) and the Rockies (North America) are young fold mountains. Statement 2 is correct: the Appalachians of eastern North America are much older and have been worn down. Statement 3 is incorrect: young fold mountains have high, pointed peaks and steep slopes, while old ones are low and rounded."
+  }
+ },
+ {
+  "id": "WG-06-014",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए (ज्वालामुखी : देश):\n1. मेयोन : फिलीपींस\n2. पोपोकैटेपेटल : मेक्सिको\n3. विसुवियस : यूनान\n4. क्राकाटोआ : इंडोनेशिया\n5. माउंट सेंट हेलेंस : कनाडा\nउपर्युक्त में से कौन-से युग्म सही सुमेलित नहीं हैं?",
+   "en": "Consider the following pairs (Volcano : Country):\n1. Mayon : Philippines\n2. Popocatepetl : Mexico\n3. Vesuvius : Greece\n4. Krakatoa : Indonesia\n5. Mount St. Helens : Canada\nWhich of the pairs given above are NOT correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3 और 5",
+    "en": "3 and 5 only"
+   },
+   {
+    "hi": "केवल 4 और 5",
+    "en": "4 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 5",
+    "en": "2, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "युग्म 1, 2 और 4 सही हैं: मेयोन फिलीपींस के लूज़ोन द्वीप पर, पोपोकैटेपेटल मध्य मेक्सिको में और क्राकाटोआ इंडोनेशिया में जावा और सुमात्रा के बीच है। युग्म 3 गलत है: विसुवियस इटली में नेपल्स के निकट है। युग्म 5 गलत है: माउंट सेंट हेलेंस USA के वाशिंगटन राज्य में कैस्केड श्रेणी में है।",
+   "en": "Pairs 1, 2 and 4 are correct: Mayon is on Luzon in the Philippines, Popocatepetl is in central Mexico, and Krakatoa lies between Java and Sumatra in Indonesia. Pair 3 is wrong: Vesuvius is near Naples in Italy. Pair 5 is wrong: Mount St. Helens is in the Cascade Range in the state of Washington, USA."
+  }
+ },
+ {
+  "id": "WG-06-015",
+  "q": {
+   "hi": "यूरोप के आल्प्स पर्वत का निर्माण मुख्यतः किन दो प्लेटों के टकराने से हुआ है?",
+   "en": "The Alps of Europe were formed mainly by the collision of which two plates?"
+  },
+  "o": [
+   {
+    "hi": "प्रशांत और यूरेशियाई",
+    "en": "Pacific and Eurasian"
+   },
+   {
+    "hi": "भारतीय और यूरेशियाई",
+    "en": "Indian and Eurasian"
+   },
+   {
+    "hi": "उत्तर अमेरिकी और यूरेशियाई",
+    "en": "North American and Eurasian"
+   },
+   {
+    "hi": "अफ्रीकी और यूरेशियाई",
+    "en": "African and Eurasian"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "अफ्रीकी प्लेट उत्तर की ओर खिसककर यूरेशियाई प्लेट से टकराई और इनके बीच स्थित टेथिस सागर के अवसाद वलित होकर दक्षिण-मध्य यूरोप के आल्प्स के रूप में ऊपर उठ गए। भारतीय और यूरेशियाई प्लेटों के टकराने से एशिया में हिमालय बना। प्रशांत प्लेट पूर्वी एशिया के द्वीप चापों के नीचे धँसती है और उत्तर अमेरिकी तथा यूरेशियाई प्लेटें उत्तरी अटलांटिक में एक-दूसरे से दूर हटती हैं।",
+   "en": "The African Plate moved northward against the Eurasian Plate, and the sediments of the Tethys Sea between them were folded and raised into the Alps of south-central Europe. The collision of the Indian and Eurasian plates formed the Himalayas in Asia. The Pacific Plate sinks beneath the island arcs of eastern Asia, and the North American and Eurasian plates move apart in the North Atlantic."
+  }
+ },
+ {
+  "id": "WG-06-016",
+  "q": {
+   "hi": "अर्जेंटीना का पैटागोनिया मरुस्थल पछुआ पवनों की पेटी में है, फिर भी शुष्क है। इसका मुख्य कारण क्या है?",
+   "en": "The Patagonian Desert of Argentina lies in the belt of the westerlies, yet it is dry. What is the main reason?"
+  },
+  "o": [
+   {
+    "hi": "यह चारों ओर से पर्वतों से घिरा है",
+    "en": "It is enclosed by mountains on all sides"
+   },
+   {
+    "hi": "यह एंडीज के वृष्टि-छाया क्षेत्र में स्थित है",
+    "en": "It lies in the rain shadow of the Andes"
+   },
+   {
+    "hi": "इसके तट पर गर्म ब्राज़ील धारा बहती है",
+    "en": "It is washed by the warm Brazil Current"
+   },
+   {
+    "hi": "यह मकर रेखा पर स्थित है",
+    "en": "It lies on the Tropic of Capricorn"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "प्रशांत महासागर से आने वाली पछुआ पवनें अपनी अधिकांश नमी एंडीज के पश्चिमी ओर, दक्षिणी चिली में, गिरा देती हैं। पूर्वी ओर वे शुष्क पवनों के रूप में उतरती हैं, इसलिए अर्जेंटीना के पैटागोनिया में बहुत कम वर्षा होती है। यह मकर रेखा से काफी दक्षिण में है और पूर्व में अटलांटिक की ओर खुला है।",
+   "en": "The westerlies from the Pacific drop most of their moisture on the western side of the Andes, in southern Chile. They descend on the eastern side as dry winds, so Patagonia in Argentina gets little rain. It lies well south of the Tropic of Capricorn and is open to the Atlantic on the east."
+  }
+ },
+ {
+  "id": "WG-06-017",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए (पर्वत : प्रकार):\n1. आल्प्स : ज्वालामुखी पर्वत\n2. सिएरा नेवादा (कैलिफोर्निया) : भ्रंशोत्थ (ब्लॉक) पर्वत\n3. किलिमंजारो : ज्वालामुखी पर्वत\n4. यूराल : भ्रंशोत्थ (ब्लॉक) पर्वत\nउपर्युक्त में से कौन-से युग्म सही सुमेलित हैं?",
+   "en": "Consider the following pairs (Mountain : Type):\n1. Alps : Volcanic mountains\n2. Sierra Nevada (California) : Block mountains\n3. Kilimanjaro : Volcanic mountain\n4. Urals : Block mountains\nWhich of the pairs given above are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "युग्म 2 और 3 सही हैं: अमेरिका (USA) का सिएरा नेवादा पश्चिम की ओर झुका हुआ विशाल भ्रंश-खंड है और तंजानिया का किलिमंजारो ज्वालामुखी पदार्थों से बना है। युग्म 1 गलत है: यूरोप का आल्प्स नवीन वलित पर्वत है। युग्म 4 गलत है: रूस का यूराल प्राचीन वलित पर्वत है, जो अपरदन से घिस चुका है।",
+   "en": "Pairs 2 and 3 are correct: the Sierra Nevada of the USA is a huge fault block tilted to the west, and Kilimanjaro in Tanzania is built of volcanic material. Pair 1 is wrong: the Alps of Europe are young fold mountains. Pair 4 is wrong: the Urals of Russia are old fold mountains worn down by erosion."
+  }
+ },
+ {
+  "id": "WG-06-018",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. अधिकांश बड़े गर्म मरुस्थल व्यापारिक पवनों की पेटी में महाद्वीपों के पश्चिमी भागों में स्थित हैं।\n2. तट के निकट बहने वाली ठंडी धाराएँ अटाकामा और नामीब तटों की वर्षा बढ़ाती हैं।\n3. उपोष्ण उच्च दाब पेटियों में नीचे उतरती शुष्क वायु गर्म मरुस्थलों में वर्षा को रोकती है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Most of the great hot deserts lie on the western sides of continents in the trade wind belt.\n2. Cold currents offshore increase the rainfall of the Atacama and Namib coasts.\n3. Descending dry air in the subtropical high pressure belts discourages rainfall over hot deserts.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: महाद्वीपों के पश्चिमी भागों तक पहुँचते-पहुँचते व्यापारिक पवनें शुष्क हो जाती हैं। कथन 2 गलत है: चिली-पेरू के निकट ठंडी पेरू (हम्बोल्ट) धारा और नामीबिया के निकट बेंगुएला धारा निचली वायु को ठंडा करती हैं, जिससे कोहरा तो बनता है पर वर्षा घटती है। कथन 3 सही है: नीचे उतरती वायु गर्म और अधिक शुष्क हो जाती है, इसलिए बादल कम बनते हैं।",
+   "en": "Statement 1 is correct: trade winds are dry by the time they reach the western sides of continents. Statement 2 is incorrect: the cold Peru (Humboldt) Current off Chile and Peru and the Benguela Current off Namibia chill the lower air, which gives fog but reduces rainfall. Statement 3 is correct: sinking air warms and becomes drier, so clouds rarely form."
+  }
+ },
+ {
+  "id": "WG-06-019",
+  "q": {
+   "hi": "निम्नलिखित स्थानीय पवनों पर विचार कीजिए:\n1. मिस्ट्रल\n2. बोरा\n3. सिरोको\n4. पैम्पेरो\n5. चिनूक\nउपर्युक्त में से कौन-सी पवनें ठंडी पवनें हैं?",
+   "en": "Consider the following local winds:\n1. Mistral\n2. Bora\n3. Sirocco\n4. Pampero\n5. Chinook\nWhich of the winds given above are cold winds?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 5",
+    "en": "1, 3 and 5 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "मिस्ट्रल (फ्रांस की रोन घाटी), बोरा (एड्रियाटिक तट, जैसे क्रोएशिया और उत्तर-पूर्वी इटली) और पैम्पेरो (अर्जेंटीना और उरुग्वे के पम्पास) ठंडी पवनें हैं। सिरोको सहारा से दक्षिणी यूरोप की ओर चलने वाली गर्म पवन है। चिनूक USA और कनाडा में रॉकी के पूर्वी ढालों से उतरने वाली गर्म एवं शुष्क पवन है।",
+   "en": "The Mistral (Rhone valley, France), the Bora (Adriatic coast, for example Croatia and north-eastern Italy) and the Pampero (Pampas of Argentina and Uruguay) are cold winds. The Sirocco is a hot wind that blows from the Sahara towards southern Europe. The Chinook is a warm, dry wind that descends the eastern slopes of the Rockies in the USA and Canada."
+  }
+ },
+ {
+  "id": "WG-06-020",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. तिब्बत का पठार एक अंतरापर्वतीय पठार है, जो हिमालय और कुनलुन पर्वत के बीच स्थित है।\n2. उत्तर-पश्चिमी USA का कोलंबिया पठार एक लावा पठार है।\n3. अर्जेंटीना का पैटागोनिया पठार गिरिपद (Piedmont) पठार का उदाहरण है।\n4. दक्कन पठार का लावा से ढका उत्तर-पश्चिमी भाग हिमनदीय निक्षेपण से बना है।\n5. चीन का लोएस पठार मुख्यतः समुद्र तल पर जमे अवसादों से बना है।\nउपर्युक्त में से कौन-से कथन सही नहीं हैं?",
+   "en": "Consider the following statements:\n1. The Tibetan Plateau is an intermontane plateau lying between the Himalayas and the Kunlun Mountains.\n2. The Columbia Plateau of the north-western USA is a lava plateau.\n3. The Patagonian Plateau of Argentina is an example of a piedmont plateau.\n4. The lava-covered north-western part of the Deccan Plateau was formed by glacial deposition.\n5. The Loess Plateau of China was built mainly by sediments laid down on the sea floor.\nWhich of the statements given above are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 3, 4 और 5",
+    "en": "3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 3 और 5",
+    "en": "3 and 5 only"
+   },
+   {
+    "hi": "केवल 4 और 5",
+    "en": "4 and 5 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1, 2 और 3 सही हैं: तिब्बत दक्षिण में हिमालय और उत्तर में कुनलुन से घिरा है, कोलंबिया पठार बेसाल्ट प्रवाहों से बना है और पैटागोनिया एंडीज के पाद में स्थित है। कथन 4 गलत है: दक्कन (भारत) का यह भाग बेसाल्टी लावा के दरारी उद्गार से बना है। कथन 5 गलत है: लोएस पठार एशिया के शुष्क आंतरिक भागों से पवन द्वारा लाई गई महीन धूल से बना है।",
+   "en": "Statements 1, 2 and 3 are correct: Tibet is enclosed by the Himalayas in the south and the Kunlun in the north, the Columbia Plateau is made of basalt flows, and Patagonia lies at the foot of the Andes. Statement 4 is incorrect: that part of the Deccan (India) was formed by fissure eruptions of basaltic lava. Statement 5 is incorrect: the Loess Plateau was built by fine dust carried by wind from the dry interior of Asia."
+  }
+ },
+ {
+  "id": "WG-06-021",
+  "q": {
+   "hi": "निम्नलिखित मरुस्थलों पर विचार कीजिए:\n1. गोबी\n2. सोनोरन\n3. पैटागोनिया\n4. कालाहारी\nउपर्युक्त में से कितने शीत (मध्य अक्षांशीय) मरुस्थल हैं?",
+   "en": "Consider the following deserts:\n1. Gobi\n2. Sonoran\n3. Patagonian\n4. Kalahari\nHow many of the above are cold (mid-latitude) deserts?"
+  },
+  "o": [
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "सभी चार",
+    "en": "All four"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "गोबी (मंगोलिया और चीन) तथा पैटागोनिया मरुस्थल (अर्जेंटीना) मध्य अक्षांशों के शीत मरुस्थल हैं, जहाँ सर्दियाँ बहुत ठंडी होती हैं। सोनोरन (USA और मेक्सिको) तथा कालाहारी (मुख्यतः बोत्सवाना, कुछ भाग नामीबिया और दक्षिण अफ्रीका में) निम्न अक्षांशों के गर्म मरुस्थल हैं। अतः इनमें से केवल दो शीत मरुस्थल हैं।",
+   "en": "The Gobi (Mongolia and China) and the Patagonian Desert (Argentina) are cold deserts of the middle latitudes, with very cold winters. The Sonoran Desert (USA and Mexico) and the Kalahari (mainly Botswana, with parts in Namibia and South Africa) are hot deserts of low latitudes. So only two of them are cold deserts."
+  }
+ },
+ {
+  "id": "WG-06-022",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए (मरुस्थल : देश):\n1. अटाकामा : चिली\n2. तकला मकान : मंगोलिया\n3. दश्त-ए-लूत : ईरान\n4. नेगेव : इज़राइल\n5. चिहुआहुआ मरुस्थल : अर्जेंटीना\nउपर्युक्त में से कौन-से युग्म सही सुमेलित हैं?",
+   "en": "Consider the following pairs (Desert : Country):\n1. Atacama : Chile\n2. Taklamakan : Mongolia\n3. Dasht-e-Lut : Iran\n4. Negev : Israel\n5. Chihuahuan Desert : Argentina\nWhich of the pairs given above are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 3, 4 और 5",
+    "en": "3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2, 4 और 5",
+    "en": "1, 2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "युग्म 1, 3 और 4 सही हैं: अटाकामा मुख्यतः उत्तरी चिली में, दश्त-ए-लूत दक्षिण-पूर्वी ईरान में और नेगेव दक्षिणी इज़राइल में है। युग्म 2 गलत है: तकला मकान उत्तर-पश्चिमी चीन के शिनजियांग में है। युग्म 5 गलत है: चिहुआहुआ मरुस्थल उत्तरी मेक्सिको और दक्षिण-पश्चिमी USA में है।",
+   "en": "Pairs 1, 3 and 4 are correct: the Atacama is mainly in northern Chile, Dasht-e-Lut is in south-eastern Iran, and the Negev is in southern Israel. Pair 2 is wrong: the Taklamakan is in Xinjiang, north-western China. Pair 5 is wrong: the Chihuahuan Desert lies in northern Mexico and the south-western USA."
+  }
+ },
+ {
+  "id": "WG-06-023",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए (महाद्वीप : सर्वोच्च शिखर):\n1. अफ्रीका : माउंट केन्या\n2. दक्षिण अमेरिका : एकांकागुआ (Aconcagua)\n3. उत्तर अमेरिका : माउंट मैकिन्ले (डेनाली)\n4. अंटार्कटिका : माउंट विन्सन (विन्सन मैसिफ)\n5. यूरोप : मैटरहॉर्न\nउपर्युक्त में से कौन-से युग्म सही सुमेलित नहीं हैं?",
+   "en": "Consider the following pairs (Continent : Highest peak):\n1. Africa : Mount Kenya\n2. South America : Aconcagua\n3. North America : Mount McKinley (Denali)\n4. Antarctica : Mount Vinson (Vinson Massif)\n5. Europe : Matterhorn\nWhich of the pairs given above are NOT correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 4 और 5",
+    "en": "4 and 5 only"
+   },
+   {
+    "hi": "केवल 2 और 5",
+    "en": "2 and 5 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 5",
+    "en": "1 and 5 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "युग्म 1 गलत है: अफ्रीका का सर्वोच्च शिखर तंजानिया का किलिमंजारो (किबो) है; माउंट केन्या दूसरे स्थान पर है। युग्म 2, 3 और 4 सही हैं: एकांकागुआ अर्जेंटीना में, माउंट मैकिन्ले (डेनाली) अलास्का (USA) में और विन्सन अंटार्कटिका में है। युग्म 5 गलत है: यूरोप का सर्वोच्च शिखर काकेशस (रूस) का माउंट एल्ब्रुस है, जबकि स्विट्ज़रलैंड-इटली सीमा का मैटरहॉर्न मॉन्ट ब्लांक से भी नीचा है।",
+   "en": "Pair 1 is wrong: the highest peak of Africa is Kilimanjaro (Kibo) in Tanzania; Mount Kenya is the second highest. Pairs 2, 3 and 4 are correct: Aconcagua is in Argentina, Mount McKinley (also called Denali) is in Alaska (USA), and Vinson is in Antarctica. Pair 5 is wrong: Europe's highest peak is Mount Elbrus in the Caucasus (Russia), while the Matterhorn on the Swiss-Italian border is lower than even Mont Blanc."
+  }
+ },
+ {
+  "id": "WG-06-024",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए (स्थानीय पवन : क्षेत्र):\n1. हरमट्टन : पश्चिमी अफ्रीका\n2. खमसिन : मिस्र\n3. ब्रिकफील्डर : अर्जेंटीना\n4. सांता आना : जापान\nउपर्युक्त में से कौन-से युग्म सही सुमेलित हैं?",
+   "en": "Consider the following pairs (Local wind : Region):\n1. Harmattan : West Africa\n2. Khamsin : Egypt\n3. Brickfielder : Argentina\n4. Santa Ana : Japan\nWhich of the pairs given above are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "युग्म 1 और 2 सही हैं: हरमट्टन सहारा से पश्चिमी अफ्रीका की ओर चलती है और खमसिन मिस्र की गर्म मरुस्थलीय पवन है। युग्म 3 गलत है: ब्रिकफील्डर दक्षिण-पूर्वी ऑस्ट्रेलिया की गर्म, धूल भरी पवन है; अर्जेंटीना की गर्म पवन ज़ोंडा है। युग्म 4 गलत है: सांता आना USA के दक्षिणी कैलिफोर्निया की गर्म, शुष्क पवन है।",
+   "en": "Pairs 1 and 2 are correct: the Harmattan blows from the Sahara over West Africa, and the Khamsin is the hot desert wind of Egypt. Pair 3 is wrong: the Brickfielder is a hot, dusty wind of south-eastern Australia; a warm wind of Argentina is the Zonda. Pair 4 is wrong: the Santa Ana is a hot, dry wind of southern California, USA."
+  }
+ },
+ {
+  "id": "WG-06-025",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. अग्नि वलय (Ring of Fire) प्रशांत महासागर के चारों ओर ज्वालामुखियों और भूकंपों की पेटी है।\n2. माउंट एटना और माउंट कैमरून इसी पेटी के भाग हैं।\n3. जापान और अल्यूशियन द्वीप इस पेटी में स्थित हैं।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. The Ring of Fire is a belt of volcanoes and earthquakes around the Pacific Ocean.\n2. Mount Etna and Mount Cameroon are parts of this belt.\n3. Japan and the Aleutian Islands lie in this belt.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: अग्नि वलय प्रशांत महासागर के अधिकांश किनारों पर स्थित क्षेपण क्षेत्रों के साथ-साथ चलता है। कथन 2 गलत है: एटना इटली के सिसिली में भूमध्यसागरीय पेटी में है और माउंट कैमरून अफ्रीका के अटलांटिक की ओर कैमरून देश में है। कथन 3 सही है: जापान और अलास्का (USA) के अल्यूशियन द्वीप प्रशांत किनारे के ज्वालामुखी द्वीप चाप हैं।",
+   "en": "Statement 1 is correct: the Ring of Fire follows the subduction zones that surround most of the Pacific. Statement 2 is incorrect: Etna is in Sicily (Italy) in the Mediterranean belt, and Mount Cameroon is in Cameroon on the Atlantic side of Africa. Statement 3 is correct: Japan and the Aleutian Islands of Alaska (USA) are volcanic island arcs on the Pacific rim."
+  }
+ },
+ {
+  "id": "WG-06-026",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. \"कार्स्ट\" शब्द एड्रियाटिक सागर के निकट स्थित चूना पत्थर क्षेत्र से आया है।\n2. स्टैलेक्टाइट गुफा के फर्श से ऊपर की ओर बढ़ते हैं।\n3. घोलरंध्र (डोलाइन) कार्स्ट क्षेत्र के विशिष्ट गर्त हैं।\n4. कार्स्ट क्षेत्रों में जल का अधिकांश प्रवाह भूमिगत होता है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The term \"karst\" comes from a limestone region near the Adriatic Sea.\n2. Stalactites grow upward from the floor of a cave.\n3. Sinkholes (dolines) are typical karst depressions.\n4. In karst areas much of the drainage flows underground.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "सभी चार",
+    "en": "All four"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: यह नाम स्लोवेनिया और उससे लगे इटली के चूना पत्थर पठार से आया है। कथन 2 गलत है: स्टैलेक्टाइट छत से नीचे लटकते हैं, जबकि स्टैलेग्माइट फर्श से ऊपर बढ़ते हैं। कथन 3 और 4 सही हैं: कार्बन डाइऑक्साइड युक्त वर्षा जल चूना पत्थर को घोलकर घोलरंध्र बनाता है और संधियों व गुफाओं से होकर भूमिगत बह जाता है। अतः केवल तीन कथन सही हैं।",
+   "en": "Statement 1 is correct: the name comes from the limestone plateau of Slovenia and the neighbouring part of Italy. Statement 2 is incorrect: stalactites hang down from the roof, while stalagmites grow up from the floor. Statements 3 and 4 are correct: rain water containing carbon dioxide dissolves limestone, makes sinkholes and drains away through joints and caves. So only three statements are correct."
+  }
+ },
+ {
+  "id": "WG-06-027",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. ईरान का पठार उत्तर में एल्बुर्ज़ और पश्चिम तथा दक्षिण-पश्चिम में ज़ाग्रोस पर्वत से घिरा है।\n2. पोंटिक पर्वत अनातोलिया के काला सागर वाले किनारे पर फैले हैं।\n3. पूर्वी तुर्किये का माउंट अरारात ज्वालामुखी पर्वत है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The Iranian Plateau is bordered by the Elburz Mountains in the north and the Zagros in the west and south-west.\n2. The Pontic Mountains run along the Black Sea side of Anatolia.\n3. Mount Ararat in eastern Turkiye is a volcanic mountain.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "तीनों कथन सही हैं। एल्बुर्ज़ ईरान के पठार को कैस्पियन निम्नभूमि से अलग करता है और ज़ाग्रोस इराक तथा फारस की खाड़ी की ओर इसकी सीमा बनाता है। तुर्किये में पोंटिक पर्वत उत्तर में काला सागर के साथ और टॉरस दक्षिण में है। तुर्किये का सर्वोच्च शिखर माउंट अरारात एक ज्वालामुखी शंकु है।",
+   "en": "All three statements are correct. The Elburz separates the Iranian Plateau from the Caspian lowland, and the Zagros borders it on the side of Iraq and the Persian Gulf. In Turkiye, the Pontic Mountains stand in the north along the Black Sea and the Taurus in the south. Mount Ararat, the highest peak of Turkiye, is a volcanic cone."
+  }
+ },
+ {
+  "id": "WG-06-028",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. रिक्टर पैमाना किसी स्थान पर भूकंप से हुई दृश्य क्षति को मापता है।\n2. अधिकेंद्र (Epicentre) उद्गम केंद्र के ठीक ऊपर धरातल पर स्थित बिंदु है।\n3. गहरे उद्गम वाले भूकंप क्षेपण क्षेत्रों की विशेषता हैं।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. The Richter scale measures the visible damage caused by an earthquake at a place.\n2. The epicentre is the point on the surface directly above the focus.\n3. Deep-focus earthquakes are typical of subduction zones.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 गलत है: रिक्टर पैमाना परिमाण (Magnitude) मापता है, जो मुक्त ऊर्जा से संबंधित है; दृश्य प्रभावों पर आधारित तीव्रता मरकैली पैमाने से बताई जाती है। कथन 2 सही है: उद्गम केंद्र पृथ्वी के भीतर होता है और अधिकेंद्र उसके ठीक ऊपर होता है। कथन 3 सही है: गहरे भूकंप धँसती प्लेटों के भीतर आते हैं, जैसे जापान और पश्चिमी दक्षिण अमेरिका के नीचे, जबकि मध्य-महासागरीय कटकों के भूकंप उथले होते हैं।",
+   "en": "Statement 1 is incorrect: the Richter scale measures magnitude, which is related to the energy released; intensity based on visible effects is given by the Mercalli scale. Statement 2 is correct: the focus lies inside the Earth and the epicentre is vertically above it. Statement 3 is correct: deep earthquakes occur within sinking plates, as under Japan and western South America, while those at mid-ocean ridges are shallow."
+  }
+ },
+ {
+  "id": "WG-06-029",
+  "q": {
+   "hi": "उत्तर में तियान शान और दक्षिण में कुनलुन पर्वत के बीच तारिम बेसिन में कौन-सा मरुस्थल स्थित है?",
+   "en": "Which desert occupies the Tarim Basin, between the Tien Shan in the north and the Kunlun Mountains in the south?"
+  },
+  "o": [
+   {
+    "hi": "काराकुम",
+    "en": "Karakum"
+   },
+   {
+    "hi": "दश्त-ए-कवीर",
+    "en": "Dasht-e-Kavir"
+   },
+   {
+    "hi": "तकला मकान",
+    "en": "Taklamakan"
+   },
+   {
+    "hi": "गोबी",
+    "en": "Gobi"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "तकला मकान उत्तर-पश्चिमी चीन के शिनजियांग में तारिम बेसिन में फैला है। लगभग चारों ओर ऊँचे पर्वत होने से नम पवनें यहाँ नहीं पहुँचतीं, इसलिए यह अत्यंत शुष्क है। गोबी (मंगोलिया और चीन) इससे पूर्व में है, काराकुम तुर्कमेनिस्तान में और दश्त-ए-कवीर ईरान में है।",
+   "en": "The Taklamakan fills the Tarim Basin of Xinjiang in north-western China. High mountains on almost all sides keep out moist winds, so it is extremely dry. The Gobi (Mongolia and China) lies farther east, the Karakum is in Turkmenistan, and Dasht-e-Kavir is in Iran."
+  }
+ },
+ {
+  "id": "WG-06-030",
+  "q": {
+   "hi": "मरुस्थलों की छत्रक शिलाएँ (Mushroom rocks) आधार के पास संकरी और ऊपर चौड़ी होती हैं। इसका मुख्य कारण क्या है?",
+   "en": "Mushroom rocks of deserts are narrow near the base and broad at the top. What is the main reason?"
+  },
+  "o": [
+   {
+    "hi": "हिमनदों ने कभी आधार को काट दिया था",
+    "en": "Glaciers once cut away the base"
+   },
+   {
+    "hi": "पवन अधिकांश बालू धरातल के निकट ही ले जाती है",
+    "en": "Wind carries most of its sand close to the ground"
+   },
+   {
+    "hi": "पवन का वेग धरातल पर सर्वाधिक होता है",
+    "en": "Wind speed is highest at ground level"
+   },
+   {
+    "hi": "बालू मुख्यतः चट्टान के शीर्ष पर जमा होती है",
+    "en": "Sand is deposited mainly on the top of the rock"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "पवन भारी बालू कणों को धरातल से बहुत ऊपर नहीं उठा पाती, इसलिए अपघर्षण (Abrasion) चट्टान के आधार के पास सबसे अधिक होता है। निचला भाग ऊपरी भाग की तुलना में तेज़ी से कटता है और छत्रक जैसी आकृति बनती है, जैसे अफ्रीका के सहारा में, जहाँ ऐसी शिलाओं को गारा (Gara) कहते हैं। वास्तव में घर्षण के कारण धरातल पर पवन का वेग कम होता है।",
+   "en": "Wind cannot lift heavy sand grains far above the ground, so the sandblasting effect (abrasion) is strongest near the base of the rock. The lower part is cut away faster than the top, and a mushroom shape results, as in the Sahara of Africa, where such rocks are called gara. Wind speed is in fact lower at the surface because of friction."
+  }
+ },
+ {
+  "id": "WG-06-031",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. राइन भ्रंश घाटी वॉस्जेस और ब्लैक फॉरेस्ट के बीच स्थित है।\n2. भ्रंशों के बीच ऊपर उठा हुआ खंड हॉर्स्ट कहलाता है।\n3. भ्रंश घाटी को ग्राबेन भी कहते हैं।\n4. USA की डेथ वैली भ्रंशन से नीचे धँसा हुआ बेसिन है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The Rhine rift valley lies between the Vosges and the Black Forest.\n2. An uplifted block between faults is called a horst.\n3. A rift valley is also called a graben.\n4. Death Valley in the USA is a down-faulted basin.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "चारों कथन सही हैं। राइन भ्रंश घाटी के पश्चिम में फ्रांस का वॉस्जेस और पूर्व में जर्मनी का ब्लैक फॉरेस्ट है; दोनों ब्लॉक पर्वत (हॉर्स्ट) हैं। भूपर्पटी पर तनाव पड़ने से भ्रंशों के बीच का खंड नीचे धँसकर ग्राबेन या भ्रंश घाटी बनाता है। कैलिफोर्निया (USA) की डेथ वैली भी बेसिन एवं रेंज प्रदेश में ऐसा ही धँसा हुआ बेसिन है।",
+   "en": "All four statements are correct. The Rhine rift valley has the Vosges of France on its west and the Black Forest of Germany on its east; both are block mountains (horsts). When the crust is stretched, a block sinks between faults to form a graben or rift valley. Death Valley in California (USA) is a similar sunken basin in the Basin and Range region."
+  }
+ },
+ {
+  "id": "WG-06-032",
+  "q": {
+   "hi": "कैलिफोर्निया का सैन एंड्रियास भ्रंश किन दो प्लेटों के बीच की सीमा है?",
+   "en": "The San Andreas Fault in California marks the boundary between which two plates?"
+  },
+  "o": [
+   {
+    "hi": "प्रशांत और उत्तर अमेरिकी",
+    "en": "Pacific and North American"
+   },
+   {
+    "hi": "कोकोस और कैरिबियाई",
+    "en": "Cocos and Caribbean"
+   },
+   {
+    "hi": "यूरेशियाई और उत्तर अमेरिकी",
+    "en": "Eurasian and North American"
+   },
+   {
+    "hi": "नाज़्का और दक्षिण अमेरिकी",
+    "en": "Nazca and South American"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "सैन एंड्रियास भ्रंश पश्चिमी USA के कैलिफोर्निया से होकर गुजरता है। इसके साथ प्रशांत प्लेट उत्तर अमेरिकी प्लेट की तुलना में उत्तर-पश्चिम की ओर खिसकती है। यहाँ भूपर्पटी न बनती है और न नष्ट होती है, पर संचित तनाव भूकंपों के रूप में मुक्त होता है।",
+   "en": "The San Andreas Fault runs through California in the western USA. Along it the Pacific Plate moves north-westward relative to the North American Plate. Crust is neither made nor destroyed there, but the stress that builds up is released in earthquakes."
+  }
+ },
+ {
+  "id": "WG-06-033",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. एस्कर हिमनद के नीचे बहने वाली पिघले जल की धाराओं द्वारा जमा बालू और बजरी के टेढ़े-मेढ़े कटक हैं।\n2. हिमोढ़ (Moraine) पवन द्वारा जमा महीन धूल की सुव्यवस्थित परतें हैं।\n3. फिनलैंड की अधिकांश झीलें हिमयुग में बर्फ की क्रिया से बने बेसिनों में स्थित हैं।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. Eskers are winding ridges of sand and gravel laid down by meltwater streams beneath a glacier.\n2. Moraines are well-sorted layers of fine dust deposited by wind.\n3. Most of the many lakes of Finland occupy basins made by ice action during the Ice Age.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: बर्फ के नीचे सुरंगों में बहने वाली धाराएँ ऐसे कटक छोड़ती हैं, जो फिनलैंड और स्वीडन में सामान्य हैं। कथन 2 गलत है: हिमोढ़ हिमनदों द्वारा सीधे छोड़ा गया गोलाश्म, बालू और मृत्तिका का अव्यवस्थित मिश्रण है; पवन द्वारा जमा महीन धूल लोएस कहलाती है। कथन 3 सही है: हिमचादरों ने फिनलैंड (उत्तरी यूरोप) में गर्त खोदे और कुछ को हिमोढ़ से अवरुद्ध कर दिया।",
+   "en": "Statement 1 is correct: streams flowing in tunnels under the ice leave such ridges, which are common in Finland and Sweden. Statement 2 is incorrect: moraines are unsorted mixtures of boulders, sand and clay left directly by glaciers; wind-laid fine dust is loess. Statement 3 is correct: ice sheets scoured hollows in Finland (northern Europe) and dammed others with moraine."
+  }
+ },
+ {
+  "id": "WG-06-034",
+  "q": {
+   "hi": "कौन-सी स्थानीय पवन सहारा से लाल धूल भूमध्य सागर के पार ले जाती है और दक्षिणी इटली में \"रक्त वर्षा\" (Blood rain) कराती है?",
+   "en": "Which local wind carries red dust from the Sahara across the Mediterranean and causes \"blood rain\" in southern Italy?"
+  },
+  "o": [
+   {
+    "hi": "हरमट्टन",
+    "en": "Harmattan"
+   },
+   {
+    "hi": "सिरोको",
+    "en": "Sirocco"
+   },
+   {
+    "hi": "बोरा",
+    "en": "Bora"
+   },
+   {
+    "hi": "ज़ोंडा",
+    "en": "Zonda"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "सिरोको उत्तरी अफ्रीका के सहारा से गर्म, शुष्क और धूल भरी पवन के रूप में चलती है और भूमध्य सागर पार करते समय नमी ग्रहण करती है। इसकी लाल धूल से होकर गिरने वाली वर्षा दक्षिणी इटली में लाल दिखाई देती है। हरमट्टन पश्चिमी अफ्रीका की ओर चलती है, बोरा एड्रियाटिक तट की ठंडी पवन है और ज़ोंडा अर्जेंटीना में चलती है।",
+   "en": "The Sirocco starts as a hot, dry, dusty wind over the Sahara in North Africa and picks up moisture while crossing the Mediterranean. Rain falling through its red dust looks reddish in southern Italy. The Harmattan blows towards West Africa, the Bora is a cold wind of the Adriatic coast, and the Zonda blows in Argentina."
+  }
+ },
+ {
+  "id": "WG-06-035",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. कैस्केड श्रेणी और सिएरा नेवादा रॉकी पर्वत के पश्चिम में स्थित हैं।\n2. ग्रेट बेसिन सिएरा नेवादा और रॉकी पर्वत क्षेत्र के बीच स्थित है।\n3. मोजावे मरुस्थल अप्लेशियन के पूर्व में स्थित है।\n4. अप्लेशियन प्रशांत तट के निकट फैले हैं।\n5. रॉकी पर्वत कनाडा और USA दोनों में फैले हैं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The Cascade Range and the Sierra Nevada lie to the west of the Rockies.\n2. The Great Basin lies between the Sierra Nevada and the Rocky Mountain region.\n3. The Mojave Desert lies to the east of the Appalachians.\n4. The Appalachians run close to the Pacific coast.\n5. The Rockies extend through both Canada and the USA.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 5",
+    "en": "1, 2 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2, 3 और 5",
+    "en": "1, 2, 3 and 5 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1, 2 और 5 सही हैं: पश्चिमी USA में पश्चिम से पूर्व की ओर कैस्केड और सिएरा नेवादा, फिर शुष्क ग्रेट बेसिन और उसके बाद रॉकी आता है, जो कनाडा तक फैला है। कथन 3 गलत है: मोजावे USA के दक्षिण-पश्चिम में, मुख्यतः कैलिफोर्निया और नेवादा में है। कथन 4 गलत है: अप्लेशियन उत्तर अमेरिका के पूर्वी भाग में, अटलांटिक तट की ओर फैले हैं।",
+   "en": "Statements 1, 2 and 5 are correct: from west to east in the western USA come the Cascades and Sierra Nevada, the dry Great Basin and then the Rockies, which continue into Canada. Statement 3 is incorrect: the Mojave is in the south-west of the USA, mainly in California and Nevada. Statement 4 is incorrect: the Appalachians run along the eastern side of North America, towards the Atlantic coast."
+  }
+ },
+ {
+  "id": "WG-06-036",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. गोबी मरुस्थल कज़ाख़स्तान और उज़्बेकिस्तान में स्थित है।\n2. रब अल-खाली (Empty Quarter) अरब प्रायद्वीप के दक्षिणी भाग में स्थित है।\n3. किज़िलकुम मरुस्थल आमू दरिया और सीर दरिया के बीच स्थित है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. The Gobi Desert lies in Kazakhstan and Uzbekistan.\n2. The Rub' al Khali (Empty Quarter) lies in the southern part of the Arabian Peninsula.\n3. The Kyzylkum Desert lies between the Amu Darya and the Syr Darya.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 गलत है: गोबी दक्षिणी मंगोलिया और उत्तरी चीन में है। कथन 2 सही है: रब अल-खाली मुख्यतः सऊदी अरब में है और ओमान, संयुक्त अरब अमीरात तथा यमन तक फैला है। कथन 3 सही है: किज़िलकुम (\"लाल बालू\") मुख्यतः उज़्बेकिस्तान और कज़ाख़स्तान में है और इसका छोटा भाग तुर्कमेनिस्तान में है, जबकि काराकुम (\"काली बालू\") तुर्कमेनिस्तान में आमू दरिया के दक्षिण में है।",
+   "en": "Statement 1 is incorrect: the Gobi lies in southern Mongolia and northern China. Statement 2 is correct: the Rub' al Khali is mostly in Saudi Arabia and extends into Oman, the United Arab Emirates and Yemen. Statement 3 is correct: the Kyzylkum (\"red sand\") is mainly in Uzbekistan and Kazakhstan, with a small part in Turkmenistan, while the Karakum (\"black sand\") of Turkmenistan lies south of the Amu Darya."
+  }
+ },
+ {
+  "id": "WG-06-037",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए (दर्रा : वह देश जिसमें यह स्थित है या वे देश जिन्हें यह जोड़ता है):\n1. खैबर दर्रा : पाकिस्तान और अफगानिस्तान\n2. बोलन दर्रा : पाकिस्तान\n3. ब्रेनर दर्रा : ऑस्ट्रिया और इटली\n4. ग्रेट सेंट बर्नार्ड दर्रा : फ्रांस और स्पेन\n5. शिपका दर्रा : बुल्गारिया\nउपर्युक्त में से कौन-से युग्म सही सुमेलित हैं?",
+   "en": "Consider the following pairs (Pass : Country in which it lies or countries it links):\n1. Khyber Pass : Pakistan and Afghanistan\n2. Bolan Pass : Pakistan\n3. Brenner Pass : Austria and Italy\n4. Great St. Bernard Pass : France and Spain\n5. Shipka Pass : Bulgaria\nWhich of the pairs given above are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3, 4 और 5",
+    "en": "1, 3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 2, 3 और 5",
+    "en": "1, 2, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "युग्म 1, 2, 3 और 5 सही हैं: खैबर पाकिस्तान को अफगानिस्तान से जोड़ता है, बोलन बलूचिस्तान (पाकिस्तान) में है, ब्रेनर आल्प्स में ऑस्ट्रिया और इटली के बीच है और शिपका बुल्गारिया में बाल्कन पर्वत को पार करता है। युग्म 4 गलत है: ग्रेट सेंट बर्नार्ड दर्रा आल्प्स में स्विट्ज़रलैंड और इटली के बीच है।",
+   "en": "Pairs 1, 2, 3 and 5 are correct: the Khyber links Pakistan with Afghanistan, the Bolan is in Balochistan (Pakistan), the Brenner crosses the Alps between Austria and Italy, and the Shipka crosses the Balkan Mountains in Bulgaria. Pair 4 is wrong: the Great St. Bernard Pass crosses the Alps between Switzerland and Italy."
+  }
+ },
+ {
+  "id": "WG-06-038",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. फियॉर्ड समुद्र में डूबी हुई हिमनदीय घाटी है।\n2. रिया (Ria) समुद्र में डूबी हुई नदी घाटी है।\n3. फियॉर्ड नाइजीरिया और घाना के तट की विशेषता हैं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. A fjord is a glacial valley that has been drowned by the sea.\n2. A ria is a river valley that has been drowned by the sea.\n3. Fjords are typical of the coast of Nigeria and Ghana.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: फियॉर्ड गहरी और खड़े किनारों वाली खाड़ियाँ हैं, जैसे नॉर्वे में। कथन 2 सही है: रिया समुद्र की ओर चौड़ी और गहरी होती जाती है, जैसे उत्तर-पश्चिमी स्पेन में। कथन 3 गलत है: फियॉर्ड के लिए समुद्र तल तक अतीत का हिमनदन आवश्यक है, इसलिए ये नॉर्वे, दक्षिणी चिली, अलास्का और न्यूज़ीलैंड के दक्षिणी द्वीप जैसे उच्च अक्षांशीय तटों पर मिलते हैं, पश्चिमी अफ्रीका के उष्णकटिबंधीय तट पर नहीं।",
+   "en": "Statement 1 is correct: fjords are deep, steep-sided inlets, as in Norway. Statement 2 is correct: rias become wider and deeper towards the sea, as in north-western Spain. Statement 3 is incorrect: fjords need past glaciation down to sea level, so they occur on high-latitude coasts such as Norway, southern Chile, Alaska and the South Island of New Zealand, not on the tropical coast of West Africa."
+  }
+ },
+ {
+  "id": "WG-06-039",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए (स्थलरूप : विवरण):\n1. बरखान : अर्धचंद्राकार टीला, जिसके सींग पवन की दिशा में होते हैं\n2. सीफ : प्रचलित पवन के समकोण पर बना लंबा टीला\n3. यारडांग : पवन अपरदन से तराशा गया कटक\n4. लोएस : पवन द्वारा लाई गई महीन गाद का निक्षेप\nउपर्युक्त में से कौन-से युग्म सही सुमेलित हैं?",
+   "en": "Consider the following pairs (Landform : Description):\n1. Barchan : Crescent-shaped dune with horns pointing downwind\n2. Seif : Long dune formed at right angles to the prevailing wind\n3. Yardang : Ridge carved by wind erosion\n4. Loess : Deposit of fine wind-blown silt\nWhich of the pairs given above are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "युग्म 1, 3 और 4 सही हैं: बरखान के सींग पवन की दिशा में तेज़ी से आगे बढ़ते हैं, यारडांग बालू-युक्त पवन द्वारा कठोर-कोमल पट्टियों से काटे गए कटक हैं और लोएस स्रोत से दूर जमा महीन धूल है, जैसे उत्तरी चीन में। युग्म 2 गलत है: सीफ अनुदैर्ध्य टीला है, जो प्रचलित पवन के लगभग समानांतर होता है, जैसे अफ्रीका के सहारा में।",
+   "en": "Pairs 1, 3 and 4 are correct: the horns of a barchan advance faster in the direction of the wind, yardangs are streamlined ridges cut from softer and harder bands by sand-laden wind, and loess is fine dust laid down far from its source, as in northern China. Pair 2 is wrong: a seif is a longitudinal dune that lies roughly parallel to the prevailing wind, as in the Sahara of Africa."
+  }
+ },
+ {
+  "id": "WG-06-040",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. जलोढ़ पंख वहाँ बनते हैं जहाँ नदी समुद्र में मिलती है।\n2. गोखुर झील मुख्य धारा से कटकर अलग हुआ विसर्प (Meander) है।\n3. ग्रैंड कैन्यन का निर्माण मुख्यतः मिसिसिपी नदी ने किया है।\n4. प्राकृतिक तटबंध बाढ़ के समय जमा हुए अवसाद से बने ऊँचे किनारे हैं।\nउपर्युक्त में से कौन-से कथन सही नहीं हैं?",
+   "en": "Consider the following statements:\n1. Alluvial fans form where a river enters the sea.\n2. An ox-bow lake is a meander that has been cut off from the main channel.\n3. The Grand Canyon was carved mainly by the Mississippi River.\n4. Natural levees are raised banks built by sediment dropped during floods.\nWhich of the statements given above are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 गलत है: जलोढ़ पंख पर्वतपाद पर बनते हैं, जहाँ मैदान में पहुँचते ही नदी का वेग अचानक घट जाता है; समुद्र के मुहाने पर डेल्टा बनता है। कथन 2 सही है: नदी विसर्प की संकरी ग्रीवा को काट देती है और एक मुड़ी हुई झील छूट जाती है। कथन 3 गलत है: एरिज़ोना (USA) का ग्रैंड कैन्यन कोलोराडो नदी ने बनाया है। कथन 4 सही है: बाढ़ का जल मोटे अवसाद को सबसे पहले धारा के निकट गिराता है।",
+   "en": "Statement 1 is incorrect: alluvial fans form at the foot of hills, where a stream suddenly slows down on reaching the plain; deltas form at the sea. Statement 2 is correct: the river cuts through the narrow neck of a meander and leaves a curved lake. Statement 3 is incorrect: the Grand Canyon in Arizona (USA) was carved by the Colorado River. Statement 4 is correct: flood water drops its coarser load first, close to the channel."
+  }
+ },
+ {
+  "id": "WG-06-041",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. 1906 का सैन फ्रांसिस्को भूकंप नाज़्का प्लेट के क्षेपण से आया था।\n2. 2004 की हिंद महासागर सुनामी सुमात्रा तट के निकट आए भूकंप के बाद उठी थी।\n3. मार्च 2011 में जापान का भूकंप और सुनामी जापान गर्त के निकट आए थे।\n4. 1960 का वाल्दिविया भूकंप दक्षिणी चिली में आया था।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The San Francisco earthquake of 1906 was caused by the subduction of the Nazca Plate.\n2. The Indian Ocean tsunami of 2004 followed an earthquake off the coast of Sumatra.\n3. The earthquake and tsunami of March 2011 in Japan occurred near the Japan Trench.\n4. The Valdivia earthquake of 1960 struck southern Chile.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 गलत है: कैलिफोर्निया (USA) का 1906 का भूकंप सैन एंड्रियास भ्रंश पर हुई हलचल से आया था, जो रूपांतर भ्रंश है। कथन 2 सही है: दिसंबर 2004 में सुमात्रा (इंडोनेशिया) के निकट सुंडा क्षेपण क्षेत्र में खिसकाव हुआ था। कथन 3 सही है: होंशू के पूर्व में जापान गर्त पर प्रशांत प्लेट नीचे धँसती है। कथन 4 सही है: लगभग 9.5 परिमाण का 1960 का भूकंप दक्षिणी चिली में आया था, जहाँ नाज़्का प्लेट का क्षेपण होता है।",
+   "en": "Statement 1 is incorrect: the 1906 earthquake in California (USA) came from movement along the San Andreas Fault, which is a transform fault. Statement 2 is correct: the Sunda subduction zone off Sumatra (Indonesia) slipped in December 2004. Statement 3 is correct: the Pacific Plate sinks at the Japan Trench, east of Honshu. Statement 4 is correct: the 1960 earthquake, of about magnitude 9.5, occurred in southern Chile, where the Nazca Plate is subducted."
+  }
+ },
+ {
+  "id": "WG-06-042",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए (स्थान : स्थलरूप):\n1. क्रेटर लेक (USA) : गोखुर झील\n2. गुइलिन (चीन) : चूना पत्थर के मीनारनुमा कार्स्ट\n3. जायंट्स कॉज़वे (उत्तरी आयरलैंड) : बेसाल्ट के स्तंभ\n4. डोवर की श्वेत भृगु (इंग्लैंड) : ग्रेनाइट भृगु\n5. मॉन्यूमेंट वैली (USA) : मेसा और ब्यूट\nउपर्युक्त में से कौन-से युग्म सही सुमेलित नहीं हैं?",
+   "en": "Consider the following pairs (Place : Landform):\n1. Crater Lake (USA) : Ox-bow lake\n2. Guilin (China) : Limestone tower karst\n3. Giant's Causeway (Northern Ireland) : Basalt columns\n4. White Cliffs of Dover (England) : Granite cliffs\n5. Monument Valley (USA) : Mesas and buttes\nWhich of the pairs given above are NOT correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 4 और 5",
+    "en": "4 and 5 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "युग्म 1 गलत है: ओरेगन (USA) की क्रेटर लेक ज्वालामुखी काल्डेरा में भरी झील है। युग्म 2, 3 और 5 सही हैं: दक्षिणी चीन के गुइलिन में चूना पत्थर की मीनारें हैं, उत्तरी आयरलैंड (UK) के जायंट्स कॉज़वे में लावा के ठंडा होने से बने बेसाल्ट स्तंभ हैं और दक्षिण-पश्चिमी USA की मॉन्यूमेंट वैली में समतल शीर्ष वाली बलुआ पत्थर की पहाड़ियाँ हैं। युग्म 4 गलत है: इंग्लैंड (UK) की डोवर की श्वेत भृगु चॉक की बनी है, जो कोमल सफेद चूना पत्थर है।",
+   "en": "Pair 1 is wrong: Crater Lake in Oregon (USA) fills a volcanic caldera. Pairs 2, 3 and 5 are correct: Guilin in southern China has limestone towers, the Giant's Causeway in Northern Ireland (UK) has basalt columns formed by cooling lava, and Monument Valley in the south-western USA has flat-topped sandstone hills. Pair 4 is wrong: the White Cliffs of Dover in England (UK) are made of chalk, a soft white limestone."
+  }
+ },
+ {
+  "id": "WG-06-043",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. समुद्री मेहराब की छत गिरने से समुद्री स्तंभ (Stack) बनता है।\n2. टोम्बोलो वह रोधिका है जो किसी द्वीप को मुख्य भूमि से जोड़ती है।\n3. स्पिट कठोर चट्टान के तरंग अपरदन से बना स्थलरूप है।\n4. पीछे हटते भृगु (Cliff) के पाद पर तरंग-घर्षित मंच छूट जाता है।\n5. समुद्री भृगु मुख्यतः तरंग निक्षेपण से बनता है।\nउपर्युक्त में से कौन-से कथन सही नहीं हैं?",
+   "en": "Consider the following statements:\n1. A sea stack is formed when the roof of a sea arch collapses.\n2. A tombolo is a bar that joins an island to the mainland.\n3. A spit is a landform made by wave erosion of hard rock.\n4. A wave-cut platform is left at the foot of a retreating cliff.\n5. A sea cliff is formed mainly by wave deposition.\nWhich of the statements given above are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 3 और 5",
+    "en": "3 and 5 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1, 2 और 4 सही हैं: गुफाएँ मेहराब में और मेहराब स्तंभ में बदलते हैं, टोम्बोलो द्वीप को स्थल से जोड़ता है और भृगु के पीछे हटने से चट्टानी मंच छूटता है। कथन 3 गलत है: स्पिट तटीय अपवाह (Longshore drift) से जमा बालू या कंकड़ का कटक है, जिसका एक सिरा स्थल से जुड़ा होता है। कथन 5 गलत है: भृगु अपरदनात्मक स्थलरूप है, जो तरंगों द्वारा स्थल के आधार को काटने से बनता है।",
+   "en": "Statements 1, 2 and 4 are correct: caves grow into arches and arches into stacks, a tombolo ties an island to the land, and cliff retreat leaves a rock platform. Statement 3 is incorrect: a spit is a ridge of sand or shingle deposited by longshore drift, with one end attached to the land. Statement 5 is incorrect: a cliff is an erosional feature produced when waves undercut the base of the land."
+  }
+ },
+ {
+  "id": "WG-06-044",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए (स्थलीय गर्त : देश):\n1. कतारा गर्त : मिस्र\n2. तुरफान गर्त : मंगोलिया\n3. डानाकिल गर्त : इथियोपिया\nउपर्युक्त में से कौन-से युग्म सही सुमेलित हैं?",
+   "en": "Consider the following pairs (Land depression : Country):\n1. Qattara Depression : Egypt\n2. Turpan (Turfan) Depression : Mongolia\n3. Danakil Depression : Ethiopia\nWhich of the pairs given above are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "युग्म 1 सही है: कतारा गर्त उत्तर-पश्चिमी मिस्र के मरुस्थल में है। युग्म 2 गलत है: समुद्र तल से नीचे स्थित तुरफान गर्त उत्तर-पश्चिमी चीन के शिनजियांग में है। युग्म 3 सही है: अफार भ्रंश क्षेत्र का भाग डानाकिल गर्त उत्तर-पूर्वी इथियोपिया में है और इरिट्रिया की सीमा तक फैला है।",
+   "en": "Pair 1 is correct: the Qattara Depression is in the desert of north-western Egypt. Pair 2 is wrong: the Turpan Depression, which lies below sea level, is in Xinjiang in north-western China. Pair 3 is correct: the Danakil Depression, part of the Afar rift region, is in north-eastern Ethiopia and reaches the border of Eritrea."
+  }
+ },
+ {
+  "id": "WG-06-045",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. सर्क (Cirque) हिमनद घाटी के शीर्ष पर आरामकुर्सी के आकार का गर्त है।\n2. अरेत (Arete) दो पड़ोसी सर्कों के बीच का तीखा कटक है।\n3. ड्रमलिन ठोस चट्टान में हिमनदों द्वारा काटे गए गहरे गर्त हैं।\n4. आल्प्स का मैटरहॉर्न हिमनदीय शृंग (Horn) का उदाहरण है।\n5. घाटी हिमनद घाटियों को U-आकार की अनुप्रस्थ काट देते हैं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. A cirque is an armchair-shaped hollow at the head of a glacial valley.\n2. An arete is a sharp ridge between two neighbouring cirques.\n3. Drumlins are deep hollows cut by glaciers in solid rock.\n4. The Matterhorn in the Alps is an example of a glacial horn.\n5. Valley glaciers give valleys a U-shaped cross-section.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 3 और 5",
+    "en": "2, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 3, 4 और 5",
+    "en": "1, 3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2, 4 और 5",
+    "en": "1, 2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1, 2, 4 और 5 सही हैं: सर्क, अरेत, शृंग और U-आकार की घाटियाँ हिमनदीय अपरदन से बनती हैं और स्विट्ज़रलैंड-इटली सीमा का मैटरहॉर्न शृंग का प्रसिद्ध उदाहरण है। कथन 3 गलत है: ड्रमलिन हिमनदीय मलबे से बनी चिकनी अंडाकार पहाड़ियाँ हैं; इनके समूह से \"अंडों की टोकरी\" जैसा दृश्य बनता है, जैसे आयरलैंड में।",
+   "en": "Statements 1, 2, 4 and 5 are correct: cirques, aretes, horns and U-shaped valleys are all made by glacial erosion, and the Matterhorn on the Switzerland-Italy border is the classic horn. Statement 3 is incorrect: drumlins are smooth oval hills of glacial debris; groups of them give the \"basket of eggs\" scenery seen, for example, in Ireland."
+  }
+ },
+ {
+  "id": "WG-06-046",
+  "q": {
+   "hi": "निम्नलिखित पर्वत श्रेणियों पर विचार कीजिए:\n1. हिंदूकुश\n2. टॉरस\n3. कुनलुन\n4. तियान शान\n5. एपेनाइन\nउपर्युक्त में से कौन-सी श्रेणियाँ पामीर ग्रंथि (Pamir Knot) से निकलती हैं?",
+   "en": "Consider the following mountain ranges:\n1. Hindu Kush\n2. Taurus\n3. Kunlun\n4. Tien Shan\n5. Apennines\nWhich of the ranges given above radiate from the Pamir Knot?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 3, 4 और 5",
+    "en": "1, 3, 4 and 5 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "हिंदूकुश (अफगानिस्तान और पाकिस्तान), कुनलुन (चीन) और तियान शान (किर्गिज़स्तान और चीन) पामीर ग्रंथि से निकलते हैं, जो मुख्यतः ताजिकिस्तान में है; काराकोरम (जिसका एक भाग भारत के लद्दाख में है) भी यहीं से निकलता है। टॉरस पर्वत दक्षिणी तुर्किये में है और आर्मेनियाई ग्रंथि क्षेत्र से संबंधित है। एपेनाइन यूरोप के इटली में है।",
+   "en": "The Hindu Kush (Afghanistan and Pakistan), the Kunlun (China) and the Tien Shan (Kyrgyzstan and China) all spread out from the Pamir Knot, which lies mainly in Tajikistan; the Karakoram (which includes part of Ladakh in India) does so too. The Taurus Mountains are in southern Turkiye and belong to the Armenian Knot region. The Apennines are in Italy, in Europe."
+  }
+ },
+ {
+  "id": "WG-06-047",
+  "q": {
+   "hi": "पश्चिमी अफ्रीका के गिनी तट पर हरमट्टन को \"डॉक्टर\" क्यों कहा जाता है?",
+   "en": "Why is the Harmattan known as \"the Doctor\" on the Guinea coast of West Africa?"
+  },
+  "o": [
+   {
+    "hi": "यह भारी वर्षा लाकर सूखा समाप्त करती है",
+    "en": "It brings heavy rain that ends droughts"
+   },
+   {
+    "hi": "यह गर्म वायु लाकर बर्फ पिघलाती है",
+    "en": "It brings warm air that melts snow"
+   },
+   {
+    "hi": "इसकी शुष्क वायु उमस भरी गर्मी से राहत देती है",
+    "en": "Its dry air gives relief from the damp heat"
+   },
+   {
+    "hi": "यह समुद्र से औषधीय लवण लाती है",
+    "en": "It carries healing salts from the sea"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "हरमट्टन शुष्क, धूल भरी पवन है, जो उत्तरी गोलार्ध की सर्दियों में सहारा से घाना और नाइजीरिया जैसे देशों के गिनी तट की ओर चलती है। तट सामान्यतः गर्म और आर्द्र रहता है, इसलिए शुष्क वायु वाष्पीकरण बढ़ाकर ठंडक और स्वास्थ्यप्रद राहत देती है। स्थल से आने के कारण यह वर्षा नहीं लाती।",
+   "en": "The Harmattan is a dry, dusty wind that blows from the Sahara towards the Guinea coast, in countries such as Ghana and Nigeria, in the northern winter. The coast is usually hot and humid, so the dry air speeds up evaporation and feels cooler and healthier. It does not bring rain, because it comes from the land."
+  }
+ },
+ {
+  "id": "WG-06-048",
+  "q": {
+   "hi": "तंजानिया का नगोरोंगोरो (Ngorongoro) किस स्थलरूप का प्रसिद्ध उदाहरण है?",
+   "en": "Ngorongoro in Tanzania is a well-known example of which landform?"
+  },
+  "o": [
+   {
+    "hi": "पोल्जे (Polje)",
+    "en": "Polje"
+   },
+   {
+    "hi": "सर्क",
+    "en": "Cirque"
+   },
+   {
+    "hi": "उल्कापिंड क्रेटर",
+    "en": "Meteorite crater"
+   },
+   {
+    "hi": "काल्डेरा",
+    "en": "Caldera"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "पूर्वी अफ्रीका के उत्तरी तंजानिया में स्थित नगोरोंगोरो एक विशाल ज्वालामुखी काल्डेरा है। उद्गार के बाद नीचे का मैग्मा भंडार खाली होने पर ज्वालामुखी का शीर्ष धँसने से काल्डेरा बनता है। सर्क हिमनद से, पोल्जे चूना पत्थर के घुलने से और उल्कापिंड क्रेटर टक्कर से बनता है।",
+   "en": "Ngorongoro, in northern Tanzania in East Africa, is a large volcanic caldera. A caldera forms when the top of a volcano collapses after the magma below it has been emptied by eruption. A cirque is made by glaciers, a polje by the solution of limestone, and a meteorite crater by impact."
+  }
+ },
+ {
+  "id": "WG-06-049",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए (अंतर्वेधी आकृति : विवरण):\n1. बैथोलिथ : अत्यंत विशाल, गहराई में स्थित आग्नेय पिंड\n2. सिल : शैल परतों को काटती ऊर्ध्वाधर चादर\n3. डाइक : शैल परतों के बीच क्षैतिज चादर\n4. लैकोलिथ : समतल आधार वाला गुंबदाकार पिंड\n5. लैपोलिथ : ऊपर की ओर अवतल, तश्तरीनुमा पिंड\nउपर्युक्त में से कौन-से युग्म सही सुमेलित नहीं हैं?",
+   "en": "Consider the following pairs (Intrusive form : Description):\n1. Batholith : Very large deep-seated igneous mass\n2. Sill : Vertical sheet cutting across rock layers\n3. Dyke : Horizontal sheet lying between rock layers\n4. Laccolith : Dome-shaped body with a flat base\n5. Lopolith : Saucer-shaped body, concave upward\nWhich of the pairs given above are NOT correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 2 और 5",
+    "en": "2 and 5 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "युग्म 1, 4 और 5 सही हैं: बैथोलिथ बड़ी पर्वत श्रेणियों का केंद्रीय भाग बनाते हैं, जैसे USA के सिएरा नेवादा में; लैकोलिथ अपने ऊपर की परतों को गुंबद की तरह उठा देता है और लैपोलिथ तश्तरी की तरह नीचे धँसा होता है। युग्म 2 और 3 आपस में बदल दिए गए हैं: सिल शैल परतों के समानांतर लगभग क्षैतिज चादर है और डाइक उन्हें काटने वाली दीवार जैसी चादर है।",
+   "en": "Pairs 1, 4 and 5 are correct: batholiths form the cores of great ranges, as in the Sierra Nevada of the USA; a laccolith arches up the layers above it, and a lopolith sags like a saucer. Pairs 2 and 3 are interchanged: a sill is a nearly horizontal sheet parallel to the rock layers, and a dyke is a wall-like sheet that cuts across them."
+  }
+ },
+ {
+  "id": "WG-06-050",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए (पर्वत : देश):\n1. ड्रेकेन्सबर्ग : दक्षिण अफ्रीका और लेसोथो\n2. एटलस पर्वत : मोरक्को, अल्जीरिया और ट्यूनीशिया\n3. रुवेनज़ोरी : युगांडा और कांगो लोकतांत्रिक गणराज्य\n4. तिबेस्ती पर्वत : केन्या और तंजानिया\nउपर्युक्त में से कौन-से युग्म सही सुमेलित हैं?",
+   "en": "Consider the following pairs (Mountains : Countries):\n1. Drakensberg : South Africa and Lesotho\n2. Atlas Mountains : Morocco, Algeria and Tunisia\n3. Rwenzori (Ruwenzori) : Uganda and DR Congo\n4. Tibesti Mountains : Kenya and Tanzania\nWhich of the pairs given above are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "युग्म 1, 2 और 3 सही हैं: ड्रेकेन्सबर्ग दक्षिणी अफ्रीका का ऊँचा पूर्वी कगार है, एटलस उत्तर-पश्चिमी अफ्रीका के नवीन वलित पर्वत हैं और रुवेनज़ोरी युगांडा-कांगो लोकतांत्रिक गणराज्य की सीमा पर ऊपर उठा हुआ खंड है। युग्म 4 गलत है: तिबेस्ती पर्वत सहारा में, मुख्यतः उत्तरी चाड में है और इसका छोटा भाग लीबिया में है।",
+   "en": "Pairs 1, 2 and 3 are correct: the Drakensberg is the high eastern escarpment of southern Africa, the Atlas are young folds in north-western Africa, and the Rwenzori is an uplifted block on the Uganda-DR Congo border. Pair 4 is wrong: the Tibesti Mountains are in the Sahara, mainly in northern Chad with a small part in Libya."
+  }
+ }
+]

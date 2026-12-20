@@ -1,0 +1,62 @@
+[
+ {
+  "key": "solar-system",
+  "hi": "सौरमंडल एवं ग्रह",
+  "en": "Solar System and Planets"
+ },
+ {
+  "key": "sun-earth-moon",
+  "hi": "सूर्य, पृथ्वी एवं चंद्रमा",
+  "en": "Sun, Earth and Moon"
+ },
+ {
+  "key": "asia",
+  "hi": "एशिया",
+  "en": "Asia"
+ },
+ {
+  "key": "africa",
+  "hi": "अफ्रीका",
+  "en": "Africa"
+ },
+ {
+  "key": "europe",
+  "hi": "यूरोप",
+  "en": "Europe"
+ },
+ {
+  "key": "americas",
+  "hi": "उत्तर एवं दक्षिण अमेरिका",
+  "en": "North and South America"
+ },
+ {
+  "key": "australia-antarctica",
+  "hi": "ऑस्ट्रेलिया, ओशिनिया एवं अंटार्कटिका",
+  "en": "Australia, Oceania and Antarctica"
+ },
+ {
+  "key": "mountains-deserts",
+  "hi": "पर्वत, पठार, मरुस्थल एवं स्थलरूप",
+  "en": "Mountains, Plateaus, Deserts and Landforms"
+ },
+ {
+  "key": "rivers-lakes-seas",
+  "hi": "नदियाँ, झीलें, समुद्र एवं जलडमरूमध्य",
+  "en": "Rivers, Lakes, Seas and Straits"
+ },
+ {
+  "key": "industries-minerals",
+  "hi": "उद्योग, खनिज एवं कृषि",
+  "en": "Industries, Minerals and Agriculture"
+ },
+ {
+  "key": "tribes",
+  "hi": "विश्व की जनजातियाँ",
+  "en": "Tribes of the World"
+ },
+ {
+  "key": "famous-places",
+  "hi": "प्रसिद्ध स्थान एवं भौगोलिक उपनाम",
+  "en": "Famous Places and Geographical Nicknames"
+ }
+]

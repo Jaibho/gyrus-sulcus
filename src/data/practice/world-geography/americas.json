@@ -1,0 +1,1502 @@
+[
+ {
+  "id": "WG-04-001",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. मेक्सिको की स्थलीय सीमाएँ संयुक्त राज्य अमेरिका, ग्वाटेमाला और बेलीज से लगती हैं।\n2. होंडुरास मेक्सिको की दक्षिणी सीमा को स्पर्श करता है।\n3. कर्क रेखा मेक्सिको से होकर गुजरती है।\n4. मेक्सिको का तट प्रशांत महासागर तथा मेक्सिको की खाड़ी दोनों पर है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Mexico shares land borders with the USA, Guatemala and Belize.\n2. Honduras touches the southern border of Mexico.\n3. The Tropic of Cancer passes through Mexico.\n4. Mexico has a coast on the Pacific Ocean as well as on the Gulf of Mexico.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1, 3 और 4 सही हैं: उत्तर अमेरिका का देश मेक्सिको उत्तर में संयुक्त राज्य अमेरिका तथा दक्षिण-पूर्व में ग्वाटेमाला और बेलीज से लगता है, कर्क रेखा इससे गुजरती है और इसके तट दोनों ओर हैं। कथन 2 गलत है: होंडुरास मध्य अमेरिका में ग्वाटेमाला से आगे दक्षिण में है और मेक्सिको को स्पर्श नहीं करता।",
+   "en": "Statements 1, 3 and 4 are correct: Mexico, in North America, touches the USA in the north and Guatemala and Belize in the south-east, is crossed by the Tropic of Cancer, and has coasts on both sides. Statement 2 is incorrect: Honduras lies farther south in Central America, beyond Guatemala, and does not touch Mexico."
+  }
+ },
+ {
+  "id": "WG-04-002",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n(देश : राजधानी)\n1. होंडुरास : तेगुसिगाल्पा (Tegucigalpa)\n2. निकारागुआ : सैन जोस (San José)\n3. अल साल्वाडोर : सैन साल्वाडोर\n4. कोस्टा रिका : मानागुआ (Managua)\n5. बेलीज : बेलमोपान (Belmopan)\nउपर्युक्त में से कौन-से युग्म सही सुमेलित हैं?",
+   "en": "Consider the following pairs:\n(Country : Capital)\n1. Honduras : Tegucigalpa\n2. Nicaragua : San José\n3. El Salvador : San Salvador\n4. Costa Rica : Managua\n5. Belize : Belmopan\nWhich of the pairs given above are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3 और 5",
+    "en": "1, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 3, 4 और 5",
+    "en": "1, 3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "युग्म 1, 3 और 5 सही हैं। युग्म 2 और 4 गलत हैं क्योंकि दोनों राजधानियाँ आपस में बदल दी गई हैं: मानागुआ निकारागुआ की तथा सैन जोस कोस्टा रिका की राजधानी है। ये पाँचों देश मध्य अमेरिका में हैं।",
+   "en": "Pairs 1, 3 and 5 are correct. Pairs 2 and 4 are wrong because the two capitals are interchanged: Managua is the capital of Nicaragua and San José is the capital of Costa Rica. All five countries lie in Central America."
+  }
+ },
+ {
+  "id": "WG-04-003",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. अल साल्वाडोर मध्य अमेरिका का एकमात्र देश है जिसका कैरेबियन सागर पर तट नहीं है।\n2. बेलीज मध्य अमेरिका का एकमात्र देश है जिसका प्रशांत महासागर पर तट नहीं है।\n3. ग्वाटेमाला का तट केवल प्रशांत महासागर पर है।\n4. मध्य अमेरिका का कोई भी देश स्थलरुद्ध (Landlocked) नहीं है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. El Salvador is the only Central American country without a coast on the Caribbean Sea.\n2. Belize is the only Central American country without a coast on the Pacific Ocean.\n3. Guatemala has a coast only on the Pacific Ocean.\n4. No country of Central America is landlocked.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1, 2 और 4 सही हैं: अल साल्वाडोर केवल प्रशांत महासागर पर तथा बेलीज केवल कैरेबियन सागर पर खुलता है और मध्य अमेरिका के सातों देशों के पास समुद्र तट है। कथन 3 गलत है: ग्वाटेमाला का प्रशांत तट लंबा है, किंतु कैरेबियन की ओर भी उसका छोटा-सा तट है।",
+   "en": "Statements 1, 2 and 4 are correct: El Salvador opens only to the Pacific, Belize only to the Caribbean, and every one of the seven Central American countries has a sea coast. Statement 3 is incorrect: Guatemala has a long Pacific coast and also a short coast on the Caribbean side."
+  }
+ },
+ {
+  "id": "WG-04-004",
+  "q": {
+   "hi": "मध्य अमेरिका के देशों का उत्तर-पश्चिम से दक्षिण-पूर्व की ओर सही क्रम निम्नलिखित में से कौन-सा है?",
+   "en": "Which of the following is the correct order of Central American countries from north-west to south-east?"
+  },
+  "o": [
+   {
+    "hi": "ग्वाटेमाला – निकारागुआ – होंडुरास – पनामा – कोस्टा रिका",
+    "en": "Guatemala – Nicaragua – Honduras – Panama – Costa Rica"
+   },
+   {
+    "hi": "होंडुरास – ग्वाटेमाला – कोस्टा रिका – निकारागुआ – पनामा",
+    "en": "Honduras – Guatemala – Costa Rica – Nicaragua – Panama"
+   },
+   {
+    "hi": "ग्वाटेमाला – होंडुरास – कोस्टा रिका – निकारागुआ – पनामा",
+    "en": "Guatemala – Honduras – Costa Rica – Nicaragua – Panama"
+   },
+   {
+    "hi": "ग्वाटेमाला – होंडुरास – निकारागुआ – कोस्टा रिका – पनामा",
+    "en": "Guatemala – Honduras – Nicaragua – Costa Rica – Panama"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "उत्तर-पश्चिम में ग्वाटेमाला मेक्सिको से लगा है। उसके बाद होंडुरास, निकारागुआ और कोस्टा रिका आते हैं तथा अंत में पनामा है, जो दक्षिण अमेरिका के कोलंबिया से लगता है। अल साल्वाडोर प्रशांत तट की ओर ग्वाटेमाला और होंडुरास के पास है।",
+   "en": "Guatemala adjoins Mexico in the north-west. After it come Honduras, Nicaragua and Costa Rica, and last is Panama, which adjoins Colombia in South America. El Salvador lies on the Pacific side beside Guatemala and Honduras."
+  }
+ },
+ {
+  "id": "WG-04-005",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. पनामा की स्थलीय सीमाएँ कोस्टा रिका और कोलंबिया से लगती हैं।\n2. डेरियन गैप (Darién Gap) पनामा और कोस्टा रिका की सीमा पर है।\n3. पनामा स्थलसंधि (Isthmus) मोटे तौर पर पूर्व-पश्चिम दिशा में फैली है, इसलिए इसके उत्तर में कैरेबियन सागर और दक्षिण में प्रशांत महासागर है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Panama shares land borders with Costa Rica and Colombia.\n2. The Darién Gap lies on the border between Panama and Costa Rica.\n3. The Isthmus of Panama runs broadly east–west, so the Caribbean Sea lies to its north and the Pacific Ocean to its south.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: मध्य अमेरिका के देश पनामा के पश्चिम में कोस्टा रिका और पूर्व में दक्षिण अमेरिका का कोलंबिया है। कथन 2 गलत है: सड़क-विहीन, वनाच्छादित और दलदली डेरियन गैप पनामा–कोलंबिया सीमा पर है। कथन 3 सही है: यह सँकरा स्थल-सेतु मोटे तौर पर पूर्व-पश्चिम दिशा में फैला है।",
+   "en": "Statement 1 is correct: Panama, in Central America, has Costa Rica to its west and Colombia of South America to its east. Statement 2 is incorrect: the roadless, forested and swampy Darién Gap lies on the Panama–Colombia border. Statement 3 is correct: the narrow land bridge bends like a flat S and runs broadly east–west."
+  }
+ },
+ {
+  "id": "WG-04-006",
+  "q": {
+   "hi": "निम्नलिखित द्वीपों पर विचार कीजिए:\n1. क्यूबा\n2. जमैका\n3. बारबाडोस\n4. प्यूर्टो रिको\n5. ग्रेनाडा\nउपर्युक्त में से कौन-से कैरेबियन के वृहत् एंटिलीज (Greater Antilles) समूह में आते हैं?",
+   "en": "Consider the following islands:\n1. Cuba\n2. Jamaica\n3. Barbados\n4. Puerto Rico\n5. Grenada\nWhich of the above belong to the Greater Antilles group of the Caribbean?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2, 4 और 5",
+    "en": "1, 2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 3, 4 और 5",
+    "en": "3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "क्यूबा, जमैका और प्यूर्टो रिको, हिस्पानियोला के साथ, वृहत् एंटिलीज में आते हैं। बारबाडोस और ग्रेनाडा पूर्वी कैरेबियन के छोटे द्वीप हैं और लघु एंटिलीज (Lesser Antilles) में गिने जाते हैं। एंटिलीज द्वीप कैरेबियन सागर क्षेत्र में हैं और उत्तर अमेरिका में गिने जाते हैं।",
+   "en": "Cuba, Jamaica and Puerto Rico belong to the Greater Antilles, together with Hispaniola. Barbados and Grenada are small islands in the eastern Caribbean and are counted in the Lesser Antilles. The Antilles lie in and around the Caribbean Sea and are counted in North America."
+  }
+ },
+ {
+  "id": "WG-04-007",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. हिस्पानियोला द्वीप हैती और डोमिनिकन गणराज्य के बीच बँटा है।\n2. हैती इस द्वीप के पश्चिमी भाग में है।\n3. सैंटो डोमिंगो हैती की राजधानी है।\n4. डोमिनिकन गणराज्य की राजभाषा स्पेनिश है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The island of Hispaniola is divided between Haiti and the Dominican Republic.\n2. Haiti occupies the western part of the island.\n3. Santo Domingo is the capital of Haiti.\n4. Spanish is the official language of the Dominican Republic.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "सभी चार",
+    "en": "All four"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1, 2 और 4 सही हैं: कैरेबियन के हिस्पानियोला द्वीप के पश्चिम में हैती और पूर्व में स्पेनिश-भाषी डोमिनिकन गणराज्य है। कथन 3 गलत है: हैती की राजधानी पोर्ट-ओ-प्रिंस (Port-au-Prince) है, जबकि सैंटो डोमिंगो डोमिनिकन गणराज्य की राजधानी है। अतः तीन कथन सही हैं।",
+   "en": "Statements 1, 2 and 4 are correct: Hispaniola in the Caribbean has Haiti in the west and the Spanish-speaking Dominican Republic in the east. Statement 3 is incorrect: the capital of Haiti is Port-au-Prince, while Santo Domingo is the capital of the Dominican Republic. So three statements are correct."
+  }
+ },
+ {
+  "id": "WG-04-008",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n(देश : राजधानी)\n1. बहामास : ब्रिजटाउन (Bridgetown)\n2. जमैका : किंग्स्टन\n3. बारबाडोस : नासाउ (Nassau)\n4. त्रिनिदाद एवं टोबैगो : पोर्ट ऑफ स्पेन\nउपर्युक्त में से कौन-से युग्म सही सुमेलित नहीं हैं?",
+   "en": "Consider the following pairs:\n(Country : Capital)\n1. Bahamas : Bridgetown\n2. Jamaica : Kingston\n3. Barbados : Nassau\n4. Trinidad and Tobago : Port of Spain\nWhich of the pairs given above are NOT correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "युग्म 1 और 3 गलत हैं क्योंकि राजधानियाँ आपस में बदल दी गई हैं: नासाउ बहामास की और ब्रिजटाउन बारबाडोस की राजधानी है। युग्म 2 और 4 सही हैं: किंग्स्टन जमैका की तथा पोर्ट ऑफ स्पेन त्रिनिदाद एवं टोबैगो की राजधानी है। ये चारों कैरेबियन क्षेत्र के द्वीपीय देश हैं।",
+   "en": "Pairs 1 and 3 are wrong because the capitals are interchanged: Nassau is the capital of the Bahamas and Bridgetown is the capital of Barbados. Pairs 2 and 4 are correct: Kingston is the capital of Jamaica and Port of Spain that of Trinidad and Tobago. All four are island countries of the Caribbean region."
+  }
+ },
+ {
+  "id": "WG-04-009",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n(कनाडा का प्रांत : राजधानी)\n1. ओंटारियो : टोरंटो\n2. ब्रिटिश कोलंबिया : वैंकूवर\n3. अल्बर्टा : कैलगरी\n4. मैनिटोबा : विनिपेग\n5. क्यूबेक : मॉन्ट्रियल\nउपर्युक्त में से कौन-से युग्म सही सुमेलित हैं?",
+   "en": "Consider the following pairs:\n(Province of Canada : Capital)\n1. Ontario : Toronto\n2. British Columbia : Vancouver\n3. Alberta : Calgary\n4. Manitoba : Winnipeg\n5. Quebec : Montreal\nWhich of the pairs given above are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 5",
+    "en": "2, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 4 और 5",
+    "en": "1, 4 and 5 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "युग्म 1 और 4 सही हैं। युग्म 2 गलत है: ब्रिटिश कोलंबिया की राजधानी विक्टोरिया है। युग्म 3 गलत है: अल्बर्टा की राजधानी एडमंटन है। युग्म 5 गलत है: क्यूबेक प्रांत की राजधानी क्यूबेक सिटी है; वैंकूवर, कैलगरी और मॉन्ट्रियल अपने प्रांतों के सबसे बड़े नगर हैं, राजधानी नहीं। ये सभी कनाडा में हैं।",
+   "en": "Pairs 1 and 4 are correct. Pair 2 is wrong: the capital of British Columbia is Victoria. Pair 3 is wrong: the capital of Alberta is Edmonton. Pair 5 is wrong: the capital of Quebec province is Quebec City; Vancouver, Calgary and Montreal are the largest cities of their provinces, not the capitals. All are in Canada."
+  }
+ },
+ {
+  "id": "WG-04-010",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. कनाडियन शील्ड मुख्यतः अति प्राचीन कैम्ब्रियन-पूर्व (Precambrian) रवेदार शैलों से बना है।\n2. यह हडसन की खाड़ी को घोड़े की नाल के आकार में घेरे हुए है।\n3. यह गहरी, उपजाऊ मिट्टी से ढका है और कनाडा की मुख्य गेहूँ पेटी है।\n4. हिमचादरों द्वारा किए गए अपरदन से यहाँ बड़ी संख्या में झीलें बनी हैं।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements:\n1. The Canadian Shield is made mainly of very old Precambrian crystalline rocks.\n2. It surrounds Hudson Bay in the shape of a horseshoe.\n3. It is covered with deep, fertile soil and is the main wheat belt of Canada.\n4. Erosion by ice sheets has left a large number of lakes in it.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 3 सही नहीं है: हिमचादरों ने शील्ड की अधिकांश मिट्टी खुरच दी, इसलिए यहाँ मिट्टी पतली और अनुपजाऊ है; कनाडा की गेहूँ पेटी इसके दक्षिण-पश्चिम में प्रेयरी क्षेत्र में है। कथन 1, 2 और 4 सही हैं: शील्ड हडसन की खाड़ी के चारों ओर कैम्ब्रियन-पूर्व शैलों का प्राचीन, घिसा हुआ भूखंड है जिसमें अनेक हिमानी झीलें हैं।",
+   "en": "Statement 3 is not correct: ice sheets scraped most of the soil away from the Shield, so its soils are thin and poor; the wheat belt of Canada lies in the Prairies to the south-west of it. Statements 1, 2 and 4 are correct: the Shield is an old, worn-down block of Precambrian rock around Hudson Bay, dotted with glacial lakes."
+  }
+ },
+ {
+  "id": "WG-04-011",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. उत्तर अमेरिका के वृहत् मैदान (Great Plains) रॉकी पर्वत के ठीक पूर्व में स्थित हैं।\n2. इनका ढाल पश्चिम से पूर्व की ओर मंद है।\n3. इन पर वर्षा पूर्व से पश्चिम की ओर बढ़ती जाती है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The Great Plains of North America lie immediately to the east of the Rocky Mountains.\n2. They slope gently down from west to east.\n3. The rainfall over them increases from east to west.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 और 2 सही हैं: संयुक्त राज्य अमेरिका और कनाडा के वृहत् मैदान रॉकी पर्वत के पाद से आरंभ होते हैं और पूर्व की ओर नीचे होते जाते हैं। कथन 3 गलत है: वर्षा पूर्व से पश्चिम की ओर घटती है, क्योंकि पश्चिमी भाग मेक्सिको की खाड़ी की आर्द्र वायु से दूर और रॉकी पर्वत की वृष्टि-छाया में है।",
+   "en": "Statements 1 and 2 are correct: the Great Plains of the USA and Canada begin at the foot of the Rockies and become lower towards the east. Statement 3 is incorrect: rainfall decreases from east to west, because the west is farther from the moist air of the Gulf of Mexico and lies in the rain shadow of the Rockies."
+  }
+ },
+ {
+  "id": "WG-04-012",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. प्रेयरी उत्तर अमेरिका के आंतरिक भाग के शीतोष्ण घास के मैदान हैं।\n2. कनाडा के तीन प्रेयरी प्रांत ओंटारियो, क्यूबेक और मैनिटोबा हैं।\n3. प्रेयरी के बड़े भागों में ह्यूमस से समृद्ध गहरे रंग की मिट्टी पाई जाती है।\n4. समुद्री प्रभाव के कारण प्रेयरी में वार्षिक तापांतर कम रहता है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements:\n1. The Prairies are the temperate grasslands of the interior of North America.\n2. The three Prairie Provinces of Canada are Ontario, Quebec and Manitoba.\n3. Large parts of the Prairies have dark soils rich in humus.\n4. Being under the influence of the sea, the Prairies have a small annual range of temperature.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 2 सही नहीं है: कनाडा के प्रेयरी प्रांत अल्बर्टा, सस्केचेवान और मैनिटोबा हैं। कथन 4 सही नहीं है: प्रेयरी महाद्वीप के आंतरिक भाग में हैं, इसलिए ग्रीष्म ऋतु गर्म, शीत ऋतु अत्यंत ठंडी और वार्षिक तापांतर अधिक होता है। कथन 1 और 3 सही हैं: संयुक्त राज्य अमेरिका और कनाडा के इन शीतोष्ण घास के मैदानों में ह्यूमस-युक्त गहरे रंग की मिट्टी है।",
+   "en": "Statement 2 is not correct: the Prairie Provinces of Canada are Alberta, Saskatchewan and Manitoba. Statement 4 is not correct: the Prairies lie deep inside the continent, so summers are warm, winters very cold and the annual range is large. Statements 1 and 3 are correct: these temperate grasslands of the USA and Canada have dark, humus-rich soils."
+  }
+ },
+ {
+  "id": "WG-04-013",
+  "q": {
+   "hi": "संयुक्त राज्य अमेरिका के निम्नलिखित राज्यों पर विचार कीजिए:\n1. कैलिफोर्निया\n2. नेवादा\n3. एरिजोना\n4. न्यू मेक्सिको\n5. टेक्सास\nउपर्युक्त में से कौन-से राज्य मेक्सिको के साथ सीमा साझा करते हैं?",
+   "en": "Consider the following states of the USA:\n1. California\n2. Nevada\n3. Arizona\n4. New Mexico\n5. Texas\nWhich of the states given above share a border with Mexico?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2, 4 और 5",
+    "en": "1, 2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 3, 4 और 5",
+    "en": "1, 3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2, 3 और 5",
+    "en": "1, 2, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 3, 4 और 5",
+    "en": "3, 4 and 5 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "संयुक्त राज्य अमेरिका के चार राज्य मेक्सिको को स्पर्श करते हैं; पश्चिम से पूर्व की ओर ये कैलिफोर्निया, एरिजोना, न्यू मेक्सिको और टेक्सास हैं। नेवादा दक्षिणी कैलिफोर्निया और एरिजोना के उत्तर में है तथा मेक्सिको की सीमा तक नहीं पहुँचता। ये पाँचों उत्तर अमेरिका में संयुक्त राज्य अमेरिका के राज्य हैं।",
+   "en": "Four US states touch Mexico; from west to east they are California, Arizona, New Mexico and Texas. Nevada lies north of southern California and Arizona and does not reach the Mexican border. All five are states of the USA in North America."
+  }
+ },
+ {
+  "id": "WG-04-014",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n(नगर : संयुक्त राज्य अमेरिका का राज्य)\n1. शिकागो : इलिनॉय (Illinois)\n2. ह्यूस्टन : लुइसियाना\n3. सिएटल : ओरेगन\n4. मियामी : फ्लोरिडा\nउपर्युक्त में से कितने युग्म सही सुमेलित हैं?",
+   "en": "Consider the following pairs:\n(City : State of the USA)\n1. Chicago : Illinois\n2. Houston : Louisiana\n3. Seattle : Oregon\n4. Miami : Florida\nHow many of the above pairs are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "सभी चार",
+    "en": "All four"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "युग्म 1 और 4 सही हैं: शिकागो इलिनॉय में और मियामी फ्लोरिडा में है। युग्म 2 गलत है: ह्यूस्टन टेक्सास में है। युग्म 3 गलत है: सिएटल प्रशांत तटीय वाशिंगटन राज्य में है। अतः दो युग्म सही हैं; ये सभी नगर संयुक्त राज्य अमेरिका में हैं।",
+   "en": "Pairs 1 and 4 are correct: Chicago is in Illinois and Miami is in Florida. Pair 2 is wrong: Houston is in Texas. Pair 3 is wrong: Seattle is in the state of Washington on the Pacific side. So two pairs are correct; all these cities are in the USA."
+  }
+ },
+ {
+  "id": "WG-04-015",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n(क्षेत्र : जलवायु)\n1. कैलिफोर्निया का मध्य तट : भूमध्यसागरीय जलवायु\n2. दक्षिण-पूर्वी संयुक्त राज्य अमेरिका : आर्द्र उपोष्ण जलवायु\n3. ब्रिटिश कोलंबिया का तट : उष्ण मरुस्थलीय जलवायु\n4. अलास्का का उत्तरी तट : टुंड्रा जलवायु\n5. दक्षिण-पश्चिमी एरिजोना : उष्ण मरुस्थलीय जलवायु\nउपर्युक्त में से कौन-से युग्म सही सुमेलित हैं?",
+   "en": "Consider the following pairs:\n(Region : Climate)\n1. Central coast of California : Mediterranean climate\n2. South-eastern USA : Humid subtropical climate\n3. Coast of British Columbia : Hot desert climate\n4. Northern coast of Alaska : Tundra climate\n5. South-western Arizona : Hot desert climate\nWhich of the pairs given above are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3, 4 और 5",
+    "en": "1, 3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2, 3 और 5",
+    "en": "1, 2, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2, 4 और 5",
+    "en": "1, 2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "युग्म 1, 2, 4 और 5 सही हैं; ये सभी क्षेत्र संयुक्त राज्य अमेरिका में हैं। युग्म 3 गलत है: कनाडा के ब्रिटिश कोलंबिया के तट पर मृदु और वर्षायुक्त पश्चिमी तटीय सागरीय जलवायु है, क्योंकि पछुआ पवनें प्रशांत महासागर से वर्ष भर, विशेषकर शीत ऋतु में, नमी लाती हैं।",
+   "en": "Pairs 1, 2, 4 and 5 are correct; these areas are all in the USA. Pair 3 is wrong: the coast of British Columbia in Canada has a mild, rainy marine west coast climate because westerly winds bring moisture from the Pacific Ocean throughout the year, most of all in winter."
+  }
+ },
+ {
+  "id": "WG-04-016",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. कनाडा का भू-भाग अलास्का को संयुक्त राज्य अमेरिका के मुख्य राज्य-समूह से अलग करता है।\n2. हवाई अटलांटिक महासागर में स्थित द्वीप समूह है।\n3. एंकोरेज (Anchorage) अलास्का की राजधानी है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. Canadian territory separates Alaska from the main block of the states of the USA.\n2. Hawaii is a group of islands in the Atlantic Ocean.\n3. Anchorage is the capital of Alaska.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: अलास्का और संयुक्त राज्य अमेरिका के अन्य मुख्यभूमि राज्यों के बीच कनाडा है। कथन 2 गलत है: संयुक्त राज्य अमेरिका का राज्य हवाई प्रशांत महासागर में है। कथन 3 गलत है: अलास्का की राजधानी जूनो (Juneau) है, जबकि एंकोरेज उसका सबसे बड़ा नगर है।",
+   "en": "Statement 1 is correct: Canada lies between Alaska and the other mainland states of the USA. Statement 2 is incorrect: Hawaii, a state of the USA, lies in the Pacific Ocean. Statement 3 is incorrect: the capital of Alaska is Juneau, while Anchorage is its largest city."
+  }
+ },
+ {
+  "id": "WG-04-017",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n(कैरेबियन द्वीप : संबद्ध देश)\n1. प्यूर्टो रिको : संयुक्त राज्य अमेरिका\n2. मार्टिनिक (Martinique) : यूनाइटेड किंगडम\n3. ग्वाडेलोप (Guadeloupe) : फ्रांस\n4. कुरासाओ (Curaçao) : नीदरलैंड\n5. केमैन द्वीप : यूनाइटेड किंगडम\nउपर्युक्त में से कौन-से युग्म सही सुमेलित हैं?",
+   "en": "Consider the following pairs:\n(Caribbean island(s) : Country to which it is linked)\n1. Puerto Rico : USA\n2. Martinique : United Kingdom\n3. Guadeloupe : France\n4. Curaçao : Netherlands\n5. Cayman Islands : United Kingdom\nWhich of the pairs given above are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3, 4 और 5",
+    "en": "1, 3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2, 3 और 5",
+    "en": "1, 2, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 3, 4 और 5",
+    "en": "3, 4 and 5 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "युग्म 1, 3, 4 और 5 सही हैं: प्यूर्टो रिको संयुक्त राज्य अमेरिका का क्षेत्र है, ग्वाडेलोप फ्रांस का है, कुरासाओ नीदरलैंड राजशाही का भाग है और केमैन द्वीप ब्रिटेन का समुद्रपारीय क्षेत्र है। युग्म 2 गलत है: मार्टिनिक फ्रांस का है। ये सभी कैरेबियन द्वीप हैं।",
+   "en": "Pairs 1, 3, 4 and 5 are correct: Puerto Rico is a territory of the USA, Guadeloupe belongs to France, Curaçao is part of the Kingdom of the Netherlands and the Cayman Islands are a British overseas territory. Pair 2 is wrong: Martinique belongs to France. All are Caribbean islands."
+  }
+ },
+ {
+  "id": "WG-04-018",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. भौगोलिक दृष्टि से ग्रीनलैंड उत्तर अमेरिका का भाग माना जाता है।\n2. यह डेनमार्क राजशाही का एक स्वशासी क्षेत्र है।\n3. नूक (Nuuk) इसकी राजधानी है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Geographically, Greenland is counted as a part of North America.\n2. It is a self-governing territory of the Kingdom of Denmark.\n3. Nuuk is its capital.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "तीनों कथन सही हैं। ग्रीनलैंड कनाडा के निकट उत्तर अमेरिका की ओर स्थित है, किंतु राजनीतिक रूप से यह यूरोपीय देश डेनमार्क की राजशाही का स्वशासी भाग है। इसकी राजधानी नूक दक्षिण-पश्चिमी तट पर है, जो हिमचादर से मुक्त है।",
+   "en": "All three statements are correct. Greenland stands on the North American side, close to Canada, but politically it is a self-governing part of the Kingdom of Denmark, a European country. Its capital Nuuk is on the south-west coast, which is free of the ice sheet."
+  }
+ },
+ {
+  "id": "WG-04-019",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. पर्वतीय कैरेबियन द्वीपों पर उत्तर-पूर्वी ढाल सामान्यतः दक्षिण-पश्चिमी ढालों से अधिक वर्षा पाते हैं।\n2. कैरेबियन के हरिकेन मुख्यतः जनवरी और फरवरी में आते हैं।\n3. कैरेबियन द्वीप उत्तर-पूर्वी व्यापारिक पवनों की पेटी में स्थित हैं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. On mountainous Caribbean islands, the north-eastern slopes generally receive more rain than the south-western slopes.\n2. Hurricanes of the Caribbean occur mainly in January and February.\n3. The Caribbean islands lie in the belt of the north-east trade winds.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 और 3 सही हैं: उत्तर अमेरिका के कैरेबियन द्वीप उत्तर-पूर्वी व्यापारिक पवनों की पेटी में हैं, इसलिए उत्तर-पूर्व की ओर के ढाल पवनाभिमुख और अधिक आर्द्र हैं। कथन 2 गलत है: हरिकेन के लिए बहुत गर्म समुद्री जल चाहिए, इसलिए ये मुख्यतः जून से नवंबर के बीच आते हैं और ग्रीष्म के उत्तरार्ध में सर्वाधिक होते हैं।",
+   "en": "Statements 1 and 3 are correct: the Caribbean islands of North America lie in the north-east trade wind belt, so the slopes facing the north-east are windward and wetter. Statement 2 is incorrect: hurricanes need very warm sea water and occur mainly from June to November, with a peak in late summer."
+  }
+ },
+ {
+  "id": "WG-04-020",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. मेक्सिको सिटी मेक्सिको की खाड़ी के तट पर स्थित एक बंदरगाह है।\n2. उष्ण कटिबंध में होते हुए भी समुद्र तल से ऊँचाई के कारण मेक्सिको सिटी की जलवायु मृदु है।\n3. ग्वाडलहारा (Guadalajara) और मॉन्टेरे (Monterrey) मेक्सिको के बड़े नगर हैं।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. Mexico City is a port on the coast of the Gulf of Mexico.\n2. Though it lies in the tropics, Mexico City has a mild climate because of its height above sea level.\n3. Guadalajara and Monterrey are large cities of Mexico.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 गलत है: मेक्सिको सिटी देश के भीतर ऊँचे मध्य पठार पर है; मेक्सिको की खाड़ी पर मेक्सिको का बंदरगाह वेराक्रूज (Veracruz) है। कथन 2 सही है: समुद्र तल से 2,000 m से अधिक ऊँचाई के कारण यह नगर उष्णकटिबंधीय निम्न भूमि से बहुत ठंडा है। कथन 3 सही है: उत्तर अमेरिकी देश मेक्सिको में ग्वाडलहारा पश्चिम में और मॉन्टेरे उत्तर-पूर्व में है।",
+   "en": "Statement 1 is incorrect: Mexico City lies inland on the high central plateau; Veracruz is a Mexican port on the Gulf of Mexico. Statement 2 is correct: at more than 2,000 m above sea level the city is much cooler than tropical lowlands. Statement 3 is correct: Guadalajara is in the west and Monterrey in the north-east of Mexico, in North America."
+  }
+ },
+ {
+  "id": "WG-04-021",
+  "q": {
+   "hi": "मध्य अमेरिका के निम्नलिखित में से किस देश की राजभाषा अंग्रेजी है?",
+   "en": "In which of the following Central American countries is English the official language?"
+  },
+  "o": [
+   {
+    "hi": "ग्वाटेमाला",
+    "en": "Guatemala"
+   },
+   {
+    "hi": "बेलीज",
+    "en": "Belize"
+   },
+   {
+    "hi": "कोस्टा रिका",
+    "en": "Costa Rica"
+   },
+   {
+    "hi": "होंडुरास",
+    "en": "Honduras"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "बेलीज, जिसे पहले ब्रिटिश होंडुरास कहते थे, ब्रिटेन का उपनिवेश था, इसलिए उसकी राजभाषा अंग्रेजी है। होंडुरास, ग्वाटेमाला और कोस्टा रिका स्पेन के अधीन रहे और वहाँ स्पेनिश का प्रयोग होता है। ये चारों देश मध्य अमेरिका में हैं।",
+   "en": "Belize, earlier called British Honduras, was a British colony, so English is its official language. Honduras, Guatemala and Costa Rica were under Spanish rule and use Spanish. All four are in Central America."
+  }
+ },
+ {
+  "id": "WG-04-022",
+  "q": {
+   "hi": "संयुक्त राज्य अमेरिका का वह एकमात्र राज्य कौन-सा है जिसकी सीमा केवल एक अन्य अमेरिकी राज्य से लगती है?",
+   "en": "Which is the only state of the USA that shares a border with exactly one other US state?"
+  },
+  "o": [
+   {
+    "hi": "मेन (Maine)",
+    "en": "Maine"
+   },
+   {
+    "hi": "फ्लोरिडा",
+    "en": "Florida"
+   },
+   {
+    "hi": "वाशिंगटन",
+    "en": "Washington"
+   },
+   {
+    "hi": "रोड आइलैंड",
+    "en": "Rhode Island"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "संयुक्त राज्य अमेरिका के उत्तर-पूर्वी कोने का मेन राज्य केवल न्यू हैम्पशायर को स्पर्श करता है; उसकी दूसरी स्थलीय सीमा कनाडा से लगती है। फ्लोरिडा जॉर्जिया और अलबामा से, वाशिंगटन ओरेगन और इडाहो से तथा रोड आइलैंड कनेक्टिकट और मैसाचुसेट्स से लगता है। अलास्का और हवाई किसी अन्य राज्य को स्पर्श नहीं करते।",
+   "en": "Maine, in the north-eastern corner of the USA, touches only New Hampshire; its other land border is with Canada. Florida touches Georgia and Alabama, Washington touches Oregon and Idaho, and Rhode Island touches Connecticut and Massachusetts. Alaska and Hawaii touch no other state."
+  }
+ },
+ {
+  "id": "WG-04-023",
+  "q": {
+   "hi": "शीत ऋतु में आर्कटिक की ठंडी वायु प्रायः संयुक्त राज्य अमेरिका के मध्य मैदानों में दूर दक्षिण तक पहुँच जाती है। इसका मुख्य कारण क्या है?",
+   "en": "In winter, cold Arctic air often reaches far south into the central plains of the USA. What is the main reason?"
+  },
+  "o": [
+   {
+    "hi": "उत्तर-पूर्वी व्यापारिक पवनें आर्कटिक से चलती हैं",
+    "en": "The north-east trade winds blow from the Arctic"
+   },
+   {
+    "hi": "मध्य मैदान रॉकी पर्वत से अधिक ऊँचे हैं",
+    "en": "The central plains are higher than the Rocky Mountains"
+   },
+   {
+    "hi": "शीत ऋतु में मेक्सिको की खाड़ी जम जाती है",
+    "en": "The Gulf of Mexico freezes in winter"
+   },
+   {
+    "hi": "आंतरिक भाग में पूर्व-पश्चिम दिशा में कोई पर्वतीय अवरोध नहीं है",
+    "en": "There is no east–west mountain barrier across the interior"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "उत्तर अमेरिका की प्रमुख श्रेणियाँ, पश्चिम में रॉकी और पूर्व में अप्लेशियन, मोटे तौर पर उत्तर-दक्षिण दिशा में फैली हैं। इनके बीच के मैदान आर्कटिक से मेक्सिको की खाड़ी तक खुले हैं, इसलिए ध्रुवीय वायु बिना रोक-टोक दक्षिण तक पहुँच जाती है। इसके विपरीत एशिया में पूर्व-पश्चिम फैला हिमालय भारत को ऐसी वायु से बचाता है।",
+   "en": "The great ranges of North America, the Rockies in the west and the Appalachians in the east, run broadly north–south. The plains between them are open from the Arctic to the Gulf of Mexico, so polar air can sweep south without obstruction. In Asia, by contrast, the east–west Himalaya shields India from such air."
+  }
+ },
+ {
+  "id": "WG-04-024",
+  "q": {
+   "hi": "कनाडा का कौन-सा राज्यक्षेत्र, जिसकी राजधानी इकालुइट (Iqaluit) है, वर्ष 1999 में उत्तर-पश्चिमी राज्यक्षेत्र (Northwest Territories) से अलग किया गया?",
+   "en": "Which territory of Canada, with its capital at Iqaluit, was separated from the Northwest Territories in 1999?"
+  },
+  "o": [
+   {
+    "hi": "न्यूफाउंडलैंड एवं लैब्राडोर",
+    "en": "Newfoundland and Labrador"
+   },
+   {
+    "hi": "युकोन",
+    "en": "Yukon"
+   },
+   {
+    "hi": "नुनावुत (Nunavut)",
+    "en": "Nunavut"
+   },
+   {
+    "hi": "सस्केचेवान",
+    "en": "Saskatchewan"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कनाडा के आर्कटिक उत्तर-पूर्व में स्थित नुनावुत का गठन 1999 में उत्तर-पश्चिमी राज्यक्षेत्र के पूर्वी भाग से हुआ; यहाँ के अधिकांश निवासी इनुइट हैं। युकोन उत्तर-पश्चिम का पुराना राज्यक्षेत्र है, जिसकी राजधानी व्हाइटहॉर्स है। न्यूफाउंडलैंड एवं लैब्राडोर तथा सस्केचेवान कनाडा के प्रांत हैं, राज्यक्षेत्र नहीं।",
+   "en": "Nunavut, in the Arctic north-east of Canada, was formed in 1999 from the eastern part of the Northwest Territories; most of its people are Inuit. Yukon is an older territory in the north-west with its capital at Whitehorse. Newfoundland and Labrador and Saskatchewan are provinces of Canada, not territories."
+  }
+ },
+ {
+  "id": "WG-04-025",
+  "q": {
+   "hi": "संयुक्त राज्य अमेरिका के उत्तर-पूर्वी मेगालोपोलिस (Megalopolis) के नगरों का उत्तर से दक्षिण की ओर सही क्रम कौन-सा है?",
+   "en": "Which of the following gives the cities of the north-eastern Megalopolis of the USA in the correct order from north to south?"
+  },
+  "o": [
+   {
+    "hi": "बोस्टन – न्यूयॉर्क – फिलाडेल्फिया – वाशिंगटन डी.सी.",
+    "en": "Boston – New York – Philadelphia – Washington, D.C."
+   },
+   {
+    "hi": "न्यूयॉर्क – बोस्टन – फिलाडेल्फिया – वाशिंगटन डी.सी.",
+    "en": "New York – Boston – Philadelphia – Washington, D.C."
+   },
+   {
+    "hi": "बोस्टन – न्यूयॉर्क – वाशिंगटन डी.सी. – फिलाडेल्फिया",
+    "en": "Boston – New York – Washington, D.C. – Philadelphia"
+   },
+   {
+    "hi": "बोस्टन – फिलाडेल्फिया – न्यूयॉर्क – वाशिंगटन डी.सी.",
+    "en": "Boston – Philadelphia – New York – Washington, D.C."
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "संयुक्त राज्य अमेरिका के अटलांटिक तट की ओर लगभग अविच्छिन्न नगरीय पेटी उत्तर में बोस्टन से न्यूयॉर्क, फिलाडेल्फिया और फिर बाल्टीमोर होते हुए दक्षिण में वाशिंगटन डी.सी. तक जाती है। भूगोलवेत्ता जीन गॉटमैन (Jean Gottmann) ने इस पेटी के लिए मेगालोपोलिस शब्द को प्रसिद्ध किया।",
+   "en": "The almost continuous urban belt on the Atlantic side of the USA runs from Boston in the north through New York and Philadelphia, then Baltimore, to Washington, D.C. in the south. The geographer Jean Gottmann made the term Megalopolis famous for this belt."
+  }
+ },
+ {
+  "id": "WG-04-026",
+  "q": {
+   "hi": "दक्षिण अमेरिका के निम्नलिखित देशों पर विचार कीजिए:\n1. बोलीविया\n2. उरुग्वे\n3. पराग्वे\n4. इक्वाडोर\n5. सूरीनाम\nउपर्युक्त में से कौन-से देश स्थलरुद्ध (Landlocked) हैं?",
+   "en": "Consider the following countries of South America:\n1. Bolivia\n2. Uruguay\n3. Paraguay\n4. Ecuador\n5. Suriname\nWhich of the countries given above are landlocked?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3 और 5",
+    "en": "1, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "बोलीविया और पराग्वे दक्षिण अमेरिका के केवल दो स्थलरुद्ध देश हैं। उरुग्वे और सूरीनाम के तट अटलांटिक महासागर पर हैं तथा इक्वाडोर का तट प्रशांत महासागर पर है।",
+   "en": "Bolivia and Paraguay are the only landlocked countries of South America. Uruguay and Suriname have coasts on the Atlantic Ocean, and Ecuador has a coast on the Pacific Ocean."
+  }
+ },
+ {
+  "id": "WG-04-027",
+  "q": {
+   "hi": "दक्षिण अमेरिका के निम्नलिखित देशों पर विचार कीजिए:\n1. पेरू\n2. चिली\n3. सूरीनाम\n4. इक्वाडोर\n5. गुयाना\nउपर्युक्त में से कौन-से देश ब्राजील के साथ सीमा साझा नहीं करते?",
+   "en": "Consider the following countries of South America:\n1. Peru\n2. Chile\n3. Suriname\n4. Ecuador\n5. Guyana\nWhich of the countries given above do NOT share a border with Brazil?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "दक्षिण अमेरिका के स्वतंत्र देशों में केवल चिली और इक्वाडोर ब्राजील को स्पर्श नहीं करते। ब्राजील की सीमा उरुग्वे, अर्जेंटीना, पराग्वे, बोलीविया, पेरू, कोलंबिया, वेनेजुएला, गुयाना और सूरीनाम से तथा फ्रांस के अधीन फ्रेंच गयाना से भी लगती है।",
+   "en": "In South America, only Chile and Ecuador among the independent countries do not touch Brazil. Brazil borders Uruguay, Argentina, Paraguay, Bolivia, Peru, Colombia, Venezuela, Guyana and Suriname, and also French Guiana, which belongs to France."
+  }
+ },
+ {
+  "id": "WG-04-028",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n(देश : राजधानी)\n1. कोलंबिया : काराकास (Caracas)\n2. वेनेजुएला : बोगोटा (Bogotá)\n3. पेरू : लीमा\n4. इक्वाडोर : क्विटो\n5. उरुग्वे : मोंटेवीडियो\nउपर्युक्त में से कौन-से युग्म सही सुमेलित हैं?",
+   "en": "Consider the following pairs:\n(Country : Capital)\n1. Colombia : Caracas\n2. Venezuela : Bogotá\n3. Peru : Lima\n4. Ecuador : Quito\n5. Uruguay : Montevideo\nWhich of the pairs given above are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2, 4 और 5",
+    "en": "1, 2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 5",
+    "en": "2, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 3, 4 और 5",
+    "en": "3, 4 and 5 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "युग्म 3, 4 और 5 सही हैं। युग्म 1 और 2 गलत हैं क्योंकि राजधानियाँ आपस में बदल दी गई हैं: बोगोटा कोलंबिया की और काराकास वेनेजुएला की राजधानी है। ये पाँचों देश दक्षिण अमेरिका में हैं।",
+   "en": "Pairs 3, 4 and 5 are correct. Pairs 1 and 2 are wrong because the capitals are interchanged: Bogotá is the capital of Colombia and Caracas is the capital of Venezuela. All five countries are in South America."
+  }
+ },
+ {
+  "id": "WG-04-029",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. विषुवत रेखा इक्वाडोर, कोलंबिया और ब्राजील से होकर गुजरती है।\n2. विषुवत रेखा वेनेजुएला की मुख्य भूमि से होकर गुजरती है।\n3. मकर रेखा चिली, अर्जेंटीना, पराग्वे और ब्राजील से होकर गुजरती है।\n4. मकर रेखा उरुग्वे से होकर गुजरती है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The Equator passes through Ecuador, Colombia and Brazil.\n2. The Equator passes through the mainland of Venezuela.\n3. The Tropic of Capricorn passes through Chile, Argentina, Paraguay and Brazil.\n4. The Tropic of Capricorn passes through Uruguay.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "सभी चार",
+    "en": "All four"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 और 3 सही हैं और प्रत्येक रेखा पर पड़ने वाले दक्षिण अमेरिकी देशों की पूरी सूची देते हैं। कथन 2 गलत है: वेनेजुएला पूर्णतः विषुवत रेखा के उत्तर में है। कथन 4 गलत है: उरुग्वे पूर्णतः मकर रेखा के दक्षिण में, शीतोष्ण कटिबंध में है। अतः दो कथन सही हैं।",
+   "en": "Statements 1 and 3 are correct and give the full list of South American countries on each line. Statement 2 is incorrect: Venezuela lies wholly north of the Equator. Statement 4 is incorrect: Uruguay lies wholly south of the Tropic of Capricorn, in the temperate zone. So two statements are correct."
+  }
+ },
+ {
+  "id": "WG-04-030",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. पश्चिम से पूर्व की ओर क्रम गुयाना, सूरीनाम और फ्रेंच गयाना है।\n2. फ्रेंच गयाना एक स्वतंत्र देश है।\n3. जॉर्जटाउन सूरीनाम की राजधानी है।\n4. तीनों का तट अटलांटिक महासागर पर है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements:\n1. From west to east, the order is Guyana, Suriname and French Guiana.\n2. French Guiana is an independent country.\n3. Georgetown is the capital of Suriname.\n4. All three have a coast on the Atlantic Ocean.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 2 सही नहीं है: फ्रेंच गयाना फ्रांस का समुद्रपारीय भाग है। कथन 3 सही नहीं है: जॉर्जटाउन गुयाना की राजधानी है, जबकि सूरीनाम की राजधानी पारामारिबो (Paramaribo) है। कथन 1 और 4 सही हैं: तीनों दक्षिण अमेरिका के उत्तर-पूर्वी अटलांटिक तट पर एक-दूसरे के पास स्थित हैं।",
+   "en": "Statement 2 is not correct: French Guiana is an overseas part of France. Statement 3 is not correct: Georgetown is the capital of Guyana, while that of Suriname is Paramaribo. Statements 1 and 4 are correct: the three lie side by side on the north-eastern Atlantic coast of South America."
+  }
+ },
+ {
+  "id": "WG-04-031",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. सुक्रे (Sucre) बोलीविया की संवैधानिक राजधानी है।\n2. ला पाज (La Paz) में बोलीविया की सरकार का मुख्यालय है।\n3. बोलीविया की सीमाएँ पेरू, चिली, अर्जेंटीना, पराग्वे और ब्राजील से लगती हैं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Sucre is the constitutional capital of Bolivia.\n2. La Paz is the seat of government of Bolivia.\n3. Bolivia shares borders with Peru, Chile, Argentina, Paraguay and Brazil.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "तीनों कथन सही हैं। दक्षिण अमेरिकी देश बोलीविया में संविधान के अनुसार राजधानी सुक्रे है, जबकि राष्ट्रपति और विधायिका ला पाज से कार्य करते हैं। बोलीविया पाँच देशों से घिरा है: पेरू, चिली, अर्जेंटीना, पराग्वे और ब्राजील।",
+   "en": "All three statements are correct. In Bolivia, a country of South America, Sucre is the capital under the constitution, while the president and legislature work from La Paz. Bolivia is surrounded by five countries: Peru, Chile, Argentina, Paraguay and Brazil."
+  }
+ },
+ {
+  "id": "WG-04-032",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n(वनस्पति प्रदेश : क्षेत्र)\n1. लानोस (Llanos) : वेनेजुएला और कोलंबिया\n2. कैम्पोस (Campos) : चिली\n3. पम्पास (Pampas) : अर्जेंटीना\n4. सेल्वास (Selvas) : अमेजन बेसिन\nउपर्युक्त में से कौन-से युग्म सही सुमेलित हैं?",
+   "en": "Consider the following pairs:\n(Vegetation region : Area)\n1. Llanos : Venezuela and Colombia\n2. Campos : Chile\n3. Pampas : Argentina\n4. Selvas : Amazon basin\nWhich of the pairs given above are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "युग्म 1, 3 और 4 सही हैं: लानोस वेनेजुएला और कोलंबिया के उष्णकटिबंधीय घास के मैदान हैं, पम्पास मुख्यतः अर्जेंटीना के शीतोष्ण घास के मैदान हैं और सेल्वास अमेजन बेसिन के विषुवतीय वर्षावन हैं। युग्म 2 गलत है: कैम्पोस ब्राजील के सवाना घास के मैदान हैं। ये सभी दक्षिण अमेरिका में हैं।",
+   "en": "Pairs 1, 3 and 4 are correct: the Llanos are tropical grasslands of Venezuela and Colombia, the Pampas are temperate grasslands lying mainly in Argentina, and the Selvas are the equatorial rainforests of the Amazon basin. Pair 2 is wrong: the Campos are the savanna grasslands of Brazil. All are in South America."
+  }
+ },
+ {
+  "id": "WG-04-033",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. चिली में वर्षा सामान्यतः उत्तर से दक्षिण की ओर घटती है।\n2. उत्तरी चिली अत्यंत शुष्क है।\n3. मध्य चिली में शीतकालीन वर्षा वाली भूमध्यसागरीय जलवायु है।\n4. दक्षिणी चिली का तट पछुआ पवनों के कारण ठंडा और वर्षायुक्त है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements:\n1. In Chile, rainfall generally decreases from north to south.\n2. Northern Chile is extremely dry.\n3. Central Chile has a Mediterranean climate with rain in winter.\n4. The coast of southern Chile is cool and rainy because of the westerlies.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 4",
+    "en": "4 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही नहीं है: चिली में वर्षा सामान्यतः उत्तर से दक्षिण की ओर बढ़ती है। कथन 2, 3 और 4 सही हैं: दक्षिण अमेरिका के पश्चिमी तट के इस लंबे, सँकरे देश में उत्तर में मरुस्थल, मध्य में सैंटियागो के आसपास भूमध्यसागरीय जलवायु और दक्षिण में पछुआ पवनों की पेटी का ठंडा, आर्द्र तट है।",
+   "en": "Statement 1 is not correct: rainfall in Chile generally increases from north to south. Statements 2, 3 and 4 are correct: this long, narrow country on the west coast of South America passes from desert in the north, through Mediterranean climate around Santiago in the centre, to the cool, wet coast of the south in the belt of westerlies."
+  }
+ },
+ {
+  "id": "WG-04-034",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. पैटागोनिया दक्षिण अमेरिका के दक्षिणी भाग में स्थित है।\n2. पैटागोनिया का पूर्वी भाग मुख्यतः शुष्क स्टेपी घास और झाड़ियों से ढका है।\n3. पैटागोनिया का अधिकांश भाग ब्राजील में है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Patagonia lies in the southern part of South America.\n2. The eastern part of Patagonia is covered mainly by dry steppe grassland and scrub.\n3. Most of Patagonia is in Brazil.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 और 2 सही हैं: पैटागोनिया दक्षिण अमेरिका के दक्षिणी छोर पर है; इसके पश्चिमी, एंडीज वाले भाग में झीलें, हिमनद और शीतोष्ण वर्षावन हैं, जबकि शुष्क पूर्वी भाग में पठारी भूमि पर स्टेपी घास और झाड़ियाँ मिलती हैं। कथन 3 गलत है: पैटागोनिया का अधिकांश भाग अर्जेंटीना में और छोटा भाग चिली में है।",
+   "en": "Statements 1 and 2 are correct: Patagonia is at the southern end of South America; its western, Andean side has lakes, glaciers and temperate rainforest, while the drier east is a land of tablelands with steppe grass and scrub. Statement 3 is incorrect: most of Patagonia is in Argentina and a smaller part is in Chile."
+  }
+ },
+ {
+  "id": "WG-04-035",
+  "q": {
+   "hi": "दक्षिण अमेरिका के निम्नलिखित देशों पर विचार कीजिए:\n1. पेरू\n2. उरुग्वे\n3. कोलंबिया\n4. चिली\n5. बोलीविया\nउपर्युक्त में से किन देशों में अमेजन वर्षावन का विस्तार है?",
+   "en": "Consider the following countries of South America:\n1. Peru\n2. Uruguay\n3. Colombia\n4. Chile\n5. Bolivia\nInto which of the countries given above does the Amazon rainforest extend?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3, 4 और 5",
+    "en": "1, 3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 5",
+    "en": "2, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 5",
+    "en": "1, 3 and 5 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "दक्षिण अमेरिका का अमेजन वर्षावन अधिकांशतः ब्राजील में है और पेरू, कोलंबिया तथा बोलीविया जैसे पड़ोसी देशों में भी फैला है। चिली एंडीज और शुष्क पश्चिमी तट के कारण इससे अलग है। उरुग्वे बहुत दक्षिण में शीतोष्ण कटिबंध में है और मुख्यतः घास का मैदान है।",
+   "en": "The Amazon rainforest of South America lies mostly in Brazil and extends into neighbouring countries such as Peru, Colombia and Bolivia. Chile is cut off from it by the Andes and the dry west coast. Uruguay lies far to the south in the temperate zone and is mainly grassland."
+  }
+ },
+ {
+  "id": "WG-04-036",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n(देश : राजभाषा)\n1. ब्राजील : पुर्तगाली\n2. सूरीनाम : डच\n3. गुयाना : अंग्रेजी\n4. पराग्वे : फ्रेंच\nउपर्युक्त में से कितने युग्म सही सुमेलित हैं?",
+   "en": "Consider the following pairs:\n(Country : Official language)\n1. Brazil : Portuguese\n2. Suriname : Dutch\n3. Guyana : English\n4. Paraguay : French\nHow many of the above pairs are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "सभी चार",
+    "en": "All four"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "युग्म 1, 2 और 3 सही हैं: ब्राजील पुर्तगाल के, सूरीनाम नीदरलैंड के और गुयाना ब्रिटेन के अधीन रहा। युग्म 4 गलत है: पराग्वे की राजभाषाएँ स्पेनिश और गुआरानी (Guaraní) हैं। अतः तीन युग्म सही हैं; चारों देश दक्षिण अमेरिका में हैं।",
+   "en": "Pairs 1, 2 and 3 are correct: Brazil was ruled by Portugal, Suriname by the Netherlands and Guyana by Britain. Pair 4 is wrong: the official languages of Paraguay are Spanish and Guaraní. So three pairs are correct; all four countries are in South America."
+  }
+ },
+ {
+  "id": "WG-04-037",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. अर्जेंटीना की सीमा उरुग्वे से लगती है।\n2. अर्जेंटीना की सीमा पेरू से लगती है।\n3. क्षेत्रफल की दृष्टि से अर्जेंटीना विश्व का सबसे बड़ा देश है जहाँ स्पेनिश मुख्य भाषा है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Argentina shares a border with Uruguay.\n2. Argentina shares a border with Peru.\n3. By area, Argentina is the largest country in the world where Spanish is the main language.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 सही है: दक्षिण अमेरिकी देश अर्जेंटीना की सीमाएँ चिली, बोलीविया, पराग्वे, ब्राजील और उरुग्वे से लगती हैं। कथन 2 गलत है: अर्जेंटीना और पेरू के बीच बोलीविया और चिली स्थित हैं। कथन 3 सही है: उससे बड़े ब्राजील में पुर्तगाली बोली जाती है, इसलिए क्षेत्रफल में सबसे बड़ा स्पेनिश-भाषी देश अर्जेंटीना है।",
+   "en": "Statement 1 is correct: Argentina, in South America, borders Chile, Bolivia, Paraguay, Brazil and Uruguay. Statement 2 is incorrect: Bolivia and Chile lie between Argentina and Peru. Statement 3 is correct: the larger Brazil speaks Portuguese, so Argentina is the largest Spanish-speaking country by area."
+  }
+ },
+ {
+  "id": "WG-04-038",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n(नगर : देश)\n1. वालपराइसो (Valparaíso) : पेरू\n2. ग्वायाकिल (Guayaquil) : इक्वाडोर\n3. मेडेलिन (Medellín) : कोलंबिया\n4. कुस्को (Cusco) : बोलीविया\n5. माराकाइबो (Maracaibo) : वेनेजुएला\nउपर्युक्त में से कौन-से युग्म सही सुमेलित नहीं हैं?",
+   "en": "Consider the following pairs:\n(City : Country)\n1. Valparaíso : Peru\n2. Guayaquil : Ecuador\n3. Medellín : Colombia\n4. Cusco : Bolivia\n5. Maracaibo : Venezuela\nWhich of the pairs given above are NOT correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 5",
+    "en": "1 and 5 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "युग्म 1 गलत है: वालपराइसो चिली का बंदरगाह नगर है। युग्म 4 गलत है: कभी इंका साम्राज्य की राजधानी रहा कुस्को पेरू में है। युग्म 2, 3 और 5 सही हैं: ग्वायाकिल इक्वाडोर का बंदरगाह है, मेडेलिन कोलंबिया में और माराकाइबो वेनेजुएला में है। ये सभी दक्षिण अमेरिका में हैं।",
+   "en": "Pair 1 is wrong: Valparaíso is a port city of Chile. Pair 4 is wrong: Cusco, once the capital of the Inca Empire, is in Peru. Pairs 2, 3 and 5 are correct: Guayaquil is a port of Ecuador, Medellín is in Colombia and Maracaibo is in Venezuela. All are in South America."
+  }
+ },
+ {
+  "id": "WG-04-039",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. ब्रासीलिया देश के आंतरिक भाग में बसाया गया एक नियोजित नगर है।\n2. ब्रासीलिया से ठीक पहले रियो डी जेनेरो ब्राजील की राजधानी था।\n3. साओ पाउलो अमेजन नदी के मुहाने पर स्थित है।\n4. मनौस (Manaus) अमेजन वर्षावन क्षेत्र में स्थित है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Brasília is a planned city built in the interior of the country.\n2. Rio de Janeiro was the capital of Brazil just before Brasília.\n3. São Paulo stands at the mouth of the Amazon River.\n4. Manaus lies in the Amazon rainforest region.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1, 2 और 4 सही हैं: आंतरिक भाग के विकास हेतु 1960 में रियो डी जेनेरो के स्थान पर ब्रासीलिया राजधानी बनी और मनौस अमेजन क्षेत्र का बड़ा नगर है। कथन 3 गलत है: साओ पाउलो अमेजन से बहुत दूर दक्षिण-पूर्वी ब्राजील में है; अमेजन के मुहाने के निकट का नगर बेलेम (Belém) है। ये सभी दक्षिण अमेरिकी देश ब्राजील में हैं।",
+   "en": "Statements 1, 2 and 4 are correct: Brasília replaced Rio de Janeiro as the capital in 1960 to encourage development of the interior, and Manaus is the large city of the Amazon region. Statement 3 is incorrect: São Paulo is in south-eastern Brazil, far from the Amazon; Belém is the city near the Amazon mouth. All are in Brazil, South America."
+  }
+ },
+ {
+  "id": "WG-04-040",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. दक्षिण अमेरिका का अधिकांश भाग विषुवत रेखा के दक्षिण में है।\n2. दक्षिण अमेरिका का अधिकांश भाग न्यूयॉर्क के देशांतर के पश्चिम में है।\n3. दक्षिण अमेरिका की मुख्य भूमि पूर्णतः प्रधान याम्योत्तर के पश्चिम में है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The larger part of South America lies south of the Equator.\n2. Most of South America lies to the west of the longitude of New York.\n3. The mainland of South America lies wholly to the west of the Prime Meridian.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: विषुवत रेखा महाद्वीप के उत्तरी भाग से गुजरती है, इसलिए इसका अधिकांश भाग दक्षिणी गोलार्ध में है। कथन 2 गलत है: संयुक्त राज्य अमेरिका का न्यूयॉर्क लगभग 74° पश्चिम पर है और दक्षिण अमेरिका का अधिकांश भाग इस देशांतर के पूर्व में है। कथन 3 सही है: ब्राजील का पूर्वी सिरा भी लगभग 35° पश्चिम पर है।",
+   "en": "Statement 1 is correct: the Equator crosses the northern part of the continent, leaving most of it in the Southern Hemisphere. Statement 2 is incorrect: New York, in the USA, is near 74° W, and most of South America lies to the east of that longitude. Statement 3 is correct: even the eastern tip of Brazil is near 35° W."
+  }
+ },
+ {
+  "id": "WG-04-041",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. क्विटो विषुवत रेखा के निकट है, फिर भी ऊँचाई के कारण इसकी जलवायु मृदु है।\n2. टिएरा कैलिएंते (Tierra caliente) सबसे ऊँचे और सबसे ठंडे ऊँचाई-क्षेत्र को कहते हैं।\n3. ठंडी पेरू (हम्बोल्ट) धारा लीमा के तट को अत्यंत शुष्क बनाए रखने में सहायक है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Quito lies close to the Equator, yet its climate is mild because of its altitude.\n2. Tierra caliente is the name given to the highest and coldest altitude zone.\n3. The cold Peru (Humboldt) Current helps to keep the coast at Lima very dry.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 सही है: इक्वाडोर की राजधानी क्विटो लगभग 2,850 m की ऊँचाई पर है, इसलिए वहाँ मौसम मृदु रहता है। कथन 2 गलत है: टिएरा कैलिएंते का अर्थ गर्म भूमि है और यह उष्णकटिबंधीय लैटिन अमेरिका का सबसे निचला, सबसे गर्म क्षेत्र है; इसके ऊपर टिएरा टेम्पलाडा और टिएरा फ्रिया आते हैं। कथन 3 सही है: ठंडी धारा पेरू के तट की वायु को ठंडा कर स्थिर बनाती है, जिससे कोहरा होता है पर वर्षा बहुत कम। दोनों नगर दक्षिण अमेरिका में हैं।",
+   "en": "Statement 1 is correct: Quito, the capital of Ecuador, stands at about 2,850 m, so it stays mild. Statement 2 is incorrect: Tierra caliente means hot land and is the lowest, hottest zone of tropical Latin America; above it come tierra templada and tierra fría. Statement 3 is correct: the cold current cools the air over the coast of Peru, making it stable and giving fog but little rain. Both cities are in South America."
+  }
+ },
+ {
+  "id": "WG-04-042",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. केवल कोलंबिया और पेरू ही इक्वाडोर के साथ स्थलीय सीमा साझा करते हैं।\n2. इक्वाडोर अमेरिकी डॉलर को अपनी आधिकारिक मुद्रा के रूप में प्रयोग करता है।\n3. इक्वाडोर का तट कैरेबियन सागर पर है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Colombia and Peru are the only countries that share a land border with Ecuador.\n2. Ecuador uses the US dollar as its official currency.\n3. Ecuador has a coast on the Caribbean Sea.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "कोई नहीं",
+    "en": "None"
+   },
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "सभी तीन",
+    "en": "All three"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 और 2 सही हैं: उत्तर-पश्चिमी दक्षिण अमेरिका के देश इक्वाडोर के उत्तर में कोलंबिया तथा पूर्व और दक्षिण में पेरू है और इसने वर्ष 2000 में अमेरिकी डॉलर को अपनी आधिकारिक मुद्रा बनाया। कथन 3 गलत है: इसका एकमात्र तट प्रशांत महासागर पर है। अतः दो कथन सही हैं।",
+   "en": "Statements 1 and 2 are correct: Ecuador, in north-western South America, has Colombia to the north and Peru to the east and south, and it adopted the US dollar as its official currency in 2000. Statement 3 is incorrect: its only coast is on the Pacific Ocean. So two statements are correct."
+  }
+ },
+ {
+  "id": "WG-04-043",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. वेनेजुएला का तट प्रशांत महासागर पर है।\n2. कोलंबिया के तट प्रशांत महासागर और कैरेबियन सागर दोनों पर हैं।\n3. पेरू का एकमात्र समुद्र तट प्रशांत महासागर पर है।\n4. उरुग्वे का तट अटलांटिक महासागर पर है।\n5. ब्राजील अटलांटिक महासागर से प्रशांत महासागर तक फैला है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements:\n1. Venezuela has a coast on the Pacific Ocean.\n2. Colombia has coasts on both the Pacific Ocean and the Caribbean Sea.\n3. The only sea coast of Peru is on the Pacific Ocean.\n4. Uruguay has a coast on the Atlantic Ocean.\n5. Brazil stretches from the Atlantic Ocean to the Pacific Ocean.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3 और 5",
+    "en": "1, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 3 और 5",
+    "en": "3 and 5 only"
+   },
+   {
+    "hi": "केवल 1 और 5",
+    "en": "1 and 5 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही नहीं है: वेनेजुएला का तट केवल कैरेबियन सागर और अटलांटिक की ओर है। कथन 5 सही नहीं है: ब्राजील का अटलांटिक तट लंबा है, किंतु पेरू आदि देश उसे प्रशांत महासागर से अलग करते हैं। कथन 2, 3 और 4 सही हैं; कोलंबिया दक्षिण अमेरिका का एकमात्र देश है जिसके तट प्रशांत महासागर और कैरेबियन सागर दोनों पर हैं।",
+   "en": "Statement 1 is not correct: the coast of Venezuela is on the Caribbean Sea and the Atlantic side only. Statement 5 is not correct: Brazil has a long Atlantic coast, but Peru and other countries separate it from the Pacific. Statements 2, 3 and 4 are correct; Colombia is the only country of South America with both Pacific and Caribbean coasts."
+  }
+ },
+ {
+  "id": "WG-04-044",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. उरुग्वे की सीमा केवल दो देशों, अर्जेंटीना और ब्राजील, से लगती है।\n2. पराग्वे की सीमाएँ अर्जेंटीना, ब्राजील और बोलीविया से लगती हैं।\n3. उरुग्वे और पराग्वे की सीमा आपस में मिलती है।\n4. असुनसियोन (Asunción) पराग्वे की राजधानी है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Uruguay shares borders with only two countries, Argentina and Brazil.\n2. Paraguay shares borders with Argentina, Brazil and Bolivia.\n3. Uruguay and Paraguay share a common border.\n4. Asunción is the capital of Paraguay.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1, 2 और 4 सही हैं: उरुग्वे अर्जेंटीना और ब्राजील के बीच है, पराग्वे अर्जेंटीना, ब्राजील और बोलीविया से घिरा है तथा उसकी राजधानी असुनसियोन है। कथन 3 गलत है: उरुग्वे और पराग्वे के बीच अर्जेंटीना और ब्राजील के भाग हैं, इसलिए दोनों एक-दूसरे को स्पर्श नहीं करते। दोनों देश दक्षिण अमेरिका में हैं।",
+   "en": "Statements 1, 2 and 4 are correct: Uruguay lies between Argentina and Brazil, Paraguay is enclosed by Argentina, Brazil and Bolivia, and Asunción is its capital. Statement 3 is incorrect: parts of Argentina and Brazil lie between Uruguay and Paraguay, so the two do not touch. Both are in South America."
+  }
+ },
+ {
+  "id": "WG-04-045",
+  "q": {
+   "hi": "ब्राजील के अर्ध-शुष्क उत्तर-पूर्वी भाग की कँटीली, सूखा-सहिष्णु वनस्पति क्या कहलाती है?",
+   "en": "What is the thorny, drought-resistant vegetation of the semi-arid north-east of Brazil called?"
+  },
+  "o": [
+   {
+    "hi": "काटिंगा (Caatinga)",
+    "en": "Caatinga"
+   },
+   {
+    "hi": "टैगा (Taiga)",
+    "en": "Taiga"
+   },
+   {
+    "hi": "चैपरल (Chaparral)",
+    "en": "Chaparral"
+   },
+   {
+    "hi": "मैली (Mallee)",
+    "en": "Mallee"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "काटिंगा दक्षिण अमेरिका में ब्राजील के शुष्क उत्तर-पूर्व की कँटीली झाड़ियाँ हैं, जहाँ शुष्क ऋतु में अनेक पौधे पत्तियाँ गिरा देते हैं और कैक्टस सामान्य हैं। चैपरल संयुक्त राज्य अमेरिका के कैलिफोर्निया की भूमध्यसागरीय झाड़ी है, टैगा उच्च उत्तरी अक्षांशों का शंकुधारी वन है और मैली दक्षिणी ऑस्ट्रेलिया की यूकेलिप्टस झाड़ी है।",
+   "en": "Caatinga is the thorn scrub of dry north-eastern Brazil, in South America, where many plants shed their leaves in the dry season and cacti are common. Chaparral is the Mediterranean shrub of California in the USA, Taiga is the coniferous forest of high northern latitudes, and Mallee is eucalyptus scrub of southern Australia."
+  }
+ },
+ {
+  "id": "WG-04-046",
+  "q": {
+   "hi": "प्रशांत तट पर स्थित दक्षिण अमेरिकी देशों का उत्तर से दक्षिण की ओर सही क्रम कौन-सा है?",
+   "en": "Which of the following is the correct order from north to south of the South American countries on the Pacific coast?"
+  },
+  "o": [
+   {
+    "hi": "इक्वाडोर – कोलंबिया – पेरू – चिली",
+    "en": "Ecuador – Colombia – Peru – Chile"
+   },
+   {
+    "hi": "कोलंबिया – इक्वाडोर – पेरू – चिली",
+    "en": "Colombia – Ecuador – Peru – Chile"
+   },
+   {
+    "hi": "पेरू – इक्वाडोर – कोलंबिया – चिली",
+    "en": "Peru – Ecuador – Colombia – Chile"
+   },
+   {
+    "hi": "कोलंबिया – पेरू – इक्वाडोर – चिली",
+    "en": "Colombia – Peru – Ecuador – Chile"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "पनामा से लगा कोलंबिया सबसे उत्तर में है, उसके बाद विषुवत रेखा पर स्थित इक्वाडोर, फिर पेरू और अंत में चिली है, जो दक्षिण अमेरिका के दक्षिणी सिरे तक फैला है। किसी अन्य दक्षिण अमेरिकी देश का प्रशांत तट नहीं है।",
+   "en": "Colombia, which joins Panama, is the northernmost, followed by Ecuador on the Equator, then Peru, and finally Chile, which extends to the southern end of South America. No other South American country has a Pacific coast."
+  }
+ },
+ {
+  "id": "WG-04-047",
+  "q": {
+   "hi": "शुष्क वन और झाड़ियों वाली गर्म निम्न भूमि ग्रान चाको (Gran Chaco) मुख्यतः किन देशों में फैली है?",
+   "en": "The Gran Chaco, a hot lowland of dry forest and scrub, lies mainly in which group of countries?"
+  },
+  "o": [
+   {
+    "hi": "कोलंबिया, वेनेजुएला और गुयाना",
+    "en": "Colombia, Venezuela and Guyana"
+   },
+   {
+    "hi": "पेरू, इक्वाडोर और कोलंबिया",
+    "en": "Peru, Ecuador and Colombia"
+   },
+   {
+    "hi": "अर्जेंटीना, पराग्वे और बोलीविया",
+    "en": "Argentina, Paraguay and Bolivia"
+   },
+   {
+    "hi": "उरुग्वे, सूरीनाम और गुयाना",
+    "en": "Uruguay, Suriname and Guyana"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "ग्रान चाको दक्षिण अमेरिका के आंतरिक भाग में एंडीज के पूर्व का मैदान है, जो उत्तरी अर्जेंटीना, पश्चिमी पराग्वे और दक्षिण-पूर्वी बोलीविया में फैला है; इसका छोटा भाग ब्राजील में भी है। यहाँ ग्रीष्म ऋतु बहुत गर्म होती है और लंबी शुष्क ऋतु के कारण कँटीले वृक्ष और झाड़ियाँ मिलती हैं; क्वेब्राचो (Quebracho) यहाँ का विशिष्ट वृक्ष है।",
+   "en": "The Gran Chaco is a plain in the interior of South America, east of the Andes, spread over northern Argentina, western Paraguay and south-eastern Bolivia, with a small part in Brazil. Summers are very hot, and the long dry season supports thorny trees and scrub; the quebracho tree is typical of it."
+  }
+ },
+ {
+  "id": "WG-04-048",
+  "q": {
+   "hi": "दक्षिणी दक्षिण अमेरिका में समान अक्षांशों पर स्थित कनाडा के आंतरिक भाग जैसी कठोर शीत ऋतु नहीं होती। इसका मुख्य कारण क्या है?",
+   "en": "Southern South America does not have the severe winters found in the interior of Canada at similar latitudes. What is the main reason?"
+  },
+  "o": [
+   {
+    "hi": "स्थलभाग सँकरा है, अतः कोई स्थान समकारी समुद्र से दूर नहीं है",
+    "en": "The land is narrow, so no place is far from the moderating sea"
+   },
+   {
+    "hi": "व्यापारिक पवनें वर्ष भर वहाँ गर्म मरुस्थलीय वायु लाती हैं",
+    "en": "The trade winds bring hot desert air there all year"
+   },
+   {
+    "hi": "यह स्थलभाग अमेजन बेसिन की तुलना में विषुवत रेखा के अधिक निकट है",
+    "en": "The land lies closer to the Equator than the Amazon basin"
+   },
+   {
+    "hi": "वहाँ के सघन विषुवतीय वन ऊष्मा को रोके रखते हैं",
+    "en": "Dense equatorial forests there hold the heat"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "दक्षिण अमेरिका दक्षिण की ओर सँकरा होता जाता है, इसलिए अर्जेंटीना और चिली वाला दक्षिणी भाग पतला और महासागर से घिरा है, जो तापमान को सम बनाए रखता है। उत्तर अमेरिका में कनाडा समान अक्षांशों पर बहुत चौड़ा है, इसलिए उसका आंतरिक भाग समुद्र से दूर है और वहाँ विषम महाद्वीपीय जलवायु है।",
+   "en": "South America tapers towards the south, so its southern part in Argentina and Chile is narrow and surrounded by ocean, which moderates the temperature. Canada in North America is very wide at similar latitudes, so its interior is far from the sea and has an extreme continental climate."
+  }
+ },
+ {
+  "id": "WG-04-049",
+  "q": {
+   "hi": "दक्षिण अमेरिका के दक्षिणी सिरे पर स्थित टिएरा डेल फ्यूगो (Tierra del Fuego) किन दो देशों के बीच बँटा है?",
+   "en": "Tierra del Fuego, at the southern tip of South America, is divided between which two countries?"
+  },
+  "o": [
+   {
+    "hi": "अर्जेंटीना और चिली",
+    "en": "Argentina and Chile"
+   },
+   {
+    "hi": "अर्जेंटीना और उरुग्वे",
+    "en": "Argentina and Uruguay"
+   },
+   {
+    "hi": "चिली और पेरू",
+    "en": "Chile and Peru"
+   },
+   {
+    "hi": "चिली और बोलीविया",
+    "en": "Chile and Bolivia"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "टिएरा डेल फ्यूगो दक्षिण अमेरिका की मुख्य भूमि के दक्षिण में स्थित द्वीप समूह है; इसका पश्चिमी भाग चिली का और पूर्वी भाग अर्जेंटीना का है। विश्व के सबसे दक्षिणी नगरों में से एक उशुआइया (Ushuaia) इसके अर्जेंटीना वाले भाग में है।",
+   "en": "Tierra del Fuego is an island group south of the mainland of South America; its western part belongs to Chile and its eastern part to Argentina. Ushuaia, one of the southernmost cities of the world, is in the Argentine part."
+  }
+ },
+ {
+  "id": "WG-04-050",
+  "q": {
+   "hi": "अर्जेंटीना के पम्पास में वर्षा किस प्रकार बदलती है और क्यों?",
+   "en": "How does rainfall change across the Pampas of Argentina, and why?"
+  },
+  "o": [
+   {
+    "hi": "सर्वत्र समान रहती है, क्योंकि पम्पास विषुवत रेखा पर हैं",
+    "en": "It is the same everywhere, as the Pampas lie on the Equator"
+   },
+   {
+    "hi": "पूर्व से पश्चिम की ओर घटती है, क्योंकि आर्द्र पवनें अटलांटिक से आती हैं",
+    "en": "It decreases from east to west, as moist winds come from the Atlantic"
+   },
+   {
+    "hi": "पश्चिम से पूर्व की ओर घटती है, क्योंकि आर्द्र पवनें प्रशांत महासागर से आती हैं",
+    "en": "It decreases from west to east, as moist winds come from the Pacific"
+   },
+   {
+    "hi": "पूर्व से पश्चिम की ओर बढ़ती है, क्योंकि पश्चिमी भाग अटलांटिक के अधिक निकट है",
+    "en": "It increases from east to west, as the west is nearer the Atlantic"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "दक्षिण अमेरिका में अर्जेंटीना के पम्पास को नमी मुख्यतः पूर्व में स्थित अटलांटिक महासागर से मिलती है। इसलिए ब्यूनस आयर्स के आसपास का पूर्वी भाग आर्द्र पम्पा है, जबकि महासागर से दूर तथा एंडीज के कारण प्रशांत महासागर की नमी से वंचित पश्चिमी भाग शुष्क पम्पा कहलाता है।",
+   "en": "The Pampas of Argentina, in South America, get their moisture mainly from the Atlantic Ocean on the east. The eastern part around Buenos Aires is therefore the Humid Pampa, while the western part, farther from the ocean and cut off from Pacific moisture by the Andes, is the Dry Pampa."
+  }
+ }
+]

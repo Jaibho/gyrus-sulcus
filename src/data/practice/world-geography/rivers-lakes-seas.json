@@ -1,0 +1,1502 @@
+[
+ {
+  "id": "WG-07-001",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. डेन्यूब एड्रियाटिक सागर में गिरती है।\n2. डेन्यूब नदी जर्मनी के ब्लैक फॉरेस्ट (Black Forest) से निकलती है।\n3. वियना, ब्रातिस्लावा, बुडापेस्ट और बेलग्रेड, ये सभी डेन्यूब के तट पर स्थित हैं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The Danube falls into the Adriatic Sea.\n2. The Danube rises in the Black Forest of Germany.\n3. Vienna, Bratislava, Budapest and Belgrade all stand on the Danube.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 गलत है: डेन्यूब काला सागर में गिरती है और वहाँ डेल्टा बनाती है, जिसका अधिकांश भाग रोमानिया में और कुछ भाग यूक्रेन में है। कथन 2 सही है: डेन्यूब दक्षिण-पश्चिमी जर्मनी के ब्लैक फॉरेस्ट से निकलती है। कथन 3 सही है: यह ऑस्ट्रिया (वियना), स्लोवाकिया (ब्रातिस्लावा), हंगरी (बुडापेस्ट) और सर्बिया (बेलग्रेड) की राजधानियों से होकर बहती है।",
+   "en": "Statement 1 is incorrect: the Danube falls into the Black Sea, where it forms a delta, mostly in Romania and partly in Ukraine. Statement 2 is correct: the Danube begins in the Black Forest of south-western Germany. Statement 3 is correct: it passes through the capitals of Austria (Vienna), Slovakia (Bratislava), Hungary (Budapest) and Serbia (Belgrade)."
+  }
+ },
+ {
+  "id": "WG-07-002",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. श्वेत नील (White Nile) विक्टोरिया झील से निकलती है।\n2. नीली नील (Blue Nile) इथियोपिया की टाना झील से निकलती है।\n3. श्वेत नील और नीली नील खार्तूम में मिलती हैं।\n4. नील नदी पर बना अस्वान उच्च बाँध सूडान में है।\n5. नील नदी लाल सागर में गिरती है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The White Nile flows out of Lake Victoria.\n2. The Blue Nile flows out of Lake Tana in Ethiopia.\n3. The White Nile and the Blue Nile meet at Khartoum.\n4. The Aswan High Dam on the Nile is in Sudan.\n5. The Nile falls into the Red Sea.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 3 और 5",
+    "en": "2, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 3, 4 और 5",
+    "en": "1, 3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: श्वेत नील युगांडा के जिंजा (Jinja) के पास विक्टोरिया झील से निकलती है। कथन 2 सही है: टाना झील इथियोपिया की उच्चभूमि में है। कथन 3 सही है: दोनों धाराएँ सूडान की राजधानी खार्तूम में मिलती हैं। कथन 4 गलत है: अस्वान उच्च बाँध मिस्र में है और इसके पीछे बनी कृत्रिम झील नासिर झील है। कथन 5 गलत है: नील उत्तर की ओर बहकर मिस्र में भूमध्य सागर में गिरती है।",
+   "en": "Statement 1 is correct: the White Nile leaves Lake Victoria at Jinja in Uganda. Statement 2 is correct: Lake Tana lies in the highlands of Ethiopia. Statement 3 is correct: the two branches join at Khartoum, the capital of Sudan. Statement 4 is incorrect: the Aswan High Dam is in Egypt, and the reservoir behind it is Lake Nasser. Statement 5 is incorrect: the Nile flows north and falls into the Mediterranean Sea in Egypt."
+  }
+ },
+ {
+  "id": "WG-07-003",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. कांगो नदी भूमध्य रेखा (विषुवत रेखा) को दो बार काटती है।\n2. किंशासा और ब्राज़ाविल कांगो नदी के आमने-सामने के तटों पर स्थित हैं।\n3. कांगो नदी अटलांटिक महासागर में गिरती है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The Congo River crosses the Equator twice.\n2. Kinshasa and Brazzaville stand on opposite banks of the Congo River.\n3. The Congo River falls into the Atlantic Ocean.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: कांगो नदी मध्य अफ्रीका में एक बड़ा मोड़ बनाती है और विषुवत रेखा को दो बार काटती है। कथन 2 सही है: किंशासा (कांगो लोकतांत्रिक गणराज्य) और ब्राज़ाविल (कांगो गणराज्य) नदी के दोनों ओर आमने-सामने हैं। कथन 3 सही है: यह नदी अफ्रीका के पश्चिमी तट पर अटलांटिक महासागर में गिरती है।",
+   "en": "Statement 1 is correct: the Congo makes a great bend in Central Africa and crosses the Equator twice. Statement 2 is correct: Kinshasa (Democratic Republic of the Congo) and Brazzaville (Republic of the Congo) face each other across the river. Statement 3 is correct: the river reaches the Atlantic Ocean on the west coast of Africa."
+  }
+ },
+ {
+  "id": "WG-07-004",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n1. विक्टोरिया जलप्रपात : ज़ाम्बिया और ज़िम्बाब्वे\n2. एंजल जलप्रपात : कोलंबिया\n3. इगुआज़ु जलप्रपात (Iguazu) : अर्जेंटीना और ब्राज़ील\n4. नियाग्रा जलप्रपात : कनाडा और संयुक्त राज्य अमेरिका\nउपर्युक्त में से कितने युग्म सही सुमेलित हैं?",
+   "en": "Consider the following pairs:\n1. Victoria Falls : Zambia and Zimbabwe\n2. Angel Falls : Colombia\n3. Iguazu Falls : Argentina and Brazil\n4. Niagara Falls : Canada and the United States of America\nHow many of the above pairs are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "सभी चार",
+    "en": "All four"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "युग्म 1 सही है: विक्टोरिया जलप्रपात अफ्रीका में ज़ाम्बेज़ी नदी पर, ज़ाम्बिया और ज़िम्बाब्वे की सीमा पर है। युग्म 2 गलत है: एंजल जलप्रपात दक्षिण अमेरिका के वेनेज़ुएला में है। युग्म 3 सही है: इगुआज़ु जलप्रपात अर्जेंटीना और ब्राज़ील की सीमा पर है। युग्म 4 सही है: नियाग्रा जलप्रपात कनाडा और संयुक्त राज्य अमेरिका की सीमा पर है। अतः तीन युग्म सही सुमेलित हैं।",
+   "en": "Pair 1 is correct: Victoria Falls is on the Zambezi River, on the border of Zambia and Zimbabwe in Africa. Pair 2 is incorrect: Angel Falls is in Venezuela, South America. Pair 3 is correct: Iguazu Falls is on the border of Argentina and Brazil. Pair 4 is correct: Niagara Falls is on the border of Canada and the USA. So three pairs are correctly matched."
+  }
+ },
+ {
+  "id": "WG-07-005",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n1. इताइपु बाँध (Itaipu) : अमेज़न\n2. करीबा बाँध : ज़ाम्बेज़ी\n3. हूवर बाँध : कोलोराडो\n4. ग्रैंड कूली बाँध (Grand Coulee) : मिसिसिपी\n5. थ्री गॉर्जेस बाँध : यांग्त्ज़ी\nउपर्युक्त में से कौन-से युग्म सही सुमेलित हैं?",
+   "en": "Consider the following pairs:\n1. Itaipu Dam : Amazon\n2. Kariba Dam : Zambezi\n3. Hoover Dam : Colorado\n4. Grand Coulee Dam : Mississippi\n5. Three Gorges Dam : Yangtze\nWhich of the pairs given above are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 4 और 5",
+    "en": "1, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 5",
+    "en": "2, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "युग्म 1 गलत है: इताइपु बाँध ब्राज़ील और पराग्वे के बीच पराना नदी पर है। युग्म 2 सही है: करीबा बाँध ज़ाम्बिया और ज़िम्बाब्वे के बीच ज़ाम्बेज़ी नदी पर है। युग्म 3 सही है: हूवर बाँध संयुक्त राज्य अमेरिका में कोलोराडो नदी पर है। युग्म 4 गलत है: ग्रैंड कूली बाँध संयुक्त राज्य अमेरिका के वाशिंगटन राज्य में कोलंबिया नदी पर है। युग्म 5 सही है: थ्री गॉर्जेस बाँध चीन में यांग्त्ज़ी नदी पर है।",
+   "en": "Pair 1 is incorrect: Itaipu Dam is on the Paraná River, between Brazil and Paraguay. Pair 2 is correct: Kariba Dam is on the Zambezi, between Zambia and Zimbabwe. Pair 3 is correct: Hoover Dam is on the Colorado River in the USA. Pair 4 is incorrect: Grand Coulee Dam is on the Columbia River in Washington State, USA. Pair 5 is correct: Three Gorges Dam is on the Yangtze in China."
+  }
+ },
+ {
+  "id": "WG-07-006",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. मेकांग नदी तिब्बत के पठार से निकलती है।\n2. मेकांग लाओस और थाईलैंड की सीमा का एक लंबा भाग बनाती है।\n3. मेकांग मलेशिया से होकर बहती है।\n4. मेकांग बंगाल की खाड़ी में गिरती है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements:\n1. The Mekong rises on the Tibetan Plateau.\n2. The Mekong forms a long stretch of the boundary between Laos and Thailand.\n3. The Mekong flows through Malaysia.\n4. The Mekong falls into the Bay of Bengal.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: मेकांग का उद्गम चीन में तिब्बत के पठार पर है। कथन 2 सही है: यह नदी लाओस-थाईलैंड सीमा का बड़ा भाग बनाती है। कथन 3 गलत है: मेकांग चीन, म्यांमार, लाओस, थाईलैंड, कंबोडिया और वियतनाम से होकर या उनकी सीमा पर बहती है, मलेशिया से नहीं। कथन 4 गलत है: यह दक्षिणी वियतनाम में डेल्टा बनाकर दक्षिण चीन सागर में गिरती है।",
+   "en": "Statement 1 is correct: the source of the Mekong is on the Tibetan Plateau in China. Statement 2 is correct: the river marks much of the Laos–Thailand boundary. Statement 3 is incorrect: the Mekong passes through or along China, Myanmar, Laos, Thailand, Cambodia and Vietnam, not Malaysia. Statement 4 is incorrect: it forms a delta in southern Vietnam and falls into the South China Sea."
+  }
+ },
+ {
+  "id": "WG-07-007",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. अमेज़न की उद्गम धाराएँ पेरू के एंडीज़ पर्वत से निकलती हैं।\n2. अमेज़न प्रशांत महासागर में गिरती है।\n3. ओरिनोको (Orinoco) अमेज़न की सहायक नदी है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. The headstreams of the Amazon rise in the Andes of Peru.\n2. The Amazon falls into the Pacific Ocean.\n3. The Orinoco is a tributary of the Amazon.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: अमेज़न की उद्गम धाराएँ पेरू के एंडीज़ से निकलती हैं। कथन 2 गलत है: अमेज़न ब्राज़ील में पूर्व की ओर बहकर अटलांटिक महासागर में गिरती है। कथन 3 गलत है: ओरिनोको एक अलग नदी है, जो मुख्यतः वेनेज़ुएला से बहकर अटलांटिक में गिरती है; अमेज़न की प्रमुख सहायक नदियाँ नेग्रो और मदीरा (Madeira) हैं।",
+   "en": "Statement 1 is correct: the headstreams of the Amazon begin in the Peruvian Andes. Statement 2 is incorrect: the Amazon flows eastwards across Brazil and falls into the Atlantic Ocean. Statement 3 is incorrect: the Orinoco is a separate river that flows mainly through Venezuela to the Atlantic; the Negro and the Madeira are major tributaries of the Amazon."
+  }
+ },
+ {
+  "id": "WG-07-008",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. ओब, येनिसेई और लीना उत्तर की ओर बहकर आर्कटिक महासागर में गिरती हैं।\n2. पश्चिम से पूर्व की ओर इन नदियों का क्रम ओब, येनिसेई, लीना है।\n3. आमूर नदी भी आर्कटिक महासागर में गिरती है।\n4. वसंत में इन उत्तरवाहिनी नदियों में बाढ़ आती है, क्योंकि ऊपरी भाग की बर्फ पिघल जाती है जबकि निचला भाग जमा रहता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The Ob, the Yenisei and the Lena flow northwards into the Arctic Ocean.\n2. From west to east, the order of these rivers is Ob, Yenisei, Lena.\n3. The Amur River also falls into the Arctic Ocean.\n4. In spring, these north-flowing rivers flood because ice melts in the upper course while the lower course is still frozen.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: ओब, येनिसेई और लीना रूस के साइबेरिया की प्रमुख उत्तरवाहिनी नदियाँ हैं। कथन 2 सही है: तीनों में ओब सबसे पश्चिम में और लीना सबसे पूर्व में है। कथन 3 गलत है: आमूर पूर्व की ओर बहकर सखालिन द्वीप के पास प्रशांत महासागर के जल में गिरती है। कथन 4 सही है: दक्षिण में स्थित ऊपरी भाग पहले पिघलता है और उत्तर के ठंडे निचले भाग की बर्फ पानी को रोक देती है।",
+   "en": "Statement 1 is correct: the Ob, Yenisei and Lena are the great north-flowing rivers of Siberia in Russia. Statement 2 is correct: the Ob is the westernmost and the Lena the easternmost of the three. Statement 3 is incorrect: the Amur flows eastwards and reaches waters of the Pacific Ocean near the island of Sakhalin. Statement 4 is correct: the southern upper courses thaw first, and the ice in the colder northern lower courses holds the water back."
+  }
+ },
+ {
+  "id": "WG-07-009",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n1. वाशिंगटन डी.सी. : हडसन\n2. रोम : टाइबर\n3. बैंकॉक : चाओ फ्राया (Chao Phraya)\n4. मॉन्ट्रियल : सेंट लॉरेंस\n5. वारसॉ : विस्चुला (Vistula)\nउपर्युक्त में से कौन-सा/से युग्म सही सुमेलित नहीं है/हैं?",
+   "en": "Consider the following pairs:\n1. Washington, D.C. : Hudson\n2. Rome : Tiber\n3. Bangkok : Chao Phraya\n4. Montreal : St. Lawrence\n5. Warsaw : Vistula\nWhich of the pairs given above is/are NOT correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 5",
+    "en": "1 and 5 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "युग्म 1 गलत है: वाशिंगटन डी.सी. पोटोमैक नदी के तट पर है, जबकि हडसन के मुहाने पर न्यूयॉर्क नगर है; दोनों नगर संयुक्त राज्य अमेरिका में हैं। युग्म 2 सही है: इटली का रोम टाइबर नदी के तट पर है। युग्म 3 सही है: थाईलैंड की राजधानी बैंकॉक चाओ फ्राया के तट पर है। युग्म 4 सही है: कनाडा का मॉन्ट्रियल सेंट लॉरेंस नदी के एक द्वीप पर बसा है। युग्म 5 सही है: पोलैंड की राजधानी वारसॉ विस्चुला के तट पर है।",
+   "en": "Pair 1 is incorrect: Washington, D.C. stands on the Potomac River, while New York City stands at the mouth of the Hudson; both cities are in the USA. Pair 2 is correct: Rome in Italy stands on the Tiber. Pair 3 is correct: Bangkok, the capital of Thailand, stands on the Chao Phraya. Pair 4 is correct: Montreal in Canada stands on an island in the St. Lawrence River. Pair 5 is correct: Warsaw, the capital of Poland, stands on the Vistula."
+  }
+ },
+ {
+  "id": "WG-07-010",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. मिसिसिपी नदी अप्लेशियन पर्वत से निकलती है।\n2. मिसौरी नदी पश्चिम की ओर से आकर मिसिसिपी में मिलती है।\n3. ओहायो नदी पूर्व की ओर से आकर मिसिसिपी में मिलती है।\n4. मिसिसिपी मेक्सिको की खाड़ी में गिरती है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The Mississippi rises in the Appalachian Mountains.\n2. The Missouri joins the Mississippi from the west.\n3. The Ohio joins the Mississippi from the east.\n4. The Mississippi falls into the Gulf of Mexico.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 गलत है: मिसिसिपी अप्लेशियन से नहीं, बल्कि संयुक्त राज्य अमेरिका के उत्तरी राज्य मिनेसोटा की इटास्का झील (Itasca) से निकलती है। कथन 2 सही है: मिसौरी पश्चिम में रॉकी पर्वत से आकर सेंट लुई के पास इसमें मिलती है। कथन 3 सही है: ओहायो पूर्व में अप्लेशियन की ओर से आती है। कथन 4 सही है: यह नदी न्यू ऑरलियन्स से आगे मेक्सिको की खाड़ी में गिरती है।",
+   "en": "Statement 1 is incorrect: the Mississippi rises from Lake Itasca in Minnesota, in the north of the USA, not in the Appalachians. Statement 2 is correct: the Missouri comes from the Rocky Mountains in the west and joins it near St. Louis. Statement 3 is correct: the Ohio comes from the Appalachian side in the east. Statement 4 is correct: the river reaches the Gulf of Mexico below New Orleans."
+  }
+ },
+ {
+  "id": "WG-07-011",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. राइन नदी स्विस आल्प्स से निकलती है।\n2. राइन फ्रांस और जर्मनी की सीमा का एक भाग बनाती है।\n3. राइन बाल्टिक सागर में गिरती है।\n4. रोन (Rhône) राइन की सहायक नदी है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The Rhine rises in the Swiss Alps.\n2. The Rhine forms a part of the boundary between France and Germany.\n3. The Rhine falls into the Baltic Sea.\n4. The Rhône is a tributary of the Rhine.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "सभी चार",
+    "en": "All four"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: राइन स्विट्ज़रलैंड के आल्प्स से निकलती है। कथन 2 सही है: बासेल से आगे यह कुछ दूरी तक फ्रांस-जर्मनी सीमा बनाती है। कथन 3 गलत है: राइन नीदरलैंड से होकर उत्तरी सागर में गिरती है, जहाँ रॉटरडैम बंदरगाह स्थित है। कथन 4 गलत है: रोन एक अलग नदी है, जो स्विट्ज़रलैंड से फ्रांस होकर भूमध्य सागर में गिरती है; राइन की सहायक नदियाँ माइन (Main) और मोसेल (Moselle) हैं। अतः दो कथन सही हैं।",
+   "en": "Statement 1 is correct: the Rhine begins in the Alps of Switzerland. Statement 2 is correct: below Basel it marks the France–Germany boundary for some distance. Statement 3 is incorrect: the Rhine falls into the North Sea through the Netherlands, where the port of Rotterdam lies. Statement 4 is incorrect: the Rhône is a separate river that flows from Switzerland through France to the Mediterranean Sea; the Main and the Moselle are tributaries of the Rhine. So two statements are correct."
+  }
+ },
+ {
+  "id": "WG-07-012",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. टिगरिस (दजला) और यूफ्रेट्स (फरात) दोनों तुर्किये से निकलती हैं।\n2. टिगरिस और यूफ्रेट्स मिलकर शत्त-अल-अरब बनाती हैं।\n3. बगदाद यूफ्रेट्स के तट पर स्थित है।\n4. शत्त-अल-अरब फारस की खाड़ी में गिरती है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements:\n1. The Tigris and the Euphrates both rise in Türkiye.\n2. The Tigris and the Euphrates join to form the Shatt al-Arab.\n3. Baghdad stands on the bank of the Euphrates.\n4. The Shatt al-Arab falls into the Persian Gulf.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: दोनों नदियाँ पूर्वी तुर्किये की उच्चभूमि से निकलती हैं। कथन 2 सही है: दक्षिणी इराक में ये मिलकर शत्त-अल-अरब बनाती हैं। कथन 3 गलत है: इराक की राजधानी बगदाद टिगरिस (दजला) के तट पर है। कथन 4 सही है: शत्त-अल-अरब, जिसका निचला भाग इराक-ईरान सीमा बनाता है, फारस की खाड़ी में गिरती है।",
+   "en": "Statement 1 is correct: both rivers rise in the highlands of eastern Türkiye. Statement 2 is correct: they join in southern Iraq to form the Shatt al-Arab. Statement 3 is incorrect: Baghdad, the capital of Iraq, stands on the Tigris. Statement 4 is correct: the Shatt al-Arab, whose lower part forms the Iraq–Iran boundary, falls into the Persian Gulf."
+  }
+ },
+ {
+  "id": "WG-07-013",
+  "q": {
+   "hi": "चीन की नदियों और वे जिन सागरों में गिरती हैं, उनके निम्नलिखित युग्मों पर विचार कीजिए:\n1. यांग्त्ज़ी : पूर्वी चीन सागर\n2. ह्वांग हो : दक्षिण चीन सागर\n3. शी जियांग (पश्चिमी नदी) : दक्षिण चीन सागर\nउपर्युक्त में से कौन-से युग्म सही सुमेलित हैं?",
+   "en": "Consider the following pairs of rivers of China and the seas into which they fall:\n1. Yangtze : East China Sea\n2. Hwang Ho : South China Sea\n3. Xi Jiang (West River) : South China Sea\nWhich of the pairs given above are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "युग्म 1 सही है: यांग्त्ज़ी शंघाई के पास पूर्वी चीन सागर में गिरती है। युग्म 2 गलत है: ह्वांग हो उत्तरी चीन में बोहाई सागर (बोहाई की खाड़ी) में गिरती है, जो पीत सागर का ही एक भाग है। युग्म 3 सही है: पर्ल नदी तंत्र की मुख्य शाखा शी जियांग दक्षिणी चीन में ग्वांगझू के पास दक्षिण चीन सागर में गिरती है।",
+   "en": "Pair 1 is correct: the Yangtze reaches the East China Sea near Shanghai. Pair 2 is incorrect: the Hwang Ho falls into the Bohai Sea (Gulf of Bohai), an arm of the Yellow Sea, in northern China. Pair 3 is correct: the Xi Jiang, the main branch of the Pearl River system, reaches the South China Sea near Guangzhou in southern China."
+  }
+ },
+ {
+  "id": "WG-07-014",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. पाँच महान झीलों में से केवल मिशिगन झील ही पूरी तरह संयुक्त राज्य अमेरिका में स्थित है।\n2. नियाग्रा नदी ईरी झील को ओंटारियो झील से जोड़ती है।\n3. पाँच महान झीलों में सुपीरियर झील का क्षेत्रफल सबसे अधिक है।\n4. शिकागो सुपीरियर झील के तट पर स्थित है।\n5. टोरंटो ओंटारियो झील के तट पर स्थित है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Lake Michigan is the only one of the five Great Lakes that lies entirely within the USA.\n2. The Niagara River links Lake Erie with Lake Ontario.\n3. Lake Superior has the largest area among the five Great Lakes.\n4. Chicago stands on the shore of Lake Superior.\n5. Toronto stands on the shore of Lake Ontario.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3 और 5",
+    "en": "1, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2, 3 और 5",
+    "en": "1, 2, 3 and 5 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: शेष चार झीलें (सुपीरियर, ह्यूरन, ईरी और ओंटारियो) संयुक्त राज्य अमेरिका और कनाडा की साझा झीलें हैं। कथन 2 सही है: नियाग्रा नदी, जिस पर जलप्रपात है, ईरी झील से ओंटारियो झील में जाती है। कथन 3 सही है: पाँचों में सबसे उत्तर-पश्चिम में स्थित सुपीरियर क्षेत्रफल में विश्व की सबसे बड़ी मीठे पानी की झील भी है। कथन 4 गलत है: संयुक्त राज्य अमेरिका का शिकागो मिशिगन झील के तट पर है। कथन 5 सही है: कनाडा का टोरंटो ओंटारियो झील के उत्तरी तट पर है।",
+   "en": "Statement 1 is correct: the other four lakes (Superior, Huron, Erie and Ontario) are shared by the USA and Canada. Statement 2 is correct: the Niagara River, with its falls, flows from Lake Erie to Lake Ontario. Statement 3 is correct: Superior, the north-westernmost of the five, is also the largest freshwater lake in the world by area. Statement 4 is incorrect: Chicago in the USA stands on the shore of Lake Michigan. Statement 5 is correct: Toronto in Canada stands on the northern shore of Lake Ontario."
+  }
+ },
+ {
+  "id": "WG-07-015",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. बैकाल झील रूस के दक्षिणी साइबेरिया में है।\n2. बैकाल झील का पानी खारा है।\n3. बैकाल झील भ्रंश घाटी (Rift valley) में स्थित है।\n4. बैकाल विश्व की सबसे गहरी झील है।\n5. लीना नदी बैकाल झील से निकलती है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements:\n1. Lake Baikal lies in southern Siberia in Russia.\n2. The water of Lake Baikal is salty.\n3. Lake Baikal lies in a rift valley.\n4. Lake Baikal is the deepest lake in the world.\n5. The Lena River flows out of Lake Baikal.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 2 और 5",
+    "en": "2 and 5 only"
+   },
+   {
+    "hi": "केवल 3 और 5",
+    "en": "3 and 5 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1, 3 और 4 सही हैं: बैकाल रूस के दक्षिणी साइबेरिया की भ्रंश घाटी में बनी झील है और विश्व की सबसे गहरी झील है। कथन 2 गलत है: बैकाल मीठे पानी की झील है और विश्व के बिना जमे सतही मीठे जल का बहुत बड़ा भाग इसी में है। कथन 5 गलत है: बैकाल से निकलने वाली नदी अंगारा है, जो येनिसेई की सहायक है; लीना झील के पश्चिम में स्थित पहाड़ों से निकलती है।",
+   "en": "Statements 1, 3 and 4 are correct: Baikal is a rift-valley lake in southern Siberia, Russia, and is the deepest lake in the world. Statement 2 is incorrect: Baikal is a freshwater lake and holds a very large share of the world's unfrozen surface fresh water. Statement 5 is incorrect: the river that flows out of Baikal is the Angara, a tributary of the Yenisei; the Lena rises in mountains to the west of the lake."
+  }
+ },
+ {
+  "id": "WG-07-016",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. उज़्बेकिस्तान की तटरेखा कैस्पियन सागर पर है।\n2. कैस्पियन सागर की सतह औसत समुद्र तल से नीचे है।\n3. एक प्राकृतिक जलडमरूमध्य कैस्पियन सागर को काला सागर से जोड़ता है।\n4. वोल्गा और यूराल नदियाँ कैस्पियन सागर में गिरती हैं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Uzbekistan has a coastline on the Caspian Sea.\n2. The surface of the Caspian Sea lies below mean sea level.\n3. A natural strait joins the Caspian Sea to the Black Sea.\n4. The Volga and the Ural rivers fall into the Caspian Sea.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 गलत है: कैस्पियन सागर के तटवर्ती देश रूस, कज़ाखस्तान, तुर्कमेनिस्तान, ईरान और अज़रबैजान हैं। कथन 2 सही है: इसकी सतह औसत समुद्र तल से 25 m से भी अधिक नीचे है। कथन 3 गलत है: कैस्पियन एक बंद अंतर्देशीय जलराशि है जिसका कोई प्राकृतिक निकास नहीं है; केवल रूस की मानव-निर्मित वोल्गा-डॉन नहर से जहाज़ काला सागर की ओर जा सकते हैं। कथन 4 सही है: वोल्गा रूस में और यूराल कज़ाखस्तान में इसमें गिरती है।",
+   "en": "Statement 1 is incorrect: the countries around the Caspian Sea are Russia, Kazakhstan, Turkmenistan, Iran and Azerbaijan. Statement 2 is correct: its surface is more than 25 m below mean sea level. Statement 3 is incorrect: the Caspian is an enclosed inland water body with no natural outlet; only the man-made Volga–Don Canal in Russia gives ships a way towards the Black Sea. Statement 4 is correct: the Volga enters it in Russia and the Ural in Kazakhstan."
+  }
+ },
+ {
+  "id": "WG-07-017",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n1. विक्टोरिया झील : युगांडा, केन्या और तंज़ानिया\n2. टैंगानिका झील : केन्या और इथियोपिया\n3. टिटिकाका झील (Titicaca) : पेरू और बोलीविया\n4. मलावी (न्यासा) झील : मलावी, मोज़ाम्बिक और तंज़ानिया\nउपर्युक्त में से कौन-से युग्म सही सुमेलित हैं?",
+   "en": "Consider the following pairs:\n1. Lake Victoria : Uganda, Kenya and Tanzania\n2. Lake Tanganyika : Kenya and Ethiopia\n3. Lake Titicaca : Peru and Bolivia\n4. Lake Malawi (Nyasa) : Malawi, Mozambique and Tanzania\nWhich of the pairs given above are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "युग्म 1 सही है: पूर्वी अफ्रीका के ये तीन देश विक्टोरिया झील साझा करते हैं। युग्म 2 गलत है: अफ्रीका की टैंगानिका झील तंज़ानिया, कांगो लोकतांत्रिक गणराज्य, बुरुंडी और ज़ाम्बिया की साझा झील है। युग्म 3 सही है: टिटिकाका दक्षिण अमेरिका के एंडीज़ में है। युग्म 4 सही है: मलावी झील पूर्वी अफ्रीकी भ्रंश घाटी के दक्षिणी भाग में है।",
+   "en": "Pair 1 is correct: these three countries of East Africa share Lake Victoria. Pair 2 is incorrect: Lake Tanganyika in Africa is shared by Tanzania, the Democratic Republic of the Congo, Burundi and Zambia. Pair 3 is correct: Titicaca lies in the Andes of South America. Pair 4 is correct: Lake Malawi lies in the southern part of the East African Rift Valley."
+  }
+ },
+ {
+  "id": "WG-07-018",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n1. मृत सागर (पश्चिम एशिया) : हिमनदीय अपरदन\n2. टोबा झील (इंडोनेशिया) : ज्वालामुखीय काल्डेरा\n3. टैंगानिका झील (अफ्रीका) : भ्रंश घाटी\nउपर्युक्त में से कौन-सा/से युग्म सही सुमेलित है/हैं?",
+   "en": "Consider the following pairs:\n1. Dead Sea (West Asia) : Glacial erosion\n2. Lake Toba (Indonesia) : Volcanic caldera\n3. Lake Tanganyika (Africa) : Rift valley\nWhich of the pairs given above is/are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "युग्म 1 गलत है: मृत सागर भ्रंशन से बनी जॉर्डन भ्रंश घाटी में है; हिमनदीय अपरदन से बनी झीलों का उदाहरण उत्तर अमेरिका की महान झीलें हैं। युग्म 2 सही है: इंडोनेशिया के सुमात्रा द्वीप की टोबा झील एक विशाल ज्वालामुखीय काल्डेरा में बनी है। युग्म 3 सही है: टैंगानिका झील पूर्वी अफ्रीकी भ्रंश घाटी की पश्चिमी शाखा में है।",
+   "en": "Pair 1 is incorrect: the Dead Sea lies in a fault trough, the Jordan rift valley; examples of lakes shaped by glacial erosion are the Great Lakes of North America. Pair 2 is correct: Lake Toba on the island of Sumatra, Indonesia, fills a huge volcanic caldera. Pair 3 is correct: Lake Tanganyika lies in the western branch of the East African Rift Valley."
+  }
+ },
+ {
+  "id": "WG-07-019",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. अरल सागर कज़ाखस्तान और उज़्बेकिस्तान की सीमा पर है।\n2. बाल्खश झील कज़ाखस्तान में है; इसका पश्चिमी भाग मीठे पानी का और पूर्वी भाग खारे पानी का है।\n3. इसिक-कुल (Issyk-Kul) किर्गिज़स्तान की एक पर्वतीय झील है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The Aral Sea lies on the border of Kazakhstan and Uzbekistan.\n2. Lake Balkhash lies in Kazakhstan; its western part is fresh and its eastern part is saline.\n3. Lake Issyk-Kul is a mountain lake of Kyrgyzstan.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: अरल सागर, जो अब बहुत सिकुड़ चुका है, कज़ाखस्तान और उज़्बेकिस्तान की साझा झील है। कथन 2 सही है: इली नदी बाल्खश झील के पश्चिमी भाग में मीठा पानी लाती है, जबकि सँकरे जलमार्ग से जुड़ा पूर्वी भाग खारा रहता है। कथन 3 सही है: इसिक-कुल किर्गिज़स्तान के तियानशान पर्वत में है और सर्दियों में जमती नहीं है।",
+   "en": "Statement 1 is correct: the Aral Sea, now much shrunken, is shared by Kazakhstan and Uzbekistan. Statement 2 is correct: the Ili River brings fresh water into the western part of Lake Balkhash, while the eastern part, joined by a narrow strait, stays saline. Statement 3 is correct: Issyk-Kul lies in the Tien Shan mountains of Kyrgyzstan and does not freeze in winter."
+  }
+ },
+ {
+  "id": "WG-07-020",
+  "q": {
+   "hi": "निम्नलिखित में से कौन-सी नदी मकर रेखा को दो बार काटती है?",
+   "en": "Which one of the following rivers crosses the Tropic of Capricorn twice?"
+  },
+  "o": [
+   {
+    "hi": "ज़ाम्बेज़ी",
+    "en": "Zambezi"
+   },
+   {
+    "hi": "सेनेगल",
+    "en": "Senegal"
+   },
+   {
+    "hi": "लिम्पोपो",
+    "en": "Limpopo"
+   },
+   {
+    "hi": "नाइजर",
+    "en": "Niger"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "लिम्पोपो दक्षिणी अफ्रीका में एक बड़ा वक्र बनाती है: पहले दक्षिण अफ्रीका की बोत्सवाना और ज़िम्बाब्वे से लगी सीमा पर, फिर मोज़ाम्बिक से होकर हिंद महासागर तक। इसी मार्ग में यह मकर रेखा को दो बार काटती है। ज़ाम्बेज़ी मकर रेखा के उत्तर में ही रहती है, जबकि नाइजर और सेनेगल विषुवत रेखा के उत्तर में पश्चिमी अफ्रीका की नदियाँ हैं।",
+   "en": "The Limpopo flows in a great curve through southern Africa, along the borders of South Africa with Botswana and Zimbabwe, and then through Mozambique to the Indian Ocean. On this course it crosses the Tropic of Capricorn twice. The Zambezi stays north of the tropic, and the Niger and the Senegal are rivers of West Africa, north of the Equator."
+  }
+ },
+ {
+  "id": "WG-07-021",
+  "q": {
+   "hi": "उत्तर अमेरिका की महान झीलों का जल अटलांटिक महासागर की ओर जाते हुए झीलों से किस क्रम में बहता है?",
+   "en": "Which one of the following shows the order in which water flows through the Great Lakes of North America on its way to the Atlantic Ocean?"
+  },
+  "o": [
+   {
+    "hi": "ओंटारियो – ईरी – ह्यूरन – सुपीरियर",
+    "en": "Ontario – Erie – Huron – Superior"
+   },
+   {
+    "hi": "ह्यूरन – सुपीरियर – ओंटारियो – ईरी",
+    "en": "Huron – Superior – Ontario – Erie"
+   },
+   {
+    "hi": "सुपीरियर – ह्यूरन – ईरी – ओंटारियो",
+    "en": "Superior – Huron – Erie – Ontario"
+   },
+   {
+    "hi": "सुपीरियर – ईरी – ह्यूरन – ओंटारियो",
+    "en": "Superior – Erie – Huron – Ontario"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "सुपीरियर झील सबसे ऊँचाई पर और सबसे उत्तर-पश्चिम में है। इसका जल ह्यूरन झील में, फिर ईरी झील में और वहाँ से नियाग्रा जलप्रपात होकर ओंटारियो झील में पहुँचता है; अंत में सेंट लॉरेंस नदी से अटलांटिक में जाता है। मिशिगन झील (संयुक्त राज्य अमेरिका) समान स्तर पर ह्यूरन से जुड़ी है; शेष चार झीलें संयुक्त राज्य अमेरिका और कनाडा की साझा हैं।",
+   "en": "Lake Superior is the highest and lies farthest to the north-west. Its water passes to Lake Huron, then to Lake Erie, then over Niagara Falls to Lake Ontario, and finally through the St. Lawrence River to the Atlantic. Lake Michigan (USA) is joined to Lake Huron at the same level; the other four lakes are shared by the USA and Canada."
+  }
+ },
+ {
+  "id": "WG-07-022",
+  "q": {
+   "hi": "मृत सागर की अत्यधिक लवणता का मुख्य कारण क्या है?",
+   "en": "What is the main reason for the very high salinity of the Dead Sea?"
+  },
+  "o": [
+   {
+    "hi": "एक प्राकृतिक जलडमरूमध्य से इसमें भूमध्य सागर का खारा जल आता है",
+    "en": "It receives salt water from the Mediterranean Sea by a natural strait"
+   },
+   {
+    "hi": "वर्ष भर की अत्यधिक वर्षा इसमें नमक बहाकर लाती है",
+    "en": "Very heavy rainfall washes salt into it all through the year"
+   },
+   {
+    "hi": "इसमें पिघलते हिमनदों का जल आता है",
+    "en": "It is fed by melting glaciers"
+   },
+   {
+    "hi": "इसका कोई निकास नहीं है और तीव्र वाष्पीकरण से जल घटता है",
+    "en": "It has no outlet and loses water by heavy evaporation"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "मृत सागर के पूर्व में जॉर्डन तथा पश्चिम में इज़राइल और वेस्ट बैंक हैं। जॉर्डन नदी इसमें गिरती है, पर इससे कोई नदी निकलती नहीं। गर्म और शुष्क जलवायु में जल केवल वाष्पीकरण से निकलता है, इसलिए घुले हुए लवण पीछे रहकर सघन होते जाते हैं। भूमध्य सागर से इसका कोई प्राकृतिक संपर्क नहीं है और यहाँ वर्षा बहुत कम होती है।",
+   "en": "The Dead Sea lies between Jordan on the east and Israel and the West Bank on the west. The Jordan River feeds it, but no river flows out. In this hot and dry climate water leaves only by evaporation, so the dissolved salts stay behind and become concentrated. It has no natural link with the Mediterranean, and rainfall in the area is scanty."
+  }
+ },
+ {
+  "id": "WG-07-023",
+  "q": {
+   "hi": "निम्नलिखित में से कौन-सी नदी किसी समुद्र तक नहीं पहुँचती और अंतःस्थलीय डेल्टा में समाप्त हो जाती है?",
+   "en": "Which one of the following rivers does not reach any sea and ends in an inland delta?"
+  },
+  "o": [
+   {
+    "hi": "ऑरेंज",
+    "en": "Orange"
+   },
+   {
+    "hi": "ज़ाम्बेज़ी",
+    "en": "Zambezi"
+   },
+   {
+    "hi": "ओकावांगो",
+    "en": "Okavango"
+   },
+   {
+    "hi": "वोल्टा",
+    "en": "Volta"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "ओकावांगो अंगोला से निकलकर नामीबिया की एक सँकरी पट्टी पार करती है और बोत्सवाना के कालाहारी क्षेत्र में अंतःस्थलीय डेल्टा बनाकर फैल जाती है, जहाँ इसका जल वाष्पीकरण और रिसाव से समाप्त हो जाता है। ऑरेंज और वोल्टा (घाना) अटलांटिक महासागर में, जबकि ज़ाम्बेज़ी मोज़ाम्बिक में हिंद महासागर में गिरती है।",
+   "en": "The Okavango rises in Angola, crosses a narrow strip of Namibia and spreads out in an inland delta in the Kalahari region of Botswana, where its water is lost by evaporation and seepage. The Orange and the Volta (Ghana) fall into the Atlantic Ocean, and the Zambezi falls into the Indian Ocean in Mozambique."
+  }
+ },
+ {
+  "id": "WG-07-024",
+  "q": {
+   "hi": "अफ्रीका की एक नदी अटलांटिक के निकट गिनी की उच्चभूमि से निकलती है, उत्तर-पूर्व में सहारा की ओर बहती है, टिम्बकटू (Timbuktu) के पास एक बड़ा मोड़ लेती है और अंत में गिनी की खाड़ी में गिरती है। यह कौन-सी नदी है?",
+   "en": "A river of Africa rises in the Guinea Highlands not far from the Atlantic, flows north-east towards the Sahara, makes a great bend near Timbuktu and finally falls into the Gulf of Guinea. Which river is this?"
+  },
+  "o": [
+   {
+    "hi": "सेनेगल",
+    "en": "Senegal"
+   },
+   {
+    "hi": "गाम्बिया",
+    "en": "Gambia"
+   },
+   {
+    "hi": "कांगो",
+    "en": "Congo"
+   },
+   {
+    "hi": "नाइजर",
+    "en": "Niger"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "यह नाइजर नदी है। गिनी की उच्चभूमि से निकलकर यह माली से बहती है, जहाँ इसके बड़े मोड़ के पास टिम्बकटू स्थित है; फिर नाइजर देश और बेनिन की सीमा से होकर नाइजीरिया पहुँचती है और गिनी की खाड़ी पर डेल्टा बनाती है। सेनेगल और गाम्बिया पश्चिमी अफ्रीका में पश्चिम की ओर बहकर अटलांटिक में गिरती हैं, जबकि कांगो मध्य अफ्रीका की नदी है।",
+   "en": "This is the Niger. From the highlands of Guinea it flows through Mali, where Timbuktu lies near its great bend, then through Niger and along the border of Benin, and into Nigeria, where it forms a delta on the Gulf of Guinea. The Senegal and the Gambia flow westwards to the Atlantic in West Africa, and the Congo drains Central Africa."
+  }
+ },
+ {
+  "id": "WG-07-025",
+  "q": {
+   "hi": "चीन की ह्वांग हो को 'पीली नदी' कहा जाता है, क्योंकि इसके जल में अत्यधिक मात्रा में क्या होता है?",
+   "en": "The Hwang Ho of China is called the 'Yellow River' because its water carries a large amount of:"
+  },
+  "o": [
+   {
+    "hi": "गंधक (सल्फर)",
+    "en": "Sulphur"
+   },
+   {
+    "hi": "प्रवाल की रेत",
+    "en": "Coral sand"
+   },
+   {
+    "hi": "पीले शैवाल",
+    "en": "Yellow algae"
+   },
+   {
+    "hi": "लोएस (Loess)",
+    "en": "Loess"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "ह्वांग हो उत्तरी चीन के लोएस पठार को काटकर बहती है। लोएस पवन द्वारा जमा की गई महीन, ढीली, पीली मिट्टी है, जो आसानी से बहकर नदी में आ जाती है और जल को पीला रंग देती है। यही गाद नदी के तल को ऊँचा करती है, जिससे यहाँ बार-बार बाढ़ आती रही है।",
+   "en": "The Hwang Ho cuts through the Loess Plateau of northern China. Loess is a fine, loose, yellowish soil laid down by wind, and it is easily washed into the river, which gives the water its yellow colour. This silt also raises the river bed, and this has caused floods many times."
+  }
+ },
+ {
+  "id": "WG-07-026",
+  "q": {
+   "hi": "नदियों और वे जिन देशों के बीच सीमा का एक भाग बनाती हैं, उनके निम्नलिखित युग्मों पर विचार कीजिए:\n1. रियो ग्रांडे : संयुक्त राज्य अमेरिका और कनाडा\n2. आमूर : रूस और चीन\n3. ओडर : जर्मनी और पोलैंड\n4. ऑरेंज : दक्षिण अफ्रीका और नामीबिया\n5. यालू (Yalu) : वियतनाम और लाओस\nउपर्युक्त में से कौन-सा/से युग्म सही सुमेलित नहीं है/हैं?",
+   "en": "Consider the following pairs of rivers and the countries between which they form a part of the boundary:\n1. Rio Grande : USA and Canada\n2. Amur : Russia and China\n3. Oder : Germany and Poland\n4. Orange : South Africa and Namibia\n5. Yalu : Vietnam and Laos\nWhich of the pairs given above is/are NOT correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 1 और 5",
+    "en": "1 and 5 only"
+   },
+   {
+    "hi": "केवल 2 और 5",
+    "en": "2 and 5 only"
+   },
+   {
+    "hi": "केवल 3 और 5",
+    "en": "3 and 5 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "युग्म 1 गलत है: रियो ग्रांडे संयुक्त राज्य अमेरिका और मेक्सिको की सीमा का एक भाग बनाती है। युग्म 2 सही है: आमूर पूर्वी एशिया में रूस-चीन सीमा का लंबा भाग बनाती है। युग्म 3 सही है: यूरोप में ओडर, नाइसे (Neisse) नदी के साथ, जर्मनी-पोलैंड सीमा बनाती है। युग्म 4 सही है: ऑरेंज नदी का निचला भाग दक्षिण अफ्रीका और नामीबिया को अलग करता है। युग्म 5 गलत है: यालू चीन और उत्तर कोरिया की सीमा पर बहती है।",
+   "en": "Pair 1 is incorrect: the Rio Grande forms a part of the boundary between the USA and Mexico. Pair 2 is correct: the Amur marks a long stretch of the Russia–China boundary in East Asia. Pair 3 is correct: the Oder, with the Neisse, marks the Germany–Poland boundary in Europe. Pair 4 is correct: the lower Orange River separates South Africa and Namibia. Pair 5 is incorrect: the Yalu separates China and North Korea."
+  }
+ },
+ {
+  "id": "WG-07-027",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n1. नील : चापाकार डेल्टा (Arcuate delta)\n2. टेम्स : चापाकार डेल्टा (Arcuate delta)\n3. मिसिसिपी : पक्षी-पाद डेल्टा (Bird's-foot delta)\n4. सीन (Seine) : ज्वारनदमुख (Estuary)\nउपर्युक्त में से कौन-से युग्म सही सुमेलित हैं?",
+   "en": "Consider the following pairs:\n1. Nile : Arcuate (fan-shaped) delta\n2. Thames : Arcuate (fan-shaped) delta\n3. Mississippi : Bird's-foot delta\n4. Seine : Estuary\nWhich of the pairs given above are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "युग्म 1 सही है: मिस्र का नील डेल्टा चापाकार डेल्टा का आदर्श उदाहरण है। युग्म 2 गलत है: इंग्लैंड की टेम्स डेल्टा नहीं बनाती; वह ज्वार से खुले रहने वाले ज्वारनदमुख द्वारा उत्तरी सागर में मिलती है। युग्म 3 सही है: संयुक्त राज्य अमेरिका में मिसिसिपी मेक्सिको की खाड़ी में गाद की लंबी अंगुलियाँ बनाती है, जो पक्षी के पंजे जैसी दिखती हैं। युग्म 4 सही है: फ्रांस की सीन नदी ज्वारनदमुख द्वारा इंग्लिश चैनल में मिलती है।",
+   "en": "Pair 1 is correct: the Nile delta in Egypt is the classic fan-shaped delta. Pair 2 is incorrect: the Thames in England has no delta; it meets the North Sea through an estuary that tides keep open. Pair 3 is correct: in the USA the Mississippi pushes long fingers of silt into the Gulf of Mexico, like a bird's foot. Pair 4 is correct: the Seine in France meets the English Channel through an estuary."
+  }
+ },
+ {
+  "id": "WG-07-028",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n1. होर्मुज़ जलडमरूमध्य : लाल सागर और फारस की खाड़ी\n2. जिब्राल्टर जलडमरूमध्य : अटलांटिक महासागर और भूमध्य सागर\n3. बाब-अल-मंदेब : लाल सागर और अदन की खाड़ी\n4. बेरिंग जलडमरूमध्य : आर्कटिक महासागर और बेरिंग सागर\nउपर्युक्त में से कौन-से युग्म सही सुमेलित हैं?",
+   "en": "Consider the following pairs:\n1. Strait of Hormuz : Red Sea and Persian Gulf\n2. Strait of Gibraltar : Atlantic Ocean and Mediterranean Sea\n3. Bab-el-Mandeb : Red Sea and Gulf of Aden\n4. Bering Strait : Arctic Ocean and Bering Sea\nWhich of the pairs given above are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "युग्म 1 गलत है: ईरान और ओमान के बीच स्थित होर्मुज़ जलडमरूमध्य फारस की खाड़ी को ओमान की खाड़ी से जोड़ता है। युग्म 2 सही है: जिब्राल्टर जलडमरूमध्य यूरोप के स्पेन और अफ्रीका के मोरक्को के बीच है। युग्म 3 सही है: बाब-अल-मंदेब एशिया के यमन तथा अफ्रीका के जिबूती और इरिट्रिया के बीच है। युग्म 4 सही है: बेरिंग जलडमरूमध्य रूस और अलास्का (संयुक्त राज्य अमेरिका) के बीच है तथा बेरिंग सागर प्रशांत महासागर का भाग है।",
+   "en": "Pair 1 is incorrect: the Strait of Hormuz, between Iran and Oman, joins the Persian Gulf with the Gulf of Oman. Pair 2 is correct: the Strait of Gibraltar lies between Spain in Europe and Morocco in Africa. Pair 3 is correct: Bab-el-Mandeb lies between Yemen in Asia and Djibouti and Eritrea in Africa. Pair 4 is correct: the Bering Strait lies between Russia and Alaska (USA), and the Bering Sea is a part of the Pacific Ocean."
+  }
+ },
+ {
+  "id": "WG-07-029",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n1. सुंडा जलडमरूमध्य : जावा और बोर्नियो\n2. मलक्का जलडमरूमध्य : मलय प्रायद्वीप और सुमात्रा\n3. डोवर जलडमरूमध्य : इंग्लैंड और फ्रांस\n4. फ्लोरिडा जलडमरूमध्य : संयुक्त राज्य अमेरिका और क्यूबा\n5. मेसिना जलडमरूमध्य : इटली की मुख्य भूमि और कोर्सिका\nउपर्युक्त में से कौन-से युग्म सही सुमेलित हैं?",
+   "en": "Consider the following pairs:\n1. Sunda Strait : Java and Borneo\n2. Strait of Malacca : Malay Peninsula and Sumatra\n3. Strait of Dover : England and France\n4. Straits of Florida : USA and Cuba\n5. Strait of Messina : Mainland Italy and Corsica\nWhich of the pairs given above are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3, 4 और 5",
+    "en": "3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 3, 4 और 5",
+    "en": "2, 3, 4 and 5 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "युग्म 1 गलत है: सुंडा जलडमरूमध्य इंडोनेशिया के जावा और सुमात्रा द्वीपों को अलग करता है। युग्म 2 सही है: मलक्का जलडमरूमध्य अंडमान सागर को दक्षिण चीन सागर से जोड़ता है। युग्म 3 सही है: डोवर जलडमरूमध्य इंग्लिश चैनल को उत्तरी सागर से जोड़ता है। युग्म 4 सही है: फ्लोरिडा जलडमरूमध्य मेक्सिको की खाड़ी को अटलांटिक महासागर से जोड़ता है। युग्म 5 गलत है: मेसिना जलडमरूमध्य इटली की मुख्य भूमि को इटली के ही सिसिली द्वीप से अलग करता है; कोर्सिका फ्रांस का द्वीप है।",
+   "en": "Pair 1 is incorrect: the Sunda Strait separates Java and Sumatra, both in Indonesia. Pair 2 is correct: the Strait of Malacca links the Andaman Sea with the South China Sea. Pair 3 is correct: the Strait of Dover links the English Channel with the North Sea. Pair 4 is correct: the Straits of Florida link the Gulf of Mexico with the Atlantic Ocean. Pair 5 is incorrect: the Strait of Messina separates mainland Italy from the Italian island of Sicily; Corsica is a French island."
+  }
+ },
+ {
+  "id": "WG-07-030",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. बोस्पोरस काला सागर को मारमरा सागर से जोड़ता है।\n2. इस्तांबुल नगर डार्डेनल्स के तट पर स्थित है।\n3. डार्डेनल्स मारमरा सागर को एजियन सागर से जोड़ता है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements:\n1. The Bosporus joins the Black Sea with the Sea of Marmara.\n2. The city of Istanbul stands on the Dardanelles.\n3. The Dardanelles joins the Sea of Marmara with the Aegean Sea.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: बोस्पोरस उत्तरी जलडमरूमध्य है, जो काला सागर और मारमरा सागर के बीच है। कथन 2 गलत है: तुर्किये का इस्तांबुल नगर बोस्पोरस के दोनों ओर बसा है, जिसका एक भाग यूरोप में और दूसरा एशिया में है। कथन 3 सही है: डार्डेनल्स दक्षिणी जलडमरूमध्य है, जो भूमध्य सागर के भाग एजियन सागर की ओर खुलता है।",
+   "en": "Statement 1 is correct: the Bosporus is the northern strait, between the Black Sea and the Sea of Marmara. Statement 2 is incorrect: Istanbul in Türkiye stands on both sides of the Bosporus, one part in Europe and the other in Asia. Statement 3 is correct: the Dardanelles is the southern strait, leading to the Aegean Sea, an arm of the Mediterranean."
+  }
+ },
+ {
+  "id": "WG-07-031",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. गाटुन झील (Gatun Lake) स्वेज़ नहर के मार्ग का भाग है।\n2. स्वेज़ नहर समुद्र-तल वाली नहर है और इसमें जलपाश (Locks) नहीं हैं।\n3. पनामा नहर में जहाज़ों को जलपाशों द्वारा ऊपर उठाया और नीचे उतारा जाता है।\n4. पनामा नहर कैरेबियन सागर को मेक्सिको की खाड़ी से जोड़ती है।\n5. पोर्ट सईद स्वेज़ नहर के भूमध्य सागर वाले सिरे पर स्थित है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Gatun Lake is a part of the route of the Suez Canal.\n2. The Suez Canal is a sea-level canal and has no locks.\n3. Ships are raised and lowered by locks in the Panama Canal.\n4. The Panama Canal joins the Caribbean Sea with the Gulf of Mexico.\n5. Port Said stands at the Mediterranean end of the Suez Canal.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2, 3 और 5",
+    "en": "1, 2, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 5",
+    "en": "2, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 4 और 5",
+    "en": "1, 4 and 5 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 गलत है: गाटुन झील पनामा नहर पर है; स्वेज़ नहर पर ग्रेट बिटर झील है। कथन 2 सही है: मिस्र की स्वेज़ नहर लगभग समतल भूमि से गुज़रती है, इसलिए इसमें जलपाशों की आवश्यकता नहीं है। कथन 3 सही है: मध्य अमेरिका के पनामा की पनामा नहर जलपाशों की सहायता से ऊँची भूमि पार करती है। कथन 4 गलत है: पनामा नहर कैरेबियन सागर (अटलांटिक महासागर) को प्रशांत महासागर से जोड़ती है। कथन 5 सही है: पोर्ट सईद उत्तरी सिरे पर और स्वेज़ बंदरगाह लाल सागर वाले सिरे पर है।",
+   "en": "Statement 1 is incorrect: Gatun Lake is on the Panama Canal; the Great Bitter Lake is on the Suez Canal. Statement 2 is correct: the Suez Canal in Egypt runs through nearly level land, so it needs no locks. Statement 3 is correct: the Panama Canal in Panama, Central America, crosses higher ground with the help of locks. Statement 4 is incorrect: the Panama Canal joins the Caribbean Sea (Atlantic Ocean) with the Pacific Ocean. Statement 5 is correct: Port Said is at the northern end and the port of Suez at the Red Sea end."
+  }
+ },
+ {
+  "id": "WG-07-032",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n1. कोरिंथ नहर : काला सागर और एजियन सागर\n2. कील नहर : उत्तरी सागर और बाल्टिक सागर\n3. सू नहरें (Sault Ste. Marie) : ईरी झील और ओंटारियो झील\nउपर्युक्त में से कौन-सा/से युग्म सही सुमेलित है/हैं?",
+   "en": "Consider the following pairs:\n1. Corinth Canal : Black Sea and Aegean Sea\n2. Kiel Canal : North Sea and Baltic Sea\n3. Soo (Sault Ste. Marie) Canals : Lake Erie and Lake Ontario\nWhich of the pairs given above is/are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "युग्म 1 गलत है: कोरिंथ नहर यूनान (ग्रीस) में कोरिंथ स्थलसंधि को काटकर आयोनियन सागर की ओर (कोरिंथ की खाड़ी) को एजियन सागर की ओर (सरोनिक खाड़ी) से जोड़ती है। युग्म 2 सही है: कील नहर उत्तरी जर्मनी से गुज़रती है और जहाज़ों को डेनमार्क का चक्कर लगाने से बचाती है। युग्म 3 गलत है: संयुक्त राज्य अमेरिका-कनाडा सीमा पर स्थित सू नहरें सुपीरियर और ह्यूरन झीलों को जोड़ती हैं; ईरी और ओंटारियो झीलों को कनाडा की वेलैंड नहर जोड़ती है।",
+   "en": "Pair 1 is incorrect: the Corinth Canal cuts the Isthmus of Corinth in Greece and links the Ionian side (Gulf of Corinth) with the Aegean side (Saronic Gulf). Pair 2 is correct: the Kiel Canal crosses northern Germany and saves ships the journey around Denmark. Pair 3 is incorrect: the Soo Canals, on the USA–Canada border, link Lake Superior and Lake Huron; Lake Erie and Lake Ontario are linked by the Welland Canal in Canada."
+  }
+ },
+ {
+  "id": "WG-07-033",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n1. क्यूरोशियो धारा : गर्म\n2. बेंगुएला धारा : गर्म\n3. लैब्राडोर धारा : ठंडी\n4. हम्बोल्ट (पेरू) धारा : ठंडी\nउपर्युक्त में से कौन-सा/से युग्म सही सुमेलित नहीं है/हैं?",
+   "en": "Consider the following pairs:\n1. Kuroshio Current : Warm\n2. Benguela Current : Warm\n3. Labrador Current : Cold\n4. Humboldt (Peru) Current : Cold\nWhich of the pairs given above is/are NOT correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "युग्म 1 सही है: क्यूरोशियो जापान के पास से गर्म जल उत्तर की ओर ले जाती है। युग्म 2 गलत है: अफ्रीका के दक्षिण-पश्चिमी तट की बेंगुएला धारा ठंडी धारा है। युग्म 3 सही है: लैब्राडोर धारा कनाडा के उत्तर-पूर्वी तट के साथ ठंडा जल दक्षिण की ओर लाती है। युग्म 4 सही है: हम्बोल्ट दक्षिण अमेरिका के चिली और पेरू के तट की ठंडी धारा है।",
+   "en": "Pair 1 is correct: the Kuroshio carries warm water north past Japan. Pair 2 is incorrect: the Benguela Current, along the south-western coast of Africa, is a cold current. Pair 3 is correct: the Labrador Current brings cold water south along the north-eastern coast of Canada. Pair 4 is correct: the Humboldt Current is a cold current along Chile and Peru in South America."
+  }
+ },
+ {
+  "id": "WG-07-034",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n1. कैलिफोर्निया धारा : संयुक्त राज्य अमेरिका का पश्चिमी तट\n2. अगुलहास धारा (Agulhas) : अफ्रीका का दक्षिण-पूर्वी तट\n3. फ़ॉकलैंड धारा : अर्जेंटीना का तट\n4. कनारी धारा : दक्षिण अमेरिका का पूर्वी तट\n5. ओयाशियो धारा : क्यूराइल द्वीप और उत्तरी जापान\nउपर्युक्त में से कितने युग्म सही सुमेलित हैं?",
+   "en": "Consider the following pairs:\n1. California Current : Western coast of the USA\n2. Agulhas Current : South-eastern coast of Africa\n3. Falkland Current : Coast of Argentina\n4. Canary Current : Eastern coast of South America\n5. Oyashio Current : Kuril Islands and northern Japan\nHow many of the above pairs are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "केवल चार",
+    "en": "Only four"
+   },
+   {
+    "hi": "सभी पाँच",
+    "en": "All five"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "युग्म 1, 2, 3 और 5 सही हैं: कैलिफोर्निया धारा ठंडी है और संयुक्त राज्य अमेरिका के पश्चिमी तट के साथ बहती है; अगुलहास गर्म है और अफ्रीका के दक्षिण-पूर्वी तट के साथ बहती है; फ़ॉकलैंड धारा ठंडी है और अर्जेंटीना के साथ उत्तर की ओर बहती है; ओयाशियो ठंडी है और क्यूराइल द्वीपों से होकर दक्षिण में उत्तरी जापान तक आती है। युग्म 4 गलत है: कनारी धारा अफ्रीका के उत्तर-पश्चिमी तट की ठंडी धारा है। अतः चार युग्म सही सुमेलित हैं।",
+   "en": "Pairs 1, 2, 3 and 5 are correct: the California Current is cold and flows along the western USA; the Agulhas is warm and flows along south-eastern Africa; the Falkland Current is cold and flows north along Argentina; the Oyashio is cold and flows south past the Kuril Islands to northern Japan. Pair 4 is incorrect: the Canary Current is a cold current along the north-western coast of Africa. So four pairs are correctly matched."
+  }
+ },
+ {
+  "id": "WG-07-035",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. ठंडी लैब्राडोर धारा और गर्म गल्फ स्ट्रीम के मिलने से न्यूफाउंडलैंड के पास घना कोहरा बनता है।\n2. उत्तरी हिंद महासागर की सतही धाराएँ वर्ष भर एक ही दिशा में बहती हैं।\n3. गर्म उत्तरी अटलांटिक प्रवाह नॉर्वे के पश्चिमी तट को सर्दियों में हिममुक्त रखता है।\n4. ठंडी हम्बोल्ट धारा अटाकामा तट की शुष्कता को बढ़ाती है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The meeting of the cold Labrador Current and the warm Gulf Stream causes dense fog near Newfoundland.\n2. The surface currents of the northern Indian Ocean flow in the same direction all through the year.\n3. The warm North Atlantic Drift keeps the western coast of Norway free of ice in winter.\n4. The cold Humboldt Current adds to the dryness of the Atacama coast.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: कनाडा के न्यूफाउंडलैंड के पास गर्म, नम वायु ठंडे जल के ऊपर ठंडी होकर कोहरा बनाती है। कथन 2 गलत है: उत्तरी हिंद महासागर की धाराएँ ग्रीष्म और शीत मानसूनी पवनों के साथ अपनी दिशा बदल लेती हैं। कथन 3 सही है: उत्तरी अटलांटिक प्रवाह गर्म जल को उत्तर-पश्चिमी यूरोप तक ले जाता है। कथन 4 सही है: ठंडी धारा उत्तरी चिली के तट की वायु को स्थिर रखती है, जिससे वर्षा बहुत कम होती है।",
+   "en": "Statement 1 is correct: warm, moist air cools over the cold water off Newfoundland, Canada, and forms fog. Statement 2 is incorrect: currents of the northern Indian Ocean reverse their direction with the summer and winter monsoon winds. Statement 3 is correct: the North Atlantic Drift carries warm water to north-western Europe. Statement 4 is correct: the cold current keeps the air along the coast of northern Chile stable, so it seldom gives rain."
+  }
+ },
+ {
+  "id": "WG-07-036",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n1. अल्यूशियन गर्त : आर्कटिक महासागर\n2. मारियाना गर्त : प्रशांत महासागर\n3. टोंगा गर्त : अटलांटिक महासागर\n4. जावा (सुंडा) गर्त : हिंद महासागर\n5. प्यूर्टो रिको गर्त : अटलांटिक महासागर\nउपर्युक्त में से कौन-से युग्म सही सुमेलित हैं?",
+   "en": "Consider the following pairs:\n1. Aleutian Trench : Arctic Ocean\n2. Mariana Trench : Pacific Ocean\n3. Tonga Trench : Atlantic Ocean\n4. Java (Sunda) Trench : Indian Ocean\n5. Puerto Rico Trench : Atlantic Ocean\nWhich of the pairs given above are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 5",
+    "en": "1, 2 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 3, 4 और 5",
+    "en": "3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "युग्म 1 गलत है: अल्यूशियन गर्त अलास्का (संयुक्त राज्य अमेरिका) और अल्यूशियन द्वीपों के दक्षिण में, उत्तरी प्रशांत महासागर में है। युग्म 2 सही है: पृथ्वी का सबसे गहरा गर्त मारियाना पश्चिमी प्रशांत महासागर में गुआम के पास है। युग्म 3 गलत है: टोंगा गर्त दक्षिण-पश्चिमी प्रशांत महासागर में द्वीपीय देश टोंगा के पास है। युग्म 4 सही है: जावा गर्त इंडोनेशिया में सुमात्रा के दक्षिण-पश्चिम और जावा के दक्षिण में है। युग्म 5 सही है: प्यूर्टो रिको गर्त प्यूर्टो रिको द्वीप के उत्तर में है और अटलांटिक का सबसे गहरा बिंदु इसी में है।",
+   "en": "Pair 1 is incorrect: the Aleutian Trench lies south of Alaska (USA) and the Aleutian Islands, in the North Pacific. Pair 2 is correct: the Mariana Trench, the deepest trench on Earth, is in the western Pacific near Guam. Pair 3 is incorrect: the Tonga Trench lies in the south-western Pacific, near the island country of Tonga. Pair 4 is correct: the Java Trench lies south-west of Sumatra and south of Java in Indonesia. Pair 5 is correct: the Puerto Rico Trench lies north of the island of Puerto Rico and contains the deepest point of the Atlantic."
+  }
+ },
+ {
+  "id": "WG-07-037",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. नाइंटी ईस्ट कटक (Ninety East Ridge) प्रशांत महासागर में है।\n2. मध्य-अटलांटिक कटक की आकृति अंग्रेज़ी अक्षर S जैसी है।\n3. आइसलैंड मध्य-अटलांटिक कटक पर स्थित है।\n4. अज़ोरेस द्वीप समूह (Azores) मध्य-अटलांटिक कटक से संबद्ध है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements:\n1. The Ninety East Ridge lies in the Pacific Ocean.\n2. The Mid-Atlantic Ridge has a shape like the letter S.\n3. Iceland lies on the Mid-Atlantic Ridge.\n4. The Azores islands are associated with the Mid-Atlantic Ridge.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 गलत है: नाइंटी ईस्ट कटक हिंद महासागर में 90° पूर्वी देशांतर के साथ उत्तर-दक्षिण दिशा में फैला है। कथन 2 सही है: यह कटक अटलांटिक महासागर की S जैसी आकृति के अनुरूप है। कथन 3 सही है: आइसलैंड इस कटक का समुद्र के ऊपर उठा हुआ भाग है। कथन 4 सही है: पुर्तगाल के अज़ोरेस उत्तरी अटलांटिक में इस कटक से जुड़े ज्वालामुखीय द्वीप हैं।",
+   "en": "Statement 1 is incorrect: the Ninety East Ridge runs north–south along the 90° E meridian in the Indian Ocean. Statement 2 is correct: the ridge follows the S-shaped outline of the Atlantic Ocean. Statement 3 is correct: Iceland is a part of the ridge that rises above the sea. Statement 4 is correct: the Azores, which belong to Portugal, are volcanic islands linked with the ridge in the North Atlantic."
+  }
+ },
+ {
+  "id": "WG-07-038",
+  "q": {
+   "hi": "निम्नलिखित देशों पर विचार कीजिए:\n1. रोमानिया\n2. आर्मेनिया\n3. अज़रबैजान\n4. हंगरी\nउपर्युक्त में से कितने देशों की तटरेखा काला सागर पर है?",
+   "en": "Consider the following countries:\n1. Romania\n2. Armenia\n3. Azerbaijan\n4. Hungary\nHow many of the above countries have a coast on the Black Sea?"
+  },
+  "o": [
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "सभी चार",
+    "en": "All four"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "काला सागर के तटवर्ती देश तुर्किये, बुल्गारिया, रोमानिया, यूक्रेन, रूस और जॉर्जिया हैं। अतः सूची में केवल रोमानिया ही सही है। दक्षिण काकेशस का आर्मेनिया और मध्य यूरोप का हंगरी स्थलरुद्ध देश हैं। अज़रबैजान का तट कैस्पियन सागर पर है, काला सागर पर नहीं।",
+   "en": "The countries with a coast on the Black Sea are Türkiye, Bulgaria, Romania, Ukraine, Russia and Georgia. So only Romania in the list qualifies. Armenia in the South Caucasus and Hungary in Central Europe are landlocked. Azerbaijan has a coast on the Caspian Sea, not on the Black Sea."
+  }
+ },
+ {
+  "id": "WG-07-039",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. इरिट्रिया की तटरेखा लाल सागर पर है।\n2. इथियोपिया की तटरेखा लाल सागर पर है।\n3. सूडान की तटरेखा लाल सागर पर है।\n4. यमन की तटरेखा लाल सागर पर है।\n5. ओमान की तटरेखा लाल सागर पर है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Eritrea has a coast on the Red Sea.\n2. Ethiopia has a coast on the Red Sea.\n3. Sudan has a coast on the Red Sea.\n4. Yemen has a coast on the Red Sea.\n5. Oman has a coast on the Red Sea.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 4 और 5",
+    "en": "1, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 3, 4 और 5",
+    "en": "1, 3, 4 and 5 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 और 3 सही हैं: इरिट्रिया और सूडान लाल सागर के अफ्रीकी तट पर हैं। कथन 4 सही है: यमन सऊदी अरब के दक्षिण में लाल सागर के एशियाई तट पर है। कथन 2 गलत है: 1993 में इरिट्रिया के स्वतंत्र होने के बाद से अफ्रीका के सींग (Horn of Africa) का इथियोपिया स्थलरुद्ध देश है। कथन 5 गलत है: ओमान अरब सागर और ओमान की खाड़ी के तट पर है, लाल सागर के नहीं।",
+   "en": "Statements 1 and 3 are correct: Eritrea and Sudan lie on the African side of the Red Sea. Statement 4 is correct: Yemen lies on the Asian side, south of Saudi Arabia. Statement 2 is incorrect: Ethiopia in the Horn of Africa has been landlocked since Eritrea became independent in 1993. Statement 5 is incorrect: Oman faces the Arabian Sea and the Gulf of Oman, not the Red Sea."
+  }
+ },
+ {
+  "id": "WG-07-040",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n1. बोथनिया की खाड़ी : स्वीडन और फ़िनलैंड\n2. गिनी की खाड़ी : अफ्रीका का पूर्वी तट\n3. टोंकिन की खाड़ी : वियतनाम और चीन\n4. अकाबा की खाड़ी : काला सागर की भुजा\nउपर्युक्त में से कौन-से युग्म सही सुमेलित हैं?",
+   "en": "Consider the following pairs:\n1. Gulf of Bothnia : Sweden and Finland\n2. Gulf of Guinea : Eastern coast of Africa\n3. Gulf of Tonkin : Vietnam and China\n4. Gulf of Aqaba : Arm of the Black Sea\nWhich of the pairs given above are correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "युग्म 1 सही है: बोथनिया की खाड़ी बाल्टिक सागर की उत्तरी भुजा है, जो स्वीडन और फ़िनलैंड के बीच है। युग्म 2 गलत है: गिनी की खाड़ी अफ्रीका के पश्चिमी ओर अटलांटिक महासागर का भाग है। युग्म 3 सही है: टोंकिन की खाड़ी दक्षिण चीन सागर की भुजा है, जो उत्तरी वियतनाम और दक्षिणी चीन से घिरी है। युग्म 4 गलत है: अकाबा की खाड़ी लाल सागर की उत्तर-पूर्वी भुजा है, जो मिस्र के सिनाई प्रायद्वीप के पूर्व में है।",
+   "en": "Pair 1 is correct: the Gulf of Bothnia is the northern arm of the Baltic Sea, between Sweden and Finland. Pair 2 is incorrect: the Gulf of Guinea is a part of the Atlantic Ocean on the western side of Africa. Pair 3 is correct: the Gulf of Tonkin is an arm of the South China Sea, bordered by northern Vietnam and southern China. Pair 4 is incorrect: the Gulf of Aqaba is the north-eastern arm of the Red Sea, on the eastern side of the Sinai Peninsula of Egypt."
+  }
+ },
+ {
+  "id": "WG-07-041",
+  "q": {
+   "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\n1. सेंट हेलेना : अटलांटिक महासागर\n2. गैलापागोस द्वीप समूह : अटलांटिक महासागर\n3. रीयूनियन : हिंद महासागर\n4. कनारी द्वीप समूह : हिंद महासागर\n5. अल्यूशियन द्वीप समूह : प्रशांत महासागर\nउपर्युक्त में से कौन-सा/से युग्म सही सुमेलित नहीं है/हैं?",
+   "en": "Consider the following pairs:\n1. St. Helena : Atlantic Ocean\n2. Galápagos Islands : Atlantic Ocean\n3. Réunion : Indian Ocean\n4. Canary Islands : Indian Ocean\n5. Aleutian Islands : Pacific Ocean\nWhich of the pairs given above is/are NOT correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 5",
+    "en": "1, 3 and 5 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "युग्म 1 सही है: ब्रिटेन का अधीनस्थ क्षेत्र सेंट हेलेना दक्षिणी अटलांटिक में है। युग्म 2 गलत है: इक्वाडोर का गैलापागोस द्वीप समूह प्रशांत महासागर में है। युग्म 3 सही है: फ्रांस का रीयूनियन द्वीप हिंद महासागर में मेडागास्कर के पूर्व में है। युग्म 4 गलत है: स्पेन का कनारी द्वीप समूह उत्तर-पश्चिमी अफ्रीका के पास अटलांटिक महासागर में है। युग्म 5 सही है: अल्यूशियन द्वीप समूह, जिसके अधिकांश द्वीप संयुक्त राज्य अमेरिका के हैं, अलास्का से पश्चिम की ओर उत्तरी प्रशांत में फैला है।",
+   "en": "Pair 1 is correct: St. Helena, a British territory, is in the South Atlantic. Pair 2 is incorrect: the Galápagos Islands of Ecuador are in the Pacific Ocean. Pair 3 is correct: Réunion, which belongs to France, lies east of Madagascar in the Indian Ocean. Pair 4 is incorrect: the Canary Islands of Spain are in the Atlantic Ocean, off north-western Africa. Pair 5 is correct: the Aleutian Islands, most of which belong to the USA, stretch west from Alaska in the North Pacific."
+  }
+ },
+ {
+  "id": "WG-07-042",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. मॉरीशस मस्कारेन द्वीप समूह (Mascarene Islands) का भाग है।\n2. मोज़ाम्बिक चैनल मेडागास्कर को अफ्रीका की मुख्य भूमि से अलग करता है।\n3. सोकोत्रा द्वीप (Socotra) यमन का है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Mauritius is a part of the Mascarene Islands.\n2. The Mozambique Channel separates Madagascar from the mainland of Africa.\n3. The island of Socotra belongs to Yemen.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: मेडागास्कर के पूर्व में स्थित मस्कारेन समूह में मुख्यतः मॉरीशस, रीयूनियन (फ्रांस) और रोड्रिग्स (मॉरीशस का भाग) आते हैं। कथन 2 सही है: यह चैनल मेडागास्कर और मोज़ाम्बिक के बीच है। कथन 3 सही है: अदन की खाड़ी के मुहाने के पास स्थित सोकोत्रा यमन का द्वीप है, यद्यपि यह सोमालिया के तट के अधिक निकट है।",
+   "en": "Statement 1 is correct: the Mascarene group, east of Madagascar, consists mainly of Mauritius, Réunion (France) and Rodrigues (a part of Mauritius). Statement 2 is correct: the channel lies between Madagascar and Mozambique. Statement 3 is correct: Socotra, near the mouth of the Gulf of Aden, belongs to Yemen, although it lies closer to the coast of Somalia."
+  }
+ },
+ {
+  "id": "WG-07-043",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. बेलीज़ अवरोधक भित्ति (Belize Barrier Reef) कैरेबियन सागर में है।\n2. ठंडी हम्बोल्ट धारा के कारण पेरू के तट पर विस्तृत प्रवाल भित्तियाँ पाई जाती हैं।\n3. हिंद महासागर का मालदीव प्रवाल वलयों (एटॉल) से बना है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. The Belize Barrier Reef lies in the Caribbean Sea.\n2. Coral reefs are extensive along the coast of Peru because of the cold Humboldt Current.\n3. The Maldives, in the Indian Ocean, is made up of coral atolls.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: यह भित्ति मध्य अमेरिका के बेलीज़ के तट के पास है। कथन 2 गलत है: भित्ति बनाने वाले प्रवालों को गर्म जल चाहिए, इसलिए दक्षिण अमेरिका के पेरू के तट पर ठंडी हम्बोल्ट धारा के कारण विस्तृत भित्तियाँ नहीं बनतीं। कथन 3 सही है: भारत के दक्षिण-पश्चिम में स्थित मालदीव निचले प्रवाल वलयों की शृंखला है।",
+   "en": "Statement 1 is correct: the reef lies off the coast of Belize in Central America. Statement 2 is incorrect: reef-building corals need warm water, so the cold Humboldt Current off Peru in South America prevents extensive reefs there. Statement 3 is correct: the Maldives, south-west of India, is a chain of low coral atolls."
+  }
+ },
+ {
+  "id": "WG-07-044",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. बाल्टिक सागर लाल सागर से अधिक खारा है।\n2. अधिक वाष्पीकरण और बड़ी नदियों के न गिरने से लाल सागर बहुत खारा है।\n3. बंगाल की खाड़ी अरब सागर से कम खारी है, क्योंकि बड़ी नदियाँ इसमें बहुत-सा मीठा जल लाती हैं।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements:\n1. The Baltic Sea is more saline than the Red Sea.\n2. High evaporation and the lack of large rivers make the Red Sea very saline.\n3. The Bay of Bengal is less saline than the Arabian Sea, because large rivers bring much fresh water into it.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 गलत है: उत्तरी यूरोप के बाल्टिक सागर की लवणता बहुत कम है, क्योंकि इसमें अनेक नदियाँ गिरती हैं और ठंडी जलवायु में वाष्पीकरण कम होता है। कथन 2 सही है: अफ्रीका और अरब के बीच स्थित लाल सागर का परिवेश गर्म और शुष्क है तथा इसमें कोई बड़ी नदी नहीं गिरती। कथन 3 सही है: गंगा, ब्रह्मपुत्र, इरावदी आदि नदियाँ और भारी वर्षा बंगाल की खाड़ी के जल की लवणता घटा देती हैं।",
+   "en": "Statement 1 is incorrect: the Baltic Sea in northern Europe has very low salinity, because many rivers feed it and evaporation is low in the cool climate. Statement 2 is correct: the Red Sea, between Africa and Arabia, has hot, dry surroundings and no large river. Statement 3 is correct: the Ganga, Brahmaputra, Irrawaddy and other rivers, along with heavy rain, dilute the Bay of Bengal."
+  }
+ },
+ {
+  "id": "WG-07-045",
+  "q": {
+   "hi": "एक जहाज़ स्वेज़ नहर होकर मुंबई से लंदन जाता है। वह निम्नलिखित को किस क्रम में पार करेगा?",
+   "en": "A ship sails from Mumbai to London through the Suez Canal. In which order will it pass the following?"
+  },
+  "o": [
+   {
+    "hi": "बाब-अल-मंदेब – स्वेज़ नहर – जिब्राल्टर जलडमरूमध्य – डोवर जलडमरूमध्य",
+    "en": "Bab-el-Mandeb – Suez Canal – Strait of Gibraltar – Strait of Dover"
+   },
+   {
+    "hi": "बाब-अल-मंदेब – स्वेज़ नहर – डोवर जलडमरूमध्य – जिब्राल्टर जलडमरूमध्य",
+    "en": "Bab-el-Mandeb – Suez Canal – Strait of Dover – Strait of Gibraltar"
+   },
+   {
+    "hi": "स्वेज़ नहर – बाब-अल-मंदेब – जिब्राल्टर जलडमरूमध्य – डोवर जलडमरूमध्य",
+    "en": "Suez Canal – Bab-el-Mandeb – Strait of Gibraltar – Strait of Dover"
+   },
+   {
+    "hi": "बाब-अल-मंदेब – जिब्राल्टर जलडमरूमध्य – स्वेज़ नहर – डोवर जलडमरूमध्य",
+    "en": "Bab-el-Mandeb – Strait of Gibraltar – Suez Canal – Strait of Dover"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "जहाज़ अरब सागर और अदन की खाड़ी पार करके बाब-अल-मंदेब (यमन और जिबूती के बीच) से लाल सागर में प्रवेश करता है। फिर स्वेज़ नहर (मिस्र) से भूमध्य सागर में पहुँचता है और जिब्राल्टर जलडमरूमध्य (स्पेन और मोरक्को के बीच) से बाहर निकलता है। अंत में इंग्लिश चैनल और डोवर जलडमरूमध्य (इंग्लैंड और फ्रांस के बीच) से होकर टेम्स के मुहाने तक जाता है।",
+   "en": "The ship crosses the Arabian Sea and the Gulf of Aden and enters the Red Sea through Bab-el-Mandeb (between Yemen and Djibouti). It then uses the Suez Canal (Egypt) to reach the Mediterranean Sea and leaves it by the Strait of Gibraltar (between Spain and Morocco). Finally it passes up the English Channel and through the Strait of Dover (between England and France) to the mouth of the Thames."
+  }
+ },
+ {
+  "id": "WG-07-046",
+  "q": {
+   "hi": "निम्नलिखित में से किस सागर का कोई स्थलीय तट नहीं है और वह केवल महासागरीय धाराओं से घिरा है?",
+   "en": "Which one of the following seas has no land coast and is bounded only by ocean currents?"
+  },
+  "o": [
+   {
+    "hi": "सारगैसो सागर",
+    "en": "Sargasso Sea"
+   },
+   {
+    "hi": "कैरेबियन सागर",
+    "en": "Caribbean Sea"
+   },
+   {
+    "hi": "कोरल सागर",
+    "en": "Coral Sea"
+   },
+   {
+    "hi": "नॉर्वेजियन सागर",
+    "en": "Norwegian Sea"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "सारगैसो सागर उत्तरी अटलांटिक महासागर के मध्य का शांत क्षेत्र है। यह गल्फ स्ट्रीम, उत्तरी अटलांटिक प्रवाह, कनारी धारा और उत्तरी विषुवतीय धारा से घिरा है और इसका नाम यहाँ तैरने वाली समुद्री शैवाल सारगैसम (Sargassum) पर पड़ा है। कैरेबियन सागर (मध्य अमेरिका), कोरल सागर (ऑस्ट्रेलिया के उत्तर-पूर्व) और नॉर्वेजियन सागर (नॉर्वे), इन सभी के स्थलीय तट हैं।",
+   "en": "The Sargasso Sea is a calm area in the middle of the North Atlantic Ocean. It is enclosed by the Gulf Stream, the North Atlantic Drift, the Canary Current and the North Equatorial Current, and is named after the floating seaweed Sargassum. The Caribbean Sea (Central America), the Coral Sea (north-east of Australia) and the Norwegian Sea (Norway) all have land coasts."
+  }
+ },
+ {
+  "id": "WG-07-047",
+  "q": {
+   "hi": "पूर्वी एशिया के सीमांत सागरों का उत्तर से दक्षिण की ओर सही क्रम कौन-सा है?",
+   "en": "Which one of the following shows the correct order of the marginal seas of East Asia from north to south?"
+  },
+  "o": [
+   {
+    "hi": "दक्षिण चीन सागर – पूर्वी चीन सागर – जापान सागर – ओखोटस्क सागर",
+    "en": "South China Sea – East China Sea – Sea of Japan – Sea of Okhotsk"
+   },
+   {
+    "hi": "जापान सागर – ओखोटस्क सागर – पूर्वी चीन सागर – दक्षिण चीन सागर",
+    "en": "Sea of Japan – Sea of Okhotsk – East China Sea – South China Sea"
+   },
+   {
+    "hi": "ओखोटस्क सागर – जापान सागर – पूर्वी चीन सागर – दक्षिण चीन सागर",
+    "en": "Sea of Okhotsk – Sea of Japan – East China Sea – South China Sea"
+   },
+   {
+    "hi": "ओखोटस्क सागर – पूर्वी चीन सागर – जापान सागर – दक्षिण चीन सागर",
+    "en": "Sea of Okhotsk – East China Sea – Sea of Japan – South China Sea"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "ओखोटस्क सागर सबसे उत्तर में, पूर्वी रूस के पास है। इसके दक्षिण में जापान सागर है, जो जापान तथा रूस और कोरिया की मुख्य भूमि के बीच है। इसके बाद पूर्वी चीन के पास पूर्वी चीन सागर और फिर दक्षिण चीन सागर आता है, जो वियतनाम, फिलीपींस और मलेशिया तक फैला है।",
+   "en": "The Sea of Okhotsk lies farthest north, off eastern Russia. South of it is the Sea of Japan, between Japan and the mainland of Russia and Korea. Next comes the East China Sea, off eastern China, and then the South China Sea, which reaches down to Vietnam, the Philippines and Malaysia."
+  }
+ },
+ {
+  "id": "WG-07-048",
+  "q": {
+   "hi": "तट से खुले महासागर की ओर जाने पर महासागरीय तल की उच्चावच आकृतियों का सही क्रम क्या है?",
+   "en": "Going from the coast towards the open ocean, what is the correct order of the relief features of the ocean floor?"
+  },
+  "o": [
+   {
+    "hi": "महाद्वीपीय मग्नतट – महाद्वीपीय ढाल – महाद्वीपीय उत्थान – नितल मैदान",
+    "en": "Continental shelf – Continental slope – Continental rise – Abyssal plain"
+   },
+   {
+    "hi": "नितल मैदान – महाद्वीपीय उत्थान – महाद्वीपीय मग्नतट – महाद्वीपीय ढाल",
+    "en": "Abyssal plain – Continental rise – Continental shelf – Continental slope"
+   },
+   {
+    "hi": "महाद्वीपीय मग्नतट – नितल मैदान – महाद्वीपीय ढाल – महाद्वीपीय उत्थान",
+    "en": "Continental shelf – Abyssal plain – Continental slope – Continental rise"
+   },
+   {
+    "hi": "महाद्वीपीय ढाल – महाद्वीपीय मग्नतट – नितल मैदान – महाद्वीपीय उत्थान",
+    "en": "Continental slope – Continental shelf – Abyssal plain – Continental rise"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "महाद्वीपीय मग्नतट (Continental shelf) महाद्वीप का उथला और मंद ढाल वाला किनारा है। इसके छोर पर समुद्र तल तीव्र ढाल से नीचे उतरता है, जिसे महाद्वीपीय ढाल (Slope) कहते हैं। ढाल के आधार पर अवसादों से बना मंद ढाल वाला महाद्वीपीय उत्थान (Rise) होता है और उसके आगे गहरा, समतल नितल मैदान (Abyssal plain) होता है।",
+   "en": "The continental shelf is the shallow, gently sloping edge of the continent. At the shelf break the sea floor drops steeply as the continental slope. At its foot, sediments build the gentler continental rise, and beyond it lies the flat and deep abyssal plain."
+  }
+ },
+ {
+  "id": "WG-07-049",
+  "q": {
+   "hi": "भारत के मिनिकॉय द्वीप को मालदीव से कौन-सा चैनल अलग करता है?",
+   "en": "Which channel separates Minicoy Island of India from the Maldives?"
+  },
+  "o": [
+   {
+    "hi": "आठ डिग्री चैनल (8° चैनल)",
+    "en": "Eight Degree Channel"
+   },
+   {
+    "hi": "दस डिग्री चैनल (10° चैनल)",
+    "en": "Ten Degree Channel"
+   },
+   {
+    "hi": "नौ डिग्री चैनल (9° चैनल)",
+    "en": "Nine Degree Channel"
+   },
+   {
+    "hi": "छह डिग्री चैनल (6° चैनल)",
+    "en": "Six Degree Channel"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "आठ डिग्री चैनल लक्षद्वीप (भारत) के मिनिकॉय और मालदीव के बीच है। नौ डिग्री चैनल मिनिकॉय को शेष लक्षद्वीप से अलग करता है। दस डिग्री चैनल भारत के अंडमान द्वीप समूह को निकोबार द्वीप समूह से अलग करता है। छह डिग्री चैनल ग्रेट निकोबार (भारत) और सुमात्रा (इंडोनेशिया) के बीच है।",
+   "en": "The Eight Degree Channel lies between Minicoy, in Lakshadweep (India), and the Maldives. The Nine Degree Channel separates Minicoy from the rest of Lakshadweep. The Ten Degree Channel separates the Andaman Islands from the Nicobar Islands of India. The Six Degree Channel lies between Great Nicobar (India) and Sumatra (Indonesia)."
+  }
+ },
+ {
+  "id": "WG-07-050",
+  "q": {
+   "hi": "उत्तरी अटलांटिक और उत्तरी प्रशांत महासागर में सतही धाराओं के विशाल उपोष्ण तंत्र घड़ी की सुई की दिशा में घूमते हैं। वहाँ बहते जल को दाईं ओर विक्षेपित करने वाला बल कौन-सा है?",
+   "en": "In the North Atlantic and North Pacific Oceans, the great subtropical systems of surface currents move clockwise. Which force deflects the moving water to the right there?"
+  },
+  "o": [
+   {
+    "hi": "चंद्रमा का ज्वारीय बल",
+    "en": "Tidal force of the Moon"
+   },
+   {
+    "hi": "पृथ्वी का चुंबकीय बल",
+    "en": "Magnetic force of the Earth"
+   },
+   {
+    "hi": "केशिका बल",
+    "en": "Capillary force"
+   },
+   {
+    "hi": "कोरिऑलिस बल",
+    "en": "Coriolis force"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कोरिऑलिस बल पृथ्वी के घूर्णन से उत्पन्न होता है। यह बहते जल और वायु को उत्तरी गोलार्ध में दाईं ओर तथा दक्षिणी गोलार्ध में बाईं ओर विक्षेपित करता है। व्यापारिक और पछुआ पवनों के साथ मिलकर यह उपोष्ण धारा-तंत्रों को उत्तर में घड़ी की सुई की दिशा में और दक्षिण में उसके विपरीत दिशा में घुमाता है।",
+   "en": "The Coriolis force arises from the rotation of the Earth. It deflects moving water and air to the right in the Northern Hemisphere and to the left in the Southern Hemisphere. Together with the trade winds and the westerlies, it makes the subtropical current systems turn clockwise in the north and anticlockwise in the south."
+  }
+ }
+]
