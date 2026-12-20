@@ -1,0 +1,1153 @@
+{
+ "id": "presidents-prime-ministers-india",
+ "title_hi": "भारत के राष्ट्रपति, उपराष्ट्रपति और प्रधानमंत्री",
+ "title_en": "Presidents, Vice-Presidents and Prime Ministers of India",
+ "subject": "polity",
+ "summary_hi": "15 राष्ट्रपति, 15 उपराष्ट्रपति और सभी प्रधानमंत्री, कार्यकाल व प्रथम तथ्यों सहित",
+ "summary_en": "15 Presidents, 15 Vice-Presidents and all Prime Ministers, with terms and firsts",
+ "as_of": "December 2026",
+ "sections": [
+  {
+   "heading_hi": "भारत के राष्ट्रपति",
+   "heading_en": "Presidents of India",
+   "columns": [
+    {
+     "hi": "क्रम",
+     "en": "No."
+    },
+    {
+     "hi": "नाम",
+     "en": "Name"
+    },
+    {
+     "hi": "कार्यकाल आरंभ",
+     "en": "Term began"
+    },
+    {
+     "hi": "कार्यकाल समाप्त",
+     "en": "Term ended"
+    }
+   ],
+   "rows": [
+    [
+     "1",
+     {
+      "hi": "डॉ. राजेंद्र प्रसाद",
+      "en": "Dr Rajendra Prasad"
+     },
+     {
+      "hi": "26 जनवरी 1950",
+      "en": "26 January 1950"
+     },
+     {
+      "hi": "13 मई 1962",
+      "en": "13 May 1962"
+     }
+    ],
+    [
+     "2",
+     {
+      "hi": "डॉ. सर्वपल्ली राधाकृष्णन",
+      "en": "Dr Sarvepalli Radhakrishnan"
+     },
+     {
+      "hi": "13 मई 1962",
+      "en": "13 May 1962"
+     },
+     {
+      "hi": "13 मई 1967",
+      "en": "13 May 1967"
+     }
+    ],
+    [
+     "3",
+     {
+      "hi": "डॉ. ज़ाकिर हुसैन",
+      "en": "Dr Zakir Husain"
+     },
+     {
+      "hi": "13 मई 1967",
+      "en": "13 May 1967"
+     },
+     {
+      "hi": "3 मई 1969 (पद पर निधन)",
+      "en": "3 May 1969 (died in office)"
+     }
+    ],
+    [
+     "4",
+     {
+      "hi": "वी.वी. गिरि",
+      "en": "V.V. Giri"
+     },
+     {
+      "hi": "24 अगस्त 1969",
+      "en": "24 August 1969"
+     },
+     {
+      "hi": "24 अगस्त 1974",
+      "en": "24 August 1974"
+     }
+    ],
+    [
+     "5",
+     {
+      "hi": "फ़ख़रुद्दीन अली अहमद",
+      "en": "Fakhruddin Ali Ahmed"
+     },
+     {
+      "hi": "24 अगस्त 1974",
+      "en": "24 August 1974"
+     },
+     {
+      "hi": "11 फ़रवरी 1977 (पद पर निधन)",
+      "en": "11 February 1977 (died in office)"
+     }
+    ],
+    [
+     "6",
+     {
+      "hi": "नीलम संजीव रेड्डी",
+      "en": "Neelam Sanjiva Reddy"
+     },
+     {
+      "hi": "25 जुलाई 1977",
+      "en": "25 July 1977"
+     },
+     {
+      "hi": "25 जुलाई 1982",
+      "en": "25 July 1982"
+     }
+    ],
+    [
+     "7",
+     {
+      "hi": "ज्ञानी ज़ैल सिंह",
+      "en": "Giani Zail Singh"
+     },
+     {
+      "hi": "25 जुलाई 1982",
+      "en": "25 July 1982"
+     },
+     {
+      "hi": "25 जुलाई 1987",
+      "en": "25 July 1987"
+     }
+    ],
+    [
+     "8",
+     {
+      "hi": "आर. वेंकटरमण",
+      "en": "R. Venkataraman"
+     },
+     {
+      "hi": "25 जुलाई 1987",
+      "en": "25 July 1987"
+     },
+     {
+      "hi": "25 जुलाई 1992",
+      "en": "25 July 1992"
+     }
+    ],
+    [
+     "9",
+     {
+      "hi": "डॉ. शंकर दयाल शर्मा",
+      "en": "Dr Shankar Dayal Sharma"
+     },
+     {
+      "hi": "25 जुलाई 1992",
+      "en": "25 July 1992"
+     },
+     {
+      "hi": "25 जुलाई 1997",
+      "en": "25 July 1997"
+     }
+    ],
+    [
+     "10",
+     {
+      "hi": "के.आर. नारायणन",
+      "en": "K.R. Narayanan"
+     },
+     {
+      "hi": "25 जुलाई 1997",
+      "en": "25 July 1997"
+     },
+     {
+      "hi": "25 जुलाई 2002",
+      "en": "25 July 2002"
+     }
+    ],
+    [
+     "11",
+     {
+      "hi": "डॉ. ए.पी.जे. अब्दुल कलाम",
+      "en": "Dr A.P.J. Abdul Kalam"
+     },
+     {
+      "hi": "25 जुलाई 2002",
+      "en": "25 July 2002"
+     },
+     {
+      "hi": "25 जुलाई 2007",
+      "en": "25 July 2007"
+     }
+    ],
+    [
+     "12",
+     {
+      "hi": "प्रतिभा देवीसिंह पाटिल",
+      "en": "Pratibha Devisingh Patil"
+     },
+     {
+      "hi": "25 जुलाई 2007",
+      "en": "25 July 2007"
+     },
+     {
+      "hi": "25 जुलाई 2012",
+      "en": "25 July 2012"
+     }
+    ],
+    [
+     "13",
+     {
+      "hi": "प्रणब मुखर्जी",
+      "en": "Pranab Mukherjee"
+     },
+     {
+      "hi": "25 जुलाई 2012",
+      "en": "25 July 2012"
+     },
+     {
+      "hi": "25 जुलाई 2017",
+      "en": "25 July 2017"
+     }
+    ],
+    [
+     "14",
+     {
+      "hi": "राम नाथ कोविंद",
+      "en": "Ram Nath Kovind"
+     },
+     {
+      "hi": "25 जुलाई 2017",
+      "en": "25 July 2017"
+     },
+     {
+      "hi": "25 जुलाई 2022",
+      "en": "25 July 2022"
+     }
+    ],
+    [
+     "15",
+     {
+      "hi": "द्रौपदी मुर्मू",
+      "en": "Droupadi Murmu"
+     },
+     {
+      "hi": "25 जुलाई 2022",
+      "en": "25 July 2022"
+     },
+     {
+      "hi": "वर्तमान",
+      "en": "In office"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "कार्यवाहक राष्ट्रपति",
+   "heading_en": "Acting Presidents",
+   "columns": [
+    {
+     "hi": "नाम",
+     "en": "Name"
+    },
+    {
+     "hi": "तब का पद",
+     "en": "Office then held"
+    },
+    {
+     "hi": "आरंभ",
+     "en": "From"
+    },
+    {
+     "hi": "समाप्त",
+     "en": "To"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "वी.वी. गिरि",
+      "en": "V.V. Giri"
+     },
+     {
+      "hi": "उपराष्ट्रपति",
+      "en": "Vice-President"
+     },
+     {
+      "hi": "3 मई 1969",
+      "en": "3 May 1969"
+     },
+     {
+      "hi": "20 जुलाई 1969",
+      "en": "20 July 1969"
+     }
+    ],
+    [
+     {
+      "hi": "न्यायमूर्ति मो. हिदायतुल्लाह",
+      "en": "Justice M. Hidayatullah"
+     },
+     {
+      "hi": "भारत के मुख्य न्यायाधीश",
+      "en": "Chief Justice of India"
+     },
+     {
+      "hi": "20 जुलाई 1969",
+      "en": "20 July 1969"
+     },
+     {
+      "hi": "24 अगस्त 1969",
+      "en": "24 August 1969"
+     }
+    ],
+    [
+     {
+      "hi": "बी.डी. जत्ती",
+      "en": "B.D. Jatti"
+     },
+     {
+      "hi": "उपराष्ट्रपति",
+      "en": "Vice-President"
+     },
+     {
+      "hi": "11 फ़रवरी 1977",
+      "en": "11 February 1977"
+     },
+     {
+      "hi": "25 जुलाई 1977",
+      "en": "25 July 1977"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "भारत के उपराष्ट्रपति",
+   "heading_en": "Vice-Presidents of India",
+   "columns": [
+    {
+     "hi": "क्रम",
+     "en": "No."
+    },
+    {
+     "hi": "नाम",
+     "en": "Name"
+    },
+    {
+     "hi": "कार्यकाल आरंभ",
+     "en": "Term began"
+    },
+    {
+     "hi": "कार्यकाल समाप्त",
+     "en": "Term ended"
+    }
+   ],
+   "rows": [
+    [
+     "1",
+     {
+      "hi": "डॉ. सर्वपल्ली राधाकृष्णन (दो कार्यकाल)",
+      "en": "Dr Sarvepalli Radhakrishnan (two terms)"
+     },
+     {
+      "hi": "13 मई 1952",
+      "en": "13 May 1952"
+     },
+     {
+      "hi": "13 मई 1962",
+      "en": "13 May 1962"
+     }
+    ],
+    [
+     "2",
+     {
+      "hi": "डॉ. ज़ाकिर हुसैन",
+      "en": "Dr Zakir Husain"
+     },
+     {
+      "hi": "13 मई 1962",
+      "en": "13 May 1962"
+     },
+     {
+      "hi": "13 मई 1967",
+      "en": "13 May 1967"
+     }
+    ],
+    [
+     "3",
+     {
+      "hi": "वी.वी. गिरि",
+      "en": "V.V. Giri"
+     },
+     {
+      "hi": "13 मई 1967",
+      "en": "13 May 1967"
+     },
+     {
+      "hi": "3 मई 1969",
+      "en": "3 May 1969"
+     }
+    ],
+    [
+     "4",
+     {
+      "hi": "गोपाल स्वरूप पाठक",
+      "en": "Gopal Swarup Pathak"
+     },
+     {
+      "hi": "31 अगस्त 1969",
+      "en": "31 August 1969"
+     },
+     {
+      "hi": "अगस्त 1974",
+      "en": "August 1974"
+     }
+    ],
+    [
+     "5",
+     {
+      "hi": "बी.डी. जत्ती",
+      "en": "B.D. Jatti"
+     },
+     {
+      "hi": "31 अगस्त 1974",
+      "en": "31 August 1974"
+     },
+     {
+      "hi": "अगस्त 1979",
+      "en": "August 1979"
+     }
+    ],
+    [
+     "6",
+     {
+      "hi": "मो. हिदायतुल्लाह",
+      "en": "M. Hidayatullah"
+     },
+     {
+      "hi": "31 अगस्त 1979",
+      "en": "31 August 1979"
+     },
+     {
+      "hi": "अगस्त 1984",
+      "en": "August 1984"
+     }
+    ],
+    [
+     "7",
+     {
+      "hi": "आर. वेंकटरमण",
+      "en": "R. Venkataraman"
+     },
+     {
+      "hi": "31 अगस्त 1984",
+      "en": "31 August 1984"
+     },
+     {
+      "hi": "24 जुलाई 1987",
+      "en": "24 July 1987"
+     }
+    ],
+    [
+     "8",
+     {
+      "hi": "डॉ. शंकर दयाल शर्मा",
+      "en": "Dr Shankar Dayal Sharma"
+     },
+     {
+      "hi": "3 सितंबर 1987",
+      "en": "3 September 1987"
+     },
+     {
+      "hi": "24 जुलाई 1992",
+      "en": "24 July 1992"
+     }
+    ],
+    [
+     "9",
+     {
+      "hi": "के.आर. नारायणन",
+      "en": "K.R. Narayanan"
+     },
+     {
+      "hi": "21 अगस्त 1992",
+      "en": "21 August 1992"
+     },
+     {
+      "hi": "24 जुलाई 1997",
+      "en": "24 July 1997"
+     }
+    ],
+    [
+     "10",
+     {
+      "hi": "कृष्ण कांत",
+      "en": "Krishan Kant"
+     },
+     {
+      "hi": "21 अगस्त 1997",
+      "en": "21 August 1997"
+     },
+     {
+      "hi": "27 जुलाई 2002 (पद पर निधन)",
+      "en": "27 July 2002 (died in office)"
+     }
+    ],
+    [
+     "11",
+     {
+      "hi": "भैरों सिंह शेखावत",
+      "en": "Bhairon Singh Shekhawat"
+     },
+     {
+      "hi": "19 अगस्त 2002",
+      "en": "19 August 2002"
+     },
+     {
+      "hi": "21 जुलाई 2007 (त्यागपत्र)",
+      "en": "21 July 2007 (resigned)"
+     }
+    ],
+    [
+     "12",
+     {
+      "hi": "मो. हामिद अंसारी (दो कार्यकाल)",
+      "en": "M. Hamid Ansari (two terms)"
+     },
+     {
+      "hi": "11 अगस्त 2007",
+      "en": "11 August 2007"
+     },
+     {
+      "hi": "अगस्त 2017",
+      "en": "August 2017"
+     }
+    ],
+    [
+     "13",
+     {
+      "hi": "एम. वेंकैया नायडू",
+      "en": "M. Venkaiah Naidu"
+     },
+     {
+      "hi": "11 अगस्त 2017",
+      "en": "11 August 2017"
+     },
+     {
+      "hi": "अगस्त 2022",
+      "en": "August 2022"
+     }
+    ],
+    [
+     "14",
+     {
+      "hi": "जगदीप धनखड़",
+      "en": "Jagdeep Dhankhar"
+     },
+     {
+      "hi": "11 अगस्त 2022",
+      "en": "11 August 2022"
+     },
+     {
+      "hi": "21 जुलाई 2025 (त्यागपत्र)",
+      "en": "21 July 2025 (resigned)"
+     }
+    ],
+    [
+     "15",
+     {
+      "hi": "सी.पी. राधाकृष्णन",
+      "en": "C.P. Radhakrishnan"
+     },
+     {
+      "hi": "12 सितंबर 2025",
+      "en": "12 September 2025"
+     },
+     {
+      "hi": "वर्तमान",
+      "en": "In office"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "भारत के प्रधानमंत्री (कालक्रम से)",
+   "heading_en": "Prime Ministers of India (in order of time)",
+   "columns": [
+    {
+     "hi": "नाम",
+     "en": "Name"
+    },
+    {
+     "hi": "दल",
+     "en": "Party"
+    },
+    {
+     "hi": "आरंभ",
+     "en": "From"
+    },
+    {
+     "hi": "समाप्त",
+     "en": "To"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "जवाहरलाल नेहरू",
+      "en": "Jawaharlal Nehru"
+     },
+     {
+      "hi": "कांग्रेस",
+      "en": "Congress"
+     },
+     {
+      "hi": "15 अगस्त 1947",
+      "en": "15 August 1947"
+     },
+     {
+      "hi": "27 मई 1964 (पद पर निधन)",
+      "en": "27 May 1964 (died in office)"
+     }
+    ],
+    [
+     {
+      "hi": "गुलज़ारीलाल नंदा (कार्यवाहक)",
+      "en": "Gulzarilal Nanda (acting)"
+     },
+     {
+      "hi": "कांग्रेस",
+      "en": "Congress"
+     },
+     {
+      "hi": "27 मई 1964",
+      "en": "27 May 1964"
+     },
+     {
+      "hi": "9 जून 1964",
+      "en": "9 June 1964"
+     }
+    ],
+    [
+     {
+      "hi": "लाल बहादुर शास्त्री",
+      "en": "Lal Bahadur Shastri"
+     },
+     {
+      "hi": "कांग्रेस",
+      "en": "Congress"
+     },
+     {
+      "hi": "9 जून 1964",
+      "en": "9 June 1964"
+     },
+     {
+      "hi": "11 जनवरी 1966 (पद पर निधन)",
+      "en": "11 January 1966 (died in office)"
+     }
+    ],
+    [
+     {
+      "hi": "गुलज़ारीलाल नंदा (कार्यवाहक)",
+      "en": "Gulzarilal Nanda (acting)"
+     },
+     {
+      "hi": "कांग्रेस",
+      "en": "Congress"
+     },
+     {
+      "hi": "11 जनवरी 1966",
+      "en": "11 January 1966"
+     },
+     {
+      "hi": "24 जनवरी 1966",
+      "en": "24 January 1966"
+     }
+    ],
+    [
+     {
+      "hi": "इंदिरा गांधी",
+      "en": "Indira Gandhi"
+     },
+     {
+      "hi": "कांग्रेस",
+      "en": "Congress"
+     },
+     {
+      "hi": "24 जनवरी 1966",
+      "en": "24 January 1966"
+     },
+     {
+      "hi": "24 मार्च 1977",
+      "en": "24 March 1977"
+     }
+    ],
+    [
+     {
+      "hi": "मोरारजी देसाई",
+      "en": "Morarji Desai"
+     },
+     {
+      "hi": "जनता पार्टी",
+      "en": "Janata Party"
+     },
+     {
+      "hi": "24 मार्च 1977",
+      "en": "24 March 1977"
+     },
+     {
+      "hi": "28 जुलाई 1979",
+      "en": "28 July 1979"
+     }
+    ],
+    [
+     {
+      "hi": "चौधरी चरण सिंह",
+      "en": "Chaudhary Charan Singh"
+     },
+     {
+      "hi": "जनता पार्टी (सेक्युलर)",
+      "en": "Janata Party (Secular)"
+     },
+     {
+      "hi": "28 जुलाई 1979",
+      "en": "28 July 1979"
+     },
+     {
+      "hi": "14 जनवरी 1980",
+      "en": "14 January 1980"
+     }
+    ],
+    [
+     {
+      "hi": "इंदिरा गांधी (पुनः)",
+      "en": "Indira Gandhi (again)"
+     },
+     {
+      "hi": "कांग्रेस (इं)",
+      "en": "Congress (I)"
+     },
+     {
+      "hi": "14 जनवरी 1980",
+      "en": "14 January 1980"
+     },
+     {
+      "hi": "31 अक्टूबर 1984 (हत्या)",
+      "en": "31 October 1984 (assassinated)"
+     }
+    ],
+    [
+     {
+      "hi": "राजीव गांधी",
+      "en": "Rajiv Gandhi"
+     },
+     {
+      "hi": "कांग्रेस (इं)",
+      "en": "Congress (I)"
+     },
+     {
+      "hi": "31 अक्टूबर 1984",
+      "en": "31 October 1984"
+     },
+     {
+      "hi": "2 दिसंबर 1989",
+      "en": "2 December 1989"
+     }
+    ],
+    [
+     {
+      "hi": "विश्वनाथ प्रताप सिंह",
+      "en": "Vishwanath Pratap Singh"
+     },
+     {
+      "hi": "जनता दल",
+      "en": "Janata Dal"
+     },
+     {
+      "hi": "2 दिसंबर 1989",
+      "en": "2 December 1989"
+     },
+     {
+      "hi": "10 नवंबर 1990",
+      "en": "10 November 1990"
+     }
+    ],
+    [
+     {
+      "hi": "चंद्रशेखर",
+      "en": "Chandra Shekhar"
+     },
+     {
+      "hi": "समाजवादी जनता पार्टी",
+      "en": "Samajwadi Janata Party"
+     },
+     {
+      "hi": "10 नवंबर 1990",
+      "en": "10 November 1990"
+     },
+     {
+      "hi": "21 जून 1991",
+      "en": "21 June 1991"
+     }
+    ],
+    [
+     {
+      "hi": "पी.वी. नरसिंह राव",
+      "en": "P.V. Narasimha Rao"
+     },
+     {
+      "hi": "कांग्रेस (इं)",
+      "en": "Congress (I)"
+     },
+     {
+      "hi": "21 जून 1991",
+      "en": "21 June 1991"
+     },
+     {
+      "hi": "16 मई 1996",
+      "en": "16 May 1996"
+     }
+    ],
+    [
+     {
+      "hi": "अटल बिहारी वाजपेयी",
+      "en": "Atal Bihari Vajpayee"
+     },
+     {
+      "hi": "भारतीय जनता पार्टी",
+      "en": "Bharatiya Janata Party"
+     },
+     {
+      "hi": "16 मई 1996",
+      "en": "16 May 1996"
+     },
+     {
+      "hi": "1 जून 1996",
+      "en": "1 June 1996"
+     }
+    ],
+    [
+     {
+      "hi": "एच.डी. देवेगौड़ा",
+      "en": "H.D. Deve Gowda"
+     },
+     {
+      "hi": "जनता दल",
+      "en": "Janata Dal"
+     },
+     {
+      "hi": "1 जून 1996",
+      "en": "1 June 1996"
+     },
+     {
+      "hi": "21 अप्रैल 1997",
+      "en": "21 April 1997"
+     }
+    ],
+    [
+     {
+      "hi": "इंद्र कुमार गुजराल",
+      "en": "Inder Kumar Gujral"
+     },
+     {
+      "hi": "जनता दल",
+      "en": "Janata Dal"
+     },
+     {
+      "hi": "21 अप्रैल 1997",
+      "en": "21 April 1997"
+     },
+     {
+      "hi": "19 मार्च 1998",
+      "en": "19 March 1998"
+     }
+    ],
+    [
+     {
+      "hi": "अटल बिहारी वाजपेयी (पुनः)",
+      "en": "Atal Bihari Vajpayee (again)"
+     },
+     {
+      "hi": "भारतीय जनता पार्टी",
+      "en": "Bharatiya Janata Party"
+     },
+     {
+      "hi": "19 मार्च 1998",
+      "en": "19 March 1998"
+     },
+     {
+      "hi": "22 मई 2004",
+      "en": "22 May 2004"
+     }
+    ],
+    [
+     {
+      "hi": "डॉ. मनमोहन सिंह",
+      "en": "Dr Manmohan Singh"
+     },
+     {
+      "hi": "कांग्रेस",
+      "en": "Congress"
+     },
+     {
+      "hi": "22 मई 2004",
+      "en": "22 May 2004"
+     },
+     {
+      "hi": "26 मई 2014",
+      "en": "26 May 2014"
+     }
+    ],
+    [
+     {
+      "hi": "नरेंद्र मोदी (तीसरा कार्यकाल जून 2024 से)",
+      "en": "Narendra Modi (third term from June 2024)"
+     },
+     {
+      "hi": "भारतीय जनता पार्टी",
+      "en": "Bharatiya Janata Party"
+     },
+     {
+      "hi": "26 मई 2014",
+      "en": "26 May 2014"
+     },
+     {
+      "hi": "वर्तमान",
+      "en": "In office"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "प्रथम और रोचक तथ्य",
+   "heading_en": "Firsts and notable facts",
+   "columns": [
+    {
+     "hi": "तथ्य",
+     "en": "Fact"
+    },
+    {
+     "hi": "व्यक्ति",
+     "en": "Person"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "दो बार निर्वाचित एकमात्र राष्ट्रपति",
+      "en": "Only President elected twice"
+     },
+     {
+      "hi": "डॉ. राजेंद्र प्रसाद",
+      "en": "Dr Rajendra Prasad"
+     }
+    ],
+    [
+     {
+      "hi": "पहली महिला राष्ट्रपति",
+      "en": "First woman President"
+     },
+     {
+      "hi": "प्रतिभा देवीसिंह पाटिल",
+      "en": "Pratibha Devisingh Patil"
+     }
+    ],
+    [
+     {
+      "hi": "पहली जनजातीय राष्ट्रपति",
+      "en": "First tribal President"
+     },
+     {
+      "hi": "द्रौपदी मुर्मू",
+      "en": "Droupadi Murmu"
+     }
+    ],
+    [
+     {
+      "hi": "पहले मुस्लिम राष्ट्रपति",
+      "en": "First Muslim President"
+     },
+     {
+      "hi": "डॉ. ज़ाकिर हुसैन",
+      "en": "Dr Zakir Husain"
+     }
+    ],
+    [
+     {
+      "hi": "पहले सिख राष्ट्रपति",
+      "en": "First Sikh President"
+     },
+     {
+      "hi": "ज्ञानी ज़ैल सिंह",
+      "en": "Giani Zail Singh"
+     }
+    ],
+    [
+     {
+      "hi": "पहले दलित राष्ट्रपति",
+      "en": "First Dalit President"
+     },
+     {
+      "hi": "के.आर. नारायणन",
+      "en": "K.R. Narayanan"
+     }
+    ],
+    [
+     {
+      "hi": "निर्विरोध निर्वाचित एकमात्र राष्ट्रपति",
+      "en": "Only President elected unopposed"
+     },
+     {
+      "hi": "नीलम संजीव रेड्डी (1977)",
+      "en": "Neelam Sanjiva Reddy (1977)"
+     }
+    ],
+    [
+     {
+      "hi": "निर्दलीय रूप से निर्वाचित राष्ट्रपति",
+      "en": "President elected as an independent"
+     },
+     {
+      "hi": "वी.वी. गिरि (1969)",
+      "en": "V.V. Giri (1969)"
+     }
+    ],
+    [
+     {
+      "hi": "पद पर निधन वाले एकमात्र उपराष्ट्रपति",
+      "en": "Only Vice-President to die in office"
+     },
+     {
+      "hi": "कृष्ण कांत",
+      "en": "Krishan Kant"
+     }
+    ],
+    [
+     {
+      "hi": "राष्ट्रपति का कार्यभार सँभालने वाले एकमात्र मुख्य न्यायाधीश",
+      "en": "Only Chief Justice to act as President"
+     },
+     {
+      "hi": "मो. हिदायतुल्लाह",
+      "en": "M. Hidayatullah"
+     }
+    ],
+    [
+     {
+      "hi": "पहली और एकमात्र महिला प्रधानमंत्री",
+      "en": "First and only woman Prime Minister"
+     },
+     {
+      "hi": "इंदिरा गांधी",
+      "en": "Indira Gandhi"
+     }
+    ],
+    [
+     {
+      "hi": "पहले गैर-कांग्रेसी प्रधानमंत्री",
+      "en": "First non-Congress Prime Minister"
+     },
+     {
+      "hi": "मोरारजी देसाई",
+      "en": "Morarji Desai"
+     }
+    ],
+    [
+     {
+      "hi": "सबसे कम आयु (40 वर्ष) के प्रधानमंत्री",
+      "en": "Youngest Prime Minister (aged 40)"
+     },
+     {
+      "hi": "राजीव गांधी",
+      "en": "Rajiv Gandhi"
+     }
+    ],
+    [
+     {
+      "hi": "संसद का सामना न करने वाले प्रधानमंत्री",
+      "en": "Prime Minister who never faced Parliament"
+     },
+     {
+      "hi": "चौधरी चरण सिंह",
+      "en": "Chaudhary Charan Singh"
+     }
+    ],
+    [
+     {
+      "hi": "कुल सबसे लंबा कार्यकाल वाले प्रधानमंत्री",
+      "en": "Longest-serving Prime Minister overall"
+     },
+     {
+      "hi": "जवाहरलाल नेहरू",
+      "en": "Jawaharlal Nehru"
+     }
+    ],
+    [
+     {
+      "hi": "अविश्वास/विश्वास मत हारकर हटे पहले प्रधानमंत्री",
+      "en": "First Prime Minister to lose office on a confidence vote"
+     },
+     {
+      "hi": "विश्वनाथ प्रताप सिंह (1990)",
+      "en": "Vishwanath Pratap Singh (1990)"
+     }
+    ],
+    [
+     {
+      "hi": "स्वतंत्र भारत में जन्मे पहले प्रधानमंत्री",
+      "en": "First Prime Minister born in independent India"
+     },
+     {
+      "hi": "नरेंद्र मोदी",
+      "en": "Narendra Modi"
+     }
+    ]
+   ]
+  }
+ ],
+ "tips": [
+  {
+   "hi": "छह उपराष्ट्रपति बाद में राष्ट्रपति बने: राधाकृष्णन, ज़ाकिर हुसैन, गिरि, वेंकटरमण, शर्मा, नारायणन।",
+   "en": "Six Vice-Presidents later became President: Radhakrishnan, Zakir Husain, Giri, Venkataraman, Sharma, Narayanan."
+  },
+  {
+   "hi": "भ्रम से बचें: सर्वपल्ली राधाकृष्णन पहले उपराष्ट्रपति थे; सी.पी. राधाकृष्णन वर्तमान (15वें) हैं।",
+   "en": "Do not confuse Sarvepalli Radhakrishnan (first Vice-President) with C.P. Radhakrishnan (the current, 15th)."
+  },
+  {
+   "hi": "राष्ट्रपति का पद रिक्त होने पर उपराष्ट्रपति कार्य करते हैं और छह माह के भीतर चुनाव आवश्यक है (अनु. 62, 65)।",
+   "en": "If the President's office falls vacant, the Vice-President acts and an election is due within six months (Articles 62, 65)."
+  },
+  {
+   "hi": "गुलज़ारीलाल नंदा दो बार कार्यवाहक प्रधानमंत्री रहे: नेहरू (1964) और शास्त्री (1966) के निधन पर।",
+   "en": "Gulzarilal Nanda was acting Prime Minister twice, after the deaths of Nehru (1964) and Shastri (1966)."
+  },
+  {
+   "hi": "पुनः पद पर लौटने वाले प्रधानमंत्री: इंदिरा गांधी (1980) और अटल बिहारी वाजपेयी (1998)।",
+   "en": "Prime Ministers who returned after a gap: Indira Gandhi (1980) and Atal Bihari Vajpayee (1998)."
+  },
+  {
+   "hi": "107वें संशोधन (2026) से राष्ट्रपति के निर्वाचक मंडल में जम्मू-कश्मीर विधानसभा भी जुड़ी।",
+   "en": "The 107th Amendment (2026) added the Jammu and Kashmir Assembly to the presidential electoral college."
+  }
+ ],
+ "sources": [
+  "President of India (rashtrapatibhavan.gov.in)",
+  "Vice-President of India (vicepresidentofindia.gov.in)",
+  "PM India (pmindia.gov.in)",
+  "Wikipedia: lists of office holders"
+ ]
+}

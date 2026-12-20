@@ -1,0 +1,1310 @@
+{
+ "id": "vitamins-diseases-science",
+ "title_hi": "विटामिन, रोग और हार्मोन",
+ "title_en": "Vitamins, Diseases and Hormones",
+ "subject": "science",
+ "summary_hi": "78 पंक्तियाँ: विटामिन, खनिज, रोग और उनके कारक, मानव ग्रंथियाँ और हार्मोन",
+ "summary_en": "78 rows: vitamins, minerals, diseases with their agents, human glands and hormones",
+ "as_of": "December 2026",
+ "sections": [
+  {
+   "heading_hi": "विटामिन",
+   "heading_en": "Vitamins",
+   "columns": [
+    {
+     "hi": "विटामिन",
+     "en": "Vitamin"
+    },
+    {
+     "hi": "रासायनिक नाम",
+     "en": "Chemical name"
+    },
+    {
+     "hi": "प्रमुख स्रोत",
+     "en": "Main sources"
+    },
+    {
+     "hi": "कमी से रोग",
+     "en": "Deficiency disease"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "विटामिन A",
+      "en": "Vitamin A"
+     },
+     {
+      "hi": "रेटिनॉल",
+      "en": "Retinol"
+     },
+     {
+      "hi": "गाजर, दूध, अंडा, मछली का तेल",
+      "en": "Carrot, milk, egg, fish oil"
+     },
+     {
+      "hi": "रतौंधी, शुष्काक्षिपाक",
+      "en": "Night blindness, xerophthalmia"
+     }
+    ],
+    [
+     {
+      "hi": "विटामिन B1",
+      "en": "Vitamin B1"
+     },
+     {
+      "hi": "थायमिन",
+      "en": "Thiamine"
+     },
+     {
+      "hi": "साबुत अनाज, दालें, मेवे",
+      "en": "Whole grains, pulses, nuts"
+     },
+     {
+      "hi": "बेरी-बेरी",
+      "en": "Beriberi"
+     }
+    ],
+    [
+     {
+      "hi": "विटामिन B2",
+      "en": "Vitamin B2"
+     },
+     {
+      "hi": "राइबोफ्लेविन",
+      "en": "Riboflavin"
+     },
+     {
+      "hi": "दूध, अंडा, हरी सब्ज़ियाँ",
+      "en": "Milk, egg, green vegetables"
+     },
+     {
+      "hi": "होंठों और मुँह के कोनों का फटना",
+      "en": "Cracked lips and mouth corners"
+     }
+    ],
+    [
+     {
+      "hi": "विटामिन B3",
+      "en": "Vitamin B3"
+     },
+     {
+      "hi": "नियासिन",
+      "en": "Niacin"
+     },
+     {
+      "hi": "मूँगफली, मांस, साबुत अनाज",
+      "en": "Groundnut, meat, whole grains"
+     },
+     {
+      "hi": "पेलाग्रा",
+      "en": "Pellagra"
+     }
+    ],
+    [
+     {
+      "hi": "विटामिन B5",
+      "en": "Vitamin B5"
+     },
+     {
+      "hi": "पैंटोथेनिक अम्ल",
+      "en": "Pantothenic acid"
+     },
+     {
+      "hi": "लगभग सभी खाद्य पदार्थ",
+      "en": "Almost all foods"
+     },
+     {
+      "hi": "पैरों में जलन (दुर्लभ)",
+      "en": "Burning feet (rare)"
+     }
+    ],
+    [
+     {
+      "hi": "विटामिन B6",
+      "en": "Vitamin B6"
+     },
+     {
+      "hi": "पायरिडॉक्सिन",
+      "en": "Pyridoxine"
+     },
+     {
+      "hi": "केला, मांस, साबुत अनाज",
+      "en": "Banana, meat, whole grains"
+     },
+     {
+      "hi": "अरक्तता, त्वचा रोग",
+      "en": "Anaemia, skin disorders"
+     }
+    ],
+    [
+     {
+      "hi": "विटामिन B7",
+      "en": "Vitamin B7"
+     },
+     {
+      "hi": "बायोटिन",
+      "en": "Biotin"
+     },
+     {
+      "hi": "अंडे की ज़र्दी, मेवे",
+      "en": "Egg yolk, nuts"
+     },
+     {
+      "hi": "बाल झड़ना, त्वचाशोथ",
+      "en": "Hair loss, dermatitis"
+     }
+    ],
+    [
+     {
+      "hi": "विटामिन B9",
+      "en": "Vitamin B9"
+     },
+     {
+      "hi": "फ़ोलिक अम्ल",
+      "en": "Folic acid"
+     },
+     {
+      "hi": "हरी पत्तेदार सब्ज़ियाँ, दालें",
+      "en": "Leafy greens, pulses"
+     },
+     {
+      "hi": "महालोहितकोशिका अरक्तता",
+      "en": "Megaloblastic anaemia"
+     }
+    ],
+    [
+     {
+      "hi": "विटामिन B12",
+      "en": "Vitamin B12"
+     },
+     {
+      "hi": "सायनोकोबालामिन",
+      "en": "Cyanocobalamin"
+     },
+     {
+      "hi": "दूध, अंडा, मांस",
+      "en": "Milk, egg, meat"
+     },
+     {
+      "hi": "प्रणाशी अरक्तता",
+      "en": "Pernicious anaemia"
+     }
+    ],
+    [
+     {
+      "hi": "विटामिन C",
+      "en": "Vitamin C"
+     },
+     {
+      "hi": "एस्कॉर्बिक अम्ल",
+      "en": "Ascorbic acid"
+     },
+     {
+      "hi": "आँवला, नींबू, संतरा",
+      "en": "Amla, lemon, orange"
+     },
+     {
+      "hi": "स्कर्वी",
+      "en": "Scurvy"
+     }
+    ],
+    [
+     {
+      "hi": "विटामिन D",
+      "en": "Vitamin D"
+     },
+     {
+      "hi": "कैल्सीफ़ेरॉल",
+      "en": "Calciferol"
+     },
+     {
+      "hi": "सूर्य का प्रकाश, मछली का तेल",
+      "en": "Sunlight, fish oil"
+     },
+     {
+      "hi": "रिकेट्स (बच्चे), अस्थिमृदुता (वयस्क)",
+      "en": "Rickets (children), osteomalacia (adults)"
+     }
+    ],
+    [
+     {
+      "hi": "विटामिन E",
+      "en": "Vitamin E"
+     },
+     {
+      "hi": "टोकोफ़ेरॉल",
+      "en": "Tocopherol"
+     },
+     {
+      "hi": "वनस्पति तेल, मेवे, बीज",
+      "en": "Vegetable oils, nuts, seeds"
+     },
+     {
+      "hi": "तंत्रिका-पेशी दुर्बलता; जंतुओं में बंध्यता",
+      "en": "Nerve-muscle weakness; infertility in animals"
+     }
+    ],
+    [
+     {
+      "hi": "विटामिन K",
+      "en": "Vitamin K"
+     },
+     {
+      "hi": "फ़ाइलोक्विनोन",
+      "en": "Phylloquinone"
+     },
+     {
+      "hi": "हरी पत्तेदार सब्ज़ियाँ",
+      "en": "Leafy greens"
+     },
+     {
+      "hi": "रक्त का थक्का देर से जमना",
+      "en": "Delayed blood clotting"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "खनिज और कुपोषण",
+   "heading_en": "Minerals and malnutrition",
+   "columns": [
+    {
+     "hi": "पोषक तत्व",
+     "en": "Nutrient"
+    },
+    {
+     "hi": "मुख्य कार्य",
+     "en": "Main role"
+    },
+    {
+     "hi": "कमी से रोग",
+     "en": "Deficiency disease"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "आयोडीन",
+      "en": "Iodine"
+     },
+     {
+      "hi": "थायरॉक्सिन बनाना",
+      "en": "Making thyroxine"
+     },
+     {
+      "hi": "गलगंड (घेंघा)",
+      "en": "Goitre"
+     }
+    ],
+    [
+     {
+      "hi": "लौह (आयरन)",
+      "en": "Iron"
+     },
+     {
+      "hi": "हीमोग्लोबिन बनाना",
+      "en": "Making haemoglobin"
+     },
+     {
+      "hi": "अरक्तता",
+      "en": "Anaemia"
+     }
+    ],
+    [
+     {
+      "hi": "कैल्सियम",
+      "en": "Calcium"
+     },
+     {
+      "hi": "अस्थि, दाँत, रक्त स्कंदन",
+      "en": "Bones, teeth, blood clotting"
+     },
+     {
+      "hi": "कमज़ोर अस्थियाँ",
+      "en": "Weak bones"
+     }
+    ],
+    [
+     {
+      "hi": "फ़्लोराइड",
+      "en": "Fluoride"
+     },
+     {
+      "hi": "दाँतों का इनेमल",
+      "en": "Tooth enamel"
+     },
+     {
+      "hi": "दंत क्षय; अधिकता से फ़्लोरोसिस",
+      "en": "Tooth decay; excess causes fluorosis"
+     }
+    ],
+    [
+     {
+      "hi": "प्रोटीन",
+      "en": "Protein"
+     },
+     {
+      "hi": "वृद्धि और मरम्मत",
+      "en": "Growth and repair"
+     },
+     {
+      "hi": "क्वाशिओरकोर",
+      "en": "Kwashiorkor"
+     }
+    ],
+    [
+     {
+      "hi": "प्रोटीन और ऊर्जा दोनों",
+      "en": "Protein and energy both"
+     },
+     {
+      "hi": "वृद्धि और ऊर्जा",
+      "en": "Growth and energy"
+     },
+     {
+      "hi": "मरास्मस",
+      "en": "Marasmus"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "विषाणु जनित रोग",
+   "heading_en": "Viral diseases",
+   "columns": [
+    {
+     "hi": "रोग",
+     "en": "Disease"
+    },
+    {
+     "hi": "रोगकारक",
+     "en": "Causative agent"
+    },
+    {
+     "hi": "फैलाव / वाहक",
+     "en": "Spread / vector"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "सामान्य ज़ुकाम",
+      "en": "Common cold"
+     },
+     {
+      "hi": "मुख्यतः राइनोवायरस",
+      "en": "Mainly rhinoviruses"
+     },
+     {
+      "hi": "बूँदें और संपर्क",
+      "en": "Droplets and contact"
+     }
+    ],
+    [
+     {
+      "hi": "इन्फ़्लुएंज़ा",
+      "en": "Influenza"
+     },
+     {
+      "hi": "इन्फ़्लुएंज़ा विषाणु",
+      "en": "Influenza virus"
+     },
+     {
+      "hi": "बूँदों से",
+      "en": "Droplets"
+     }
+    ],
+    [
+     {
+      "hi": "कोविड-19",
+      "en": "COVID-19"
+     },
+     {
+      "hi": "सार्स-कोव-2 (SARS-CoV-2)",
+      "en": "SARS-CoV-2"
+     },
+     {
+      "hi": "बूँदें और वायु",
+      "en": "Droplets and air"
+     }
+    ],
+    [
+     {
+      "hi": "एड्स",
+      "en": "AIDS"
+     },
+     {
+      "hi": "एचआईवी (रेट्रोवायरस)",
+      "en": "HIV (a retrovirus)"
+     },
+     {
+      "hi": "रक्त, यौन संपर्क, माँ से शिशु",
+      "en": "Blood, sexual contact, mother to child"
+     }
+    ],
+    [
+     {
+      "hi": "डेंगू",
+      "en": "Dengue"
+     },
+     {
+      "hi": "डेंगू विषाणु",
+      "en": "Dengue virus"
+     },
+     {
+      "hi": "एडीज़ एजिप्टी मच्छर",
+      "en": "Aedes aegypti mosquito"
+     }
+    ],
+    [
+     {
+      "hi": "चिकनगुनिया",
+      "en": "Chikungunya"
+     },
+     {
+      "hi": "चिकनगुनिया विषाणु",
+      "en": "Chikungunya virus"
+     },
+     {
+      "hi": "एडीज़ मच्छर",
+      "en": "Aedes mosquito"
+     }
+    ],
+    [
+     {
+      "hi": "ज़ीका",
+      "en": "Zika"
+     },
+     {
+      "hi": "ज़ीका विषाणु",
+      "en": "Zika virus"
+     },
+     {
+      "hi": "एडीज़ मच्छर",
+      "en": "Aedes mosquito"
+     }
+    ],
+    [
+     {
+      "hi": "पीत ज्वर",
+      "en": "Yellow fever"
+     },
+     {
+      "hi": "फ़्लैवीवायरस",
+      "en": "A flavivirus"
+     },
+     {
+      "hi": "एडीज़ और हीमोगोगस मच्छर",
+      "en": "Aedes and Haemagogus mosquitoes"
+     }
+    ],
+    [
+     {
+      "hi": "जापानी मस्तिष्क ज्वर",
+      "en": "Japanese encephalitis"
+     },
+     {
+      "hi": "फ़्लैवीवायरस",
+      "en": "A flavivirus"
+     },
+     {
+      "hi": "क्यूलेक्स मच्छर",
+      "en": "Culex mosquito"
+     }
+    ],
+    [
+     {
+      "hi": "पोलियो",
+      "en": "Poliomyelitis"
+     },
+     {
+      "hi": "पोलियो विषाणु",
+      "en": "Poliovirus"
+     },
+     {
+      "hi": "दूषित जल और भोजन",
+      "en": "Contaminated water and food"
+     }
+    ],
+    [
+     {
+      "hi": "रेबीज़",
+      "en": "Rabies"
+     },
+     {
+      "hi": "लायसावायरस",
+      "en": "Lyssavirus"
+     },
+     {
+      "hi": "संक्रमित पशु (कुत्ते) का काटना",
+      "en": "Bite of infected animal (dog)"
+     }
+    ],
+    [
+     {
+      "hi": "खसरा",
+      "en": "Measles"
+     },
+     {
+      "hi": "खसरा विषाणु",
+      "en": "Measles virus"
+     },
+     {
+      "hi": "वायु और बूँदें",
+      "en": "Air and droplets"
+     }
+    ],
+    [
+     {
+      "hi": "गलसुआ",
+      "en": "Mumps"
+     },
+     {
+      "hi": "गलसुआ विषाणु",
+      "en": "Mumps virus"
+     },
+     {
+      "hi": "बूँदों और लार से",
+      "en": "Droplets and saliva"
+     }
+    ],
+    [
+     {
+      "hi": "छोटी माता",
+      "en": "Chickenpox"
+     },
+     {
+      "hi": "वैरिसेला-ज़ोस्टर विषाणु",
+      "en": "Varicella-zoster virus"
+     },
+     {
+      "hi": "संपर्क और वायु",
+      "en": "Contact and air"
+     }
+    ],
+    [
+     {
+      "hi": "चेचक (1980 में उन्मूलित घोषित)",
+      "en": "Smallpox (declared eradicated 1980)"
+     },
+     {
+      "hi": "वैरिओला विषाणु",
+      "en": "Variola virus"
+     },
+     {
+      "hi": "संपर्क और बूँदें",
+      "en": "Contact and droplets"
+     }
+    ],
+    [
+     {
+      "hi": "हेपेटाइटिस A और E",
+      "en": "Hepatitis A and E"
+     },
+     {
+      "hi": "हेपेटाइटिस A, E विषाणु",
+      "en": "Hepatitis A and E viruses"
+     },
+     {
+      "hi": "दूषित जल और भोजन",
+      "en": "Contaminated water and food"
+     }
+    ],
+    [
+     {
+      "hi": "हेपेटाइटिस B और C",
+      "en": "Hepatitis B and C"
+     },
+     {
+      "hi": "हेपेटाइटिस B, C विषाणु",
+      "en": "Hepatitis B and C viruses"
+     },
+     {
+      "hi": "रक्त और शरीर द्रव",
+      "en": "Blood and body fluids"
+     }
+    ],
+    [
+     {
+      "hi": "इबोला",
+      "en": "Ebola"
+     },
+     {
+      "hi": "इबोला विषाणु",
+      "en": "Ebola virus"
+     },
+     {
+      "hi": "शरीर द्रवों का संपर्क",
+      "en": "Contact with body fluids"
+     }
+    ],
+    [
+     {
+      "hi": "निपाह",
+      "en": "Nipah"
+     },
+     {
+      "hi": "निपाह विषाणु",
+      "en": "Nipah virus"
+     },
+     {
+      "hi": "फल चमगादड़; सूअर",
+      "en": "Fruit bats; pigs"
+     }
+    ],
+    [
+     {
+      "hi": "क्यासानूर वन रोग",
+      "en": "Kyasanur Forest Disease"
+     },
+     {
+      "hi": "फ़्लैवीवायरस",
+      "en": "A flavivirus"
+     },
+     {
+      "hi": "किलनी (टिक)",
+      "en": "Ticks"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "जीवाणु जनित रोग",
+   "heading_en": "Bacterial diseases",
+   "columns": [
+    {
+     "hi": "रोग",
+     "en": "Disease"
+    },
+    {
+     "hi": "रोगकारक",
+     "en": "Causative agent"
+    },
+    {
+     "hi": "फैलाव / वाहक",
+     "en": "Spread / vector"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "क्षय रोग (टीबी)",
+      "en": "Tuberculosis (TB)"
+     },
+     {
+      "hi": "माइकोबैक्टीरियम ट्यूबरकुलोसिस",
+      "en": "Mycobacterium tuberculosis"
+     },
+     {
+      "hi": "वायु से",
+      "en": "Air"
+     }
+    ],
+    [
+     {
+      "hi": "कुष्ठ रोग",
+      "en": "Leprosy"
+     },
+     {
+      "hi": "माइकोबैक्टीरियम लेप्री",
+      "en": "Mycobacterium leprae"
+     },
+     {
+      "hi": "लंबे निकट संपर्क से",
+      "en": "Prolonged close contact"
+     }
+    ],
+    [
+     {
+      "hi": "हैज़ा",
+      "en": "Cholera"
+     },
+     {
+      "hi": "विब्रियो कॉलेरी",
+      "en": "Vibrio cholerae"
+     },
+     {
+      "hi": "दूषित जल और भोजन",
+      "en": "Contaminated water and food"
+     }
+    ],
+    [
+     {
+      "hi": "टाइफ़ॉइड",
+      "en": "Typhoid"
+     },
+     {
+      "hi": "साल्मोनेला टाइफ़ी",
+      "en": "Salmonella Typhi"
+     },
+     {
+      "hi": "दूषित जल और भोजन",
+      "en": "Contaminated water and food"
+     }
+    ],
+    [
+     {
+      "hi": "टिटनेस",
+      "en": "Tetanus"
+     },
+     {
+      "hi": "क्लॉस्ट्रिडियम टेटनी",
+      "en": "Clostridium tetani"
+     },
+     {
+      "hi": "घाव से; मनुष्य से मनुष्य नहीं",
+      "en": "Through wounds; not person to person"
+     }
+    ],
+    [
+     {
+      "hi": "डिप्थीरिया",
+      "en": "Diphtheria"
+     },
+     {
+      "hi": "कोरिनेबैक्टीरियम डिप्थीरी",
+      "en": "Corynebacterium diphtheriae"
+     },
+     {
+      "hi": "बूँदों से",
+      "en": "Droplets"
+     }
+    ],
+    [
+     {
+      "hi": "काली खाँसी",
+      "en": "Whooping cough"
+     },
+     {
+      "hi": "बोर्डेटेला पर्टुसिस",
+      "en": "Bordetella pertussis"
+     },
+     {
+      "hi": "बूँदों से",
+      "en": "Droplets"
+     }
+    ],
+    [
+     {
+      "hi": "प्लेग",
+      "en": "Plague"
+     },
+     {
+      "hi": "यर्सिनिया पेस्टिस",
+      "en": "Yersinia pestis"
+     },
+     {
+      "hi": "चूहे के पिस्सू",
+      "en": "Rat fleas"
+     }
+    ],
+    [
+     {
+      "hi": "न्यूमोनिया (सामान्य कारण)",
+      "en": "Pneumonia (common cause)"
+     },
+     {
+      "hi": "स्ट्रेप्टोकोकस न्यूमोनी",
+      "en": "Streptococcus pneumoniae"
+     },
+     {
+      "hi": "बूँदों से",
+      "en": "Droplets"
+     }
+    ],
+    [
+     {
+      "hi": "एंथ्रेक्स",
+      "en": "Anthrax"
+     },
+     {
+      "hi": "बैसिलस एंथ्रेसिस",
+      "en": "Bacillus anthracis"
+     },
+     {
+      "hi": "संक्रमित पशु और उनके उत्पाद",
+      "en": "Infected animals and their products"
+     }
+    ],
+    [
+     {
+      "hi": "सिफ़लिस",
+      "en": "Syphilis"
+     },
+     {
+      "hi": "ट्रेपोनेमा पैलिडम",
+      "en": "Treponema pallidum"
+     },
+     {
+      "hi": "यौन संपर्क",
+      "en": "Sexual contact"
+     }
+    ],
+    [
+     {
+      "hi": "लेप्टोस्पायरोसिस",
+      "en": "Leptospirosis"
+     },
+     {
+      "hi": "लेप्टोस्पाइरा",
+      "en": "Leptospira"
+     },
+     {
+      "hi": "पशु-मूत्र से दूषित जल",
+      "en": "Water contaminated by animal urine"
+     }
+    ],
+    [
+     {
+      "hi": "स्क्रब टाइफ़स",
+      "en": "Scrub typhus"
+     },
+     {
+      "hi": "ओरिएंटिया त्सुत्सुगामुशी",
+      "en": "Orientia tsutsugamushi"
+     },
+     {
+      "hi": "संक्रमित चिगर (माइट लार्वा)",
+      "en": "Infected chiggers (mite larvae)"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "प्रोटोज़ोआ, कृमि और कवक जनित रोग",
+   "heading_en": "Protozoan, worm and fungal diseases",
+   "columns": [
+    {
+     "hi": "रोग",
+     "en": "Disease"
+    },
+    {
+     "hi": "रोगकारक",
+     "en": "Causative agent"
+    },
+    {
+     "hi": "फैलाव / वाहक",
+     "en": "Spread / vector"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "मलेरिया",
+      "en": "Malaria"
+     },
+     {
+      "hi": "प्लाज़्मोडियम (प्रोटोज़ोआ)",
+      "en": "Plasmodium (protozoan)"
+     },
+     {
+      "hi": "मादा एनोफ़िलीज़ मच्छर",
+      "en": "Female Anopheles mosquito"
+     }
+    ],
+    [
+     {
+      "hi": "कालाज़ार",
+      "en": "Kala-azar"
+     },
+     {
+      "hi": "लीशमैनिया डोनोवानी (प्रोटोज़ोआ)",
+      "en": "Leishmania donovani (protozoan)"
+     },
+     {
+      "hi": "बालू मक्खी",
+      "en": "Sandfly"
+     }
+    ],
+    [
+     {
+      "hi": "निद्रा रोग",
+      "en": "Sleeping sickness"
+     },
+     {
+      "hi": "ट्रिपैनोसोमा ब्रूसी (प्रोटोज़ोआ)",
+      "en": "Trypanosoma brucei (protozoan)"
+     },
+     {
+      "hi": "सेट्सी मक्खी",
+      "en": "Tsetse fly"
+     }
+    ],
+    [
+     {
+      "hi": "अमीबीय पेचिश",
+      "en": "Amoebic dysentery"
+     },
+     {
+      "hi": "एंटअमीबा हिस्टोलिटिका",
+      "en": "Entamoeba histolytica"
+     },
+     {
+      "hi": "दूषित जल; घरेलू मक्खी",
+      "en": "Contaminated water; housefly"
+     }
+    ],
+    [
+     {
+      "hi": "फ़ाइलेरिया (हाथीपाँव)",
+      "en": "Filariasis (elephantiasis)"
+     },
+     {
+      "hi": "वुचेरेरिया (कृमि)",
+      "en": "Wuchereria (worm)"
+     },
+     {
+      "hi": "मुख्यतः क्यूलेक्स मच्छर",
+      "en": "Mainly Culex mosquito"
+     }
+    ],
+    [
+     {
+      "hi": "ऐस्कैरिएसिस",
+      "en": "Ascariasis"
+     },
+     {
+      "hi": "ऐस्कैरिस (गोलकृमि)",
+      "en": "Ascaris (roundworm)"
+     },
+     {
+      "hi": "दूषित भोजन और जल",
+      "en": "Contaminated food and water"
+     }
+    ],
+    [
+     {
+      "hi": "दाद",
+      "en": "Ringworm"
+     },
+     {
+      "hi": "माइक्रोस्पोरम, ट्राइकोफ़ाइटन, एपिडर्मोफ़ाइटन (कवक)",
+      "en": "Microsporum, Trichophyton, Epidermophyton (fungi)"
+     },
+     {
+      "hi": "त्वचा संपर्क, तौलिया, मिट्टी",
+      "en": "Skin contact, towels, soil"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "मानव ग्रंथियाँ और हार्मोन",
+   "heading_en": "Human glands and hormones",
+   "columns": [
+    {
+     "hi": "ग्रंथि",
+     "en": "Gland"
+    },
+    {
+     "hi": "हार्मोन",
+     "en": "Hormone"
+    },
+    {
+     "hi": "कार्य / विकार",
+     "en": "Role / disorder"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "अधश्चेतक (हाइपोथैलेमस)",
+      "en": "Hypothalamus"
+     },
+     {
+      "hi": "मोचक और निरोधी हार्मोन",
+      "en": "Releasing and inhibiting hormones"
+     },
+     {
+      "hi": "पीयूष ग्रंथि का नियंत्रण",
+      "en": "Controls the pituitary"
+     }
+    ],
+    [
+     {
+      "hi": "अग्र पीयूष ग्रंथि",
+      "en": "Anterior pituitary"
+     },
+     {
+      "hi": "वृद्धि हार्मोन (GH)",
+      "en": "Growth hormone (GH)"
+     },
+     {
+      "hi": "कमी: बौनापन; अधिकता: भीमकायता",
+      "en": "Low: dwarfism; high: gigantism"
+     }
+    ],
+    [
+     {
+      "hi": "अग्र पीयूष ग्रंथि",
+      "en": "Anterior pituitary"
+     },
+     {
+      "hi": "प्रोलैक्टिन",
+      "en": "Prolactin"
+     },
+     {
+      "hi": "दुग्ध निर्माण",
+      "en": "Milk production"
+     }
+    ],
+    [
+     {
+      "hi": "पश्च पीयूष ग्रंथि (स्रावण)",
+      "en": "Posterior pituitary (releases)"
+     },
+     {
+      "hi": "एंटीडाइयूरेटिक हार्मोन (ADH)",
+      "en": "Antidiuretic hormone (ADH)"
+     },
+     {
+      "hi": "कमी: उदकमेह (डायबिटीज़ इनसिपिडस)",
+      "en": "Low: diabetes insipidus"
+     }
+    ],
+    [
+     {
+      "hi": "पश्च पीयूष ग्रंथि (स्रावण)",
+      "en": "Posterior pituitary (releases)"
+     },
+     {
+      "hi": "ऑक्सीटोसिन",
+      "en": "Oxytocin"
+     },
+     {
+      "hi": "प्रसव में गर्भाशय संकुचन",
+      "en": "Contracts uterus in childbirth"
+     }
+    ],
+    [
+     {
+      "hi": "पीनियल ग्रंथि",
+      "en": "Pineal gland"
+     },
+     {
+      "hi": "मेलाटोनिन",
+      "en": "Melatonin"
+     },
+     {
+      "hi": "सोने-जागने की लय",
+      "en": "Sleep-wake rhythm"
+     }
+    ],
+    [
+     {
+      "hi": "अवटु (थायरॉइड) ग्रंथि",
+      "en": "Thyroid gland"
+     },
+     {
+      "hi": "थायरॉक्सिन (T4)",
+      "en": "Thyroxine (T4)"
+     },
+     {
+      "hi": "उपापचय दर; कमी: गलगंड, क्रेटिनिज़्म",
+      "en": "Metabolic rate; low: goitre, cretinism"
+     }
+    ],
+    [
+     {
+      "hi": "अवटु (थायरॉइड) ग्रंथि",
+      "en": "Thyroid gland"
+     },
+     {
+      "hi": "कैल्सिटोनिन",
+      "en": "Calcitonin"
+     },
+     {
+      "hi": "रक्त कैल्सियम घटाता है",
+      "en": "Lowers blood calcium"
+     }
+    ],
+    [
+     {
+      "hi": "परावटु (पैराथायरॉइड) ग्रंथि",
+      "en": "Parathyroid gland"
+     },
+     {
+      "hi": "पैराथॉर्मोन (PTH)",
+      "en": "Parathormone (PTH)"
+     },
+     {
+      "hi": "रक्त कैल्सियम बढ़ाता है",
+      "en": "Raises blood calcium"
+     }
+    ],
+    [
+     {
+      "hi": "थाइमस",
+      "en": "Thymus"
+     },
+     {
+      "hi": "थाइमोसिन",
+      "en": "Thymosin"
+     },
+     {
+      "hi": "T-लसीकाणुओं का विकास",
+      "en": "Development of T-lymphocytes"
+     }
+    ],
+    [
+     {
+      "hi": "अग्न्याशय (बीटा कोशिकाएँ)",
+      "en": "Pancreas (beta cells)"
+     },
+     {
+      "hi": "इंसुलिन",
+      "en": "Insulin"
+     },
+     {
+      "hi": "रक्त शर्करा घटाता है; कमी: मधुमेह",
+      "en": "Lowers blood sugar; low: diabetes mellitus"
+     }
+    ],
+    [
+     {
+      "hi": "अग्न्याशय (अल्फ़ा कोशिकाएँ)",
+      "en": "Pancreas (alpha cells)"
+     },
+     {
+      "hi": "ग्लूकागॉन",
+      "en": "Glucagon"
+     },
+     {
+      "hi": "रक्त शर्करा बढ़ाता है",
+      "en": "Raises blood sugar"
+     }
+    ],
+    [
+     {
+      "hi": "अधिवृक्क मध्यांश",
+      "en": "Adrenal medulla"
+     },
+     {
+      "hi": "एड्रिनलीन",
+      "en": "Adrenaline"
+     },
+     {
+      "hi": "आपातकालीन (\"लड़ो या भागो\") हार्मोन",
+      "en": "Emergency (\"fight or flight\") hormone"
+     }
+    ],
+    [
+     {
+      "hi": "अधिवृक्क वल्कुट",
+      "en": "Adrenal cortex"
+     },
+     {
+      "hi": "कॉर्टिसोल",
+      "en": "Cortisol"
+     },
+     {
+      "hi": "तनाव, उपापचय; कमी: एडिसन रोग",
+      "en": "Stress, metabolism; low: Addison's disease"
+     }
+    ],
+    [
+     {
+      "hi": "अधिवृक्क वल्कुट",
+      "en": "Adrenal cortex"
+     },
+     {
+      "hi": "ऐल्डोस्टेरॉन",
+      "en": "Aldosterone"
+     },
+     {
+      "hi": "सोडियम-पोटैशियम संतुलन",
+      "en": "Sodium-potassium balance"
+     }
+    ],
+    [
+     {
+      "hi": "वृषण",
+      "en": "Testis"
+     },
+     {
+      "hi": "टेस्टोस्टेरॉन",
+      "en": "Testosterone"
+     },
+     {
+      "hi": "पुरुष द्वितीयक लैंगिक लक्षण",
+      "en": "Male secondary sexual characters"
+     }
+    ],
+    [
+     {
+      "hi": "अंडाशय",
+      "en": "Ovary"
+     },
+     {
+      "hi": "एस्ट्रोजन",
+      "en": "Oestrogen"
+     },
+     {
+      "hi": "स्त्री द्वितीयक लैंगिक लक्षण",
+      "en": "Female secondary sexual characters"
+     }
+    ],
+    [
+     {
+      "hi": "अंडाशय (पीत पिंड)",
+      "en": "Ovary (corpus luteum)"
+     },
+     {
+      "hi": "प्रोजेस्टेरॉन",
+      "en": "Progesterone"
+     },
+     {
+      "hi": "गर्भावस्था को बनाए रखना",
+      "en": "Maintains pregnancy"
+     }
+    ],
+    [
+     {
+      "hi": "वृक्क",
+      "en": "Kidney"
+     },
+     {
+      "hi": "एरिथ्रोपोइटिन",
+      "en": "Erythropoietin"
+     },
+     {
+      "hi": "लाल रक्त कणिकाओं का निर्माण",
+      "en": "Forms red blood cells"
+     }
+    ]
+   ]
+  }
+ ],
+ "tips": [
+  {
+   "hi": "वसा में घुलनशील विटामिन A, D, E और K हैं; B समूह और C जल में घुलनशील हैं।",
+   "en": "Vitamins A, D, E and K are fat-soluble; the B group and C are water-soluble."
+  },
+  {
+   "hi": "मच्छर न मिलाएँ: मलेरिया – मादा एनोफ़िलीज़; डेंगू, चिकनगुनिया, ज़ीका – एडीज़; जापानी मस्तिष्क ज्वर और फ़ाइलेरिया – क्यूलेक्स।",
+   "en": "Do not mix the mosquitoes: malaria is female Anopheles; dengue, chikungunya, Zika are Aedes; Japanese encephalitis and filariasis are Culex."
+  },
+  {
+   "hi": "ADH और ऑक्सीटोसिन अधश्चेतक में बनते हैं; पश्च पीयूष ग्रंथि उन्हें केवल संचित और स्रावित करती है।",
+   "en": "ADH and oxytocin are made in the hypothalamus; the posterior pituitary only stores and releases them."
+  },
+  {
+   "hi": "मधुमेह (इंसुलिन) और उदकमेह (ADH) अलग रोग हैं।",
+   "en": "Diabetes mellitus (insulin) and diabetes insipidus (ADH) are different disorders."
+  },
+  {
+   "hi": "अग्न्याशय मिश्रित ग्रंथि है: पाचक एंज़ाइम भी बनाता है और हार्मोन भी।",
+   "en": "The pancreas is a mixed gland: it makes both digestive enzymes and hormones."
+  },
+  {
+   "hi": "प्रतिजैविक (एंटीबायोटिक) जीवाणुओं पर काम करते हैं, विषाणुओं पर नहीं।",
+   "en": "Antibiotics work on bacteria, not on viruses."
+  }
+ ],
+ "sources": [
+  "NCERT Science and Biology textbooks",
+  "World Health Organization fact sheets",
+  "ICMR-National Institute of Nutrition"
+ ]
+}

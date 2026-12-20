@@ -145,7 +145,7 @@ const features = [
   { icon: CheckCircle, hi: 'गुणवत्तापूर्ण MCQs', en: 'Quality MCQs', descHi: 'हर दिन 25 नए, परीक्षा-केंद्रित प्रश्न (पाँच विषय × 5) जो आपको वास्तविक परीक्षा के लिए तैयार करते हैं।', descEn: '25 new exam-focused questions every day (five subjects × 5) that prepare you for the real exam.' },
   { icon: Languages, hi: 'द्विभाषी सामग्री', en: 'Bilingual Content', descHi: 'हिंदी और English दोनों माध्यमों में उत्कृष्ट गुणवत्ता वाली अध्ययन सामग्री उपलब्ध।', descEn: 'High quality study material available in both Hindi and English.' },
   { icon: Smartphone, hi: 'सभी डिवाइस पर अनुकूल', en: 'All Device Friendly', descHi: 'फ़ोन, टैबलेट या लैपटॉप — कहीं भी और कभी भी अध्ययन करें बिना किसी रुकावट के।', descEn: 'Phone, tablet or laptop — study anywhere, anytime without interruption.' },
-  { icon: FileDown, hi: 'PDF नोट्स डाउनलोड', en: 'PDF Notes Download', descHi: 'हस्तलिखित नोट्स और संकलन PDF में डाउनलोड करें — ऑफ़लाइन पढ़ाई के लिए।', descEn: 'Download handwritten notes and compilations in PDF — for offline study.' },
+  { icon: FileDown, hi: 'PDF नोट्स डाउनलोड', en: 'PDF Notes Download', descHi: 'संविधान, इतिहास, भूगोल और सामान्य ज्ञान की PDF हिंदी और English में मुफ़्त डाउनलोड करें।', descEn: 'Free Hindi and English PDFs on the Constitution, history, geography and general knowledge.' },
 ]
 
 // Store/merchandise is not launched yet. Flip to true (and re-add the /store
@@ -530,7 +530,7 @@ export default function HomePage({
             {features.map((f, i) => (
               <div key={i} className="text-center p-6">
                 <div className="w-14 h-14 mx-auto bg-brand-500 rounded-xl flex items-center justify-center mb-4"><f.icon size={26} /></div>
-                <h3 className="font-bold text-lg mb-2">{t(f.hi, f.en)}</h3>
+                <h3 className="font-bold text-lg mb-2">{f.icon === FileDown ? <Link href="/downloads" className="underline underline-offset-4">{t(f.hi, f.en)}</Link> : t(f.hi, f.en)}</h3>
                 <p className="text-gray-400 text-sm leading-relaxed">{t(f.descHi, f.descEn)}</p>
               </div>
             ))}

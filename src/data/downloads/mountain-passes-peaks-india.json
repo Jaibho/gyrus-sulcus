@@ -1,0 +1,1483 @@
+{
+ "id": "mountain-passes-peaks-india",
+ "title_hi": "भारत के 33 दर्रे, 28 चोटियाँ एवं 23 झीलें",
+ "title_en": "33 Passes, 28 Peaks and 23 Lakes of India",
+ "subject": "geography",
+ "summary_hi": "प्रमुख दर्रे और वे किसे जोड़ते हैं, ऊँचाई सहित चोटियाँ तथा महत्वपूर्ण झीलें",
+ "summary_en": "Key passes and what they connect, peaks with heights, and important lakes",
+ "as_of": "December 2026",
+ "sections": [
+  {
+   "heading_hi": "हिमालय एवं काराकोरम के दर्रे",
+   "heading_en": "Himalayan and Karakoram passes",
+   "columns": [
+    {
+     "hi": "दर्रा",
+     "en": "Pass"
+    },
+    {
+     "hi": "राज्य/केंद्रशासित प्रदेश",
+     "en": "State/UT"
+    },
+    {
+     "hi": "किसे जोड़ता है/तथ्य",
+     "en": "Connects/key fact"
+    },
+    {
+     "hi": "ऊँचाई (मी, लगभग)",
+     "en": "Height (m, approx.)"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "काराकोरम दर्रा",
+      "en": "Karakoram Pass"
+     },
+     {
+      "hi": "लद्दाख",
+      "en": "Ladakh"
+     },
+     {
+      "hi": "लद्दाख-शिनजियांग; पुराना लेह-यारकंद मार्ग",
+      "en": "Ladakh-Xinjiang; old Leh-Yarkand route"
+     },
+     "5,540"
+    ],
+    [
+     {
+      "hi": "मिग ला",
+      "en": "Mig La"
+     },
+     {
+      "hi": "लद्दाख",
+      "en": "Ladakh"
+     },
+     {
+      "hi": "लिकारू-फुकचे; विश्व की सबसे ऊँची मोटर सड़क (2025)",
+      "en": "Likaru-Fukche; world's highest motorable road (2025)"
+     },
+     "5,913"
+    ],
+    [
+     {
+      "hi": "उमलिंग ला",
+      "en": "Umling La"
+     },
+     {
+      "hi": "लद्दाख",
+      "en": "Ladakh"
+     },
+     {
+      "hi": "चिसुमले-डेमचोक; 2025 तक सबसे ऊँची मोटर सड़क",
+      "en": "Chisumle-Demchok; highest motorable road until 2025"
+     },
+     "5,798"
+    ],
+    [
+     {
+      "hi": "चांग ला",
+      "en": "Chang La"
+     },
+     {
+      "hi": "लद्दाख",
+      "en": "Ladakh"
+     },
+     {
+      "hi": "लेह-पैंगोंग झील मार्ग",
+      "en": "Leh-Pangong Lake route"
+     },
+     "5,360"
+    ],
+    [
+     {
+      "hi": "खारदुंग ला",
+      "en": "Khardung La"
+     },
+     {
+      "hi": "लद्दाख",
+      "en": "Ladakh"
+     },
+     {
+      "hi": "लेह-नुब्रा घाटी",
+      "en": "Leh-Nubra valley"
+     },
+     "5,359"
+    ],
+    [
+     {
+      "hi": "तागलांग ला",
+      "en": "Taglang La"
+     },
+     {
+      "hi": "लद्दाख",
+      "en": "Ladakh"
+     },
+     {
+      "hi": "लेह-मनाली राजमार्ग का सबसे ऊँचा दर्रा",
+      "en": "Highest pass on the Leh-Manali highway"
+     },
+     "5,328"
+    ],
+    [
+     {
+      "hi": "फोटू ला",
+      "en": "Fotu La"
+     },
+     {
+      "hi": "लद्दाख",
+      "en": "Ladakh"
+     },
+     {
+      "hi": "श्रीनगर-लेह राजमार्ग का सबसे ऊँचा दर्रा",
+      "en": "Highest pass on the Srinagar-Leh highway"
+     },
+     "4,108"
+    ],
+    [
+     {
+      "hi": "जोजि ला",
+      "en": "Zoji La"
+     },
+     {
+      "hi": "जम्मू-कश्मीर/लद्दाख",
+      "en": "Jammu & Kashmir/Ladakh"
+     },
+     {
+      "hi": "कश्मीर घाटी-द्रास (लेह); सुरंग निर्माणाधीन",
+      "en": "Kashmir valley-Dras (Leh); tunnel being built"
+     },
+     "3,528"
+    ],
+    [
+     {
+      "hi": "बनिहाल",
+      "en": "Banihal"
+     },
+     {
+      "hi": "जम्मू-कश्मीर",
+      "en": "Jammu & Kashmir"
+     },
+     {
+      "hi": "जम्मू-कश्मीर घाटी; जवाहर सुरंग",
+      "en": "Jammu-Kashmir valley; Jawahar Tunnel"
+     },
+     "2,832"
+    ],
+    [
+     {
+      "hi": "पीर पंजाल (पीर की गली)",
+      "en": "Pir Panjal (Peer Ki Gali)"
+     },
+     {
+      "hi": "जम्मू-कश्मीर",
+      "en": "Jammu & Kashmir"
+     },
+     {
+      "hi": "राजौरी/पुंछ-शोपियां; मुगल रोड",
+      "en": "Rajouri/Poonch-Shopian; Mughal Road"
+     },
+     "3,485"
+    ],
+    [
+     {
+      "hi": "रोहतांग",
+      "en": "Rohtang"
+     },
+     {
+      "hi": "हिमाचल प्रदेश",
+      "en": "Himachal Pradesh"
+     },
+     {
+      "hi": "कुल्लू-लाहौल; नीचे अटल सुरंग",
+      "en": "Kullu-Lahaul; Atal Tunnel runs below"
+     },
+     "3,978"
+    ],
+    [
+     {
+      "hi": "बारालाचा ला",
+      "en": "Baralacha La"
+     },
+     {
+      "hi": "हिमाचल प्रदेश",
+      "en": "Himachal Pradesh"
+     },
+     {
+      "hi": "लाहौल-लद्दाख; चंद्रा और भागा का उद्गम",
+      "en": "Lahaul-Ladakh; source of Chandra and Bhaga"
+     },
+     "4,890"
+    ],
+    [
+     {
+      "hi": "शिंकु ला",
+      "en": "Shinku La"
+     },
+     {
+      "hi": "हिमाचल प्रदेश/लद्दाख",
+      "en": "Himachal Pradesh/Ladakh"
+     },
+     {
+      "hi": "लाहौल-जास्कर; सुरंग निर्माणाधीन",
+      "en": "Lahaul-Zanskar; tunnel being built"
+     },
+     "5,091"
+    ],
+    [
+     {
+      "hi": "कुंजुम ला",
+      "en": "Kunzum La"
+     },
+     {
+      "hi": "हिमाचल प्रदेश",
+      "en": "Himachal Pradesh"
+     },
+     {
+      "hi": "लाहौल-स्पीति घाटी",
+      "en": "Lahaul-Spiti valley"
+     },
+     "4,551"
+    ],
+    [
+     {
+      "hi": "शिपकी ला",
+      "en": "Shipki La"
+     },
+     {
+      "hi": "हिमाचल प्रदेश",
+      "en": "Himachal Pradesh"
+     },
+     {
+      "hi": "किन्नौर-तिब्बत; सतलुज यहीं प्रवेश करती है",
+      "en": "Kinnaur-Tibet; Sutlej enters here"
+     },
+     "3,930"
+    ],
+    [
+     {
+      "hi": "माणा",
+      "en": "Mana"
+     },
+     {
+      "hi": "उत्तराखंड",
+      "en": "Uttarakhand"
+     },
+     {
+      "hi": "चमोली-तिब्बत; बद्रीनाथ के उत्तर",
+      "en": "Chamoli-Tibet; north of Badrinath"
+     },
+     "5,632"
+    ],
+    [
+     {
+      "hi": "नीति",
+      "en": "Niti"
+     },
+     {
+      "hi": "उत्तराखंड",
+      "en": "Uttarakhand"
+     },
+     {
+      "hi": "चमोली-तिब्बत",
+      "en": "Chamoli-Tibet"
+     },
+     "5,068"
+    ],
+    [
+     {
+      "hi": "लिपुलेख",
+      "en": "Lipulekh"
+     },
+     {
+      "hi": "उत्तराखंड",
+      "en": "Uttarakhand"
+     },
+     {
+      "hi": "पिथौरागढ़-तिब्बत; कैलाश मानसरोवर यात्रा",
+      "en": "Pithoragarh-Tibet; Kailash Mansarovar Yatra"
+     },
+     "5,115"
+    ],
+    [
+     {
+      "hi": "नाथू ला",
+      "en": "Nathu La"
+     },
+     {
+      "hi": "सिक्किम",
+      "en": "Sikkim"
+     },
+     {
+      "hi": "सिक्किम-तिब्बत; 2006 में व्यापार पुनः खुला",
+      "en": "Sikkim-Tibet; trade reopened in 2006"
+     },
+     "4,310"
+    ],
+    [
+     {
+      "hi": "जेलेप ला",
+      "en": "Jelep La"
+     },
+     {
+      "hi": "सिक्किम",
+      "en": "Sikkim"
+     },
+     {
+      "hi": "सिक्किम-चुंबी घाटी (तिब्बत)",
+      "en": "Sikkim-Chumbi valley (Tibet)"
+     },
+     "4,270"
+    ],
+    [
+     {
+      "hi": "गोएचा ला",
+      "en": "Goecha La"
+     },
+     {
+      "hi": "सिक्किम",
+      "en": "Sikkim"
+     },
+     {
+      "hi": "कंचनजंगा ट्रेक मार्ग",
+      "en": "Kangchenjunga trek route"
+     },
+     "4,940"
+    ],
+    [
+     {
+      "hi": "से ला",
+      "en": "Sela"
+     },
+     {
+      "hi": "अरुणाचल प्रदेश",
+      "en": "Arunachal Pradesh"
+     },
+     {
+      "hi": "तेजपुर/दिरांग-तवांग; सेला सुरंग (2024)",
+      "en": "Tezpur/Dirang-Tawang; Sela Tunnel (2024)"
+     },
+     "4,170"
+    ],
+    [
+     {
+      "hi": "बुम ला",
+      "en": "Bum La"
+     },
+     {
+      "hi": "अरुणाचल प्रदेश",
+      "en": "Arunachal Pradesh"
+     },
+     {
+      "hi": "तवांग-तिब्बत",
+      "en": "Tawang-Tibet"
+     },
+     "4,633"
+    ],
+    [
+     {
+      "hi": "दिफू",
+      "en": "Diphu"
+     },
+     {
+      "hi": "अरुणाचल प्रदेश",
+      "en": "Arunachal Pradesh"
+     },
+     {
+      "hi": "भारत-चीन-म्यांमार त्रिसंधि के निकट",
+      "en": "Near India-China-Myanmar trijunction"
+     },
+     "4,587"
+    ],
+    [
+     {
+      "hi": "पांगसौ",
+      "en": "Pangsau"
+     },
+     {
+      "hi": "अरुणाचल प्रदेश",
+      "en": "Arunachal Pradesh"
+     },
+     {
+      "hi": "असम-म्यांमार; स्टिलवेल (लेडो) रोड",
+      "en": "Assam-Myanmar; Stilwell (Ledo) Road"
+     },
+     "1,136"
+    ]
+   ]
+  },
+  {
+   "heading_hi": "प्रायद्वीप एवं अरावली के दर्रे",
+   "heading_en": "Peninsular and Aravalli passes",
+   "columns": [
+    {
+     "hi": "दर्रा",
+     "en": "Pass"
+    },
+    {
+     "hi": "राज्य",
+     "en": "State"
+    },
+    {
+     "hi": "किसे जोड़ता है/तथ्य",
+     "en": "Connects/key fact"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "थाल घाट (कसारा)",
+      "en": "Thal Ghat (Kasara)"
+     },
+     {
+      "hi": "महाराष्ट्र",
+      "en": "Maharashtra"
+     },
+     {
+      "hi": "मुंबई-नासिक",
+      "en": "Mumbai-Nashik"
+     }
+    ],
+    [
+     {
+      "hi": "भोर घाट",
+      "en": "Bhor Ghat"
+     },
+     {
+      "hi": "महाराष्ट्र",
+      "en": "Maharashtra"
+     },
+     {
+      "hi": "मुंबई-पुणे",
+      "en": "Mumbai-Pune"
+     }
+    ],
+    [
+     {
+      "hi": "नाणे घाट",
+      "en": "Naneghat"
+     },
+     {
+      "hi": "महाराष्ट्र",
+      "en": "Maharashtra"
+     },
+     {
+      "hi": "कोंकण-जुन्नर; सातवाहन अभिलेख",
+      "en": "Konkan-Junnar; Satavahana inscription"
+     }
+    ],
+    [
+     {
+      "hi": "पाल घाट (पालक्काड)",
+      "en": "Pal Ghat (Palakkad Gap)"
+     },
+     {
+      "hi": "केरलम/तमिलनाडु",
+      "en": "Keralam/Tamil Nadu"
+     },
+     {
+      "hi": "पालक्काड-कोयंबटूर; नीलगिरि-अनामलाई के बीच",
+      "en": "Palakkad-Coimbatore; between Nilgiris and Anaimalai"
+     }
+    ],
+    [
+     {
+      "hi": "शेनकोट्टई (आर्यंकावु)",
+      "en": "Shencottah (Aryankavu)"
+     },
+     {
+      "hi": "केरलम/तमिलनाडु",
+      "en": "Keralam/Tamil Nadu"
+     },
+     {
+      "hi": "कोल्लम-तेनकासी",
+      "en": "Kollam-Tenkasi"
+     }
+    ],
+    [
+     {
+      "hi": "असीरगढ़ (बुरहानपुर)",
+      "en": "Asirgarh (Burhanpur)"
+     },
+     {
+      "hi": "मध्य प्रदेश",
+      "en": "Madhya Pradesh"
+     },
+     {
+      "hi": "सतपुड़ा दर्रा; 'दक्कन का द्वार'",
+      "en": "Satpura gap; 'gateway to the Deccan'"
+     }
+    ],
+    [
+     {
+      "hi": "हल्दीघाटी",
+      "en": "Haldighati"
+     },
+     {
+      "hi": "राजस्थान",
+      "en": "Rajasthan"
+     },
+     {
+      "hi": "राजसमंद; 1576 का युद्ध",
+      "en": "Rajsamand; battle of 1576"
+     }
+    ],
+    [
+     {
+      "hi": "देसूरी की नाल",
+      "en": "Desuri ki Nal"
+     },
+     {
+      "hi": "राजस्थान",
+      "en": "Rajasthan"
+     },
+     {
+      "hi": "मारवाड़-मेवाड़ (पाली-राजसमंद)",
+      "en": "Marwar-Mewar (Pali-Rajsamand)"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "हिमालय एवं काराकोरम की प्रमुख चोटियाँ",
+   "heading_en": "Major peaks of the Himalaya and Karakoram",
+   "columns": [
+    {
+     "hi": "चोटी",
+     "en": "Peak"
+    },
+    {
+     "hi": "राज्य/स्थिति",
+     "en": "State/location"
+    },
+    {
+     "hi": "पर्वत श्रेणी",
+     "en": "Range"
+    },
+    {
+     "hi": "ऊँचाई (मी)",
+     "en": "Height (m)"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "के2 (गॉडविन ऑस्टिन)",
+      "en": "K2 (Godwin Austen)"
+     },
+     {
+      "hi": "लद्दाख; पाक-अधिकृत क्षेत्र",
+      "en": "Ladakh; Pakistan-occupied area"
+     },
+     {
+      "hi": "काराकोरम",
+      "en": "Karakoram"
+     },
+     "8,611"
+    ],
+    [
+     {
+      "hi": "कंचनजंगा",
+      "en": "Kangchenjunga"
+     },
+     {
+      "hi": "सिक्किम-नेपाल सीमा",
+      "en": "Sikkim-Nepal border"
+     },
+     {
+      "hi": "हिमालय",
+      "en": "Himalaya"
+     },
+     "8,586"
+    ],
+    [
+     {
+      "hi": "नंगा पर्वत",
+      "en": "Nanga Parbat"
+     },
+     {
+      "hi": "पाक-अधिकृत क्षेत्र",
+      "en": "Pakistan-occupied area"
+     },
+     {
+      "hi": "पश्चिमी हिमालय",
+      "en": "Western Himalaya"
+     },
+     "8,126"
+    ],
+    [
+     {
+      "hi": "नंदा देवी",
+      "en": "Nanda Devi"
+     },
+     {
+      "hi": "उत्तराखंड",
+      "en": "Uttarakhand"
+     },
+     {
+      "hi": "गढ़वाल हिमालय",
+      "en": "Garhwal Himalaya"
+     },
+     "7,816"
+    ],
+    [
+     {
+      "hi": "कामेट",
+      "en": "Kamet"
+     },
+     {
+      "hi": "उत्तराखंड",
+      "en": "Uttarakhand"
+     },
+     {
+      "hi": "जास्कर श्रेणी (गढ़वाल)",
+      "en": "Zaskar Range (Garhwal)"
+     },
+     "7,756"
+    ],
+    [
+     {
+      "hi": "साल्तोरो कांगड़ी",
+      "en": "Saltoro Kangri"
+     },
+     {
+      "hi": "लद्दाख",
+      "en": "Ladakh"
+     },
+     {
+      "hi": "साल्तोरो, काराकोरम",
+      "en": "Saltoro, Karakoram"
+     },
+     "7,742"
+    ],
+    [
+     {
+      "hi": "सासेर कांगड़ी",
+      "en": "Saser Kangri"
+     },
+     {
+      "hi": "लद्दाख",
+      "en": "Ladakh"
+     },
+     {
+      "hi": "काराकोरम",
+      "en": "Karakoram"
+     },
+     "7,672"
+    ],
+    [
+     {
+      "hi": "चौखंबा",
+      "en": "Chaukhamba"
+     },
+     {
+      "hi": "उत्तराखंड",
+      "en": "Uttarakhand"
+     },
+     {
+      "hi": "गंगोत्री समूह",
+      "en": "Gangotri group"
+     },
+     "7,138"
+    ],
+    [
+     {
+      "hi": "नुन",
+      "en": "Nun"
+     },
+     {
+      "hi": "लद्दाख/जम्मू-कश्मीर",
+      "en": "Ladakh/Jammu & Kashmir"
+     },
+     {
+      "hi": "जास्कर हिमालय",
+      "en": "Zanskar Himalaya"
+     },
+     "7,135"
+    ],
+    [
+     {
+      "hi": "त्रिशूल",
+      "en": "Trisul"
+     },
+     {
+      "hi": "उत्तराखंड",
+      "en": "Uttarakhand"
+     },
+     {
+      "hi": "कुमाऊँ हिमालय",
+      "en": "Kumaon Himalaya"
+     },
+     "7,120"
+    ],
+    [
+     {
+      "hi": "केदारनाथ",
+      "en": "Kedarnath"
+     },
+     {
+      "hi": "उत्तराखंड",
+      "en": "Uttarakhand"
+     },
+     {
+      "hi": "गंगोत्री समूह",
+      "en": "Gangotri group"
+     },
+     "6,940"
+    ]
+   ]
+  },
+  {
+   "heading_hi": "राज्यवार सर्वोच्च चोटियाँ",
+   "heading_en": "Highest peaks by state",
+   "columns": [
+    {
+     "hi": "चोटी",
+     "en": "Peak"
+    },
+    {
+     "hi": "राज्य",
+     "en": "State"
+    },
+    {
+     "hi": "पर्वत श्रेणी",
+     "en": "Range"
+    },
+    {
+     "hi": "ऊँचाई (मी, लगभग)",
+     "en": "Height (m, approx.)"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "कांगटो",
+      "en": "Kangto"
+     },
+     {
+      "hi": "अरुणाचल प्रदेश",
+      "en": "Arunachal Pradesh"
+     },
+     {
+      "hi": "पूर्वी हिमालय",
+      "en": "Eastern Himalaya"
+     },
+     "7,060"
+    ],
+    [
+     {
+      "hi": "रियो पुरग्यिल",
+      "en": "Reo Purgyil"
+     },
+     {
+      "hi": "हिमाचल प्रदेश",
+      "en": "Himachal Pradesh"
+     },
+     {
+      "hi": "जास्कर श्रेणी, किन्नौर",
+      "en": "Zanskar Range, Kinnaur"
+     },
+     "6,816"
+    ],
+    [
+     {
+      "hi": "सारामती",
+      "en": "Saramati"
+     },
+     {
+      "hi": "नागालैंड",
+      "en": "Nagaland"
+     },
+     {
+      "hi": "नागा पहाड़ियाँ",
+      "en": "Naga Hills"
+     },
+     "3,826"
+    ],
+    [
+     {
+      "hi": "संदकफू",
+      "en": "Sandakphu"
+     },
+     {
+      "hi": "पश्चिम बंगाल",
+      "en": "West Bengal"
+     },
+     {
+      "hi": "सिंगलीला श्रेणी",
+      "en": "Singalila Ridge"
+     },
+     "3,636"
+    ],
+    [
+     {
+      "hi": "माउंट इसो (टेम्पू)",
+      "en": "Mount Iso (Tempu)"
+     },
+     {
+      "hi": "मणिपुर",
+      "en": "Manipur"
+     },
+     {
+      "hi": "बरैल श्रेणी",
+      "en": "Barail Range"
+     },
+     "2,994"
+    ],
+    [
+     {
+      "hi": "अनाइमुडी",
+      "en": "Anamudi"
+     },
+     {
+      "hi": "केरलम",
+      "en": "Keralam"
+     },
+     {
+      "hi": "पश्चिमी घाट",
+      "en": "Western Ghats"
+     },
+     "2,695"
+    ],
+    [
+     {
+      "hi": "डोडाबेट्टा",
+      "en": "Doddabetta"
+     },
+     {
+      "hi": "तमिलनाडु",
+      "en": "Tamil Nadu"
+     },
+     {
+      "hi": "नीलगिरि",
+      "en": "Nilgiris"
+     },
+     "2,637"
+    ],
+    [
+     {
+      "hi": "फौंगपुई",
+      "en": "Phawngpui"
+     },
+     {
+      "hi": "मिजोरम",
+      "en": "Mizoram"
+     },
+     {
+      "hi": "लुशाई (मिजो) पहाड़ियाँ",
+      "en": "Lushai (Mizo) Hills"
+     },
+     "2,157"
+    ],
+    [
+     {
+      "hi": "शिलांग पीक",
+      "en": "Shillong Peak"
+     },
+     {
+      "hi": "मेघालय",
+      "en": "Meghalaya"
+     },
+     {
+      "hi": "खासी पहाड़ियाँ",
+      "en": "Khasi Hills"
+     },
+     "1,965"
+    ],
+    [
+     {
+      "hi": "मुल्लयनगिरि",
+      "en": "Mullayanagiri"
+     },
+     {
+      "hi": "कर्नाटक",
+      "en": "Karnataka"
+     },
+     {
+      "hi": "पश्चिमी घाट",
+      "en": "Western Ghats"
+     },
+     "1,925"
+    ],
+    [
+     {
+      "hi": "गुरु शिखर",
+      "en": "Guru Shikhar"
+     },
+     {
+      "hi": "राजस्थान",
+      "en": "Rajasthan"
+     },
+     {
+      "hi": "अरावली (माउंट आबू)",
+      "en": "Aravalli (Mount Abu)"
+     },
+     "1,722"
+    ],
+    [
+     {
+      "hi": "अरमा कोंडा (जिंधागड़ा)",
+      "en": "Arma Konda (Jindhagada)"
+     },
+     {
+      "hi": "आंध्र प्रदेश",
+      "en": "Andhra Pradesh"
+     },
+     {
+      "hi": "पूर्वी घाट",
+      "en": "Eastern Ghats"
+     },
+     "1,680"
+    ],
+    [
+     {
+      "hi": "देवमाली",
+      "en": "Deomali"
+     },
+     {
+      "hi": "ओडिशा",
+      "en": "Odisha"
+     },
+     {
+      "hi": "पूर्वी घाट",
+      "en": "Eastern Ghats"
+     },
+     "1,672"
+    ],
+    [
+     {
+      "hi": "कलसुबाई",
+      "en": "Kalsubai"
+     },
+     {
+      "hi": "महाराष्ट्र",
+      "en": "Maharashtra"
+     },
+     {
+      "hi": "सह्याद्रि",
+      "en": "Sahyadri"
+     },
+     "1,646"
+    ],
+    [
+     {
+      "hi": "करोह",
+      "en": "Karoh"
+     },
+     {
+      "hi": "हरियाणा",
+      "en": "Haryana"
+     },
+     {
+      "hi": "मोरनी पहाड़ियाँ (शिवालिक)",
+      "en": "Morni Hills (Shivalik)"
+     },
+     "1,467"
+    ],
+    [
+     {
+      "hi": "पारसनाथ",
+      "en": "Parasnath"
+     },
+     {
+      "hi": "झारखंड",
+      "en": "Jharkhand"
+     },
+     {
+      "hi": "छोटानागपुर पठार",
+      "en": "Chota Nagpur plateau"
+     },
+     "1,365"
+    ],
+    [
+     {
+      "hi": "धूपगढ़",
+      "en": "Dhupgarh"
+     },
+     {
+      "hi": "मध्य प्रदेश",
+      "en": "Madhya Pradesh"
+     },
+     {
+      "hi": "सतपुड़ा (पचमढ़ी)",
+      "en": "Satpura (Pachmarhi)"
+     },
+     "1,350"
+    ]
+   ]
+  },
+  {
+   "heading_hi": "प्रमुख झीलें",
+   "heading_en": "Important lakes",
+   "columns": [
+    {
+     "hi": "झील",
+     "en": "Lake"
+    },
+    {
+     "hi": "राज्य/केंद्रशासित प्रदेश",
+     "en": "State/UT"
+    },
+    {
+     "hi": "प्रकार",
+     "en": "Type"
+    },
+    {
+     "hi": "तथ्य",
+     "en": "Key fact"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "वुलर",
+      "en": "Wular"
+     },
+     {
+      "hi": "जम्मू-कश्मीर",
+      "en": "Jammu & Kashmir"
+     },
+     {
+      "hi": "मीठा पानी",
+      "en": "Freshwater"
+     },
+     {
+      "hi": "विवर्तनिक; झेलम से भरती है",
+      "en": "Tectonic; fed by the Jhelum"
+     }
+    ],
+    [
+     {
+      "hi": "डल",
+      "en": "Dal"
+     },
+     {
+      "hi": "जम्मू-कश्मीर",
+      "en": "Jammu & Kashmir"
+     },
+     {
+      "hi": "मीठा पानी",
+      "en": "Freshwater"
+     },
+     {
+      "hi": "श्रीनगर; शिकारे",
+      "en": "Srinagar; shikaras"
+     }
+    ],
+    [
+     {
+      "hi": "पैंगोंग त्सो",
+      "en": "Pangong Tso"
+     },
+     {
+      "hi": "लद्दाख",
+      "en": "Ladakh"
+     },
+     {
+      "hi": "खारा पानी",
+      "en": "Saline"
+     },
+     {
+      "hi": "भारत-चीन दोनों में फैली",
+      "en": "Spread over India and China"
+     }
+    ],
+    [
+     {
+      "hi": "त्सो मोरीरी",
+      "en": "Tso Moriri"
+     },
+     {
+      "hi": "लद्दाख",
+      "en": "Ladakh"
+     },
+     {
+      "hi": "हल्का खारा पानी",
+      "en": "Brackish"
+     },
+     {
+      "hi": "रामसर स्थल",
+      "en": "Ramsar site"
+     }
+    ],
+    [
+     {
+      "hi": "चंद्रताल",
+      "en": "Chandra Taal"
+     },
+     {
+      "hi": "हिमाचल प्रदेश",
+      "en": "Himachal Pradesh"
+     },
+     {
+      "hi": "मीठा पानी",
+      "en": "Freshwater"
+     },
+     {
+      "hi": "अर्धचंद्राकार; रामसर",
+      "en": "Crescent-shaped; Ramsar"
+     }
+    ],
+    [
+     {
+      "hi": "रूपकुंड",
+      "en": "Roopkund"
+     },
+     {
+      "hi": "उत्तराखंड",
+      "en": "Uttarakhand"
+     },
+     {
+      "hi": "हिमनदीय",
+      "en": "Glacial"
+     },
+     {
+      "hi": "'कंकाल झील'; चमोली",
+      "en": "'Skeleton lake'; Chamoli"
+     }
+    ],
+    [
+     {
+      "hi": "नैनी",
+      "en": "Naini"
+     },
+     {
+      "hi": "उत्तराखंड",
+      "en": "Uttarakhand"
+     },
+     {
+      "hi": "मीठा पानी",
+      "en": "Freshwater"
+     },
+     {
+      "hi": "नैनीताल शहर",
+      "en": "Nainital town"
+     }
+    ],
+    [
+     {
+      "hi": "सांभर",
+      "en": "Sambhar"
+     },
+     {
+      "hi": "राजस्थान",
+      "en": "Rajasthan"
+     },
+     {
+      "hi": "खारा पानी",
+      "en": "Saline"
+     },
+     {
+      "hi": "सबसे बड़ी अंतर्देशीय खारी झील",
+      "en": "Largest inland saline lake"
+     }
+    ],
+    [
+     {
+      "hi": "पचपदरा",
+      "en": "Pachpadra"
+     },
+     {
+      "hi": "राजस्थान",
+      "en": "Rajasthan"
+     },
+     {
+      "hi": "खारा पानी",
+      "en": "Saline"
+     },
+     {
+      "hi": "बालोतरा; उत्तम नमक",
+      "en": "Balotra; high-quality salt"
+     }
+    ],
+    [
+     {
+      "hi": "जयसमंद (ढेबर)",
+      "en": "Jaisamand (Dhebar)"
+     },
+     {
+      "hi": "राजस्थान",
+      "en": "Rajasthan"
+     },
+     {
+      "hi": "कृत्रिम मीठा पानी",
+      "en": "Artificial freshwater"
+     },
+     {
+      "hi": "गोमती पर महाराणा जयसिंह द्वारा निर्मित",
+      "en": "Built by Maharana Jai Singh on the Gomti"
+     }
+    ],
+    [
+     {
+      "hi": "पिछोला",
+      "en": "Pichola"
+     },
+     {
+      "hi": "राजस्थान",
+      "en": "Rajasthan"
+     },
+     {
+      "hi": "कृत्रिम मीठा पानी",
+      "en": "Artificial freshwater"
+     },
+     {
+      "hi": "उदयपुर; लेक पैलेस",
+      "en": "Udaipur; Lake Palace"
+     }
+    ],
+    [
+     {
+      "hi": "नक्की",
+      "en": "Nakki"
+     },
+     {
+      "hi": "राजस्थान",
+      "en": "Rajasthan"
+     },
+     {
+      "hi": "मीठा पानी",
+      "en": "Freshwater"
+     },
+     {
+      "hi": "माउंट आबू",
+      "en": "Mount Abu"
+     }
+    ],
+    [
+     {
+      "hi": "लोनार",
+      "en": "Lonar"
+     },
+     {
+      "hi": "महाराष्ट्र",
+      "en": "Maharashtra"
+     },
+     {
+      "hi": "खारा, क्षारीय",
+      "en": "Saline, alkaline"
+     },
+     {
+      "hi": "उल्कापिंड से बनी क्रेटर झील",
+      "en": "Crater lake formed by a meteorite"
+     }
+    ],
+    [
+     {
+      "hi": "चिल्का",
+      "en": "Chilika"
+     },
+     {
+      "hi": "ओडिशा",
+      "en": "Odisha"
+     },
+     {
+      "hi": "खारी लैगून",
+      "en": "Brackish lagoon"
+     },
+     {
+      "hi": "भारत की सबसे बड़ी लैगून",
+      "en": "Largest lagoon of India"
+     }
+    ],
+    [
+     {
+      "hi": "पुलिकट",
+      "en": "Pulicat"
+     },
+     {
+      "hi": "आंध्र प्रदेश/तमिलनाडु",
+      "en": "Andhra Pradesh/Tamil Nadu"
+     },
+     {
+      "hi": "खारी लैगून",
+      "en": "Brackish lagoon"
+     },
+     {
+      "hi": "दूसरी सबसे बड़ी; श्रीहरिकोटा के पास",
+      "en": "Second largest; beside Sriharikota"
+     }
+    ],
+    [
+     {
+      "hi": "कोल्लेरू",
+      "en": "Kolleru"
+     },
+     {
+      "hi": "आंध्र प्रदेश",
+      "en": "Andhra Pradesh"
+     },
+     {
+      "hi": "मीठा पानी",
+      "en": "Freshwater"
+     },
+     {
+      "hi": "कृष्णा-गोदावरी डेल्टा के बीच",
+      "en": "Between Krishna and Godavari deltas"
+     }
+    ],
+    [
+     {
+      "hi": "हुसैन सागर",
+      "en": "Hussain Sagar"
+     },
+     {
+      "hi": "तेलंगाना",
+      "en": "Telangana"
+     },
+     {
+      "hi": "कृत्रिम",
+      "en": "Artificial"
+     },
+     {
+      "hi": "हैदराबाद-सिकंदराबाद के बीच",
+      "en": "Between Hyderabad and Secunderabad"
+     }
+    ],
+    [
+     {
+      "hi": "वेंबनाड",
+      "en": "Vembanad"
+     },
+     {
+      "hi": "केरलम",
+      "en": "Keralam"
+     },
+     {
+      "hi": "खारी",
+      "en": "Brackish"
+     },
+     {
+      "hi": "भारत की सबसे लंबी झील",
+      "en": "Longest lake of India"
+     }
+    ],
+    [
+     {
+      "hi": "अष्टमुडी",
+      "en": "Ashtamudi"
+     },
+     {
+      "hi": "केरलम",
+      "en": "Keralam"
+     },
+     {
+      "hi": "खारी",
+      "en": "Brackish"
+     },
+     {
+      "hi": "कोल्लम; आठ शाखाएँ",
+      "en": "Kollam; eight arms"
+     }
+    ],
+    [
+     {
+      "hi": "लोकटक",
+      "en": "Loktak"
+     },
+     {
+      "hi": "मणिपुर",
+      "en": "Manipur"
+     },
+     {
+      "hi": "मीठा पानी",
+      "en": "Freshwater"
+     },
+     {
+      "hi": "तैरती फुमदी; पूर्वोत्तर की सबसे बड़ी",
+      "en": "Floating phumdis; largest in the North-East"
+     }
+    ],
+    [
+     {
+      "hi": "उमियम",
+      "en": "Umiam"
+     },
+     {
+      "hi": "मेघालय",
+      "en": "Meghalaya"
+     },
+     {
+      "hi": "कृत्रिम",
+      "en": "Artificial"
+     },
+     {
+      "hi": "शिलांग के निकट",
+      "en": "Near Shillong"
+     }
+    ],
+    [
+     {
+      "hi": "त्सोंगमो (चांगू)",
+      "en": "Tsomgo (Changu)"
+     },
+     {
+      "hi": "सिक्किम",
+      "en": "Sikkim"
+     },
+     {
+      "hi": "हिमनदीय",
+      "en": "Glacial"
+     },
+     {
+      "hi": "गंगटोक-नाथू ला मार्ग",
+      "en": "Gangtok-Nathu La road"
+     }
+    ],
+    [
+     {
+      "hi": "गुरुडोंगमार",
+      "en": "Gurudongmar"
+     },
+     {
+      "hi": "सिक्किम",
+      "en": "Sikkim"
+     },
+     {
+      "hi": "हिमनदीय",
+      "en": "Glacial"
+     },
+     {
+      "hi": "अति उच्च तुंगता झील (5,100 मी से ऊपर)",
+      "en": "Very high-altitude lake (above 5,100 m)"
+     }
+    ]
+   ]
+  }
+ ],
+ "tips": [
+  {
+   "hi": "पूर्णतः भारत में स्थित सबसे ऊँची चोटी नंदा देवी है; कंचनजंगा भारत-नेपाल सीमा पर है। के2 पाक-अधिकृत क्षेत्र में है।",
+   "en": "The highest peak entirely within India is Nanda Devi; Kangchenjunga is on the India-Nepal border. K2 is in Pakistan-occupied territory."
+  },
+  {
+   "hi": "विश्व की सबसे ऊँची मोटर सड़क अब मिग ला (19,400 फुट, अक्टूबर 2025) है। पुरानी पुस्तकों में उमलिंग ला (19,024 फुट) या खारदुंग ला मिलेगा।",
+   "en": "The world's highest motorable road is now Mig La (19,400 ft, October 2025). Older books give Umling La (19,024 ft) or Khardung La."
+  },
+  {
+   "hi": "अनाइमुडी दक्षिण भारत एवं पश्चिमी घाट की, गुरु शिखर अरावली की, धूपगढ़ सतपुड़ा की सर्वोच्च चोटी है।",
+   "en": "Anamudi is the highest peak of South India and the Western Ghats, Guru Shikhar of the Aravallis, Dhupgarh of the Satpuras."
+  },
+  {
+   "hi": "राज्य पहचानें: शिपकी ला = हिमाचल; माणा, नीति, लिपुलेख = उत्तराखंड; नाथू ला, जेलेप ला = सिक्किम; बुम ला, दिफू = अरुणाचल।",
+   "en": "Match the state: Shipki La = Himachal; Mana, Niti, Lipulekh = Uttarakhand; Nathu La, Jelep La = Sikkim; Bum La, Diphu = Arunachal."
+  },
+  {
+   "hi": "दर्रों और चोटियों की ऊँचाई अलग-अलग स्रोतों में कुछ मीटर से लेकर सैकड़ों मीटर तक बदलती है; परीक्षा में स्थान और \"किसे जोड़ता है\" अधिक पूछा जाता है।",
+   "en": "Heights of passes and peaks vary between sources by a few to a few hundred metres; exams ask location and \"what it connects\" more often."
+  },
+  {
+   "hi": "जिन राज्यों की सर्वोच्च चोटी पर स्रोत एकमत नहीं हैं (असम, बिहार, छत्तीसगढ़, गोवा, गुजरात, पंजाब, तेलंगाना, त्रिपुरा, उत्तर प्रदेश), उन्हें सूची में नहीं रखा गया है।",
+   "en": "States where sources disagree on the highest point (Assam, Bihar, Chhattisgarh, Goa, Gujarat, Punjab, Telangana, Tripura, Uttar Pradesh) are left out of the list."
+  },
+  {
+   "hi": "केरल का आधिकारिक नाम 25 अगस्त 2026 से केरलम है; पुरानी पुस्तकों में \"केरल\" मिलेगा।",
+   "en": "Kerala has officially been Keralam since 25 August 2026; older books say \"Kerala\"."
+  }
+ ],
+ "sources": [
+  "NCERT Geography, Class 9 and Class 11",
+  "Border Roads Organisation / Akashvani News, October 2025 (Mig La)",
+  "Survey of India"
+ ]
+}

@@ -1,0 +1,1454 @@
+{
+ "id": "inventions-units-instruments",
+ "title_hi": "आविष्कार, मात्रक और वैज्ञानिक उपकरण",
+ "title_en": "Inventions, Units and Instruments",
+ "subject": "science",
+ "summary_hi": "115 पंक्तियाँ: आविष्कार और खोजें, SI मात्रक तथा वैज्ञानिक उपकरण",
+ "summary_en": "115 rows: inventions and discoveries, SI units and scientific instruments",
+ "as_of": "December 2026",
+ "sections": [
+  {
+   "heading_hi": "प्रमुख आविष्कार",
+   "heading_en": "Major inventions",
+   "columns": [
+    {
+     "hi": "आविष्कार / खोज",
+     "en": "Invention / discovery"
+    },
+    {
+     "hi": "व्यक्ति",
+     "en": "Person"
+    },
+    {
+     "hi": "वर्ष",
+     "en": "Year"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "छापाखाना (चल टाइप, यूरोप)",
+      "en": "Printing press (movable type, Europe)"
+     },
+     {
+      "hi": "योहानेस गुटेनबर्ग",
+      "en": "Johannes Gutenberg"
+     },
+     {
+      "hi": "लगभग 1440",
+      "en": "About 1440"
+     }
+    ],
+    [
+     {
+      "hi": "दूरबीन",
+      "en": "Telescope"
+     },
+     {
+      "hi": "हैंस लिपरशे",
+      "en": "Hans Lippershey"
+     },
+     "1608"
+    ],
+    [
+     {
+      "hi": "वायुदाबमापी (बैरोमीटर)",
+      "en": "Barometer"
+     },
+     {
+      "hi": "इवांजेलिस्टा टॉरिसेली",
+      "en": "Evangelista Torricelli"
+     },
+     "1643"
+    ],
+    [
+     {
+      "hi": "पारा तापमापी",
+      "en": "Mercury thermometer"
+     },
+     {
+      "hi": "डेनियल फ़ारेनहाइट",
+      "en": "Daniel Fahrenheit"
+     },
+     "1714"
+    ],
+    [
+     {
+      "hi": "भाप इंजन (उन्नत रूप का पेटेंट)",
+      "en": "Steam engine (improved, patent)"
+     },
+     {
+      "hi": "जेम्स वाट",
+      "en": "James Watt"
+     },
+     "1769"
+    ],
+    [
+     {
+      "hi": "चेचक का टीका",
+      "en": "Smallpox vaccine"
+     },
+     {
+      "hi": "एडवर्ड जेनर",
+      "en": "Edward Jenner"
+     },
+     "1796"
+    ],
+    [
+     {
+      "hi": "विद्युत सेल (वोल्टीय पुंज)",
+      "en": "Electric battery (voltaic pile)"
+     },
+     {
+      "hi": "अलेसांद्रो वोल्टा",
+      "en": "Alessandro Volta"
+     },
+     "1800"
+    ],
+    [
+     {
+      "hi": "स्टेथोस्कोप",
+      "en": "Stethoscope"
+     },
+     {
+      "hi": "रेने लेनेक",
+      "en": "René Laennec"
+     },
+     "1816"
+    ],
+    [
+     {
+      "hi": "डायनामाइट",
+      "en": "Dynamite"
+     },
+     {
+      "hi": "अल्फ़्रेड नोबेल",
+      "en": "Alfred Nobel"
+     },
+     "1867"
+    ],
+    [
+     {
+      "hi": "टेलीफ़ोन",
+      "en": "Telephone"
+     },
+     {
+      "hi": "अलेक्ज़ेंडर ग्राहम बेल",
+      "en": "Alexander Graham Bell"
+     },
+     "1876"
+    ],
+    [
+     {
+      "hi": "फ़ोनोग्राफ़",
+      "en": "Phonograph"
+     },
+     {
+      "hi": "टॉमस एडिसन",
+      "en": "Thomas Edison"
+     },
+     "1877"
+    ],
+    [
+     {
+      "hi": "व्यावहारिक विद्युत बल्ब",
+      "en": "Practical electric bulb"
+     },
+     {
+      "hi": "टॉमस एडिसन",
+      "en": "Thomas Edison"
+     },
+     "1879"
+    ],
+    [
+     {
+      "hi": "रेबीज़ का टीका",
+      "en": "Rabies vaccine"
+     },
+     {
+      "hi": "लुई पाश्चर",
+      "en": "Louis Pasteur"
+     },
+     "1885"
+    ],
+    [
+     {
+      "hi": "पेट्रोल चालित मोटरकार",
+      "en": "Petrol-driven motor car"
+     },
+     {
+      "hi": "कार्ल बेंज़",
+      "en": "Karl Benz"
+     },
+     "1886"
+    ],
+    [
+     {
+      "hi": "वायरलेस टेलीग्राफ़ी (रेडियो)",
+      "en": "Wireless telegraphy (radio)"
+     },
+     {
+      "hi": "गुल्येल्मो मार्कोनी",
+      "en": "Guglielmo Marconi"
+     },
+     "1895"
+    ],
+    [
+     {
+      "hi": "शक्ति-चालित वायुयान",
+      "en": "Powered aeroplane"
+     },
+     {
+      "hi": "राइट बंधु",
+      "en": "Wright brothers"
+     },
+     "1903"
+    ],
+    [
+     {
+      "hi": "टेलीविज़न (सार्वजनिक प्रदर्शन)",
+      "en": "Television (public demonstration)"
+     },
+     {
+      "hi": "जॉन लॉगी बेयर्ड",
+      "en": "John Logie Baird"
+     },
+     "1926"
+    ],
+    [
+     {
+      "hi": "साइक्लोट्रॉन",
+      "en": "Cyclotron"
+     },
+     {
+      "hi": "अर्नेस्ट लॉरेंस",
+      "en": "Ernest Lawrence"
+     },
+     "1930"
+    ],
+    [
+     {
+      "hi": "इलेक्ट्रॉन सूक्ष्मदर्शी",
+      "en": "Electron microscope"
+     },
+     {
+      "hi": "अर्न्स्ट रुस्का और मैक्स नॉल",
+      "en": "Ernst Ruska and Max Knoll"
+     },
+     "1931"
+    ],
+    [
+     {
+      "hi": "ट्रांज़िस्टर",
+      "en": "Transistor"
+     },
+     {
+      "hi": "बार्डीन, ब्रैटन और शॉकली",
+      "en": "Bardeen, Brattain and Shockley"
+     },
+     "1947"
+    ],
+    [
+     {
+      "hi": "पोलियो का टीका (इंजेक्शन, स्वीकृत)",
+      "en": "Polio vaccine (injected, licensed)"
+     },
+     {
+      "hi": "जोनास साल्क",
+      "en": "Jonas Salk"
+     },
+     "1955"
+    ],
+    [
+     {
+      "hi": "एकीकृत परिपथ (चिप)",
+      "en": "Integrated circuit (chip)"
+     },
+     {
+      "hi": "जैक किल्बी",
+      "en": "Jack Kilby"
+     },
+     "1958"
+    ],
+    [
+     {
+      "hi": "लेज़र",
+      "en": "Laser"
+     },
+     {
+      "hi": "थियोडोर मेमन",
+      "en": "Theodore Maiman"
+     },
+     "1960"
+    ],
+    [
+     {
+      "hi": "मानव हृदय प्रत्यारोपण (पहला)",
+      "en": "Human heart transplant (first)"
+     },
+     {
+      "hi": "क्रिस्टियान बर्नार्ड",
+      "en": "Christiaan Barnard"
+     },
+     "1967"
+    ],
+    [
+     {
+      "hi": "परखनली शिशु (पहला)",
+      "en": "Test-tube baby (first)"
+     },
+     {
+      "hi": "एडवर्ड्स और स्टेप्टो",
+      "en": "Edwards and Steptoe"
+     },
+     "1978"
+    ],
+    [
+     {
+      "hi": "वर्ल्ड वाइड वेब (WWW)",
+      "en": "World Wide Web (WWW)"
+     },
+     {
+      "hi": "टिम बर्नर्स-ली",
+      "en": "Tim Berners-Lee"
+     },
+     "1989"
+    ]
+   ]
+  },
+  {
+   "heading_hi": "वैज्ञानिक खोजें और सिद्धांत",
+   "heading_en": "Scientific discoveries and theories",
+   "columns": [
+    {
+     "hi": "आविष्कार / खोज",
+     "en": "Invention / discovery"
+    },
+    {
+     "hi": "व्यक्ति",
+     "en": "Person"
+    },
+    {
+     "hi": "वर्ष",
+     "en": "Year"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "रक्त परिसंचरण",
+      "en": "Blood circulation"
+     },
+     {
+      "hi": "विलियम हार्वे",
+      "en": "William Harvey"
+     },
+     "1628"
+    ],
+    [
+     {
+      "hi": "कोशिका (मृत)",
+      "en": "Cell (dead)"
+     },
+     {
+      "hi": "रॉबर्ट हुक",
+      "en": "Robert Hooke"
+     },
+     "1665"
+    ],
+    [
+     {
+      "hi": "गति और गुरुत्वाकर्षण के नियम",
+      "en": "Laws of motion and gravitation"
+     },
+     {
+      "hi": "आइज़क न्यूटन",
+      "en": "Isaac Newton"
+     },
+     "1687"
+    ],
+    [
+     {
+      "hi": "हाइड्रोजन",
+      "en": "Hydrogen"
+     },
+     {
+      "hi": "हेनरी कैवेंडिश",
+      "en": "Henry Cavendish"
+     },
+     "1766"
+    ],
+    [
+     {
+      "hi": "ऑक्सीजन",
+      "en": "Oxygen"
+     },
+     {
+      "hi": "प्रीस्टले (शीले ने स्वतंत्र रूप से)",
+      "en": "Priestley (Scheele independently)"
+     },
+     "1774"
+    ],
+    [
+     {
+      "hi": "परमाणु सिद्धांत",
+      "en": "Atomic theory"
+     },
+     {
+      "hi": "जॉन डाल्टन",
+      "en": "John Dalton"
+     },
+     "1808"
+    ],
+    [
+     {
+      "hi": "विद्युत-चुंबकीय प्रेरण",
+      "en": "Electromagnetic induction"
+     },
+     {
+      "hi": "माइकल फ़ैराडे",
+      "en": "Michael Faraday"
+     },
+     "1831"
+    ],
+    [
+     {
+      "hi": "प्राकृतिक वरण (पुस्तक)",
+      "en": "Natural selection (book)"
+     },
+     {
+      "hi": "चार्ल्स डार्विन",
+      "en": "Charles Darwin"
+     },
+     "1859"
+    ],
+    [
+     {
+      "hi": "आनुवंशिकता के नियम (प्रकाशित)",
+      "en": "Laws of inheritance (published)"
+     },
+     {
+      "hi": "ग्रेगर मेंडल",
+      "en": "Gregor Mendel"
+     },
+     "1866"
+    ],
+    [
+     {
+      "hi": "आवर्त सारणी",
+      "en": "Periodic table"
+     },
+     {
+      "hi": "दिमित्री मेंडेलीव",
+      "en": "Dmitri Mendeleev"
+     },
+     "1869"
+    ],
+    [
+     {
+      "hi": "क्षय रोग का जीवाणु",
+      "en": "Tuberculosis bacillus"
+     },
+     {
+      "hi": "रॉबर्ट कॉख",
+      "en": "Robert Koch"
+     },
+     "1882"
+    ],
+    [
+     {
+      "hi": "एक्स-किरणें",
+      "en": "X-rays"
+     },
+     {
+      "hi": "विल्हेल्म रॉन्टजन",
+      "en": "Wilhelm Röntgen"
+     },
+     "1895"
+    ],
+    [
+     {
+      "hi": "रेडियोसक्रियता",
+      "en": "Radioactivity"
+     },
+     {
+      "hi": "हेनरी बेकरेल",
+      "en": "Henri Becquerel"
+     },
+     "1896"
+    ],
+    [
+     {
+      "hi": "इलेक्ट्रॉन",
+      "en": "Electron"
+     },
+     {
+      "hi": "जे. जे. टॉमसन",
+      "en": "J. J. Thomson"
+     },
+     "1897"
+    ],
+    [
+     {
+      "hi": "मच्छर से मलेरिया का फैलाव",
+      "en": "Malaria spread by mosquito"
+     },
+     {
+      "hi": "रोनाल्ड रॉस",
+      "en": "Ronald Ross"
+     },
+     "1897"
+    ],
+    [
+     {
+      "hi": "रेडियम और पोलोनियम",
+      "en": "Radium and polonium"
+     },
+     {
+      "hi": "मेरी और पियरे क्यूरी",
+      "en": "Marie and Pierre Curie"
+     },
+     "1898"
+    ],
+    [
+     {
+      "hi": "क्वांटम सिद्धांत",
+      "en": "Quantum theory"
+     },
+     {
+      "hi": "मैक्स प्लांक",
+      "en": "Max Planck"
+     },
+     "1900"
+    ],
+    [
+     {
+      "hi": "ABO रक्त समूह",
+      "en": "ABO blood groups"
+     },
+     {
+      "hi": "कार्ल लैंडस्टीनर",
+      "en": "Karl Landsteiner"
+     },
+     "1901"
+    ],
+    [
+     {
+      "hi": "विशेष आपेक्षिकता",
+      "en": "Special relativity"
+     },
+     {
+      "hi": "अल्बर्ट आइंस्टीन",
+      "en": "Albert Einstein"
+     },
+     "1905"
+    ],
+    [
+     {
+      "hi": "परमाणु नाभिक",
+      "en": "Atomic nucleus"
+     },
+     {
+      "hi": "अर्नेस्ट रदरफ़ोर्ड",
+      "en": "Ernest Rutherford"
+     },
+     "1911"
+    ],
+    [
+     {
+      "hi": "सामान्य आपेक्षिकता",
+      "en": "General relativity"
+     },
+     {
+      "hi": "अल्बर्ट आइंस्टीन",
+      "en": "Albert Einstein"
+     },
+     "1915"
+    ],
+    [
+     {
+      "hi": "इंसुलिन",
+      "en": "Insulin"
+     },
+     {
+      "hi": "बैंटिंग और बेस्ट",
+      "en": "Banting and Best"
+     },
+     "1921"
+    ],
+    [
+     {
+      "hi": "पेनिसिलिन",
+      "en": "Penicillin"
+     },
+     {
+      "hi": "अलेक्ज़ेंडर फ़्लेमिंग",
+      "en": "Alexander Fleming"
+     },
+     "1928"
+    ],
+    [
+     {
+      "hi": "रमन प्रभाव",
+      "en": "Raman effect"
+     },
+     {
+      "hi": "सी. वी. रमन",
+      "en": "C. V. Raman"
+     },
+     "1928"
+    ],
+    [
+     {
+      "hi": "न्यूट्रॉन",
+      "en": "Neutron"
+     },
+     {
+      "hi": "जेम्स चैडविक",
+      "en": "James Chadwick"
+     },
+     "1932"
+    ],
+    [
+     {
+      "hi": "नाभिकीय विखंडन",
+      "en": "Nuclear fission"
+     },
+     {
+      "hi": "हान और स्ट्रासमान",
+      "en": "Hahn and Strassmann"
+     },
+     "1938"
+    ],
+    [
+     {
+      "hi": "DNA की द्विकुंडलित संरचना",
+      "en": "Double-helix structure of DNA"
+     },
+     {
+      "hi": "वॉटसन और क्रिक",
+      "en": "Watson and Crick"
+     },
+     "1953"
+    ],
+    [
+     {
+      "hi": "क्रिस्पर-कैस9 जीन संपादन",
+      "en": "CRISPR-Cas9 gene editing"
+     },
+     {
+      "hi": "शारपेंटिए और डाउडना",
+      "en": "Charpentier and Doudna"
+     },
+     "2012"
+    ]
+   ]
+  },
+  {
+   "heading_hi": "मूल SI मात्रक (7)",
+   "heading_en": "SI base units (7)",
+   "columns": [
+    {
+     "hi": "भौतिक राशि",
+     "en": "Quantity"
+    },
+    {
+     "hi": "मात्रक",
+     "en": "Unit"
+    },
+    {
+     "hi": "प्रतीक",
+     "en": "Symbol"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "लंबाई",
+      "en": "Length"
+     },
+     {
+      "hi": "मीटर",
+      "en": "Metre"
+     },
+     {
+      "hi": "m",
+      "en": "m"
+     }
+    ],
+    [
+     {
+      "hi": "द्रव्यमान",
+      "en": "Mass"
+     },
+     {
+      "hi": "किलोग्राम",
+      "en": "Kilogram"
+     },
+     {
+      "hi": "kg",
+      "en": "kg"
+     }
+    ],
+    [
+     {
+      "hi": "समय",
+      "en": "Time"
+     },
+     {
+      "hi": "सेकंड",
+      "en": "Second"
+     },
+     {
+      "hi": "s",
+      "en": "s"
+     }
+    ],
+    [
+     {
+      "hi": "विद्युत धारा",
+      "en": "Electric current"
+     },
+     {
+      "hi": "एम्पियर",
+      "en": "Ampere"
+     },
+     {
+      "hi": "A",
+      "en": "A"
+     }
+    ],
+    [
+     {
+      "hi": "ऊष्मागतिक ताप",
+      "en": "Thermodynamic temperature"
+     },
+     {
+      "hi": "केल्विन",
+      "en": "Kelvin"
+     },
+     {
+      "hi": "K",
+      "en": "K"
+     }
+    ],
+    [
+     {
+      "hi": "पदार्थ की मात्रा",
+      "en": "Amount of substance"
+     },
+     {
+      "hi": "मोल",
+      "en": "Mole"
+     },
+     {
+      "hi": "mol",
+      "en": "mol"
+     }
+    ],
+    [
+     {
+      "hi": "ज्योति तीव्रता",
+      "en": "Luminous intensity"
+     },
+     {
+      "hi": "कैंडेला",
+      "en": "Candela"
+     },
+     {
+      "hi": "cd",
+      "en": "cd"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "व्युत्पन्न और अन्य मात्रक",
+   "heading_en": "Derived and other units",
+   "columns": [
+    {
+     "hi": "भौतिक राशि",
+     "en": "Quantity"
+    },
+    {
+     "hi": "मात्रक",
+     "en": "Unit"
+    },
+    {
+     "hi": "प्रतीक",
+     "en": "Symbol"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "बल",
+      "en": "Force"
+     },
+     {
+      "hi": "न्यूटन",
+      "en": "Newton"
+     },
+     {
+      "hi": "N",
+      "en": "N"
+     }
+    ],
+    [
+     {
+      "hi": "कार्य, ऊर्जा, ऊष्मा",
+      "en": "Work, energy, heat"
+     },
+     {
+      "hi": "जूल",
+      "en": "Joule"
+     },
+     {
+      "hi": "J",
+      "en": "J"
+     }
+    ],
+    [
+     {
+      "hi": "शक्ति",
+      "en": "Power"
+     },
+     {
+      "hi": "वाट",
+      "en": "Watt"
+     },
+     {
+      "hi": "W",
+      "en": "W"
+     }
+    ],
+    [
+     {
+      "hi": "दाब",
+      "en": "Pressure"
+     },
+     {
+      "hi": "पास्कल",
+      "en": "Pascal"
+     },
+     {
+      "hi": "Pa",
+      "en": "Pa"
+     }
+    ],
+    [
+     {
+      "hi": "आवृत्ति",
+      "en": "Frequency"
+     },
+     {
+      "hi": "हर्ट्ज़",
+      "en": "Hertz"
+     },
+     {
+      "hi": "Hz",
+      "en": "Hz"
+     }
+    ],
+    [
+     {
+      "hi": "विद्युत आवेश",
+      "en": "Electric charge"
+     },
+     {
+      "hi": "कूलॉम",
+      "en": "Coulomb"
+     },
+     {
+      "hi": "C",
+      "en": "C"
+     }
+    ],
+    [
+     {
+      "hi": "विभवांतर",
+      "en": "Potential difference"
+     },
+     {
+      "hi": "वोल्ट",
+      "en": "Volt"
+     },
+     {
+      "hi": "V",
+      "en": "V"
+     }
+    ],
+    [
+     {
+      "hi": "विद्युत प्रतिरोध",
+      "en": "Electrical resistance"
+     },
+     {
+      "hi": "ओम",
+      "en": "Ohm"
+     },
+     {
+      "hi": "Ω",
+      "en": "Ω"
+     }
+    ],
+    [
+     {
+      "hi": "धारिता",
+      "en": "Capacitance"
+     },
+     {
+      "hi": "फ़ैरड",
+      "en": "Farad"
+     },
+     {
+      "hi": "F",
+      "en": "F"
+     }
+    ],
+    [
+     {
+      "hi": "प्रेरकत्व",
+      "en": "Inductance"
+     },
+     {
+      "hi": "हेनरी",
+      "en": "Henry"
+     },
+     {
+      "hi": "H",
+      "en": "H"
+     }
+    ],
+    [
+     {
+      "hi": "चुंबकीय फ्लक्स",
+      "en": "Magnetic flux"
+     },
+     {
+      "hi": "वेबर",
+      "en": "Weber"
+     },
+     {
+      "hi": "Wb",
+      "en": "Wb"
+     }
+    ],
+    [
+     {
+      "hi": "चुंबकीय क्षेत्र",
+      "en": "Magnetic field"
+     },
+     {
+      "hi": "टेस्ला",
+      "en": "Tesla"
+     },
+     {
+      "hi": "T",
+      "en": "T"
+     }
+    ],
+    [
+     {
+      "hi": "ज्योति फ्लक्स",
+      "en": "Luminous flux"
+     },
+     {
+      "hi": "ल्यूमेन",
+      "en": "Lumen"
+     },
+     {
+      "hi": "lm",
+      "en": "lm"
+     }
+    ],
+    [
+     {
+      "hi": "प्रदीप्ति",
+      "en": "Illuminance"
+     },
+     {
+      "hi": "लक्स",
+      "en": "Lux"
+     },
+     {
+      "hi": "lx",
+      "en": "lx"
+     }
+    ],
+    [
+     {
+      "hi": "रेडियोसक्रियता की दर",
+      "en": "Activity of a radioactive source"
+     },
+     {
+      "hi": "बेकरेल",
+      "en": "Becquerel"
+     },
+     {
+      "hi": "Bq",
+      "en": "Bq"
+     }
+    ],
+    [
+     {
+      "hi": "विकिरण की समतुल्य मात्रा",
+      "en": "Equivalent radiation dose"
+     },
+     {
+      "hi": "सीवर्ट",
+      "en": "Sievert"
+     },
+     {
+      "hi": "Sv",
+      "en": "Sv"
+     }
+    ],
+    [
+     {
+      "hi": "लेंस की क्षमता (SI व्युत्पन्न)",
+      "en": "Power of a lens (SI-derived)"
+     },
+     {
+      "hi": "डायोप्टर",
+      "en": "Dioptre"
+     },
+     {
+      "hi": "D",
+      "en": "D"
+     }
+    ],
+    [
+     {
+      "hi": "ध्वनि स्तर (गैर-SI)",
+      "en": "Sound level (non-SI)"
+     },
+     {
+      "hi": "डेसिबल",
+      "en": "Decibel"
+     },
+     {
+      "hi": "dB",
+      "en": "dB"
+     }
+    ],
+    [
+     {
+      "hi": "खगोलीय दूरी (गैर-SI)",
+      "en": "Astronomical distance (non-SI)"
+     },
+     {
+      "hi": "प्रकाश वर्ष",
+      "en": "Light year"
+     },
+     {
+      "hi": "ly",
+      "en": "ly"
+     }
+    ],
+    [
+     {
+      "hi": "ओज़ोन परत की मोटाई (गैर-SI)",
+      "en": "Ozone layer thickness (non-SI)"
+     },
+     {
+      "hi": "डॉब्सन इकाई",
+      "en": "Dobson unit"
+     },
+     {
+      "hi": "DU",
+      "en": "DU"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "वैज्ञानिक उपकरण",
+   "heading_en": "Scientific instruments",
+   "columns": [
+    {
+     "hi": "उपकरण",
+     "en": "Instrument"
+    },
+    {
+     "hi": "उपयोग",
+     "en": "Use"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "अमीटर",
+      "en": "Ammeter"
+     },
+     {
+      "hi": "विद्युत धारा मापना",
+      "en": "Measures electric current"
+     }
+    ],
+    [
+     {
+      "hi": "वोल्टमीटर",
+      "en": "Voltmeter"
+     },
+     {
+      "hi": "विभवांतर मापना",
+      "en": "Measures potential difference"
+     }
+    ],
+    [
+     {
+      "hi": "गैल्वेनोमीटर",
+      "en": "Galvanometer"
+     },
+     {
+      "hi": "सूक्ष्म धारा का पता लगाना",
+      "en": "Detects small currents"
+     }
+    ],
+    [
+     {
+      "hi": "बैरोमीटर",
+      "en": "Barometer"
+     },
+     {
+      "hi": "वायुमंडलीय दाब मापना",
+      "en": "Measures atmospheric pressure"
+     }
+    ],
+    [
+     {
+      "hi": "मैनोमीटर",
+      "en": "Manometer"
+     },
+     {
+      "hi": "गैस का दाब मापना",
+      "en": "Measures gas pressure"
+     }
+    ],
+    [
+     {
+      "hi": "एनीमोमीटर",
+      "en": "Anemometer"
+     },
+     {
+      "hi": "पवन की चाल मापना",
+      "en": "Measures wind speed"
+     }
+    ],
+    [
+     {
+      "hi": "हाइग्रोमीटर",
+      "en": "Hygrometer"
+     },
+     {
+      "hi": "वायु की आर्द्रता मापना",
+      "en": "Measures humidity of air"
+     }
+    ],
+    [
+     {
+      "hi": "हाइड्रोमीटर",
+      "en": "Hydrometer"
+     },
+     {
+      "hi": "द्रव का आपेक्षिक घनत्व मापना",
+      "en": "Measures relative density of liquids"
+     }
+    ],
+    [
+     {
+      "hi": "लैक्टोमीटर",
+      "en": "Lactometer"
+     },
+     {
+      "hi": "दूध की शुद्धता जाँचना",
+      "en": "Checks purity of milk"
+     }
+    ],
+    [
+     {
+      "hi": "सिस्मोग्राफ़",
+      "en": "Seismograph"
+     },
+     {
+      "hi": "भूकंपीय तरंगें दर्ज करना",
+      "en": "Records earthquake waves"
+     }
+    ],
+    [
+     {
+      "hi": "पायरोमीटर",
+      "en": "Pyrometer"
+     },
+     {
+      "hi": "बहुत ऊँचा ताप मापना",
+      "en": "Measures very high temperatures"
+     }
+    ],
+    [
+     {
+      "hi": "थर्मोस्टेट",
+      "en": "Thermostat"
+     },
+     {
+      "hi": "ताप स्थिर रखना",
+      "en": "Keeps temperature constant"
+     }
+    ],
+    [
+     {
+      "hi": "वर्षामापी",
+      "en": "Rain gauge"
+     },
+     {
+      "hi": "वर्षा की मात्रा मापना",
+      "en": "Measures rainfall"
+     }
+    ],
+    [
+     {
+      "hi": "फ़ैदोमीटर",
+      "en": "Fathometer"
+     },
+     {
+      "hi": "समुद्र की गहराई मापना",
+      "en": "Measures ocean depth"
+     }
+    ],
+    [
+     {
+      "hi": "सोनार",
+      "en": "SONAR"
+     },
+     {
+      "hi": "ध्वनि से जलमग्न वस्तु का पता",
+      "en": "Locates underwater objects by sound"
+     }
+    ],
+    [
+     {
+      "hi": "रडार",
+      "en": "RADAR"
+     },
+     {
+      "hi": "रेडियो तरंगों से वस्तु का पता",
+      "en": "Locates objects by radio waves"
+     }
+    ],
+    [
+     {
+      "hi": "अल्टीमीटर",
+      "en": "Altimeter"
+     },
+     {
+      "hi": "ऊँचाई मापना",
+      "en": "Measures altitude"
+     }
+    ],
+    [
+     {
+      "hi": "स्पीडोमीटर",
+      "en": "Speedometer"
+     },
+     {
+      "hi": "वाहन की चाल बताना",
+      "en": "Shows speed of a vehicle"
+     }
+    ],
+    [
+     {
+      "hi": "ओडोमीटर",
+      "en": "Odometer"
+     },
+     {
+      "hi": "वाहन की तय दूरी बताना",
+      "en": "Shows distance covered by a vehicle"
+     }
+    ],
+    [
+     {
+      "hi": "टैकोमीटर",
+      "en": "Tachometer"
+     },
+     {
+      "hi": "घूर्णन चाल मापना",
+      "en": "Measures speed of rotation"
+     }
+    ],
+    [
+     {
+      "hi": "स्फिग्मोमैनोमीटर",
+      "en": "Sphygmomanometer"
+     },
+     {
+      "hi": "रक्तचाप मापना",
+      "en": "Measures blood pressure"
+     }
+    ],
+    [
+     {
+      "hi": "स्टेथोस्कोप",
+      "en": "Stethoscope"
+     },
+     {
+      "hi": "हृदय और फुफ्फुस की ध्वनि सुनना",
+      "en": "Hears heart and lung sounds"
+     }
+    ],
+    [
+     {
+      "hi": "इलेक्ट्रोकार्डियोग्राफ़ (ECG)",
+      "en": "Electrocardiograph (ECG)"
+     },
+     {
+      "hi": "हृदय की विद्युत गतिविधि",
+      "en": "Electrical activity of the heart"
+     }
+    ],
+    [
+     {
+      "hi": "इलेक्ट्रोएन्सेफ़ैलोग्राफ़ (EEG)",
+      "en": "Electroencephalograph (EEG)"
+     },
+     {
+      "hi": "मस्तिष्क की विद्युत गतिविधि",
+      "en": "Electrical activity of the brain"
+     }
+    ],
+    [
+     {
+      "hi": "क्रेस्कोग्राफ़",
+      "en": "Crescograph"
+     },
+     {
+      "hi": "पौधों की वृद्धि मापना (ज. चं. बोस)",
+      "en": "Measures plant growth (J. C. Bose)"
+     }
+    ],
+    [
+     {
+      "hi": "स्पेक्ट्रोमीटर",
+      "en": "Spectrometer"
+     },
+     {
+      "hi": "प्रकाश के स्पेक्ट्रम का मापन",
+      "en": "Measures spectra of light"
+     }
+    ],
+    [
+     {
+      "hi": "फ़ोटोमीटर",
+      "en": "Photometer"
+     },
+     {
+      "hi": "प्रकाश की तीव्रता मापना",
+      "en": "Measures intensity of light"
+     }
+    ],
+    [
+     {
+      "hi": "गीगर-मुलर काउंटर",
+      "en": "Geiger-Müller counter"
+     },
+     {
+      "hi": "नाभिकीय विकिरण का पता लगाना",
+      "en": "Detects nuclear radiation"
+     }
+    ],
+    [
+     {
+      "hi": "पेरिस्कोप",
+      "en": "Periscope"
+     },
+     {
+      "hi": "पनडुब्बी से सतह देखना",
+      "en": "Views the surface from a submarine"
+     }
+    ],
+    [
+     {
+      "hi": "जाइरोस्कोप",
+      "en": "Gyroscope"
+     },
+     {
+      "hi": "दिशा और स्थिरता बनाए रखना",
+      "en": "Maintains direction and stability"
+     }
+    ],
+    [
+     {
+      "hi": "डायनेमो",
+      "en": "Dynamo"
+     },
+     {
+      "hi": "यांत्रिक ऊर्जा से विद्युत ऊर्जा",
+      "en": "Mechanical to electrical energy"
+     }
+    ],
+    [
+     {
+      "hi": "विद्युत मोटर",
+      "en": "Electric motor"
+     },
+     {
+      "hi": "विद्युत ऊर्जा से यांत्रिक ऊर्जा",
+      "en": "Electrical to mechanical energy"
+     }
+    ],
+    [
+     {
+      "hi": "ट्रांसफ़ॉर्मर",
+      "en": "Transformer"
+     },
+     {
+      "hi": "प्रत्यावर्ती वोल्टता घटाना-बढ़ाना",
+      "en": "Steps AC voltage up or down"
+     }
+    ],
+    [
+     {
+      "hi": "कैलोरीमीटर",
+      "en": "Calorimeter"
+     },
+     {
+      "hi": "ऊष्मा की मात्रा मापना",
+      "en": "Measures quantity of heat"
+     }
+    ]
+   ]
+  }
+ ],
+ "tips": [
+  {
+   "hi": "आविष्कार (नई वस्तु बनाना) और खोज (पहले से मौजूद को जानना) अलग हैं: टेलीफ़ोन आविष्कार है, इलेक्ट्रॉन खोज।",
+   "en": "An invention makes something new; a discovery finds what already exists. The telephone is an invention, the electron a discovery."
+  },
+  {
+   "hi": "हाइग्रोमीटर आर्द्रता मापता है, हाइड्रोमीटर द्रव का आपेक्षिक घनत्व।",
+   "en": "A hygrometer measures humidity; a hydrometer measures the relative density of liquids."
+  },
+  {
+   "hi": "किलोग्राम 2019 से प्लांक नियतांक पर आधारित है, धातु के बाट पर नहीं।",
+   "en": "Since 2019 the kilogram is based on the Planck constant, not on a metal cylinder."
+  },
+  {
+   "hi": "प्रकाश वर्ष दूरी का मात्रक है, समय का नहीं।",
+   "en": "A light year is a unit of distance, not of time."
+  },
+  {
+   "hi": "राष्ट्रीय विज्ञान दिवस (28 फ़रवरी) रमन प्रभाव की खोज (1928) की याद में है; रमन को नोबेल 1930 में मिला।",
+   "en": "National Science Day (28 February) marks the discovery of the Raman effect (1928); Raman won the Nobel in 1930."
+  },
+  {
+   "hi": "मेरी क्यूरी को दो अलग विज्ञानों में नोबेल मिला: भौतिकी (1903) और रसायन (1911)।",
+   "en": "Marie Curie won Nobels in two different sciences: Physics (1903) and Chemistry (1911)."
+  }
+ ],
+ "sources": [
+  "NCERT Science and Physics textbooks",
+  "BIPM SI Brochure",
+  "NobelPrize.org",
+  "Encyclopaedia Britannica"
+ ]
+}

@@ -1,0 +1,2259 @@
+{
+ "id": "famous-books-authors",
+ "title_hi": "प्रसिद्ध पुस्तकें और लेखक",
+ "title_en": "Famous Books and Authors",
+ "subject": "gk",
+ "summary_hi": "प्राचीन से आधुनिक काल तक 155 पुस्तकें, उनके लेखक और मुख्य बात",
+ "summary_en": "From ancient to modern times: 155 books with author and key point",
+ "as_of": "December 2026",
+ "sections": [
+  {
+   "heading_hi": "प्राचीन भारत",
+   "heading_en": "Ancient India",
+   "columns": [
+    {
+     "hi": "पुस्तक",
+     "en": "Book"
+    },
+    {
+     "hi": "लेखक",
+     "en": "Author"
+    },
+    {
+     "hi": "मुख्य बात",
+     "en": "Key point"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "अर्थशास्त्र",
+      "en": "Arthashastra"
+     },
+     {
+      "hi": "कौटिल्य (चाणक्य)",
+      "en": "Kautilya (Chanakya)"
+     },
+     {
+      "hi": "राज्य-व्यवस्था और शासन",
+      "en": "Statecraft and administration"
+     }
+    ],
+    [
+     {
+      "hi": "इंडिका",
+      "en": "Indica"
+     },
+     {
+      "hi": "मेगस्थनीज",
+      "en": "Megasthenes"
+     },
+     {
+      "hi": "चंद्रगुप्त मौर्य के समय का वर्णन",
+      "en": "India under Chandragupta Maurya"
+     }
+    ],
+    [
+     {
+      "hi": "अष्टाध्यायी",
+      "en": "Ashtadhyayi"
+     },
+     {
+      "hi": "पाणिनि",
+      "en": "Panini"
+     },
+     {
+      "hi": "संस्कृत व्याकरण",
+      "en": "Sanskrit grammar"
+     }
+    ],
+    [
+     {
+      "hi": "महाभाष्य",
+      "en": "Mahabhashya"
+     },
+     {
+      "hi": "पतंजलि",
+      "en": "Patanjali"
+     },
+     {
+      "hi": "अष्टाध्यायी पर टीका",
+      "en": "Commentary on the Ashtadhyayi"
+     }
+    ],
+    [
+     {
+      "hi": "बुद्धचरित",
+      "en": "Buddhacharita"
+     },
+     {
+      "hi": "अश्वघोष",
+      "en": "Ashvaghosha"
+     },
+     {
+      "hi": "बुद्ध का जीवन; कनिष्क काल",
+      "en": "Life of Buddha; Kanishka's time"
+     }
+    ],
+    [
+     {
+      "hi": "स्वप्नवासवदत्तम्",
+      "en": "Svapnavasavadattam"
+     },
+     {
+      "hi": "भास",
+      "en": "Bhasa"
+     },
+     {
+      "hi": "उदयन और वासवदत्ता का नाटक",
+      "en": "Play on Udayana and Vasavadatta"
+     }
+    ],
+    [
+     {
+      "hi": "मृच्छकटिकम्",
+      "en": "Mrichchhakatikam"
+     },
+     {
+      "hi": "शूद्रक",
+      "en": "Shudraka"
+     },
+     {
+      "hi": "चारुदत्त और वसंतसेना का नाटक",
+      "en": "Play on Charudatta and Vasantasena"
+     }
+    ],
+    [
+     {
+      "hi": "अभिज्ञानशाकुंतलम्",
+      "en": "Abhijnanashakuntalam"
+     },
+     {
+      "hi": "कालिदास",
+      "en": "Kalidasa"
+     },
+     {
+      "hi": "दुष्यंत और शकुंतला का नाटक",
+      "en": "Play on Dushyanta and Shakuntala"
+     }
+    ],
+    [
+     {
+      "hi": "मेघदूतम्",
+      "en": "Meghaduta"
+     },
+     {
+      "hi": "कालिदास",
+      "en": "Kalidasa"
+     },
+     {
+      "hi": "यक्ष का मेघ द्वारा संदेश",
+      "en": "A yaksha's message sent by a cloud"
+     }
+    ],
+    [
+     {
+      "hi": "रघुवंशम्",
+      "en": "Raghuvamsha"
+     },
+     {
+      "hi": "कालिदास",
+      "en": "Kalidasa"
+     },
+     {
+      "hi": "रघुकुल के राजाओं पर महाकाव्य",
+      "en": "Epic on the kings of Raghu's line"
+     }
+    ],
+    [
+     {
+      "hi": "मालविकाग्निमित्रम्",
+      "en": "Malavikagnimitram"
+     },
+     {
+      "hi": "कालिदास",
+      "en": "Kalidasa"
+     },
+     {
+      "hi": "शुंग राजा अग्निमित्र पर नाटक",
+      "en": "Play on Shunga king Agnimitra"
+     }
+    ],
+    [
+     {
+      "hi": "मुद्राराक्षस",
+      "en": "Mudrarakshasa"
+     },
+     {
+      "hi": "विशाखदत्त",
+      "en": "Vishakhadatta"
+     },
+     {
+      "hi": "चंद्रगुप्त मौर्य का सत्ता में आना",
+      "en": "Rise of Chandragupta Maurya"
+     }
+    ],
+    [
+     {
+      "hi": "नाट्यशास्त्र",
+      "en": "Natyashastra"
+     },
+     {
+      "hi": "भरत मुनि",
+      "en": "Bharata Muni"
+     },
+     {
+      "hi": "नाट्य, नृत्य और संगीत",
+      "en": "Drama, dance and music"
+     }
+    ],
+    [
+     {
+      "hi": "कामसूत्र",
+      "en": "Kamasutra"
+     },
+     {
+      "hi": "वात्स्यायन",
+      "en": "Vatsyayana"
+     },
+     {
+      "hi": "प्रेम और नागरक जीवन",
+      "en": "Love and urban life"
+     }
+    ],
+    [
+     {
+      "hi": "पंचतंत्र",
+      "en": "Panchatantra"
+     },
+     {
+      "hi": "विष्णु शर्मा",
+      "en": "Vishnu Sharma"
+     },
+     {
+      "hi": "नीति की पशु-कथाएँ",
+      "en": "Animal fables on wise conduct"
+     }
+    ],
+    [
+     {
+      "hi": "हर्षचरित",
+      "en": "Harshacharita"
+     },
+     {
+      "hi": "बाणभट्ट",
+      "en": "Banabhatta"
+     },
+     {
+      "hi": "हर्षवर्धन का जीवन-चरित",
+      "en": "Biography of Harshavardhana"
+     }
+    ],
+    [
+     {
+      "hi": "कादंबरी",
+      "en": "Kadambari"
+     },
+     {
+      "hi": "बाणभट्ट",
+      "en": "Banabhatta"
+     },
+     {
+      "hi": "संस्कृत गद्य-कथा",
+      "en": "Sanskrit prose romance"
+     }
+    ],
+    [
+     {
+      "hi": "नागानंद",
+      "en": "Nagananda"
+     },
+     {
+      "hi": "हर्षवर्धन",
+      "en": "Harshavardhana"
+     },
+     {
+      "hi": "रत्नावली, प्रियदर्शिका भी इन्हीं की",
+      "en": "Also wrote Ratnavali, Priyadarshika"
+     }
+    ],
+    [
+     {
+      "hi": "आर्यभटीय",
+      "en": "Aryabhatiya"
+     },
+     {
+      "hi": "आर्यभट",
+      "en": "Aryabhata"
+     },
+     {
+      "hi": "गणित और खगोल",
+      "en": "Mathematics and astronomy"
+     }
+    ],
+    [
+     {
+      "hi": "बृहत्संहिता",
+      "en": "Brihat Samhita"
+     },
+     {
+      "hi": "वराहमिहिर",
+      "en": "Varahamihira"
+     },
+     {
+      "hi": "विश्वकोशीय ग्रंथ",
+      "en": "Encyclopaedic work"
+     }
+    ],
+    [
+     {
+      "hi": "ब्रह्मस्फुटसिद्धांत",
+      "en": "Brahmasphutasiddhanta"
+     },
+     {
+      "hi": "ब्रह्मगुप्त",
+      "en": "Brahmagupta"
+     },
+     {
+      "hi": "शून्य के गणितीय नियम",
+      "en": "Rules for arithmetic with zero"
+     }
+    ],
+    [
+     {
+      "hi": "चरक संहिता",
+      "en": "Charaka Samhita"
+     },
+     {
+      "hi": "चरक",
+      "en": "Charaka"
+     },
+     {
+      "hi": "आयुर्वेद: कायचिकित्सा",
+      "en": "Ayurveda: general medicine"
+     }
+    ],
+    [
+     {
+      "hi": "सुश्रुत संहिता",
+      "en": "Sushruta Samhita"
+     },
+     {
+      "hi": "सुश्रुत",
+      "en": "Sushruta"
+     },
+     {
+      "hi": "शल्य चिकित्सा",
+      "en": "Surgery"
+     }
+    ],
+    [
+     {
+      "hi": "किरातार्जुनीयम्",
+      "en": "Kiratarjuniya"
+     },
+     {
+      "hi": "भारवि",
+      "en": "Bharavi"
+     },
+     {
+      "hi": "शिव और अर्जुन का युद्ध",
+      "en": "Fight of Shiva and Arjuna"
+     }
+    ],
+    [
+     {
+      "hi": "शिशुपालवध",
+      "en": "Shishupala Vadha"
+     },
+     {
+      "hi": "माघ",
+      "en": "Magha"
+     },
+     {
+      "hi": "कृष्ण द्वारा शिशुपाल का वध",
+      "en": "Krishna slays Shishupala"
+     }
+    ],
+    [
+     {
+      "hi": "दशकुमारचरित",
+      "en": "Dashakumaracharita"
+     },
+     {
+      "hi": "दंडी",
+      "en": "Dandin"
+     },
+     {
+      "hi": "दस कुमारों की कथाएँ",
+      "en": "Tales of ten princes"
+     }
+    ],
+    [
+     {
+      "hi": "उत्तररामचरितम्",
+      "en": "Uttararamacharita"
+     },
+     {
+      "hi": "भवभूति",
+      "en": "Bhavabhuti"
+     },
+     {
+      "hi": "राम का उत्तर-जीवन",
+      "en": "Rama's later life"
+     }
+    ],
+    [
+     {
+      "hi": "तिरुक्कुरल",
+      "en": "Tirukkural"
+     },
+     {
+      "hi": "तिरुवल्लुवर",
+      "en": "Tiruvalluvar"
+     },
+     {
+      "hi": "तमिल नीति ग्रंथ",
+      "en": "Tamil work on ethics"
+     }
+    ],
+    [
+     {
+      "hi": "शिलप्पादिकारम्",
+      "en": "Silappadikaram"
+     },
+     {
+      "hi": "इलंगो अडिगल",
+      "en": "Ilango Adigal"
+     },
+     {
+      "hi": "तमिल महाकाव्य; कण्णगी",
+      "en": "Tamil epic; Kannagi"
+     }
+    ],
+    [
+     {
+      "hi": "मणिमेकलै",
+      "en": "Manimekalai"
+     },
+     {
+      "hi": "सीतलै सात्तनार",
+      "en": "Sittalai Sattanar"
+     },
+     {
+      "hi": "तमिल महाकाव्य; बौद्ध प्रभाव",
+      "en": "Tamil epic; Buddhist influence"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "मध्यकालीन भारत",
+   "heading_en": "Medieval India",
+   "columns": [
+    {
+     "hi": "पुस्तक",
+     "en": "Book"
+    },
+    {
+     "hi": "लेखक",
+     "en": "Author"
+    },
+    {
+     "hi": "मुख्य बात",
+     "en": "Key point"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "किताब-उल-हिंद",
+      "en": "Kitab-ul-Hind"
+     },
+     {
+      "hi": "अल-बिरूनी",
+      "en": "Al-Biruni"
+     },
+     {
+      "hi": "11वीं सदी के भारत का वर्णन",
+      "en": "India in the 11th century"
+     }
+    ],
+    [
+     {
+      "hi": "शाहनामा",
+      "en": "Shahnama"
+     },
+     {
+      "hi": "फ़िरदौसी",
+      "en": "Firdausi"
+     },
+     {
+      "hi": "फ़ारसी महाकाव्य; महमूद गज़नवी काल",
+      "en": "Persian epic; Mahmud of Ghazni's time"
+     }
+    ],
+    [
+     {
+      "hi": "मिताक्षरा",
+      "en": "Mitakshara"
+     },
+     {
+      "hi": "विज्ञानेश्वर",
+      "en": "Vijnaneshwara"
+     },
+     {
+      "hi": "याज्ञवल्क्य स्मृति पर टीका",
+      "en": "Commentary on Yajnavalkya Smriti"
+     }
+    ],
+    [
+     {
+      "hi": "लीलावती",
+      "en": "Lilavati"
+     },
+     {
+      "hi": "भास्कराचार्य द्वितीय",
+      "en": "Bhaskaracharya II"
+     },
+     {
+      "hi": "गणित; सिद्धांत शिरोमणि का भाग",
+      "en": "Maths; part of Siddhanta Shiromani"
+     }
+    ],
+    [
+     {
+      "hi": "राजतरंगिणी",
+      "en": "Rajatarangini"
+     },
+     {
+      "hi": "कल्हण",
+      "en": "Kalhana"
+     },
+     {
+      "hi": "कश्मीर का इतिहास",
+      "en": "History of Kashmir"
+     }
+    ],
+    [
+     {
+      "hi": "गीतगोविंद",
+      "en": "Gita Govinda"
+     },
+     {
+      "hi": "जयदेव",
+      "en": "Jayadeva"
+     },
+     {
+      "hi": "राधा-कृष्ण; लक्ष्मणसेन का दरबार",
+      "en": "Radha-Krishna; court of Lakshmana Sena"
+     }
+    ],
+    [
+     {
+      "hi": "कथासरित्सागर",
+      "en": "Kathasaritsagara"
+     },
+     {
+      "hi": "सोमदेव",
+      "en": "Somadeva"
+     },
+     {
+      "hi": "लोककथाओं का संग्रह",
+      "en": "Collection of folk tales"
+     }
+    ],
+    [
+     {
+      "hi": "पृथ्वीराज रासो",
+      "en": "Prithviraj Raso"
+     },
+     {
+      "hi": "चंदबरदाई",
+      "en": "Chand Bardai"
+     },
+     {
+      "hi": "पृथ्वीराज चौहान की गाथा",
+      "en": "Saga of Prithviraj Chauhan"
+     }
+    ],
+    [
+     {
+      "hi": "तबकात-ए-नासिरी",
+      "en": "Tabaqat-i-Nasiri"
+     },
+     {
+      "hi": "मिन्हाज-उस-सिराज",
+      "en": "Minhaj-us-Siraj"
+     },
+     {
+      "hi": "नासिरुद्दीन महमूद को समर्पित",
+      "en": "Dedicated to Nasiruddin Mahmud"
+     }
+    ],
+    [
+     {
+      "hi": "तारीख-ए-फ़िरोज़शाही",
+      "en": "Tarikh-i-Firoz Shahi"
+     },
+     {
+      "hi": "ज़ियाउद्दीन बरनी",
+      "en": "Ziauddin Barani"
+     },
+     {
+      "hi": "दिल्ली सल्तनत का इतिहास",
+      "en": "History of the Delhi Sultanate"
+     }
+    ],
+    [
+     {
+      "hi": "फ़ुतूहात-ए-फ़िरोज़शाही",
+      "en": "Futuhat-i-Firoz Shahi"
+     },
+     {
+      "hi": "फ़िरोज़ शाह तुगलक",
+      "en": "Firoz Shah Tughlaq"
+     },
+     {
+      "hi": "सुल्तान की अपनी रचना",
+      "en": "Written by the Sultan himself"
+     }
+    ],
+    [
+     {
+      "hi": "तुगलकनामा",
+      "en": "Tughlaqnama"
+     },
+     {
+      "hi": "अमीर खुसरो",
+      "en": "Amir Khusrau"
+     },
+     {
+      "hi": "गयासुद्दीन तुगलक की विजय",
+      "en": "Victory of Ghiyasuddin Tughlaq"
+     }
+    ],
+    [
+     {
+      "hi": "खजाइन-उल-फुतूह",
+      "en": "Khazain-ul-Futuh"
+     },
+     {
+      "hi": "अमीर खुसरो",
+      "en": "Amir Khusrau"
+     },
+     {
+      "hi": "अलाउद्दीन खिलजी के अभियान",
+      "en": "Campaigns of Alauddin Khalji"
+     }
+    ],
+    [
+     {
+      "hi": "रेहला",
+      "en": "Rihla"
+     },
+     {
+      "hi": "इब्न बतूता",
+      "en": "Ibn Battuta"
+     },
+     {
+      "hi": "मुहम्मद बिन तुगलक का भारत",
+      "en": "India of Muhammad bin Tughlaq"
+     }
+    ],
+    [
+     {
+      "hi": "आमुक्तमाल्यद",
+      "en": "Amuktamalyada"
+     },
+     {
+      "hi": "कृष्णदेवराय",
+      "en": "Krishnadevaraya"
+     },
+     {
+      "hi": "तेलुगु काव्य; विजयनगर",
+      "en": "Telugu poem; Vijayanagara"
+     }
+    ],
+    [
+     {
+      "hi": "पद्मावत",
+      "en": "Padmavat"
+     },
+     {
+      "hi": "मलिक मुहम्मद जायसी",
+      "en": "Malik Muhammad Jayasi"
+     },
+     {
+      "hi": "अवधी सूफ़ी काव्य, 1540",
+      "en": "Awadhi Sufi poem, 1540"
+     }
+    ],
+    [
+     {
+      "hi": "बाबरनामा",
+      "en": "Baburnama"
+     },
+     {
+      "hi": "बाबर",
+      "en": "Babur"
+     },
+     {
+      "hi": "आत्मकथा, चगताई तुर्की में",
+      "en": "Memoir in Chagatai Turkic"
+     }
+    ],
+    [
+     {
+      "hi": "हुमायूँनामा",
+      "en": "Humayunnama"
+     },
+     {
+      "hi": "गुलबदन बेगम",
+      "en": "Gulbadan Begum"
+     },
+     {
+      "hi": "हुमायूँ की बहन ने लिखा",
+      "en": "Written by Humayun's sister"
+     }
+    ],
+    [
+     {
+      "hi": "अकबरनामा",
+      "en": "Akbarnama"
+     },
+     {
+      "hi": "अबुल फ़ज़ल",
+      "en": "Abul Fazl"
+     },
+     {
+      "hi": "आइन-ए-अकबरी इसका तीसरा भाग",
+      "en": "Ain-i-Akbari is its third part"
+     }
+    ],
+    [
+     {
+      "hi": "मुंतखब-उत-तवारीख",
+      "en": "Muntakhab-ut-Tawarikh"
+     },
+     {
+      "hi": "अब्दुल कादिर बदायूँनी",
+      "en": "Abdul Qadir Badauni"
+     },
+     {
+      "hi": "अकबर की नीतियों की आलोचना",
+      "en": "Critical of Akbar's policies"
+     }
+    ],
+    [
+     {
+      "hi": "रामचरितमानस",
+      "en": "Ramcharitmanas"
+     },
+     {
+      "hi": "तुलसीदास",
+      "en": "Tulsidas"
+     },
+     {
+      "hi": "अवधी महाकाव्य",
+      "en": "Awadhi epic"
+     }
+    ],
+    [
+     {
+      "hi": "सूरसागर",
+      "en": "Sursagar"
+     },
+     {
+      "hi": "सूरदास",
+      "en": "Surdas"
+     },
+     {
+      "hi": "ब्रजभाषा में कृष्ण-भक्ति",
+      "en": "Krishna devotion in Braj"
+     }
+    ],
+    [
+     {
+      "hi": "तुजुक-ए-जहाँगीरी",
+      "en": "Tuzuk-i-Jahangiri"
+     },
+     {
+      "hi": "जहाँगीर",
+      "en": "Jahangir"
+     },
+     {
+      "hi": "बादशाह की आत्मकथा",
+      "en": "The emperor's memoir"
+     }
+    ],
+    [
+     {
+      "hi": "पादशाहनामा",
+      "en": "Padshahnama"
+     },
+     {
+      "hi": "अब्दुल हमीद लाहौरी",
+      "en": "Abdul Hamid Lahori"
+     },
+     {
+      "hi": "शाहजहाँ का काल",
+      "en": "Reign of Shah Jahan"
+     }
+    ],
+    [
+     {
+      "hi": "मज्म-उल-बहरैन",
+      "en": "Majma-ul-Bahrain"
+     },
+     {
+      "hi": "दारा शिकोह",
+      "en": "Dara Shikoh"
+     },
+     {
+      "hi": "सूफ़ी मत और वेदांत का मेल",
+      "en": "Meeting of Sufism and Vedanta"
+     }
+    ],
+    [
+     {
+      "hi": "दासबोध",
+      "en": "Dasbodh"
+     },
+     {
+      "hi": "समर्थ रामदास",
+      "en": "Samarth Ramdas"
+     },
+     {
+      "hi": "मराठी आध्यात्मिक ग्रंथ",
+      "en": "Marathi spiritual work"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "स्वतंत्रता आंदोलन का युग",
+   "heading_en": "Freedom-struggle era",
+   "columns": [
+    {
+     "hi": "पुस्तक",
+     "en": "Book"
+    },
+    {
+     "hi": "लेखक",
+     "en": "Author"
+    },
+    {
+     "hi": "वर्ष",
+     "en": "Year"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "नील दर्पण (नाटक)",
+      "en": "Nil Darpan (play)"
+     },
+     {
+      "hi": "दीनबंधु मित्र",
+      "en": "Dinabandhu Mitra"
+     },
+     "1860"
+    ],
+    [
+     {
+      "hi": "गुलामगिरी",
+      "en": "Gulamgiri"
+     },
+     {
+      "hi": "ज्योतिराव फुले",
+      "en": "Jyotirao Phule"
+     },
+     "1873"
+    ],
+    [
+     {
+      "hi": "सत्यार्थ प्रकाश",
+      "en": "Satyarth Prakash"
+     },
+     {
+      "hi": "दयानंद सरस्वती",
+      "en": "Dayananda Saraswati"
+     },
+     "1875"
+    ],
+    [
+     {
+      "hi": "आनंदमठ",
+      "en": "Anandamath"
+     },
+     {
+      "hi": "बंकिम चंद्र चट्टोपाध्याय",
+      "en": "Bankim Chandra Chattopadhyay"
+     },
+     "1882"
+    ],
+    [
+     {
+      "hi": "स्त्री पुरुष तुलना",
+      "en": "Stri Purush Tulana"
+     },
+     {
+      "hi": "ताराबाई शिंदे",
+      "en": "Tarabai Shinde"
+     },
+     "1882"
+    ],
+    [
+     {
+      "hi": "द हाई-कास्ट हिंदू वुमन",
+      "en": "The High-Caste Hindu Woman"
+     },
+     {
+      "hi": "पंडिता रमाबाई",
+      "en": "Pandita Ramabai"
+     },
+     "1887"
+    ],
+    [
+     {
+      "hi": "पॉवर्टी एंड अन-ब्रिटिश रूल इन इंडिया",
+      "en": "Poverty and Un-British Rule in India"
+     },
+     {
+      "hi": "दादाभाई नौरोजी",
+      "en": "Dadabhai Naoroji"
+     },
+     "1901"
+    ],
+    [
+     {
+      "hi": "द आर्कटिक होम इन द वेदाज़",
+      "en": "The Arctic Home in the Vedas"
+     },
+     {
+      "hi": "बाल गंगाधर तिलक",
+      "en": "Bal Gangadhar Tilak"
+     },
+     "1903"
+    ],
+    [
+     {
+      "hi": "सुल्तानाज़ ड्रीम",
+      "en": "Sultana's Dream"
+     },
+     {
+      "hi": "रुकैया सखावत हुसैन",
+      "en": "Rokeya Sakhawat Hossain"
+     },
+     "1905"
+    ],
+    [
+     {
+      "hi": "द गोल्डन थ्रेशोल्ड",
+      "en": "The Golden Threshold"
+     },
+     {
+      "hi": "सरोजिनी नायडू",
+      "en": "Sarojini Naidu"
+     },
+     "1905"
+    ],
+    [
+     {
+      "hi": "हिंद स्वराज",
+      "en": "Hind Swaraj"
+     },
+     {
+      "hi": "महात्मा गांधी",
+      "en": "Mahatma Gandhi"
+     },
+     "1909"
+    ],
+    [
+     {
+      "hi": "द इंडियन वॉर ऑफ़ इंडिपेंडेंस",
+      "en": "The Indian War of Independence"
+     },
+     {
+      "hi": "वि. दा. सावरकर",
+      "en": "V. D. Savarkar"
+     },
+     "1909"
+    ],
+    [
+     {
+      "hi": "गीतांजलि (बांग्ला)",
+      "en": "Gitanjali (Bengali)"
+     },
+     {
+      "hi": "रवींद्रनाथ ठाकुर",
+      "en": "Rabindranath Tagore"
+     },
+     "1910"
+    ],
+    [
+     {
+      "hi": "भारत भारती",
+      "en": "Bharat Bharati"
+     },
+     {
+      "hi": "मैथिलीशरण गुप्त",
+      "en": "Maithili Sharan Gupt"
+     },
+     "1912"
+    ],
+    [
+     {
+      "hi": "गीता रहस्य",
+      "en": "Gita Rahasya"
+     },
+     {
+      "hi": "बाल गंगाधर तिलक",
+      "en": "Bal Gangadhar Tilak"
+     },
+     "1915"
+    ],
+    [
+     {
+      "hi": "द प्रॉब्लम ऑफ़ द रुपी",
+      "en": "The Problem of the Rupee"
+     },
+     {
+      "hi": "भीमराव आंबेडकर",
+      "en": "B. R. Ambedkar"
+     },
+     "1923"
+    ],
+    [
+     {
+      "hi": "ए नेशन इन मेकिंग",
+      "en": "A Nation in Making"
+     },
+     {
+      "hi": "सुरेंद्रनाथ बनर्जी",
+      "en": "Surendranath Banerjea"
+     },
+     "1925"
+    ],
+    [
+     {
+      "hi": "पथेर दाबी",
+      "en": "Pather Dabi"
+     },
+     {
+      "hi": "शरत चंद्र चट्टोपाध्याय",
+      "en": "Sarat Chandra Chattopadhyay"
+     },
+     "1926"
+    ],
+    [
+     {
+      "hi": "अनहैप्पी इंडिया",
+      "en": "Unhappy India"
+     },
+     {
+      "hi": "लाला लाजपत राय",
+      "en": "Lala Lajpat Rai"
+     },
+     "1928"
+    ],
+    [
+     {
+      "hi": "द इंडियन स्ट्रगल",
+      "en": "The Indian Struggle"
+     },
+     {
+      "hi": "सुभाष चंद्र बोस",
+      "en": "Subhas Chandra Bose"
+     },
+     "1935"
+    ],
+    [
+     {
+      "hi": "एनिहिलेशन ऑफ़ कास्ट",
+      "en": "Annihilation of Caste"
+     },
+     {
+      "hi": "भीमराव आंबेडकर",
+      "en": "B. R. Ambedkar"
+     },
+     "1936"
+    ],
+    [
+     {
+      "hi": "गोदान",
+      "en": "Godan"
+     },
+     {
+      "hi": "प्रेमचंद",
+      "en": "Premchand"
+     },
+     "1936"
+    ],
+    [
+     {
+      "hi": "डिस्कवरी ऑफ़ इंडिया",
+      "en": "The Discovery of India"
+     },
+     {
+      "hi": "जवाहरलाल नेहरू",
+      "en": "Jawaharlal Nehru"
+     },
+     "1946"
+    ],
+    [
+     {
+      "hi": "इंडिया डिवाइडेड",
+      "en": "India Divided"
+     },
+     {
+      "hi": "राजेंद्र प्रसाद",
+      "en": "Rajendra Prasad"
+     },
+     "1946"
+    ],
+    [
+     {
+      "hi": "इंडिया विन्स फ़्रीडम",
+      "en": "India Wins Freedom"
+     },
+     {
+      "hi": "मौलाना अबुल कलाम आज़ाद",
+      "en": "Maulana Abul Kalam Azad"
+     },
+     "1959"
+    ]
+   ]
+  },
+  {
+   "heading_hi": "आधुनिक भारतीय लेखन",
+   "heading_en": "Modern writing on and from India",
+   "columns": [
+    {
+     "hi": "पुस्तक",
+     "en": "Book"
+    },
+    {
+     "hi": "लेखक",
+     "en": "Author"
+    },
+    {
+     "hi": "मुख्य बात",
+     "en": "Key point"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "कामायनी",
+      "en": "Kamayani"
+     },
+     {
+      "hi": "जयशंकर प्रसाद",
+      "en": "Jaishankar Prasad"
+     },
+     {
+      "hi": "छायावाद का महाकाव्य",
+      "en": "Epic of the Chhayavad movement"
+     }
+    ],
+    [
+     {
+      "hi": "मधुशाला",
+      "en": "Madhushala"
+     },
+     {
+      "hi": "हरिवंश राय बच्चन",
+      "en": "Harivansh Rai Bachchan"
+     },
+     {
+      "hi": "हिंदी काव्य, 1935",
+      "en": "Hindi poem, 1935"
+     }
+    ],
+    [
+     {
+      "hi": "यामा",
+      "en": "Yama"
+     },
+     {
+      "hi": "महादेवी वर्मा",
+      "en": "Mahadevi Varma"
+     },
+     {
+      "hi": "ज्ञानपीठ से सम्मानित",
+      "en": "Cited for the Jnanpith Award"
+     }
+    ],
+    [
+     {
+      "hi": "उर्वशी",
+      "en": "Urvashi"
+     },
+     {
+      "hi": "रामधारी सिंह दिनकर",
+      "en": "Ramdhari Singh Dinkar"
+     },
+     {
+      "hi": "ज्ञानपीठ से सम्मानित",
+      "en": "Cited for the Jnanpith Award"
+     }
+    ],
+    [
+     {
+      "hi": "मैला आँचल",
+      "en": "Maila Anchal"
+     },
+     {
+      "hi": "फणीश्वरनाथ रेणु",
+      "en": "Phanishwar Nath Renu"
+     },
+     {
+      "hi": "आंचलिक उपन्यास, 1954",
+      "en": "Regional novel, 1954"
+     }
+    ],
+    [
+     {
+      "hi": "राग दरबारी",
+      "en": "Raag Darbari"
+     },
+     {
+      "hi": "श्रीलाल शुक्ल",
+      "en": "Shrilal Shukla"
+     },
+     {
+      "hi": "ग्रामीण राजनीति पर व्यंग्य",
+      "en": "Satire on village politics"
+     }
+    ],
+    [
+     {
+      "hi": "तमस",
+      "en": "Tamas"
+     },
+     {
+      "hi": "भीष्म साहनी",
+      "en": "Bhisham Sahni"
+     },
+     {
+      "hi": "भारत-विभाजन पर उपन्यास",
+      "en": "Novel on Partition"
+     }
+    ],
+    [
+     {
+      "hi": "पिंजर",
+      "en": "Pinjar"
+     },
+     {
+      "hi": "अमृता प्रीतम",
+      "en": "Amrita Pritam"
+     },
+     {
+      "hi": "पंजाबी; विभाजन की पीड़ा",
+      "en": "Punjabi; pain of Partition"
+     }
+    ],
+    [
+     {
+      "hi": "ओडक्कुझल",
+      "en": "Odakkuzhal"
+     },
+     {
+      "hi": "जी. शंकर कुरुप",
+      "en": "G. Sankara Kurup"
+     },
+     {
+      "hi": "पहला ज्ञानपीठ (1965)",
+      "en": "First Jnanpith Award (1965)"
+     }
+    ],
+    [
+     {
+      "hi": "चेम्मीन",
+      "en": "Chemmeen"
+     },
+     {
+      "hi": "तकषी शिवशंकर पिल्लै",
+      "en": "Thakazhi Sivasankara Pillai"
+     },
+     {
+      "hi": "मलयालम; मछुआरों का जीवन",
+      "en": "Malayalam; life of fisherfolk"
+     }
+    ],
+    [
+     {
+      "hi": "संस्कार",
+      "en": "Samskara"
+     },
+     {
+      "hi": "यू. आर. अनंतमूर्ति",
+      "en": "U. R. Ananthamurthy"
+     },
+     {
+      "hi": "कन्नड़ उपन्यास",
+      "en": "Kannada novel"
+     }
+    ],
+    [
+     {
+      "hi": "रेत समाधि",
+      "en": "Ret Samadhi (Tomb of Sand)"
+     },
+     {
+      "hi": "गीतांजलि श्री",
+      "en": "Geetanjali Shree"
+     },
+     {
+      "hi": "अंतरराष्ट्रीय बुकर 2022",
+      "en": "International Booker 2022"
+     }
+    ],
+    [
+     {
+      "hi": "हार्ट लैंप",
+      "en": "Heart Lamp"
+     },
+     {
+      "hi": "बानू मुश्ताक",
+      "en": "Banu Mushtaq"
+     },
+     {
+      "hi": "कन्नड़ कहानियाँ; अंतरराष्ट्रीय बुकर 2025",
+      "en": "Kannada stories; International Booker 2025"
+     }
+    ],
+    [
+     {
+      "hi": "अनटचेबल",
+      "en": "Untouchable"
+     },
+     {
+      "hi": "मुल्क राज आनंद",
+      "en": "Mulk Raj Anand"
+     },
+     {
+      "hi": "अंग्रेज़ी उपन्यास, 1935",
+      "en": "English novel, 1935"
+     }
+    ],
+    [
+     {
+      "hi": "कंठपुरा",
+      "en": "Kanthapura"
+     },
+     {
+      "hi": "राजा राव",
+      "en": "Raja Rao"
+     },
+     {
+      "hi": "गाँव में गांधीवादी आंदोलन",
+      "en": "Gandhian movement in a village"
+     }
+    ],
+    [
+     {
+      "hi": "द गाइड",
+      "en": "The Guide"
+     },
+     {
+      "hi": "आर. के. नारायण",
+      "en": "R. K. Narayan"
+     },
+     {
+      "hi": "साहित्य अकादमी पुरस्कार 1960",
+      "en": "Sahitya Akademi Award 1960"
+     }
+    ],
+    [
+     {
+      "hi": "ट्रेन टू पाकिस्तान",
+      "en": "Train to Pakistan"
+     },
+     {
+      "hi": "खुशवंत सिंह",
+      "en": "Khushwant Singh"
+     },
+     {
+      "hi": "विभाजन पर उपन्यास, 1956",
+      "en": "Partition novel, 1956"
+     }
+    ],
+    [
+     {
+      "hi": "मिडनाइट्स चिल्ड्रन",
+      "en": "Midnight's Children"
+     },
+     {
+      "hi": "सलमान रुश्दी",
+      "en": "Salman Rushdie"
+     },
+     {
+      "hi": "बुकर पुरस्कार 1981",
+      "en": "Booker Prize 1981"
+     }
+    ],
+    [
+     {
+      "hi": "द शैडो लाइन्स",
+      "en": "The Shadow Lines"
+     },
+     {
+      "hi": "अमिताव घोष",
+      "en": "Amitav Ghosh"
+     },
+     {
+      "hi": "अंग्रेज़ी उपन्यास, 1988",
+      "en": "English novel, 1988"
+     }
+    ],
+    [
+     {
+      "hi": "ए सूटेबल बॉय",
+      "en": "A Suitable Boy"
+     },
+     {
+      "hi": "विक्रम सेठ",
+      "en": "Vikram Seth"
+     },
+     {
+      "hi": "अंग्रेज़ी उपन्यास, 1993",
+      "en": "English novel, 1993"
+     }
+    ],
+    [
+     {
+      "hi": "द गॉड ऑफ़ स्मॉल थिंग्स",
+      "en": "The God of Small Things"
+     },
+     {
+      "hi": "अरुंधति रॉय",
+      "en": "Arundhati Roy"
+     },
+     {
+      "hi": "बुकर पुरस्कार 1997",
+      "en": "Booker Prize 1997"
+     }
+    ],
+    [
+     {
+      "hi": "द इनहेरिटेंस ऑफ़ लॉस",
+      "en": "The Inheritance of Loss"
+     },
+     {
+      "hi": "किरण देसाई",
+      "en": "Kiran Desai"
+     },
+     {
+      "hi": "बुकर पुरस्कार 2006",
+      "en": "Booker Prize 2006"
+     }
+    ],
+    [
+     {
+      "hi": "द व्हाइट टाइगर",
+      "en": "The White Tiger"
+     },
+     {
+      "hi": "अरविंद अडिगा",
+      "en": "Aravind Adiga"
+     },
+     {
+      "hi": "बुकर पुरस्कार 2008",
+      "en": "Booker Prize 2008"
+     }
+    ],
+    [
+     {
+      "hi": "द वंडर दैट वॉज़ इंडिया",
+      "en": "The Wonder That Was India"
+     },
+     {
+      "hi": "ए. एल. बाशम",
+      "en": "A. L. Basham"
+     },
+     {
+      "hi": "प्राचीन भारत की संस्कृति, 1954",
+      "en": "Culture of ancient India, 1954"
+     }
+    ],
+    [
+     {
+      "hi": "पॉवर्टी एंड फ़ेमिन्स",
+      "en": "Poverty and Famines"
+     },
+     {
+      "hi": "अमर्त्य सेन",
+      "en": "Amartya Sen"
+     },
+     {
+      "hi": "अकाल के कारण, 1981",
+      "en": "Causes of famine, 1981"
+     }
+    ],
+    [
+     {
+      "hi": "द आर्ग्युमेंटेटिव इंडियन",
+      "en": "The Argumentative Indian"
+     },
+     {
+      "hi": "अमर्त्य सेन",
+      "en": "Amartya Sen"
+     },
+     {
+      "hi": "भारत की तर्क-परंपरा, 2005",
+      "en": "India's tradition of debate, 2005"
+     }
+    ],
+    [
+     {
+      "hi": "इंडिया 2020",
+      "en": "India 2020"
+     },
+     {
+      "hi": "अब्दुल कलाम और वाई. एस. राजन",
+      "en": "A. P. J. Abdul Kalam and Y. S. Rajan"
+     },
+     {
+      "hi": "विकसित भारत की दृष्टि, 1998",
+      "en": "Vision of a developed India, 1998"
+     }
+    ],
+    [
+     {
+      "hi": "इंडिया आफ़्टर गांधी",
+      "en": "India After Gandhi"
+     },
+     {
+      "hi": "रामचंद्र गुहा",
+      "en": "Ramachandra Guha"
+     },
+     {
+      "hi": "स्वतंत्र भारत का इतिहास, 2007",
+      "en": "History of independent India, 2007"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "प्रमुख आत्मकथाएँ और डायरियाँ",
+   "heading_en": "Notable autobiographies and diaries",
+   "columns": [
+    {
+     "hi": "पुस्तक",
+     "en": "Book"
+    },
+    {
+     "hi": "किसकी",
+     "en": "By"
+    },
+    {
+     "hi": "मुख्य बात",
+     "en": "Key point"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "अर्धकथानक",
+      "en": "Ardhakathanak"
+     },
+     {
+      "hi": "बनारसीदास",
+      "en": "Banarasidas"
+     },
+     {
+      "hi": "हिंदी की पहली आत्मकथा (1641)",
+      "en": "First Hindi autobiography (1641)"
+     }
+    ],
+    [
+     {
+      "hi": "सत्य के प्रयोग",
+      "en": "The Story of My Experiments with Truth"
+     },
+     {
+      "hi": "महात्मा गांधी",
+      "en": "Mahatma Gandhi"
+     },
+     {
+      "hi": "मूल गुजराती में",
+      "en": "Originally in Gujarati"
+     }
+    ],
+    [
+     {
+      "hi": "मेरी कहानी",
+      "en": "An Autobiography (Toward Freedom)"
+     },
+     {
+      "hi": "जवाहरलाल नेहरू",
+      "en": "Jawaharlal Nehru"
+     },
+     {
+      "hi": "जेल में लिखी; 1936 में छपी",
+      "en": "Written in prison; published 1936"
+     }
+    ],
+    [
+     {
+      "hi": "वेटिंग फ़ॉर ए वीज़ा",
+      "en": "Waiting for a Visa"
+     },
+     {
+      "hi": "भीमराव आंबेडकर",
+      "en": "B. R. Ambedkar"
+     },
+     {
+      "hi": "छुआछूत के निजी अनुभव",
+      "en": "Personal experience of untouchability"
+     }
+    ],
+    [
+     {
+      "hi": "ऑटोबायोग्राफ़ी ऑफ़ ए योगी",
+      "en": "Autobiography of a Yogi"
+     },
+     {
+      "hi": "परमहंस योगानंद",
+      "en": "Paramahansa Yogananda"
+     },
+     {
+      "hi": "1946 में प्रकाशित",
+      "en": "Published in 1946"
+     }
+    ],
+    [
+     {
+      "hi": "द ऑटोबायोग्राफ़ी ऑफ़ एन अननोन इंडियन",
+      "en": "The Autobiography of an Unknown Indian"
+     },
+     {
+      "hi": "नीरद सी. चौधरी",
+      "en": "Nirad C. Chaudhuri"
+     },
+     {
+      "hi": "1951 में प्रकाशित",
+      "en": "Published in 1951"
+     }
+    ],
+    [
+     {
+      "hi": "क्या भूलूँ क्या याद करूँ",
+      "en": "Kya Bhooloon Kya Yaad Karoon"
+     },
+     {
+      "hi": "हरिवंश राय बच्चन",
+      "en": "Harivansh Rai Bachchan"
+     },
+     {
+      "hi": "चार भागों में पहला",
+      "en": "First of four volumes"
+     }
+    ],
+    [
+     {
+      "hi": "रसीदी टिकट",
+      "en": "Rasidi Ticket"
+     },
+     {
+      "hi": "अमृता प्रीतम",
+      "en": "Amrita Pritam"
+     },
+     {
+      "hi": "मूल पंजाबी में",
+      "en": "Originally in Punjabi"
+     }
+    ],
+    [
+     {
+      "hi": "विंग्स ऑफ़ फ़ायर",
+      "en": "Wings of Fire"
+     },
+     {
+      "hi": "ए. पी. जे. अब्दुल कलाम",
+      "en": "A. P. J. Abdul Kalam"
+     },
+     {
+      "hi": "अरुण तिवारी के साथ, 1999",
+      "en": "With Arun Tiwari, 1999"
+     }
+    ],
+    [
+     {
+      "hi": "द रेस ऑफ़ माय लाइफ़",
+      "en": "The Race of My Life"
+     },
+     {
+      "hi": "मिल्खा सिंह",
+      "en": "Milkha Singh"
+     },
+     {
+      "hi": "धावक \"उड़न सिख\"",
+      "en": "Runner, the \"Flying Sikh\""
+     }
+    ],
+    [
+     {
+      "hi": "अनब्रेकेबल",
+      "en": "Unbreakable"
+     },
+     {
+      "hi": "मैरी कॉम",
+      "en": "Mary Kom"
+     },
+     {
+      "hi": "मुक्केबाज़",
+      "en": "Boxer"
+     }
+    ],
+    [
+     {
+      "hi": "प्लेइंग इट माय वे",
+      "en": "Playing It My Way"
+     },
+     {
+      "hi": "सचिन तेंदुलकर",
+      "en": "Sachin Tendulkar"
+     },
+     {
+      "hi": "क्रिकेटर, 2014",
+      "en": "Cricketer, 2014"
+     }
+    ],
+    [
+     {
+      "hi": "माय कंट्री माय लाइफ़",
+      "en": "My Country My Life"
+     },
+     {
+      "hi": "लालकृष्ण आडवाणी",
+      "en": "L. K. Advani"
+     },
+     {
+      "hi": "पूर्व उप-प्रधानमंत्री, 2008",
+      "en": "Former Deputy PM, 2008"
+     }
+    ],
+    [
+     {
+      "hi": "लॉन्ग वॉक टू फ़्रीडम",
+      "en": "Long Walk to Freedom"
+     },
+     {
+      "hi": "नेल्सन मंडेला",
+      "en": "Nelson Mandela"
+     },
+     {
+      "hi": "रंगभेद के विरुद्ध संघर्ष, 1994",
+      "en": "Struggle against apartheid, 1994"
+     }
+    ],
+    [
+     {
+      "hi": "द स्टोरी ऑफ़ माय लाइफ़",
+      "en": "The Story of My Life"
+     },
+     {
+      "hi": "हेलेन केलर",
+      "en": "Helen Keller"
+     },
+     {
+      "hi": "दृष्टि और श्रवण बाधित लेखिका",
+      "en": "Deaf-blind author"
+     }
+    ],
+    [
+     {
+      "hi": "द डायरी ऑफ़ ए यंग गर्ल",
+      "en": "The Diary of a Young Girl"
+     },
+     {
+      "hi": "ऐनी फ़्रैंक",
+      "en": "Anne Frank"
+     },
+     {
+      "hi": "नाज़ी काल की डायरी",
+      "en": "Diary from the Nazi period"
+     }
+    ],
+    [
+     {
+      "hi": "आई एम मलाला",
+      "en": "I Am Malala"
+     },
+     {
+      "hi": "मलाला यूसुफ़ज़ई",
+      "en": "Malala Yousafzai"
+     },
+     {
+      "hi": "लड़कियों की शिक्षा, 2013",
+      "en": "Girls' education, 2013"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "विश्व की प्रसिद्ध पुस्तकें",
+   "heading_en": "World classics",
+   "columns": [
+    {
+     "hi": "पुस्तक",
+     "en": "Book"
+    },
+    {
+     "hi": "लेखक",
+     "en": "Author"
+    },
+    {
+     "hi": "मुख्य बात",
+     "en": "Key point"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "द रिपब्लिक",
+      "en": "The Republic"
+     },
+     {
+      "hi": "प्लेटो",
+      "en": "Plato"
+     },
+     {
+      "hi": "न्याय और दार्शनिक राजा",
+      "en": "Justice and the philosopher-king"
+     }
+    ],
+    [
+     {
+      "hi": "पॉलिटिक्स",
+      "en": "Politics"
+     },
+     {
+      "hi": "अरस्तू",
+      "en": "Aristotle"
+     },
+     {
+      "hi": "राजनीति विज्ञान का आधार-ग्रंथ",
+      "en": "Founding text of political science"
+     }
+    ],
+    [
+     {
+      "hi": "इलियड और ओडिसी",
+      "en": "Iliad and Odyssey"
+     },
+     {
+      "hi": "होमर",
+      "en": "Homer"
+     },
+     {
+      "hi": "यूनानी महाकाव्य",
+      "en": "Greek epics"
+     }
+    ],
+    [
+     {
+      "hi": "द डिवाइन कॉमेडी",
+      "en": "The Divine Comedy"
+     },
+     {
+      "hi": "दांते",
+      "en": "Dante"
+     },
+     {
+      "hi": "इतालवी महाकाव्य",
+      "en": "Italian epic"
+     }
+    ],
+    [
+     {
+      "hi": "द प्रिंस",
+      "en": "The Prince"
+     },
+     {
+      "hi": "मैकियावेली",
+      "en": "Machiavelli"
+     },
+     {
+      "hi": "सत्ता की व्यावहारिक राजनीति",
+      "en": "Practical politics of power"
+     }
+    ],
+    [
+     {
+      "hi": "यूटोपिया",
+      "en": "Utopia"
+     },
+     {
+      "hi": "टॉमस मोर",
+      "en": "Thomas More"
+     },
+     {
+      "hi": "आदर्श राज्य, 1516",
+      "en": "Ideal state, 1516"
+     }
+    ],
+    [
+     {
+      "hi": "डॉन क्विक्ज़ोट",
+      "en": "Don Quixote"
+     },
+     {
+      "hi": "सर्वेंटीज़",
+      "en": "Cervantes"
+     },
+     {
+      "hi": "स्पेनी उपन्यास",
+      "en": "Spanish novel"
+     }
+    ],
+    [
+     {
+      "hi": "लेवायथन",
+      "en": "Leviathan"
+     },
+     {
+      "hi": "टॉमस हॉब्स",
+      "en": "Thomas Hobbes"
+     },
+     {
+      "hi": "सामाजिक समझौता, 1651",
+      "en": "Social contract, 1651"
+     }
+    ],
+    [
+     {
+      "hi": "प्रिंसिपिया",
+      "en": "Principia"
+     },
+     {
+      "hi": "आइज़क न्यूटन",
+      "en": "Isaac Newton"
+     },
+     {
+      "hi": "गति और गुरुत्व के नियम, 1687",
+      "en": "Laws of motion and gravity, 1687"
+     }
+    ],
+    [
+     {
+      "hi": "द स्पिरिट ऑफ़ लॉज़",
+      "en": "The Spirit of Laws"
+     },
+     {
+      "hi": "मॉन्टेस्क्यू",
+      "en": "Montesquieu"
+     },
+     {
+      "hi": "शक्तियों का पृथक्करण, 1748",
+      "en": "Separation of powers, 1748"
+     }
+    ],
+    [
+     {
+      "hi": "द सोशल कॉन्ट्रैक्ट",
+      "en": "The Social Contract"
+     },
+     {
+      "hi": "रूसो",
+      "en": "Rousseau"
+     },
+     {
+      "hi": "सामान्य इच्छा का सिद्धांत, 1762",
+      "en": "Idea of the general will, 1762"
+     }
+    ],
+    [
+     {
+      "hi": "द वेल्थ ऑफ़ नेशन्स",
+      "en": "The Wealth of Nations"
+     },
+     {
+      "hi": "एडम स्मिथ",
+      "en": "Adam Smith"
+     },
+     {
+      "hi": "मुक्त बाज़ार अर्थशास्त्र, 1776",
+      "en": "Free-market economics, 1776"
+     }
+    ],
+    [
+     {
+      "hi": "जनसंख्या के सिद्धांत पर निबंध",
+      "en": "An Essay on the Principle of Population"
+     },
+     {
+      "hi": "टॉमस माल्थस",
+      "en": "Thomas Malthus"
+     },
+     {
+      "hi": "जनसंख्या बनाम खाद्यान्न, 1798",
+      "en": "Population versus food supply, 1798"
+     }
+    ],
+    [
+     {
+      "hi": "कम्युनिस्ट घोषणापत्र",
+      "en": "The Communist Manifesto"
+     },
+     {
+      "hi": "मार्क्स और एंगेल्स",
+      "en": "Marx and Engels"
+     },
+     {
+      "hi": "वर्ग संघर्ष, 1848",
+      "en": "Class struggle, 1848"
+     }
+    ],
+    [
+     {
+      "hi": "अंकल टॉम्स केबिन",
+      "en": "Uncle Tom's Cabin"
+     },
+     {
+      "hi": "हैरियट बीचर स्टोव",
+      "en": "Harriet Beecher Stowe"
+     },
+     {
+      "hi": "दास-प्रथा के विरुद्ध, 1852",
+      "en": "Against slavery, 1852"
+     }
+    ],
+    [
+     {
+      "hi": "ऑन लिबर्टी",
+      "en": "On Liberty"
+     },
+     {
+      "hi": "जे. एस. मिल",
+      "en": "J. S. Mill"
+     },
+     {
+      "hi": "व्यक्ति की स्वतंत्रता, 1859",
+      "en": "Individual freedom, 1859"
+     }
+    ],
+    [
+     {
+      "hi": "ऑन द ओरिजिन ऑफ़ स्पीशीज़",
+      "en": "On the Origin of Species"
+     },
+     {
+      "hi": "चार्ल्स डार्विन",
+      "en": "Charles Darwin"
+     },
+     {
+      "hi": "प्राकृतिक वरण, 1859",
+      "en": "Natural selection, 1859"
+     }
+    ],
+    [
+     {
+      "hi": "अनटू दिस लास्ट",
+      "en": "Unto This Last"
+     },
+     {
+      "hi": "जॉन रस्किन",
+      "en": "John Ruskin"
+     },
+     {
+      "hi": "गांधीजी ने \"सर्वोदय\" नाम दिया",
+      "en": "Gandhi rendered it as \"Sarvodaya\""
+     }
+    ],
+    [
+     {
+      "hi": "दास कैपिटल",
+      "en": "Das Kapital"
+     },
+     {
+      "hi": "कार्ल मार्क्स",
+      "en": "Karl Marx"
+     },
+     {
+      "hi": "पहला खंड 1867 में",
+      "en": "Volume I in 1867"
+     }
+    ],
+    [
+     {
+      "hi": "वॉर एंड पीस",
+      "en": "War and Peace"
+     },
+     {
+      "hi": "लियो टॉल्स्टॉय",
+      "en": "Leo Tolstoy"
+     },
+     {
+      "hi": "नेपोलियन का रूस पर आक्रमण",
+      "en": "Napoleon's invasion of Russia"
+     }
+    ],
+    [
+     {
+      "hi": "मदर",
+      "en": "Mother"
+     },
+     {
+      "hi": "मैक्सिम गोर्की",
+      "en": "Maxim Gorky"
+     },
+     {
+      "hi": "रूसी श्रमिक आंदोलन",
+      "en": "Russian workers' movement"
+     }
+    ],
+    [
+     {
+      "hi": "जनरल थ्योरी (रोज़गार, ब्याज, मुद्रा)",
+      "en": "The General Theory (employment, interest, money)"
+     },
+     {
+      "hi": "जे. एम. कीन्स",
+      "en": "J. M. Keynes"
+     },
+     {
+      "hi": "माँग-आधारित अर्थशास्त्र, 1936",
+      "en": "Demand-led economics, 1936"
+     }
+    ],
+    [
+     {
+      "hi": "एनिमल फ़ार्म",
+      "en": "Animal Farm"
+     },
+     {
+      "hi": "जॉर्ज ऑरवेल",
+      "en": "George Orwell"
+     },
+     {
+      "hi": "सोवियत शासन पर व्यंग्य, 1945",
+      "en": "Satire on Soviet rule, 1945"
+     }
+    ],
+    [
+     {
+      "hi": "नाइनटीन एटी-फ़ोर",
+      "en": "Nineteen Eighty-Four"
+     },
+     {
+      "hi": "जॉर्ज ऑरवेल",
+      "en": "George Orwell"
+     },
+     {
+      "hi": "\"बिग ब्रदर\" की निगरानी, 1949",
+      "en": "\"Big Brother\" surveillance, 1949"
+     }
+    ],
+    [
+     {
+      "hi": "द सेकंड सेक्स",
+      "en": "The Second Sex"
+     },
+     {
+      "hi": "सिमोन द बोउआर",
+      "en": "Simone de Beauvoir"
+     },
+     {
+      "hi": "नारीवादी कृति, 1949",
+      "en": "Feminist work, 1949"
+     }
+    ],
+    [
+     {
+      "hi": "साइलेंट स्प्रिंग",
+      "en": "Silent Spring"
+     },
+     {
+      "hi": "रेचल कार्सन",
+      "en": "Rachel Carson"
+     },
+     {
+      "hi": "कीटनाशक (DDT) के खतरे, 1962",
+      "en": "Dangers of pesticides (DDT), 1962"
+     }
+    ],
+    [
+     {
+      "hi": "ए थ्योरी ऑफ़ जस्टिस",
+      "en": "A Theory of Justice"
+     },
+     {
+      "hi": "जॉन रॉल्स",
+      "en": "John Rawls"
+     },
+     {
+      "hi": "न्याय यानी निष्पक्षता, 1971",
+      "en": "Justice as fairness, 1971"
+     }
+    ],
+    [
+     {
+      "hi": "ए ब्रीफ़ हिस्ट्री ऑफ़ टाइम",
+      "en": "A Brief History of Time"
+     },
+     {
+      "hi": "स्टीफ़न हॉकिंग",
+      "en": "Stephen Hawking"
+     },
+     {
+      "hi": "ब्रह्मांड विज्ञान, 1988",
+      "en": "Cosmology, 1988"
+     }
+    ],
+    [
+     {
+      "hi": "द क्लैश ऑफ़ सिविलाइज़ेशन्स",
+      "en": "The Clash of Civilizations"
+     },
+     {
+      "hi": "सैमुअल हंटिंगटन",
+      "en": "Samuel P. Huntington"
+     },
+     {
+      "hi": "शीत युद्ध के बाद की दुनिया, 1996",
+      "en": "The post-Cold War world, 1996"
+     }
+    ]
+   ]
+  }
+ ],
+ "tips": [
+  {
+   "hi": "\"इंडिका\" मेगस्थनीज की है, \"किताब-उल-हिंद\" अल-बिरूनी की; दोनों को न मिलाएँ।",
+   "en": "Indica is by Megasthenes; Kitab-ul-Hind is by Al-Biruni. Do not mix them up."
+  },
+  {
+   "hi": "तारीख-ए-फ़िरोज़शाही बरनी ने लिखी (इसी नाम की दूसरी कृति शम्स-ए-सिराज अफ़ीफ़ की है); फ़ुतूहात स्वयं फ़िरोज़ शाह की है।",
+   "en": "Barani wrote Tarikh-i-Firoz Shahi (Shams-i-Siraj Afif wrote another of the same name); Futuhat is by Firoz Shah himself."
+  },
+  {
+   "hi": "\"वंदे मातरम्\" आनंदमठ (1882) का भाग है; \"नील दर्पण\" नील किसानों पर नाटक है।",
+   "en": "Vande Mataram is part of Anandamath (1882); Nil Darpan is a play on indigo peasants."
+  },
+  {
+   "hi": "अंतरराष्ट्रीय बुकर: रेत समाधि (2022, हिंदी से) और हार्ट लैंप (2025, कन्नड़ से)।",
+   "en": "International Booker: Tomb of Sand (2022, from Hindi) and Heart Lamp (2025, from Kannada)."
+  },
+  {
+   "hi": "मालविकाग्निमित्रम् शुंग काल पर है, पर कालिदास गुप्त काल के माने जाते हैं।",
+   "en": "Malavikagnimitram is about the Shunga period, but Kalidasa is usually placed in the Gupta age."
+  },
+  {
+   "hi": "रवींद्रनाथ ठाकुर को 1913 में साहित्य का नोबेल मिला; वे पहले एशियाई नोबेल विजेता थे।",
+   "en": "Rabindranath Tagore won the 1913 Nobel Prize in Literature, the first Asian Nobel laureate."
+  }
+ ],
+ "sources": [
+  "NCERT History textbooks",
+  "The Booker Prizes",
+  "Bharatiya Jnanpith",
+  "Sahitya Akademi",
+  "NobelPrize.org"
+ ]
+}

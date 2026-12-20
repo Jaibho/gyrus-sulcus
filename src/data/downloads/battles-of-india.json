@@ -1,0 +1,1578 @@
+{
+ "id": "battles-of-india",
+ "subject": "history",
+ "title_hi": "भारत के प्रमुख युद्ध: वर्ष, पक्ष और परिणाम",
+ "title_en": "Important Battles of India: Year, Sides and Result",
+ "summary_hi": "झेलम (326 ईसा पूर्व) से कारगिल (1999) तक 84 युद्ध",
+ "summary_en": "84 battles and wars from the Hydaspes (326 BCE) to Kargil (1999)",
+ "as_of": "December 2026",
+ "sections": [
+  {
+   "heading_hi": "प्राचीन और पूर्व-मध्यकाल",
+   "heading_en": "Ancient and early medieval",
+   "columns": [
+    {
+     "hi": "तिथि",
+     "en": "Date"
+    },
+    {
+     "hi": "युद्ध",
+     "en": "Battle"
+    },
+    {
+     "hi": "पक्ष",
+     "en": "Sides"
+    },
+    {
+     "hi": "परिणाम",
+     "en": "Result"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "326 ईसा पूर्व",
+      "en": "326 BCE"
+     },
+     {
+      "hi": "झेलम (हाइडेस्पीज)",
+      "en": "Hydaspes (Jhelum)"
+     },
+     {
+      "hi": "सिकंदर और पोरस",
+      "en": "Alexander and Porus"
+     },
+     {
+      "hi": "सिकंदर विजयी; पोरस को राज्य लौटाया",
+      "en": "Alexander won; restored Porus's kingdom"
+     }
+    ],
+    [
+     {
+      "hi": "लगभग 261 ईसा पूर्व",
+      "en": "c. 261 BCE"
+     },
+     {
+      "hi": "कलिंग युद्ध",
+      "en": "Kalinga War"
+     },
+     {
+      "hi": "अशोक और कलिंग",
+      "en": "Ashoka and Kalinga"
+     },
+     {
+      "hi": "अशोक विजयी; धम्म की ओर झुकाव",
+      "en": "Ashoka won; turned towards Dhamma"
+     }
+    ],
+    [
+     {
+      "hi": "लगभग 618 ई.",
+      "en": "c. 618 CE"
+     },
+     {
+      "hi": "नर्मदा का युद्ध",
+      "en": "Battle of the Narmada"
+     },
+     {
+      "hi": "पुलकेशिन द्वितीय और हर्ष",
+      "en": "Pulakeshin II and Harsha"
+     },
+     {
+      "hi": "पुलकेशिन ने हर्ष को रोका",
+      "en": "Pulakeshin checked Harsha"
+     }
+    ],
+    [
+     {
+      "hi": "642 ई.",
+      "en": "642 CE"
+     },
+     {
+      "hi": "वातापी",
+      "en": "Vatapi (Badami)"
+     },
+     {
+      "hi": "नरसिंहवर्मन प्रथम और पुलकेशिन द्वितीय",
+      "en": "Narasimhavarman I and Pulakeshin II"
+     },
+     {
+      "hi": "पल्लव विजयी",
+      "en": "Pallavas won"
+     }
+    ],
+    [
+     {
+      "hi": "712 ई.",
+      "en": "712 CE"
+     },
+     {
+      "hi": "रावर (सिंध)",
+      "en": "Raor (Sindh)"
+     },
+     {
+      "hi": "मुहम्मद बिन कासिम और दाहिर",
+      "en": "Muhammad bin Qasim and Dahir"
+     },
+     {
+      "hi": "अरब विजयी; दाहिर मारे गए",
+      "en": "Arabs won; Dahir killed"
+     }
+    ],
+    [
+     {
+      "hi": "949 ई.",
+      "en": "949 CE"
+     },
+     {
+      "hi": "तक्कोलम",
+      "en": "Takkolam"
+     },
+     {
+      "hi": "राष्ट्रकूट कृष्ण तृतीय और चोल",
+      "en": "Rashtrakuta Krishna III and the Cholas"
+     },
+     {
+      "hi": "राष्ट्रकूट विजयी; राजादित्य मारा गया",
+      "en": "Rashtrakutas won; Prince Rajaditya killed"
+     }
+    ],
+    [
+     "1001",
+     {
+      "hi": "पेशावर",
+      "en": "Peshawar"
+     },
+     {
+      "hi": "महमूद गजनवी और जयपाल",
+      "en": "Mahmud of Ghazni and Jayapala"
+     },
+     {
+      "hi": "महमूद विजयी",
+      "en": "Mahmud won"
+     }
+    ],
+    [
+     {
+      "hi": "लगभग 1054",
+      "en": "c. 1054"
+     },
+     {
+      "hi": "कोप्पम",
+      "en": "Koppam"
+     },
+     {
+      "hi": "चोल और कल्याणी के चालुक्य",
+      "en": "Cholas and Chalukyas of Kalyani"
+     },
+     {
+      "hi": "चोल विजयी; राजाधिराज प्रथम मारे गए",
+      "en": "Cholas won; Rajadhiraja I killed"
+     }
+    ],
+    [
+     "1178",
+     {
+      "hi": "कयाद्रा (कसाहरदा)",
+      "en": "Kayadara (Kasahrada)"
+     },
+     {
+      "hi": "सोलंकी (नायकी देवी) और मुहम्मद गोरी",
+      "en": "Solankis (Naiki Devi) and Muhammad of Ghor"
+     },
+     {
+      "hi": "गोरी पराजित",
+      "en": "Ghor defeated"
+     }
+    ],
+    [
+     "1191",
+     {
+      "hi": "तराइन का प्रथम",
+      "en": "First Tarain"
+     },
+     {
+      "hi": "पृथ्वीराज चौहान और मुहम्मद गोरी",
+      "en": "Prithviraj Chauhan and Muhammad of Ghor"
+     },
+     {
+      "hi": "पृथ्वीराज विजयी",
+      "en": "Prithviraj won"
+     }
+    ],
+    [
+     "1192",
+     {
+      "hi": "तराइन का द्वितीय",
+      "en": "Second Tarain"
+     },
+     {
+      "hi": "मुहम्मद गोरी और पृथ्वीराज चौहान",
+      "en": "Muhammad of Ghor and Prithviraj Chauhan"
+     },
+     {
+      "hi": "गोरी विजयी",
+      "en": "Ghor won"
+     }
+    ],
+    [
+     "1194",
+     {
+      "hi": "चंदावर",
+      "en": "Chandawar"
+     },
+     {
+      "hi": "मुहम्मद गोरी और जयचंद",
+      "en": "Muhammad of Ghor and Jayachandra"
+     },
+     {
+      "hi": "गोरी विजयी",
+      "en": "Ghor won"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "सल्तनत काल और राजपूत राज्य",
+   "heading_en": "Sultanate period and Rajput states",
+   "columns": [
+    {
+     "hi": "तिथि",
+     "en": "Date"
+    },
+    {
+     "hi": "युद्ध",
+     "en": "Battle"
+    },
+    {
+     "hi": "पक्ष",
+     "en": "Sides"
+    },
+    {
+     "hi": "परिणाम",
+     "en": "Result"
+    }
+   ],
+   "rows": [
+    [
+     "1299",
+     {
+      "hi": "किली",
+      "en": "Kili"
+     },
+     {
+      "hi": "अलाउद्दीन खिलजी और मंगोल",
+      "en": "Alauddin Khalji and the Mongols"
+     },
+     {
+      "hi": "मंगोल लौटे; जफर खाँ मारा गया",
+      "en": "Mongols withdrew; Zafar Khan killed"
+     }
+    ],
+    [
+     "1301",
+     {
+      "hi": "रणथंभौर",
+      "en": "Ranthambhor"
+     },
+     {
+      "hi": "अलाउद्दीन खिलजी और हम्मीर देव",
+      "en": "Alauddin Khalji and Hammir Dev"
+     },
+     {
+      "hi": "खिलजी विजयी",
+      "en": "Khalji won"
+     }
+    ],
+    [
+     "1303",
+     {
+      "hi": "चित्तौड़",
+      "en": "Chittor"
+     },
+     {
+      "hi": "अलाउद्दीन खिलजी और रावल रतनसिंह",
+      "en": "Alauddin Khalji and Rawal Ratan Singh"
+     },
+     {
+      "hi": "खिलजी विजयी",
+      "en": "Khalji won"
+     }
+    ],
+    [
+     "1437",
+     {
+      "hi": "सारंगपुर",
+      "en": "Sarangpur"
+     },
+     {
+      "hi": "राणा कुंभा और मालवा के महमूद खिलजी",
+      "en": "Rana Kumbha and Mahmud Khalji of Malwa"
+     },
+     {
+      "hi": "कुंभा विजयी",
+      "en": "Kumbha won"
+     }
+    ],
+    [
+     "1517",
+     {
+      "hi": "खातोली",
+      "en": "Khatoli"
+     },
+     {
+      "hi": "राणा सांगा और इब्राहिम लोदी",
+      "en": "Rana Sanga and Ibrahim Lodi"
+     },
+     {
+      "hi": "सांगा विजयी",
+      "en": "Sanga won"
+     }
+    ],
+    [
+     "1519",
+     {
+      "hi": "गागरोन",
+      "en": "Gagron"
+     },
+     {
+      "hi": "राणा सांगा और मालवा के महमूद द्वितीय",
+      "en": "Rana Sanga and Mahmud II of Malwa"
+     },
+     {
+      "hi": "सांगा विजयी",
+      "en": "Sanga won"
+     }
+    ],
+    [
+     "1565",
+     {
+      "hi": "तालीकोटा (राक्षसी-तंगड़ी)",
+      "en": "Talikota (Rakshasi-Tangadi)"
+     },
+     {
+      "hi": "दक्कन सल्तनतें और विजयनगर",
+      "en": "Deccan Sultanates and Vijayanagara"
+     },
+     {
+      "hi": "विजयनगर पराजित; रामराय मारे गए",
+      "en": "Vijayanagara lost; Rama Raya killed"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "मुगल काल",
+   "heading_en": "Mughal period",
+   "columns": [
+    {
+     "hi": "तिथि",
+     "en": "Date"
+    },
+    {
+     "hi": "युद्ध",
+     "en": "Battle"
+    },
+    {
+     "hi": "पक्ष",
+     "en": "Sides"
+    },
+    {
+     "hi": "परिणाम",
+     "en": "Result"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "21 अप्रैल 1526",
+      "en": "21 April 1526"
+     },
+     {
+      "hi": "पानीपत का प्रथम",
+      "en": "First Panipat"
+     },
+     {
+      "hi": "बाबर और इब्राहिम लोदी",
+      "en": "Babur and Ibrahim Lodi"
+     },
+     {
+      "hi": "बाबर विजयी; मुगल शासन आरंभ",
+      "en": "Babur won; Mughal rule began"
+     }
+    ],
+    [
+     {
+      "hi": "फ़रवरी 1527",
+      "en": "February 1527"
+     },
+     {
+      "hi": "बयाना",
+      "en": "Bayana"
+     },
+     {
+      "hi": "राणा सांगा और मुगल सेना",
+      "en": "Rana Sanga and the Mughals"
+     },
+     {
+      "hi": "सांगा विजयी",
+      "en": "Sanga won"
+     }
+    ],
+    [
+     {
+      "hi": "मार्च 1527",
+      "en": "March 1527"
+     },
+     {
+      "hi": "खानवा",
+      "en": "Khanwa"
+     },
+     {
+      "hi": "बाबर और राणा सांगा",
+      "en": "Babur and Rana Sanga"
+     },
+     {
+      "hi": "बाबर विजयी; \"गाजी\" की उपाधि",
+      "en": "Babur won; took the title Ghazi"
+     }
+    ],
+    [
+     "1528",
+     {
+      "hi": "चंदेरी",
+      "en": "Chanderi"
+     },
+     {
+      "hi": "बाबर और मेदिनी राय",
+      "en": "Babur and Medini Rai"
+     },
+     {
+      "hi": "बाबर विजयी",
+      "en": "Babur won"
+     }
+    ],
+    [
+     "1529",
+     {
+      "hi": "घाघरा",
+      "en": "Ghaghra"
+     },
+     {
+      "hi": "बाबर और अफगान (महमूद लोदी)",
+      "en": "Babur and Afghans (Mahmud Lodi)"
+     },
+     {
+      "hi": "बाबर विजयी; उसका अंतिम युद्ध",
+      "en": "Babur won; his last battle"
+     }
+    ],
+    [
+     {
+      "hi": "26 जून 1539",
+      "en": "26 June 1539"
+     },
+     {
+      "hi": "चौसा",
+      "en": "Chausa"
+     },
+     {
+      "hi": "शेर खाँ और हुमायूँ",
+      "en": "Sher Khan and Humayun"
+     },
+     {
+      "hi": "शेर खाँ विजयी; शेरशाह बना",
+      "en": "Sher Khan won; became Sher Shah"
+     }
+    ],
+    [
+     {
+      "hi": "17 मई 1540",
+      "en": "17 May 1540"
+     },
+     {
+      "hi": "कन्नौज (बिलग्राम)",
+      "en": "Kannauj (Bilgram)"
+     },
+     {
+      "hi": "शेरशाह और हुमायूँ",
+      "en": "Sher Shah and Humayun"
+     },
+     {
+      "hi": "शेरशाह विजयी; हुमायूँ निर्वासित",
+      "en": "Sher Shah won; Humayun exiled"
+     }
+    ],
+    [
+     "1544",
+     {
+      "hi": "गिरि-सुमेल",
+      "en": "Giri-Sumel (Sammel)"
+     },
+     {
+      "hi": "शेरशाह और मारवाड़ (जैता, कूंपा)",
+      "en": "Sher Shah and Marwar (Jaita, Kumpa)"
+     },
+     {
+      "hi": "शेरशाह कठिनाई से विजयी",
+      "en": "Sher Shah won narrowly"
+     }
+    ],
+    [
+     "1555",
+     {
+      "hi": "मच्छीवाड़ा और सरहिंद",
+      "en": "Machhiwara and Sirhind"
+     },
+     {
+      "hi": "हुमायूँ और अफगान (सूर)",
+      "en": "Humayun and the Surs"
+     },
+     {
+      "hi": "हुमायूँ विजयी; दिल्ली वापस",
+      "en": "Humayun won; regained Delhi"
+     }
+    ],
+    [
+     {
+      "hi": "5 नवंबर 1556",
+      "en": "5 November 1556"
+     },
+     {
+      "hi": "पानीपत का द्वितीय",
+      "en": "Second Panipat"
+     },
+     {
+      "hi": "अकबर (बैरम खाँ) और हेमू",
+      "en": "Akbar (Bairam Khan) and Hemu"
+     },
+     {
+      "hi": "अकबर विजयी",
+      "en": "Akbar won"
+     }
+    ],
+    [
+     "1567–68",
+     {
+      "hi": "चित्तौड़ का घेरा",
+      "en": "Siege of Chittor"
+     },
+     {
+      "hi": "अकबर और मेवाड़ (जयमल, पत्ता)",
+      "en": "Akbar and Mewar (Jaimal, Patta)"
+     },
+     {
+      "hi": "अकबर विजयी",
+      "en": "Akbar won"
+     }
+    ],
+    [
+     "1575",
+     {
+      "hi": "तुकारोई",
+      "en": "Tukaroi"
+     },
+     {
+      "hi": "मुगल और बंगाल का दाऊद खाँ",
+      "en": "Mughals and Daud Khan of Bengal"
+     },
+     {
+      "hi": "मुगल विजयी",
+      "en": "Mughals won"
+     }
+    ],
+    [
+     {
+      "hi": "18 जून 1576",
+      "en": "18 June 1576"
+     },
+     {
+      "hi": "हल्दीघाटी",
+      "en": "Haldighati"
+     },
+     {
+      "hi": "महाराणा प्रताप और मानसिंह (अकबर)",
+      "en": "Maharana Pratap and Man Singh (Akbar)"
+     },
+     {
+      "hi": "मैदान मुगलों के पास; प्रताप पकड़े नहीं गए",
+      "en": "Mughals held the field; Pratap was not captured"
+     }
+    ],
+    [
+     "1582",
+     {
+      "hi": "दिवेर",
+      "en": "Dewair"
+     },
+     {
+      "hi": "महाराणा प्रताप और मुगल",
+      "en": "Maharana Pratap and the Mughals"
+     },
+     {
+      "hi": "प्रताप विजयी",
+      "en": "Pratap won"
+     }
+    ],
+    [
+     {
+      "hi": "15 अप्रैल 1658",
+      "en": "15 April 1658"
+     },
+     {
+      "hi": "धरमत",
+      "en": "Dharmat"
+     },
+     {
+      "hi": "औरंगजेब और जसवंत सिंह",
+      "en": "Aurangzeb and Jaswant Singh"
+     },
+     {
+      "hi": "औरंगजेब विजयी",
+      "en": "Aurangzeb won"
+     }
+    ],
+    [
+     {
+      "hi": "29 मई 1658",
+      "en": "29 May 1658"
+     },
+     {
+      "hi": "सामूगढ़",
+      "en": "Samugarh"
+     },
+     {
+      "hi": "औरंगजेब और दारा शिकोह",
+      "en": "Aurangzeb and Dara Shikoh"
+     },
+     {
+      "hi": "औरंगजेब विजयी",
+      "en": "Aurangzeb won"
+     }
+    ],
+    [
+     {
+      "hi": "जनवरी 1659",
+      "en": "January 1659"
+     },
+     {
+      "hi": "खजुआ",
+      "en": "Khajwa"
+     },
+     {
+      "hi": "औरंगजेब और शाह शुजा",
+      "en": "Aurangzeb and Shah Shuja"
+     },
+     {
+      "hi": "औरंगजेब विजयी",
+      "en": "Aurangzeb won"
+     }
+    ],
+    [
+     "1659",
+     {
+      "hi": "दौराई (अजमेर)",
+      "en": "Deorai (Ajmer)"
+     },
+     {
+      "hi": "औरंगजेब और दारा शिकोह",
+      "en": "Aurangzeb and Dara Shikoh"
+     },
+     {
+      "hi": "औरंगजेब विजयी",
+      "en": "Aurangzeb won"
+     }
+    ],
+    [
+     "1671",
+     {
+      "hi": "सरायघाट",
+      "en": "Saraighat"
+     },
+     {
+      "hi": "अहोम (लाचित बोरफुकन) और मुगल",
+      "en": "Ahoms (Lachit Borphukan) and Mughals"
+     },
+     {
+      "hi": "अहोम विजयी",
+      "en": "Ahoms won"
+     }
+    ],
+    [
+     {
+      "hi": "24 फ़रवरी 1739",
+      "en": "24 February 1739"
+     },
+     {
+      "hi": "करनाल",
+      "en": "Karnal"
+     },
+     {
+      "hi": "नादिरशाह और मुहम्मद शाह",
+      "en": "Nadir Shah and Muhammad Shah"
+     },
+     {
+      "hi": "नादिरशाह विजयी",
+      "en": "Nadir Shah won"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "मराठा युद्ध",
+   "heading_en": "Maratha battles",
+   "columns": [
+    {
+     "hi": "तिथि",
+     "en": "Date"
+    },
+    {
+     "hi": "युद्ध",
+     "en": "Battle"
+    },
+    {
+     "hi": "पक्ष",
+     "en": "Sides"
+    },
+    {
+     "hi": "परिणाम",
+     "en": "Result"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "नवंबर 1659",
+      "en": "November 1659"
+     },
+     {
+      "hi": "प्रतापगढ़",
+      "en": "Pratapgad"
+     },
+     {
+      "hi": "शिवाजी और अफजल खाँ (बीजापुर)",
+      "en": "Shivaji and Afzal Khan (Bijapur)"
+     },
+     {
+      "hi": "शिवाजी विजयी",
+      "en": "Shivaji won"
+     }
+    ],
+    [
+     "1660",
+     {
+      "hi": "पावनखिंड",
+      "en": "Pavan Khind"
+     },
+     {
+      "hi": "बाजीप्रभु देशपांडे और बीजापुर",
+      "en": "Baji Prabhu Deshpande and Bijapur"
+     },
+     {
+      "hi": "शिवाजी सुरक्षित विशालगढ़ पहुँचे",
+      "en": "Shivaji safely reached Vishalgad"
+     }
+    ],
+    [
+     {
+      "hi": "फ़रवरी 1670",
+      "en": "February 1670"
+     },
+     {
+      "hi": "सिंहगढ़ (कोंढाणा)",
+      "en": "Sinhagad (Kondhana)"
+     },
+     {
+      "hi": "तानाजी मालुसरे और उदयभान (मुगल)",
+      "en": "Tanaji Malusare and Udaybhan (Mughal)"
+     },
+     {
+      "hi": "मराठा विजयी; तानाजी वीरगति को प्राप्त",
+      "en": "Marathas won; Tanaji killed"
+     }
+    ],
+    [
+     "1728",
+     {
+      "hi": "पालखेड़",
+      "en": "Palkhed"
+     },
+     {
+      "hi": "बाजीराव प्रथम और निजाम",
+      "en": "Bajirao I and the Nizam"
+     },
+     {
+      "hi": "बाजीराव विजयी",
+      "en": "Bajirao won"
+     }
+    ],
+    [
+     {
+      "hi": "दिसंबर 1737",
+      "en": "December 1737"
+     },
+     {
+      "hi": "भोपाल",
+      "en": "Bhopal"
+     },
+     {
+      "hi": "बाजीराव प्रथम और निजाम व मुगल",
+      "en": "Bajirao I, against the Nizam and Mughals"
+     },
+     {
+      "hi": "मराठा विजयी",
+      "en": "Marathas won"
+     }
+    ],
+    [
+     {
+      "hi": "14 जनवरी 1761",
+      "en": "14 January 1761"
+     },
+     {
+      "hi": "पानीपत का तृतीय",
+      "en": "Third Panipat"
+     },
+     {
+      "hi": "अहमद शाह अब्दाली और मराठे",
+      "en": "Ahmad Shah Abdali and the Marathas"
+     },
+     {
+      "hi": "अब्दाली विजयी; विश्वासराव, सदाशिवराव मारे गए",
+      "en": "Abdali won; Vishwasrao and Sadashivrao killed"
+     }
+    ],
+    [
+     "1795",
+     {
+      "hi": "खरड़ा",
+      "en": "Kharda"
+     },
+     {
+      "hi": "मराठे और निजाम",
+      "en": "Marathas and the Nizam"
+     },
+     {
+      "hi": "मराठा विजयी",
+      "en": "Marathas won"
+     }
+    ],
+    [
+     "1803",
+     {
+      "hi": "असाये",
+      "en": "Assaye"
+     },
+     {
+      "hi": "आर्थर वेलेजली और सिंधिया-भोंसले",
+      "en": "Arthur Wellesley and Scindia–Bhonsle"
+     },
+     {
+      "hi": "अंग्रेज विजयी",
+      "en": "British won"
+     }
+    ],
+    [
+     "1803",
+     {
+      "hi": "लासवाड़ी (अलवर)",
+      "en": "Laswari (Alwar)"
+     },
+     {
+      "hi": "लॉर्ड लेक और सिंधिया",
+      "en": "Lord Lake and Scindia"
+     },
+     {
+      "hi": "अंग्रेज विजयी",
+      "en": "British won"
+     }
+    ],
+    [
+     {
+      "hi": "नवंबर 1817",
+      "en": "November 1817"
+     },
+     {
+      "hi": "खड़की",
+      "en": "Khadki (Kirkee)"
+     },
+     {
+      "hi": "अंग्रेज और पेशवा बाजीराव द्वितीय",
+      "en": "British and Peshwa Baji Rao II"
+     },
+     {
+      "hi": "अंग्रेज विजयी",
+      "en": "British won"
+     }
+    ],
+    [
+     {
+      "hi": "1 जनवरी 1818",
+      "en": "1 January 1818"
+     },
+     {
+      "hi": "कोरेगाँव",
+      "en": "Koregaon"
+     },
+     {
+      "hi": "कंपनी की टुकड़ी और पेशवा की सेना",
+      "en": "A Company detachment and the Peshwa's army"
+     },
+     {
+      "hi": "पेशवा की सेना पीछे हटी",
+      "en": "The Peshwa's army withdrew"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "यूरोपीय शक्तियाँ और ब्रिटिश विस्तार",
+   "heading_en": "European powers and British expansion",
+   "columns": [
+    {
+     "hi": "तिथि",
+     "en": "Date"
+    },
+    {
+     "hi": "युद्ध",
+     "en": "Battle"
+    },
+    {
+     "hi": "पक्ष",
+     "en": "Sides"
+    },
+    {
+     "hi": "परिणाम",
+     "en": "Result"
+    }
+   ],
+   "rows": [
+    [
+     "1612",
+     {
+      "hi": "स्वाली",
+      "en": "Swally"
+     },
+     {
+      "hi": "अंग्रेज और पुर्तगाली",
+      "en": "English and Portuguese"
+     },
+     {
+      "hi": "अंग्रेज विजयी",
+      "en": "English won"
+     }
+    ],
+    [
+     "1741",
+     {
+      "hi": "कोलाचेल",
+      "en": "Colachel"
+     },
+     {
+      "hi": "त्रावणकोर (मार्तंड वर्मा) और डच",
+      "en": "Travancore (Marthanda Varma) and the Dutch"
+     },
+     {
+      "hi": "त्रावणकोर विजयी",
+      "en": "Travancore won"
+     }
+    ],
+    [
+     "1746",
+     {
+      "hi": "अड्यार (सेंट थोमे)",
+      "en": "Adyar (St Thome)"
+     },
+     {
+      "hi": "फ्रांसीसी और नवाब अनवरुद्दीन",
+      "en": "French and Nawab Anwaruddin"
+     },
+     {
+      "hi": "फ्रांसीसी विजयी",
+      "en": "French won"
+     }
+    ],
+    [
+     "1749",
+     {
+      "hi": "अंबूर",
+      "en": "Ambur"
+     },
+     {
+      "hi": "फ्रांसीसी, चंदा साहिब और अनवरुद्दीन",
+      "en": "French with Chanda Sahib, and Anwaruddin"
+     },
+     {
+      "hi": "अनवरुद्दीन मारे गए",
+      "en": "Anwaruddin killed"
+     }
+    ],
+    [
+     "1751",
+     {
+      "hi": "अर्काट का घेरा",
+      "en": "Siege of Arcot"
+     },
+     {
+      "hi": "रॉबर्ट क्लाइव और चंदा साहिब का पक्ष",
+      "en": "Robert Clive and Chanda Sahib's side"
+     },
+     {
+      "hi": "क्लाइव विजयी",
+      "en": "Clive won"
+     }
+    ],
+    [
+     {
+      "hi": "23 जून 1757",
+      "en": "23 June 1757"
+     },
+     {
+      "hi": "प्लासी",
+      "en": "Plassey"
+     },
+     {
+      "hi": "क्लाइव और सिराजुद्दौला",
+      "en": "Clive and Siraj-ud-Daulah"
+     },
+     {
+      "hi": "अंग्रेज विजयी; मीर जाफर नवाब बना",
+      "en": "British won; Mir Jafar made Nawab"
+     }
+    ],
+    [
+     "1759",
+     {
+      "hi": "बेदरा (चिनसुरा)",
+      "en": "Bedara (Chinsurah)"
+     },
+     {
+      "hi": "अंग्रेज और डच",
+      "en": "English and Dutch"
+     },
+     {
+      "hi": "अंग्रेज विजयी",
+      "en": "English won"
+     }
+    ],
+    [
+     "1760",
+     {
+      "hi": "वांडीवाश",
+      "en": "Wandiwash"
+     },
+     {
+      "hi": "आयर कूट और काउंट डी लाली",
+      "en": "Eyre Coote and Count de Lally"
+     },
+     {
+      "hi": "अंग्रेज विजयी; फ्रांसीसी पराजित",
+      "en": "British won; French defeated"
+     }
+    ],
+    [
+     {
+      "hi": "अक्टूबर 1764",
+      "en": "October 1764"
+     },
+     {
+      "hi": "बक्सर",
+      "en": "Buxar"
+     },
+     {
+      "hi": "मुनरो और मीर कासिम, शुजाउद्दौला, शाह आलम द्वितीय",
+      "en": "Munro and Mir Qasim, Shuja-ud-Daulah, Shah Alam II"
+     },
+     {
+      "hi": "अंग्रेज विजयी; 1765 में दीवानी",
+      "en": "British won; Diwani in 1765"
+     }
+    ],
+    [
+     "1767–1769",
+     {
+      "hi": "प्रथम आंग्ल-मैसूर युद्ध",
+      "en": "First Anglo-Mysore War"
+     },
+     {
+      "hi": "हैदर अली और अंग्रेज",
+      "en": "Haidar Ali and the British"
+     },
+     {
+      "hi": "मद्रास की संधि; हैदर का पलड़ा भारी",
+      "en": "Treaty of Madras; Haidar had the upper hand"
+     }
+    ],
+    [
+     "1780",
+     {
+      "hi": "पोल्लिलूर",
+      "en": "Pollilur"
+     },
+     {
+      "hi": "मैसूर (टीपू) और अंग्रेज (बेली)",
+      "en": "Mysore (Tipu) and the British (Baillie)"
+     },
+     {
+      "hi": "मैसूर विजयी",
+      "en": "Mysore won"
+     }
+    ],
+    [
+     "1781",
+     {
+      "hi": "पोर्टो नोवो",
+      "en": "Porto Novo"
+     },
+     {
+      "hi": "आयर कूट और हैदर अली",
+      "en": "Eyre Coote and Haidar Ali"
+     },
+     {
+      "hi": "अंग्रेज विजयी",
+      "en": "British won"
+     }
+    ],
+    [
+     "1790–1792",
+     {
+      "hi": "तृतीय आंग्ल-मैसूर युद्ध",
+      "en": "Third Anglo-Mysore War"
+     },
+     {
+      "hi": "कॉर्नवालिस और टीपू",
+      "en": "Cornwallis and Tipu"
+     },
+     {
+      "hi": "श्रीरंगपट्टनम की संधि; टीपू ने आधा राज्य खोया",
+      "en": "Treaty of Seringapatam; Tipu lost half his kingdom"
+     }
+    ],
+    [
+     {
+      "hi": "4 मई 1799",
+      "en": "4 May 1799"
+     },
+     {
+      "hi": "श्रीरंगपट्टनम",
+      "en": "Seringapatam"
+     },
+     {
+      "hi": "अंग्रेज और टीपू सुल्तान",
+      "en": "British and Tipu Sultan"
+     },
+     {
+      "hi": "अंग्रेज विजयी; टीपू मारे गए",
+      "en": "British won; Tipu killed"
+     }
+    ],
+    [
+     "1814–1816",
+     {
+      "hi": "आंग्ल-नेपाल युद्ध",
+      "en": "Anglo-Nepalese War"
+     },
+     {
+      "hi": "अंग्रेज और गोरखा",
+      "en": "British and the Gorkhas"
+     },
+     {
+      "hi": "सुगौली की संधि; अंग्रेज विजयी",
+      "en": "Treaty of Sugauli; British won"
+     }
+    ],
+    [
+     "1843",
+     {
+      "hi": "मियानी",
+      "en": "Miani"
+     },
+     {
+      "hi": "चार्ल्स नेपियर और सिंध के अमीर",
+      "en": "Charles Napier and the Amirs of Sindh"
+     },
+     {
+      "hi": "अंग्रेज विजयी; सिंध का विलय",
+      "en": "British won; Sindh annexed"
+     }
+    ],
+    [
+     "1845",
+     {
+      "hi": "मुदकी और फिरोजशाह",
+      "en": "Mudki and Ferozeshah"
+     },
+     {
+      "hi": "अंग्रेज और सिख",
+      "en": "British and Sikhs"
+     },
+     {
+      "hi": "अंग्रेज विजयी",
+      "en": "British won"
+     }
+    ],
+    [
+     {
+      "hi": "जनवरी 1846",
+      "en": "January 1846"
+     },
+     {
+      "hi": "अलीवाल",
+      "en": "Aliwal"
+     },
+     {
+      "hi": "अंग्रेज और सिख",
+      "en": "British and Sikhs"
+     },
+     {
+      "hi": "अंग्रेज विजयी",
+      "en": "British won"
+     }
+    ],
+    [
+     {
+      "hi": "10 फ़रवरी 1846",
+      "en": "10 February 1846"
+     },
+     {
+      "hi": "सोबरांव",
+      "en": "Sobraon"
+     },
+     {
+      "hi": "अंग्रेज और सिख",
+      "en": "British and Sikhs"
+     },
+     {
+      "hi": "अंग्रेज विजयी; लाहौर की संधि",
+      "en": "British won; Treaty of Lahore"
+     }
+    ],
+    [
+     {
+      "hi": "जनवरी 1849",
+      "en": "January 1849"
+     },
+     {
+      "hi": "चिलियांवाला",
+      "en": "Chillianwala"
+     },
+     {
+      "hi": "अंग्रेज (गफ) और सिख (शेर सिंह)",
+      "en": "British (Gough) and Sikhs (Sher Singh)"
+     },
+     {
+      "hi": "अनिर्णायक; भारी हानि",
+      "en": "Indecisive; heavy losses"
+     }
+    ],
+    [
+     {
+      "hi": "21 फ़रवरी 1849",
+      "en": "21 February 1849"
+     },
+     {
+      "hi": "गुजरात (पंजाब)",
+      "en": "Gujrat (Punjab)"
+     },
+     {
+      "hi": "अंग्रेज और सिख",
+      "en": "British and Sikhs"
+     },
+     {
+      "hi": "अंग्रेज विजयी; पंजाब का विलय",
+      "en": "British won; Punjab annexed"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "सिख शक्ति के युद्ध",
+   "heading_en": "Battles of the Sikhs",
+   "columns": [
+    {
+     "hi": "तिथि",
+     "en": "Date"
+    },
+    {
+     "hi": "युद्ध",
+     "en": "Battle"
+    },
+    {
+     "hi": "पक्ष",
+     "en": "Sides"
+    },
+    {
+     "hi": "परिणाम",
+     "en": "Result"
+    }
+   ],
+   "rows": [
+    [
+     "1634",
+     {
+      "hi": "अमृतसर",
+      "en": "Amritsar"
+     },
+     {
+      "hi": "गुरु हरगोबिंद और मुगल",
+      "en": "Guru Hargobind and the Mughals"
+     },
+     {
+      "hi": "सिख विजयी",
+      "en": "Sikhs won"
+     }
+    ],
+    [
+     "1704",
+     {
+      "hi": "चमकौर",
+      "en": "Chamkaur"
+     },
+     {
+      "hi": "गुरु गोबिंद सिंह और मुगल व पहाड़ी राजा",
+      "en": "Guru Gobind Singh against Mughals and hill chiefs"
+     },
+     {
+      "hi": "दो साहिबजादे शहीद; गुरु सुरक्षित निकले",
+      "en": "Two Sahibzadas martyred; the Guru escaped"
+     }
+    ],
+    [
+     "1710",
+     {
+      "hi": "छप्पर चिड़ी",
+      "en": "Chappar Chiri"
+     },
+     {
+      "hi": "बंदा सिंह बहादुर और वजीर खाँ",
+      "en": "Banda Singh Bahadur and Wazir Khan"
+     },
+     {
+      "hi": "सिख विजयी; सरहिंद पर अधिकार",
+      "en": "Sikhs won; took Sirhind"
+     }
+    ],
+    [
+     "1837",
+     {
+      "hi": "जमरूद",
+      "en": "Jamrud"
+     },
+     {
+      "hi": "हरि सिंह नलवा (सिख) और अफगान",
+      "en": "Hari Singh Nalwa (Sikhs) and Afghans"
+     },
+     {
+      "hi": "जमरूद बचा; नलवा वीरगति को प्राप्त",
+      "en": "Jamrud held; Nalwa killed"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "स्वतंत्र भारत के युद्ध",
+   "heading_en": "Wars of independent India",
+   "columns": [
+    {
+     "hi": "तिथि",
+     "en": "Date"
+    },
+    {
+     "hi": "युद्ध",
+     "en": "Battle"
+    },
+    {
+     "hi": "पक्ष",
+     "en": "Sides"
+    },
+    {
+     "hi": "परिणाम",
+     "en": "Result"
+    }
+   ],
+   "rows": [
+    [
+     "1947–48",
+     {
+      "hi": "प्रथम भारत-पाक युद्ध",
+      "en": "First India–Pakistan War"
+     },
+     {
+      "hi": "भारत और पाकिस्तान",
+      "en": "India and Pakistan"
+     },
+     {
+      "hi": "1 जनवरी 1949 से युद्धविराम",
+      "en": "Ceasefire from 1 January 1949"
+     }
+    ],
+    [
+     {
+      "hi": "दिसंबर 1961",
+      "en": "December 1961"
+     },
+     {
+      "hi": "ऑपरेशन विजय (गोवा)",
+      "en": "Operation Vijay (Goa)"
+     },
+     {
+      "hi": "भारत और पुर्तगाल",
+      "en": "India and Portugal"
+     },
+     {
+      "hi": "भारत विजयी; गोवा मुक्त",
+      "en": "India won; Goa liberated"
+     }
+    ],
+    [
+     "1962",
+     {
+      "hi": "भारत-चीन युद्ध",
+      "en": "India–China War"
+     },
+     {
+      "hi": "भारत और चीन",
+      "en": "India and China"
+     },
+     {
+      "hi": "चीन हावी; एकतरफा युद्धविराम",
+      "en": "China prevailed; unilateral ceasefire"
+     }
+    ],
+    [
+     {
+      "hi": "सितंबर 1965",
+      "en": "September 1965"
+     },
+     {
+      "hi": "असल उत्तर",
+      "en": "Asal Uttar"
+     },
+     {
+      "hi": "भारत और पाकिस्तान",
+      "en": "India and Pakistan"
+     },
+     {
+      "hi": "भारत विजयी; बड़ा टैंक युद्ध",
+      "en": "India won; major tank battle"
+     }
+    ],
+    [
+     "1965",
+     {
+      "hi": "द्वितीय भारत-पाक युद्ध",
+      "en": "Second India–Pakistan War"
+     },
+     {
+      "hi": "भारत और पाकिस्तान",
+      "en": "India and Pakistan"
+     },
+     {
+      "hi": "युद्धविराम; जनवरी 1966 में ताशकंद समझौता",
+      "en": "Ceasefire; Tashkent Agreement, January 1966"
+     }
+    ],
+    [
+     {
+      "hi": "दिसंबर 1971",
+      "en": "December 1971"
+     },
+     {
+      "hi": "लोंगेवाला (जैसलमेर)",
+      "en": "Longewala (Jaisalmer)"
+     },
+     {
+      "hi": "भारत और पाकिस्तान",
+      "en": "India and Pakistan"
+     },
+     {
+      "hi": "भारत विजयी; मेजर कुलदीप सिंह चांदपुरी",
+      "en": "India won; Major Kuldip Singh Chandpuri"
+     }
+    ],
+    [
+     {
+      "hi": "दिसंबर 1971",
+      "en": "December 1971"
+     },
+     {
+      "hi": "बसंतर",
+      "en": "Basantar"
+     },
+     {
+      "hi": "भारत और पाकिस्तान",
+      "en": "India and Pakistan"
+     },
+     {
+      "hi": "भारत विजयी; अरुण खेत्रपाल परमवीर चक्र",
+      "en": "India won; Arun Khetarpal awarded Param Vir Chakra"
+     }
+    ],
+    [
+     {
+      "hi": "3–16 दिसंबर 1971",
+      "en": "3–16 December 1971"
+     },
+     {
+      "hi": "तृतीय भारत-पाक युद्ध",
+      "en": "Third India–Pakistan War"
+     },
+     {
+      "hi": "भारत और पाकिस्तान",
+      "en": "India and Pakistan"
+     },
+     {
+      "hi": "भारत विजयी; बांग्लादेश बना",
+      "en": "India won; Bangladesh created"
+     }
+    ],
+    [
+     {
+      "hi": "मई–जुलाई 1999",
+      "en": "May–July 1999"
+     },
+     {
+      "hi": "कारगिल (ऑपरेशन विजय)",
+      "en": "Kargil (Operation Vijay)"
+     },
+     {
+      "hi": "भारत और पाकिस्तान",
+      "en": "India and Pakistan"
+     },
+     {
+      "hi": "भारत विजयी; 26 जुलाई कारगिल विजय दिवस",
+      "en": "India won; 26 July is Kargil Vijay Diwas"
+     }
+    ]
+   ]
+  }
+ ],
+ "tips": [
+  {
+   "hi": "पानीपत: 1526 बाबर बनाम लोदी, 1556 अकबर बनाम हेमू, 1761 अब्दाली बनाम मराठे।",
+   "en": "Panipat: 1526 Babur v. Lodi, 1556 Akbar v. Hemu, 1761 Abdali v. Marathas."
+  },
+  {
+   "hi": "हल्दीघाटी के परिणाम पर मतभेद है; परीक्षा में आधिकारिक पाठ्यपुस्तक का पक्ष देखें। दिवेर (1582) में प्रताप की विजय मानी जाती है।",
+   "en": "The result of Haldighati is debated; follow your board's textbook. Dewair (1582) is accepted as Pratap's victory."
+  },
+  {
+   "hi": "प्लासी ने अंग्रेजों को बंगाल में पाँव दिए, पर बक्सर (1764) ने वास्तविक राजनीतिक सत्ता दी।",
+   "en": "Plassey gave the British a foothold in Bengal, but Buxar (1764) gave them real political power."
+  },
+  {
+   "hi": "कोलाचेल (1741) में एक भारतीय राज्य ने डच शक्ति को निर्णायक रूप से हराया।",
+   "en": "At Colachel (1741) an Indian state decisively defeated the Dutch."
+  },
+  {
+   "hi": "\"ऑपरेशन विजय\" नाम दो बार प्रयुक्त हुआ: गोवा (1961) और कारगिल (1999)।",
+   "en": "The name Operation Vijay was used twice: Goa (1961) and Kargil (1999)."
+  }
+ ],
+ "sources": [
+  "NCERT History textbooks",
+  "Satish Chandra, Medieval India",
+  "Encyclopaedia Britannica",
+  "Ministry of Defence, Government of India"
+ ]
+}

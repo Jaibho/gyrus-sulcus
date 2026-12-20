@@ -1,0 +1,1127 @@
+{
+ "id": "congress-sessions",
+ "subject": "history",
+ "title_hi": "भारतीय राष्ट्रीय कांग्रेस के अधिवेशन (1885–1950)",
+ "title_en": "Sessions of the Indian National Congress (1885–1950)",
+ "summary_hi": "60 अधिवेशन: वर्ष, स्थान, अध्यक्ष और महत्व, साथ में प्रमुख \"प्रथम\"",
+ "summary_en": "60 sessions with year, place, president and significance, plus key firsts",
+ "as_of": "December 2026",
+ "sections": [
+  {
+   "heading_hi": "अधिवेशन 1885–1950",
+   "heading_en": "Sessions 1885–1950",
+   "columns": [
+    {
+     "hi": "वर्ष",
+     "en": "Year"
+    },
+    {
+     "hi": "स्थान",
+     "en": "Place"
+    },
+    {
+     "hi": "अध्यक्ष",
+     "en": "President"
+    },
+    {
+     "hi": "महत्व",
+     "en": "Significance"
+    }
+   ],
+   "rows": [
+    [
+     "1885",
+     {
+      "hi": "बंबई",
+      "en": "Bombay"
+     },
+     {
+      "hi": "व्योमेश चंद्र बनर्जी",
+      "en": "W.C. Bonnerjee"
+     },
+     {
+      "hi": "पहला अधिवेशन; 72 प्रतिनिधि",
+      "en": "First session; 72 delegates"
+     }
+    ],
+    [
+     "1886",
+     {
+      "hi": "कलकत्ता",
+      "en": "Calcutta"
+     },
+     {
+      "hi": "दादाभाई नौरोजी",
+      "en": "Dadabhai Naoroji"
+     },
+     {
+      "hi": "नेशनल कॉन्फ्रेंस का कांग्रेस में विलय",
+      "en": "National Conference merged into Congress"
+     }
+    ],
+    [
+     "1887",
+     {
+      "hi": "मद्रास",
+      "en": "Madras"
+     },
+     {
+      "hi": "बदरुद्दीन तैयबजी",
+      "en": "Badruddin Tyabji"
+     },
+     {
+      "hi": "पहले मुस्लिम अध्यक्ष",
+      "en": "First Muslim president"
+     }
+    ],
+    [
+     "1888",
+     {
+      "hi": "इलाहाबाद",
+      "en": "Allahabad"
+     },
+     {
+      "hi": "जॉर्ज यूल",
+      "en": "George Yule"
+     },
+     {
+      "hi": "पहले यूरोपीय अध्यक्ष",
+      "en": "First European president"
+     }
+    ],
+    [
+     "1889",
+     {
+      "hi": "बंबई",
+      "en": "Bombay"
+     },
+     {
+      "hi": "विलियम वेडरबर्न",
+      "en": "William Wedderburn"
+     },
+     {
+      "hi": "ब्रिटिश सांसद चार्ल्स ब्रैडलॉ उपस्थित",
+      "en": "British MP Charles Bradlaugh attended"
+     }
+    ],
+    [
+     "1890",
+     {
+      "hi": "कलकत्ता",
+      "en": "Calcutta"
+     },
+     {
+      "hi": "फिरोजशाह मेहता",
+      "en": "Pherozeshah Mehta"
+     },
+     {
+      "hi": "कादंबिनी गांगुली ने मंच से संबोधित किया",
+      "en": "Kadambini Ganguly addressed the session"
+     }
+    ],
+    [
+     "1891",
+     {
+      "hi": "नागपुर",
+      "en": "Nagpur"
+     },
+     {
+      "hi": "पी. आनंद चार्लू",
+      "en": "P. Ananda Charlu"
+     },
+     {
+      "hi": "नागपुर में पहला अधिवेशन",
+      "en": "First session held at Nagpur"
+     }
+    ],
+    [
+     "1892",
+     {
+      "hi": "इलाहाबाद",
+      "en": "Allahabad"
+     },
+     {
+      "hi": "व्योमेश चंद्र बनर्जी",
+      "en": "W.C. Bonnerjee"
+     },
+     {
+      "hi": "बनर्जी दूसरी बार अध्यक्ष",
+      "en": "Bonnerjee president a second time"
+     }
+    ],
+    [
+     "1893",
+     {
+      "hi": "लाहौर",
+      "en": "Lahore"
+     },
+     {
+      "hi": "दादाभाई नौरोजी",
+      "en": "Dadabhai Naoroji"
+     },
+     {
+      "hi": "नौरोजी दूसरी बार; तब ब्रिटिश सांसद",
+      "en": "Naoroji's second time; then a British MP"
+     }
+    ],
+    [
+     "1894",
+     {
+      "hi": "मद्रास",
+      "en": "Madras"
+     },
+     {
+      "hi": "अल्फ्रेड वेब",
+      "en": "Alfred Webb"
+     },
+     {
+      "hi": "आयरिश सांसद अध्यक्ष",
+      "en": "An Irish MP presided"
+     }
+    ],
+    [
+     "1895",
+     {
+      "hi": "पूना",
+      "en": "Poona"
+     },
+     {
+      "hi": "सुरेंद्रनाथ बनर्जी",
+      "en": "Surendranath Banerjea"
+     },
+     {
+      "hi": "बनर्जी पहली बार अध्यक्ष",
+      "en": "Banerjea president for the first time"
+     }
+    ],
+    [
+     "1896",
+     {
+      "hi": "कलकत्ता",
+      "en": "Calcutta"
+     },
+     {
+      "hi": "रहीमतुल्ला सयानी",
+      "en": "Rahimtulla M. Sayani"
+     },
+     {
+      "hi": "वंदे मातरम् पहली बार गाया (रवींद्रनाथ टैगोर)",
+      "en": "Vande Mataram first sung (Rabindranath Tagore)"
+     }
+    ],
+    [
+     "1897",
+     {
+      "hi": "अमरावती",
+      "en": "Amraoti"
+     },
+     {
+      "hi": "सी. शंकरन नायर",
+      "en": "C. Sankaran Nair"
+     },
+     {
+      "hi": "केरल से एकमात्र अध्यक्ष (इस काल में)",
+      "en": "Only president from Kerala in this period"
+     }
+    ],
+    [
+     "1898",
+     {
+      "hi": "मद्रास",
+      "en": "Madras"
+     },
+     {
+      "hi": "आनंद मोहन बोस",
+      "en": "Ananda Mohan Bose"
+     },
+     {
+      "hi": "इंडियन एसोसिएशन के सह-संस्थापक अध्यक्ष",
+      "en": "Co-founder of the Indian Association presided"
+     }
+    ],
+    [
+     "1899",
+     {
+      "hi": "लखनऊ",
+      "en": "Lucknow"
+     },
+     {
+      "hi": "रमेश चंद्र दत्त",
+      "en": "Romesh Chunder Dutt"
+     },
+     {
+      "hi": "भू-राजस्व स्थायी करने की माँग",
+      "en": "Demanded permanent fixing of land revenue"
+     }
+    ],
+    [
+     "1900",
+     {
+      "hi": "लाहौर",
+      "en": "Lahore"
+     },
+     {
+      "hi": "एन.जी. चंदावरकर",
+      "en": "N.G. Chandavarkar"
+     },
+     {
+      "hi": "प्रार्थना समाज के नेता अध्यक्ष",
+      "en": "A Prarthana Samaj leader presided"
+     }
+    ],
+    [
+     "1901",
+     {
+      "hi": "कलकत्ता",
+      "en": "Calcutta"
+     },
+     {
+      "hi": "दिनशा वाचा",
+      "en": "Dinshaw E. Wacha"
+     },
+     {
+      "hi": "गांधीजी ने दक्षिण अफ्रीका पर प्रस्ताव रखा",
+      "en": "Gandhi moved a resolution on South Africa"
+     }
+    ],
+    [
+     "1902",
+     {
+      "hi": "अहमदाबाद",
+      "en": "Ahmedabad"
+     },
+     {
+      "hi": "सुरेंद्रनाथ बनर्जी",
+      "en": "Surendranath Banerjea"
+     },
+     {
+      "hi": "बनर्जी दूसरी बार अध्यक्ष",
+      "en": "Banerjea president a second time"
+     }
+    ],
+    [
+     "1903",
+     {
+      "hi": "मद्रास",
+      "en": "Madras"
+     },
+     {
+      "hi": "लालमोहन घोष",
+      "en": "Lalmohan Ghosh"
+     },
+     {
+      "hi": "ब्रिटिश संसद का चुनाव लड़ने वाले पहले भारतीय",
+      "en": "First Indian to contest for the British Parliament"
+     }
+    ],
+    [
+     "1904",
+     {
+      "hi": "बंबई",
+      "en": "Bombay"
+     },
+     {
+      "hi": "हेनरी कॉटन",
+      "en": "Henry Cotton"
+     },
+     {
+      "hi": "बंगाल विभाजन के प्रस्ताव का विरोध",
+      "en": "Opposed the proposed partition of Bengal"
+     }
+    ],
+    [
+     "1905",
+     {
+      "hi": "बनारस",
+      "en": "Banaras"
+     },
+     {
+      "hi": "गोपाल कृष्ण गोखले",
+      "en": "Gopal Krishna Gokhale"
+     },
+     {
+      "hi": "बंगाल विभाजन की निंदा; स्वदेशी का समर्थन",
+      "en": "Condemned the partition; backed Swadeshi"
+     }
+    ],
+    [
+     "1906",
+     {
+      "hi": "कलकत्ता",
+      "en": "Calcutta"
+     },
+     {
+      "hi": "दादाभाई नौरोजी",
+      "en": "Dadabhai Naoroji"
+     },
+     {
+      "hi": "\"स्वराज\" लक्ष्य; स्वदेशी, बहिष्कार, राष्ट्रीय शिक्षा",
+      "en": "Swaraj as goal; Swadeshi, boycott, national education"
+     }
+    ],
+    [
+     "1907",
+     {
+      "hi": "सूरत",
+      "en": "Surat"
+     },
+     {
+      "hi": "रासबिहारी घोष",
+      "en": "Rash Behari Ghosh"
+     },
+     {
+      "hi": "नरम-गरम दल में विभाजन; अधिवेशन भंग",
+      "en": "Moderate–Extremist split; session broke up"
+     }
+    ],
+    [
+     "1908",
+     {
+      "hi": "मद्रास",
+      "en": "Madras"
+     },
+     {
+      "hi": "रासबिहारी घोष",
+      "en": "Rash Behari Ghosh"
+     },
+     {
+      "hi": "कांग्रेस का संविधान अपनाया गया",
+      "en": "Congress constitution adopted"
+     }
+    ],
+    [
+     "1909",
+     {
+      "hi": "लाहौर",
+      "en": "Lahore"
+     },
+     {
+      "hi": "मदन मोहन मालवीय",
+      "en": "Madan Mohan Malaviya"
+     },
+     {
+      "hi": "धर्म-आधारित पृथक निर्वाचन का विरोध",
+      "en": "Opposed separate electorates based on religion"
+     }
+    ],
+    [
+     "1910",
+     {
+      "hi": "इलाहाबाद",
+      "en": "Allahabad"
+     },
+     {
+      "hi": "विलियम वेडरबर्न",
+      "en": "William Wedderburn"
+     },
+     {
+      "hi": "वेडरबर्न दूसरी बार अध्यक्ष",
+      "en": "Wedderburn president a second time"
+     }
+    ],
+    [
+     "1911",
+     {
+      "hi": "कलकत्ता",
+      "en": "Calcutta"
+     },
+     {
+      "hi": "बिशन नारायण दर",
+      "en": "Bishan Narayan Dar"
+     },
+     {
+      "hi": "जन गण मन पहली बार गाया (27 दिसंबर)",
+      "en": "Jana Gana Mana first sung (27 December)"
+     }
+    ],
+    [
+     "1912",
+     {
+      "hi": "बांकीपुर (पटना)",
+      "en": "Bankipore (Patna)"
+     },
+     {
+      "hi": "आर.एन. मुधोलकर",
+      "en": "R.N. Mudholkar"
+     },
+     {
+      "hi": "ह्यूम (निधन जुलाई 1912) को श्रद्धांजलि",
+      "en": "Tribute to Hume, who died in July 1912"
+     }
+    ],
+    [
+     "1913",
+     {
+      "hi": "कराची",
+      "en": "Karachi"
+     },
+     {
+      "hi": "नवाब सैयद मुहम्मद बहादुर",
+      "en": "Nawab Syed Muhammad Bahadur"
+     },
+     {
+      "hi": "लीग के स्वशासन के लक्ष्य का स्वागत",
+      "en": "Welcomed the League's goal of self-government"
+     }
+    ],
+    [
+     "1914",
+     {
+      "hi": "मद्रास",
+      "en": "Madras"
+     },
+     {
+      "hi": "भूपेंद्रनाथ बसु",
+      "en": "Bhupendra Nath Basu"
+     },
+     {
+      "hi": "प्रथम विश्व युद्ध के दौरान पहला अधिवेशन",
+      "en": "First session during the First World War"
+     }
+    ],
+    [
+     "1915",
+     {
+      "hi": "बंबई",
+      "en": "Bombay"
+     },
+     {
+      "hi": "सत्येंद्र प्रसन्न सिन्हा",
+      "en": "S.P. Sinha"
+     },
+     {
+      "hi": "संविधान बदला; गरम दल की वापसी का मार्ग",
+      "en": "Rules changed to let Extremists return"
+     }
+    ],
+    [
+     "1916",
+     {
+      "hi": "लखनऊ",
+      "en": "Lucknow"
+     },
+     {
+      "hi": "अंबिका चरण मजूमदार",
+      "en": "Ambica Charan Mazumdar"
+     },
+     {
+      "hi": "नरम-गरम दल एक; लीग से लखनऊ समझौता",
+      "en": "Reunion of the two wings; Lucknow Pact with League"
+     }
+    ],
+    [
+     "1917",
+     {
+      "hi": "कलकत्ता",
+      "en": "Calcutta"
+     },
+     {
+      "hi": "एनी बेसेंट",
+      "en": "Annie Besant"
+     },
+     {
+      "hi": "पहली महिला अध्यक्ष",
+      "en": "First woman president"
+     }
+    ],
+    [
+     "1918",
+     {
+      "hi": "बंबई (विशेष)",
+      "en": "Bombay (special)"
+     },
+     {
+      "hi": "सैयद हसन इमाम",
+      "en": "Syed Hasan Imam"
+     },
+     {
+      "hi": "मांटेग्यू-चेम्सफोर्ड योजना पर विचार",
+      "en": "Considered the Montagu–Chelmsford scheme"
+     }
+    ],
+    [
+     "1918",
+     {
+      "hi": "दिल्ली",
+      "en": "Delhi"
+     },
+     {
+      "hi": "मदन मोहन मालवीय",
+      "en": "Madan Mohan Malaviya"
+     },
+     {
+      "hi": "आत्मनिर्णय के अधिकार की माँग",
+      "en": "Demanded the right of self-determination"
+     }
+    ],
+    [
+     "1919",
+     {
+      "hi": "अमृतसर",
+      "en": "Amritsar"
+     },
+     {
+      "hi": "मोतीलाल नेहरू",
+      "en": "Motilal Nehru"
+     },
+     {
+      "hi": "जलियांवाला बाग की निंदा; खिलाफत का समर्थन",
+      "en": "Condemned Jallianwala Bagh; supported Khilafat"
+     }
+    ],
+    [
+     "1920",
+     {
+      "hi": "कलकत्ता (विशेष)",
+      "en": "Calcutta (special)"
+     },
+     {
+      "hi": "लाला लाजपत राय",
+      "en": "Lala Lajpat Rai"
+     },
+     {
+      "hi": "असहयोग प्रस्ताव पारित",
+      "en": "Non-Cooperation resolution passed"
+     }
+    ],
+    [
+     "1920",
+     {
+      "hi": "नागपुर",
+      "en": "Nagpur"
+     },
+     {
+      "hi": "सी. विजयराघवाचार्य",
+      "en": "C. Vijayaraghavachariar"
+     },
+     {
+      "hi": "असहयोग की पुष्टि; भाषायी प्रांतीय समितियाँ",
+      "en": "Non-Cooperation confirmed; linguistic provincial committees"
+     }
+    ],
+    [
+     "1921",
+     {
+      "hi": "अहमदाबाद",
+      "en": "Ahmedabad"
+     },
+     {
+      "hi": "हकीम अजमल खाँ (कार्यवाहक)",
+      "en": "Hakim Ajmal Khan (acting)"
+     },
+     {
+      "hi": "निर्वाचित अध्यक्ष सी.आर. दास जेल में",
+      "en": "President-elect C.R. Das was in jail"
+     }
+    ],
+    [
+     "1922",
+     {
+      "hi": "गया",
+      "en": "Gaya"
+     },
+     {
+      "hi": "चित्तरंजन दास",
+      "en": "C.R. Das"
+     },
+     {
+      "hi": "परिषद-प्रवेश अस्वीकृत; आगे स्वराज पार्टी बनी",
+      "en": "Council entry rejected; Swaraj Party followed"
+     }
+    ],
+    [
+     "1923",
+     {
+      "hi": "दिल्ली (विशेष)",
+      "en": "Delhi (special)"
+     },
+     {
+      "hi": "अबुल कलाम आजाद",
+      "en": "Abul Kalam Azad"
+     },
+     {
+      "hi": "सबसे युवा अध्यक्ष; परिषद-प्रवेश की अनुमति",
+      "en": "Youngest president; council entry permitted"
+     }
+    ],
+    [
+     "1923",
+     {
+      "hi": "काकीनाडा",
+      "en": "Kakinada"
+     },
+     {
+      "hi": "मौलाना मोहम्मद अली",
+      "en": "Maulana Mohammad Ali"
+     },
+     {
+      "hi": "परिषद-प्रवेश पर दोनों पक्षों में समझौता",
+      "en": "Compromise between the two sides on council entry"
+     }
+    ],
+    [
+     "1924",
+     {
+      "hi": "बेलगाँव",
+      "en": "Belgaum"
+     },
+     {
+      "hi": "महात्मा गांधी",
+      "en": "Mahatma Gandhi"
+     },
+     {
+      "hi": "गांधीजी की अध्यक्षता वाला एकमात्र अधिवेशन",
+      "en": "Only session presided over by Gandhi"
+     }
+    ],
+    [
+     "1925",
+     {
+      "hi": "कानपुर",
+      "en": "Kanpur"
+     },
+     {
+      "hi": "सरोजिनी नायडू",
+      "en": "Sarojini Naidu"
+     },
+     {
+      "hi": "पहली भारतीय महिला अध्यक्ष",
+      "en": "First Indian woman president"
+     }
+    ],
+    [
+     "1926",
+     {
+      "hi": "गुवाहाटी",
+      "en": "Guwahati"
+     },
+     {
+      "hi": "एस. श्रीनिवास अयंगर",
+      "en": "S. Srinivasa Iyengar"
+     },
+     {
+      "hi": "सदस्यों के लिए खादी अनिवार्य",
+      "en": "Khadi made compulsory for members"
+     }
+    ],
+    [
+     "1927",
+     {
+      "hi": "मद्रास",
+      "en": "Madras"
+     },
+     {
+      "hi": "डॉ. एम.ए. अंसारी",
+      "en": "Dr M.A. Ansari"
+     },
+     {
+      "hi": "साइमन कमीशन का बहिष्कार; स्वतंत्रता प्रस्ताव",
+      "en": "Simon Commission boycott; independence resolution"
+     }
+    ],
+    [
+     "1928",
+     {
+      "hi": "कलकत्ता",
+      "en": "Calcutta"
+     },
+     {
+      "hi": "मोतीलाल नेहरू",
+      "en": "Motilal Nehru"
+     },
+     {
+      "hi": "डोमिनियन दर्जे हेतु एक वर्ष की चेतावनी",
+      "en": "One-year ultimatum for Dominion Status"
+     }
+    ],
+    [
+     "1929",
+     {
+      "hi": "लाहौर",
+      "en": "Lahore"
+     },
+     {
+      "hi": "जवाहरलाल नेहरू",
+      "en": "Jawaharlal Nehru"
+     },
+     {
+      "hi": "पूर्ण स्वराज; सविनय अवज्ञा की अनुमति",
+      "en": "Purna Swaraj; Civil Disobedience authorised"
+     }
+    ],
+    [
+     "1931",
+     {
+      "hi": "कराची",
+      "en": "Karachi"
+     },
+     {
+      "hi": "वल्लभभाई पटेल",
+      "en": "Vallabhbhai Patel"
+     },
+     {
+      "hi": "मौलिक अधिकार और आर्थिक नीति प्रस्ताव",
+      "en": "Resolution on Fundamental Rights and economic policy"
+     }
+    ],
+    [
+     "1932",
+     {
+      "hi": "दिल्ली",
+      "en": "Delhi"
+     },
+     {
+      "hi": "सेठ रणछोड़लाल अमृतलाल",
+      "en": "Seth Ranchhodlal Amritlal"
+     },
+     {
+      "hi": "प्रतिबंध में हुआ; मनोनीत अध्यक्ष मालवीय गिरफ्तार",
+      "en": "Held under a ban; president-elect Malaviya arrested"
+     }
+    ],
+    [
+     "1933",
+     {
+      "hi": "कलकत्ता",
+      "en": "Calcutta"
+     },
+     {
+      "hi": "नेली सेनगुप्ता",
+      "en": "Nellie Sengupta"
+     },
+     {
+      "hi": "प्रतिबंध में हुआ; तीसरी महिला अध्यक्ष",
+      "en": "Held under a ban; third woman president"
+     }
+    ],
+    [
+     "1934",
+     {
+      "hi": "बंबई",
+      "en": "Bombay"
+     },
+     {
+      "hi": "राजेंद्र प्रसाद",
+      "en": "Rajendra Prasad"
+     },
+     {
+      "hi": "कांग्रेस के संविधान में संशोधन; गांधीजी अलग हुए",
+      "en": "Congress constitution revised; Gandhi withdrew"
+     }
+    ],
+    [
+     {
+      "hi": "अप्रैल 1936",
+      "en": "April 1936"
+     },
+     {
+      "hi": "लखनऊ",
+      "en": "Lucknow"
+     },
+     {
+      "hi": "जवाहरलाल नेहरू",
+      "en": "Jawaharlal Nehru"
+     },
+     {
+      "hi": "अध्यक्षीय भाषण में समाजवाद पर बल",
+      "en": "Presidential address stressed socialism"
+     }
+    ],
+    [
+     {
+      "hi": "दिसंबर 1936",
+      "en": "December 1936"
+     },
+     {
+      "hi": "फैजपुर",
+      "en": "Faizpur"
+     },
+     {
+      "hi": "जवाहरलाल नेहरू",
+      "en": "Jawaharlal Nehru"
+     },
+     {
+      "hi": "गाँव में पहला अधिवेशन; कृषि कार्यक्रम",
+      "en": "First session in a village; agrarian programme"
+     }
+    ],
+    [
+     "1938",
+     {
+      "hi": "हरिपुरा",
+      "en": "Haripura"
+     },
+     {
+      "hi": "सुभाष चंद्र बोस",
+      "en": "Subhas Chandra Bose"
+     },
+     {
+      "hi": "रियासतें पूर्ण स्वराज में शामिल",
+      "en": "Purna Swaraj to cover princely states"
+     }
+    ],
+    [
+     "1939",
+     {
+      "hi": "त्रिपुरी",
+      "en": "Tripuri"
+     },
+     {
+      "hi": "सुभाष चंद्र बोस",
+      "en": "Subhas Chandra Bose"
+     },
+     {
+      "hi": "पट्टाभि को हराया; बाद में त्यागपत्र",
+      "en": "Defeated Pattabhi; later resigned"
+     }
+    ],
+    [
+     "1940",
+     {
+      "hi": "रामगढ़",
+      "en": "Ramgarh"
+     },
+     {
+      "hi": "अबुल कलाम आजाद",
+      "en": "Abul Kalam Azad"
+     },
+     {
+      "hi": "पूर्ण स्वतंत्रता की माँग; 1946 तक अध्यक्ष",
+      "en": "Demanded complete independence; president until 1946"
+     }
+    ],
+    [
+     {
+      "hi": "नवंबर 1946",
+      "en": "November 1946"
+     },
+     {
+      "hi": "मेरठ",
+      "en": "Meerut"
+     },
+     {
+      "hi": "जे.बी. कृपलानी",
+      "en": "J.B. Kripalani"
+     },
+     {
+      "hi": "स्वतंत्रता से पहले का अंतिम अधिवेशन",
+      "en": "Last session before independence"
+     }
+    ],
+    [
+     {
+      "hi": "दिसंबर 1948",
+      "en": "December 1948"
+     },
+     {
+      "hi": "जयपुर",
+      "en": "Jaipur"
+     },
+     {
+      "hi": "पट्टाभि सीतारमैया",
+      "en": "Pattabhi Sitaramayya"
+     },
+     {
+      "hi": "स्वतंत्रता के बाद पहला अधिवेशन",
+      "en": "First session after independence"
+     }
+    ],
+    [
+     "1950",
+     {
+      "hi": "नासिक",
+      "en": "Nashik"
+     },
+     {
+      "hi": "पुरुषोत्तम दास टंडन",
+      "en": "Purushottam Das Tandon"
+     },
+     {
+      "hi": "टंडन ने 1951 में त्यागपत्र दिया",
+      "en": "Tandon resigned in 1951"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "प्रमुख \"प्रथम\" और विशेष तथ्य",
+   "heading_en": "Firsts and special facts",
+   "columns": [
+    {
+     "hi": "विषय",
+     "en": "Point"
+    },
+    {
+     "hi": "उत्तर",
+     "en": "Answer"
+    },
+    {
+     "hi": "वर्ष",
+     "en": "Year"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "संस्थापक",
+      "en": "Founder"
+     },
+     {
+      "hi": "ए.ओ. ह्यूम",
+      "en": "A.O. Hume"
+     },
+     "1885"
+    ],
+    [
+     {
+      "hi": "पहला अधिवेशन स्थल",
+      "en": "Venue of the first session"
+     },
+     {
+      "hi": "गोकुलदास तेजपाल संस्कृत कॉलेज, बंबई",
+      "en": "Gokuldas Tejpal Sanskrit College, Bombay"
+     },
+     "1885"
+    ],
+    [
+     {
+      "hi": "प्रथम अध्यक्ष",
+      "en": "First president"
+     },
+     {
+      "hi": "व्योमेश चंद्र बनर्जी",
+      "en": "W.C. Bonnerjee"
+     },
+     "1885"
+    ],
+    [
+     {
+      "hi": "स्थापना के समय वायसराय",
+      "en": "Viceroy at the foundation"
+     },
+     {
+      "hi": "लॉर्ड डफरिन",
+      "en": "Lord Dufferin"
+     },
+     "1885"
+    ],
+    [
+     {
+      "hi": "प्रथम मुस्लिम अध्यक्ष",
+      "en": "First Muslim president"
+     },
+     {
+      "hi": "बदरुद्दीन तैयबजी",
+      "en": "Badruddin Tyabji"
+     },
+     "1887"
+    ],
+    [
+     {
+      "hi": "प्रथम यूरोपीय अध्यक्ष",
+      "en": "First European president"
+     },
+     {
+      "hi": "जॉर्ज यूल",
+      "en": "George Yule"
+     },
+     "1888"
+    ],
+    [
+     {
+      "hi": "प्रथम महिला अध्यक्ष",
+      "en": "First woman president"
+     },
+     {
+      "hi": "एनी बेसेंट",
+      "en": "Annie Besant"
+     },
+     "1917"
+    ],
+    [
+     {
+      "hi": "प्रथम भारतीय महिला अध्यक्ष",
+      "en": "First Indian woman president"
+     },
+     {
+      "hi": "सरोजिनी नायडू",
+      "en": "Sarojini Naidu"
+     },
+     "1925"
+    ],
+    [
+     {
+      "hi": "सबसे युवा अध्यक्ष",
+      "en": "Youngest president"
+     },
+     {
+      "hi": "अबुल कलाम आजाद (35 वर्ष)",
+      "en": "Abul Kalam Azad (aged 35)"
+     },
+     "1923"
+    ],
+    [
+     {
+      "hi": "गाँव में पहला अधिवेशन",
+      "en": "First session in a village"
+     },
+     {
+      "hi": "फैजपुर, महाराष्ट्र",
+      "en": "Faizpur, Maharashtra"
+     },
+     "1936"
+    ],
+    [
+     {
+      "hi": "स्वतंत्रता के समय अध्यक्ष",
+      "en": "President at independence"
+     },
+     {
+      "hi": "जे.बी. कृपलानी",
+      "en": "J.B. Kripalani"
+     },
+     "1947"
+    ],
+    [
+     {
+      "hi": "तीन बार अध्यक्ष (नौरोजी)",
+      "en": "President three times (Naoroji)"
+     },
+     {
+      "hi": "कलकत्ता, लाहौर, कलकत्ता",
+      "en": "Calcutta, Lahore, Calcutta"
+     },
+     "1886, 1893, 1906"
+    ]
+   ]
+  }
+ ],
+ "tips": [
+  {
+   "hi": "1930, 1935, 1937, 1941–45, 1947 और 1949 में कोई अधिवेशन नहीं हुआ।",
+   "en": "No session was held in 1930, 1935, 1937, 1941–45, 1947 or 1949."
+  },
+  {
+   "hi": "वंदे मातरम् 1896 और जन गण मन 1911: दोनों पहली बार कलकत्ता अधिवेशन में गाए गए।",
+   "en": "Vande Mataram (1896) and Jana Gana Mana (1911) were both first sung at Calcutta sessions."
+  },
+  {
+   "hi": "1920 में असहयोग का प्रस्ताव कलकत्ता (विशेष) में पारित और नागपुर में पुष्ट हुआ।",
+   "en": "In 1920 the Non-Cooperation resolution was passed at Calcutta (special) and confirmed at Nagpur."
+  },
+  {
+   "hi": "पूर्ण स्वराज = लाहौर 1929; मौलिक अधिकार प्रस्ताव = कराची 1931।",
+   "en": "Purna Swaraj = Lahore 1929; Fundamental Rights resolution = Karachi 1931."
+  },
+  {
+   "hi": "1939 में बोस के त्यागपत्र के बाद राजेंद्र प्रसाद अध्यक्ष बने; त्रिपुरी अधिवेशन के अध्यक्ष बोस ही थे।",
+   "en": "Rajendra Prasad became president after Bose resigned in 1939, but Bose was the president of the Tripuri session."
+  }
+ ],
+ "sources": [
+  "Indian National Congress",
+  "NCERT History textbooks",
+  "Bipan Chandra, India's Struggle for Independence",
+  "B. Pattabhi Sitaramayya, History of the Indian National Congress"
+ ]
+}

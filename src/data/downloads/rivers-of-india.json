@@ -1,0 +1,2104 @@
+{
+ "id": "rivers-of-india",
+ "title_hi": "भारत की 48 प्रमुख नदियाँ एवं 52 प्रमुख बांध",
+ "title_en": "48 Major Rivers and 52 Major Dams of India",
+ "subject": "geography",
+ "summary_hi": "नदियों का उद्गम, मुहाना, सहायक नदियाँ तथा प्रमुख बांध और उनकी नदियाँ",
+ "summary_en": "River origins, mouths and tributaries, plus major dams and the rivers they stand on",
+ "as_of": "December 2026",
+ "sections": [
+  {
+   "heading_hi": "सिंधु नदी तंत्र",
+   "heading_en": "Indus system",
+   "columns": [
+    {
+     "hi": "नदी",
+     "en": "River"
+    },
+    {
+     "hi": "उद्गम",
+     "en": "Origin"
+    },
+    {
+     "hi": "मुहाना/संगम",
+     "en": "Mouth/outfall"
+    },
+    {
+     "hi": "प्रमुख सहायक नदियाँ/तथ्य",
+     "en": "Main tributaries/fact"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "सिंधु",
+      "en": "Indus"
+     },
+     {
+      "hi": "मानसरोवर के निकट, तिब्बत",
+      "en": "Near Mansarovar, Tibet"
+     },
+     {
+      "hi": "अरब सागर (कराची के निकट)",
+      "en": "Arabian Sea (near Karachi)"
+     },
+     {
+      "hi": "झेलम, चिनाब, रावी, ब्यास, सतलुज, श्योक, जास्कर",
+      "en": "Jhelum, Chenab, Ravi, Beas, Sutlej, Shyok, Zanskar"
+     }
+    ],
+    [
+     {
+      "hi": "झेलम",
+      "en": "Jhelum"
+     },
+     {
+      "hi": "वेरीनाग झरना, कश्मीर",
+      "en": "Verinag spring, Kashmir"
+     },
+     {
+      "hi": "चिनाब (पाकिस्तान)",
+      "en": "Chenab (Pakistan)"
+     },
+     {
+      "hi": "किशनगंगा, लिद्दर",
+      "en": "Kishanganga, Lidder"
+     }
+    ],
+    [
+     {
+      "hi": "चिनाब",
+      "en": "Chenab"
+     },
+     {
+      "hi": "चंद्रा और भागा का संगम (तांदी), लाहौल",
+      "en": "Chandra and Bhaga meeting at Tandi, Lahaul"
+     },
+     {
+      "hi": "सतलुज से मिलकर पंजनद",
+      "en": "Joins the Sutlej to form Panjnad"
+     },
+     {
+      "hi": "मरुसुदर, तवी",
+      "en": "Marusudar, Tawi"
+     }
+    ],
+    [
+     {
+      "hi": "रावी",
+      "en": "Ravi"
+     },
+     {
+      "hi": "रोहतांग के पश्चिम, बड़ा भंगाल, हिमाचल",
+      "en": "Bara Bhangal, west of Rohtang, Himachal"
+     },
+     {
+      "hi": "चिनाब (पाकिस्तान)",
+      "en": "Chenab (Pakistan)"
+     },
+     {
+      "hi": "स्यूल, बुधिल, उझ",
+      "en": "Siul, Budhil, Ujh"
+     }
+    ],
+    [
+     {
+      "hi": "ब्यास",
+      "en": "Beas"
+     },
+     {
+      "hi": "ब्यास कुंड, रोहतांग के निकट",
+      "en": "Beas Kund, near Rohtang"
+     },
+     {
+      "hi": "सतलुज (हरिके, पंजाब)",
+      "en": "Sutlej (Harike, Punjab)"
+     },
+     {
+      "hi": "पार्वती, उहल; केवल भारत में बहती है",
+      "en": "Parvati, Uhl; flows only within India"
+     }
+    ],
+    [
+     {
+      "hi": "सतलुज",
+      "en": "Sutlej"
+     },
+     {
+      "hi": "राकसताल, तिब्बत",
+      "en": "Rakas Tal, Tibet"
+     },
+     {
+      "hi": "सिंधु (पंजनद द्वारा)",
+      "en": "Indus (through Panjnad)"
+     },
+     {
+      "hi": "ब्यास, स्पीति, बास्पा; शिपकी ला से प्रवेश",
+      "en": "Beas, Spiti, Baspa; enters near Shipki La"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "गंगा नदी तंत्र",
+   "heading_en": "Ganga system",
+   "columns": [
+    {
+     "hi": "नदी",
+     "en": "River"
+    },
+    {
+     "hi": "उद्गम",
+     "en": "Origin"
+    },
+    {
+     "hi": "मुहाना/संगम",
+     "en": "Mouth/outfall"
+    },
+    {
+     "hi": "प्रमुख सहायक नदियाँ/तथ्य",
+     "en": "Main tributaries/fact"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "गंगा",
+      "en": "Ganga"
+     },
+     {
+      "hi": "गंगोत्री हिमनद (भागीरथी); देवप्रयाग से गंगा",
+      "en": "Gangotri glacier (Bhagirathi); called Ganga from Devprayag"
+     },
+     {
+      "hi": "बंगाल की खाड़ी",
+      "en": "Bay of Bengal"
+     },
+     {
+      "hi": "यमुना, सोन, रामगंगा, गोमती, घाघरा, गंडक, कोसी",
+      "en": "Yamuna, Son, Ramganga, Gomti, Ghaghara, Gandak, Kosi"
+     }
+    ],
+    [
+     {
+      "hi": "अलकनंदा",
+      "en": "Alaknanda"
+     },
+     {
+      "hi": "सतोपंथ हिमनद, उत्तराखंड",
+      "en": "Satopanth glacier, Uttarakhand"
+     },
+     {
+      "hi": "भागीरथी (देवप्रयाग)",
+      "en": "Bhagirathi (Devprayag)"
+     },
+     {
+      "hi": "धौलीगंगा, नंदाकिनी, पिंडर, मंदाकिनी",
+      "en": "Dhauliganga, Nandakini, Pindar, Mandakini"
+     }
+    ],
+    [
+     {
+      "hi": "यमुना",
+      "en": "Yamuna"
+     },
+     {
+      "hi": "यमुनोत्री हिमनद, बंदरपूंछ",
+      "en": "Yamunotri glacier, Bandarpunch"
+     },
+     {
+      "hi": "गंगा (प्रयागराज)",
+      "en": "Ganga (Prayagraj)"
+     },
+     {
+      "hi": "टोंस, चंबल, सिंध, बेतवा, केन, हिंडन",
+      "en": "Tons, Chambal, Sindh, Betwa, Ken, Hindon"
+     }
+    ],
+    [
+     {
+      "hi": "चंबल",
+      "en": "Chambal"
+     },
+     {
+      "hi": "जानापाव पहाड़ी, महू (इंदौर)",
+      "en": "Janapav hill, Mhow (Indore)"
+     },
+     {
+      "hi": "यमुना (इटावा के निकट)",
+      "en": "Yamuna (near Etawah)"
+     },
+     {
+      "hi": "बनास, कालीसिंध, पार्वती, शिप्रा",
+      "en": "Banas, Kali Sindh, Parbati, Shipra"
+     }
+    ],
+    [
+     {
+      "hi": "बनास",
+      "en": "Banas"
+     },
+     {
+      "hi": "खमनोर पहाड़ियाँ, राजसमंद",
+      "en": "Khamnor hills, Rajsamand"
+     },
+     {
+      "hi": "चंबल (रामेश्वर, सवाई माधोपुर)",
+      "en": "Chambal (Rameshwar, Sawai Madhopur)"
+     },
+     {
+      "hi": "बेड़च, कोठारी, खारी, मोरेल",
+      "en": "Berach, Kothari, Khari, Morel"
+     }
+    ],
+    [
+     {
+      "hi": "शिप्रा",
+      "en": "Shipra"
+     },
+     {
+      "hi": "काकरी बरड़ी पहाड़ी, इंदौर के निकट",
+      "en": "Kakri Bardi hill, near Indore"
+     },
+     {
+      "hi": "चंबल",
+      "en": "Chambal"
+     },
+     {
+      "hi": "खान, गंभीर; उज्जैन तट पर",
+      "en": "Khan, Gambhir; Ujjain on its bank"
+     }
+    ],
+    [
+     {
+      "hi": "बेतवा",
+      "en": "Betwa"
+     },
+     {
+      "hi": "रायसेन जिला, मध्य प्रदेश",
+      "en": "Raisen district, Madhya Pradesh"
+     },
+     {
+      "hi": "यमुना (हमीरपुर)",
+      "en": "Yamuna (Hamirpur)"
+     },
+     {
+      "hi": "धसान, बीना",
+      "en": "Dhasan, Bina"
+     }
+    ],
+    [
+     {
+      "hi": "केन",
+      "en": "Ken"
+     },
+     {
+      "hi": "कैमूर पहाड़ियाँ, कटनी जिला",
+      "en": "Kaimur hills, Katni district"
+     },
+     {
+      "hi": "यमुना (बांदा जिला)",
+      "en": "Yamuna (Banda district)"
+     },
+     {
+      "hi": "सोनार; केन-बेतवा लिंक परियोजना",
+      "en": "Sonar; Ken-Betwa link project"
+     }
+    ],
+    [
+     {
+      "hi": "रामगंगा",
+      "en": "Ramganga"
+     },
+     {
+      "hi": "दूधातोली, पौड़ी गढ़वाल",
+      "en": "Dudhatoli, Pauri Garhwal"
+     },
+     {
+      "hi": "गंगा (कन्नौज के निकट)",
+      "en": "Ganga (near Kannauj)"
+     },
+     {
+      "hi": "कॉर्बेट उद्यान से बहती है",
+      "en": "Flows through Corbett park"
+     }
+    ],
+    [
+     {
+      "hi": "गोमती",
+      "en": "Gomti"
+     },
+     {
+      "hi": "गोमत ताल, पीलीभीत",
+      "en": "Gomat Taal, Pilibhit"
+     },
+     {
+      "hi": "गंगा (वाराणसी-गाजीपुर सीमा)",
+      "en": "Ganga (Varanasi-Ghazipur border)"
+     },
+     {
+      "hi": "सई; लखनऊ तट पर",
+      "en": "Sai; Lucknow on its bank"
+     }
+    ],
+    [
+     {
+      "hi": "घाघरा",
+      "en": "Ghaghara"
+     },
+     {
+      "hi": "मापचाचुंगो हिमनद, तिब्बत",
+      "en": "Mapchachungo glacier, Tibet"
+     },
+     {
+      "hi": "गंगा (छपरा के निकट)",
+      "en": "Ganga (near Chhapra)"
+     },
+     {
+      "hi": "शारदा, राप्ती, छोटी गंडक",
+      "en": "Sharda, Rapti, Chhoti Gandak"
+     }
+    ],
+    [
+     {
+      "hi": "गंडक",
+      "en": "Gandak"
+     },
+     {
+      "hi": "नेपाल-तिब्बत सीमा, हिमालय",
+      "en": "Nepal-Tibet border, Himalaya"
+     },
+     {
+      "hi": "गंगा (सोनपुर-हाजीपुर)",
+      "en": "Ganga (Sonpur-Hajipur)"
+     },
+     {
+      "hi": "काली गंडकी, त्रिशूली",
+      "en": "Kali Gandaki, Trishuli"
+     }
+    ],
+    [
+     {
+      "hi": "कोसी",
+      "en": "Kosi"
+     },
+     {
+      "hi": "तिब्बत-नेपाल हिमालय (सप्तकोसी)",
+      "en": "Tibet-Nepal Himalaya (Sapt Kosi)"
+     },
+     {
+      "hi": "गंगा (कुरसेला, कटिहार)",
+      "en": "Ganga (Kursela, Katihar)"
+     },
+     {
+      "hi": "सुन कोसी, अरुण, तमूर; 'बिहार का शोक'",
+      "en": "Sun Kosi, Arun, Tamur; 'Sorrow of Bihar'"
+     }
+    ],
+    [
+     {
+      "hi": "महानंदा",
+      "en": "Mahananda"
+     },
+     {
+      "hi": "दार्जिलिंग की पहाड़ियाँ",
+      "en": "Darjeeling hills"
+     },
+     {
+      "hi": "गंगा-पद्मा (बांग्लादेश)",
+      "en": "Ganga-Padma (Bangladesh)"
+     },
+     {
+      "hi": "मेची, बालासन; सिलीगुड़ी तट पर",
+      "en": "Mechi, Balason; Siliguri on its bank"
+     }
+    ],
+    [
+     {
+      "hi": "सोन",
+      "en": "Son"
+     },
+     {
+      "hi": "अमरकंटक के निकट",
+      "en": "Near Amarkantak"
+     },
+     {
+      "hi": "गंगा (पटना के निकट)",
+      "en": "Ganga (near Patna)"
+     },
+     {
+      "hi": "रिहंद, उत्तरी कोयल, जोहिला",
+      "en": "Rihand, North Koel, Johilla"
+     }
+    ],
+    [
+     {
+      "hi": "दामोदर",
+      "en": "Damodar"
+     },
+     {
+      "hi": "छोटानागपुर पठार, झारखंड",
+      "en": "Chota Nagpur plateau, Jharkhand"
+     },
+     {
+      "hi": "हुगली नदी",
+      "en": "Hooghly river"
+     },
+     {
+      "hi": "बराकर, कोनार, बोकारो",
+      "en": "Barakar, Konar, Bokaro"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "ब्रह्मपुत्र एवं बराक तंत्र",
+   "heading_en": "Brahmaputra and Barak system",
+   "columns": [
+    {
+     "hi": "नदी",
+     "en": "River"
+    },
+    {
+     "hi": "उद्गम",
+     "en": "Origin"
+    },
+    {
+     "hi": "मुहाना/संगम",
+     "en": "Mouth/outfall"
+    },
+    {
+     "hi": "प्रमुख सहायक नदियाँ/तथ्य",
+     "en": "Main tributaries/fact"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "ब्रह्मपुत्र",
+      "en": "Brahmaputra"
+     },
+     {
+      "hi": "चेमायुंगडुंग हिमनद, मानसरोवर के निकट",
+      "en": "Chemayungdung glacier, near Mansarovar"
+     },
+     {
+      "hi": "बंगाल की खाड़ी (बांग्लादेश होकर)",
+      "en": "Bay of Bengal (through Bangladesh)"
+     },
+     {
+      "hi": "दिबांग, लोहित, सुबनसिरी, मानस, तीस्ता, धनसिरी",
+      "en": "Dibang, Lohit, Subansiri, Manas, Teesta, Dhansiri"
+     }
+    ],
+    [
+     {
+      "hi": "सुबनसिरी",
+      "en": "Subansiri"
+     },
+     {
+      "hi": "तिब्बत हिमालय",
+      "en": "Tibetan Himalaya"
+     },
+     {
+      "hi": "ब्रह्मपुत्र (असम)",
+      "en": "Brahmaputra (Assam)"
+     },
+     {
+      "hi": "रंगानदी, कमला",
+      "en": "Ranganadi, Kamla"
+     }
+    ],
+    [
+     {
+      "hi": "तीस्ता",
+      "en": "Teesta"
+     },
+     {
+      "hi": "उत्तरी सिक्किम हिमालय",
+      "en": "North Sikkim Himalaya"
+     },
+     {
+      "hi": "ब्रह्मपुत्र (बांग्लादेश)",
+      "en": "Brahmaputra (Bangladesh)"
+     },
+     {
+      "hi": "रंगीत, लाचुंग",
+      "en": "Rangeet, Lachung"
+     }
+    ],
+    [
+     {
+      "hi": "बराक",
+      "en": "Barak"
+     },
+     {
+      "hi": "मणिपुर की पहाड़ियाँ",
+      "en": "Manipur hills"
+     },
+     {
+      "hi": "मेघना तंत्र (बांग्लादेश)",
+      "en": "Meghna system (Bangladesh)"
+     },
+     {
+      "hi": "जिरी, सोनाई; सिलचर तट पर",
+      "en": "Jiri, Sonai; Silchar on its bank"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "पूर्व की ओर बहने वाली प्रायद्वीपीय नदियाँ",
+   "heading_en": "East-flowing peninsular rivers",
+   "columns": [
+    {
+     "hi": "नदी",
+     "en": "River"
+    },
+    {
+     "hi": "उद्गम",
+     "en": "Origin"
+    },
+    {
+     "hi": "मुहाना/संगम",
+     "en": "Mouth/outfall"
+    },
+    {
+     "hi": "प्रमुख सहायक नदियाँ/तथ्य",
+     "en": "Main tributaries/fact"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "सुवर्णरेखा",
+      "en": "Subarnarekha"
+     },
+     {
+      "hi": "नगड़ी, रांची के निकट",
+      "en": "Nagri, near Ranchi"
+     },
+     {
+      "hi": "बंगाल की खाड़ी",
+      "en": "Bay of Bengal"
+     },
+     {
+      "hi": "खरकई; हुंडरू जलप्रपात",
+      "en": "Kharkai; Hundru falls"
+     }
+    ],
+    [
+     {
+      "hi": "ब्राह्मणी",
+      "en": "Brahmani"
+     },
+     {
+      "hi": "दक्षिण कोयल-शंख संगम, राउरकेला",
+      "en": "South Koel-Sankh confluence, Rourkela"
+     },
+     {
+      "hi": "बंगाल की खाड़ी (धामरा)",
+      "en": "Bay of Bengal (Dhamra)"
+     },
+     {
+      "hi": "टिकरा; रेंगाली बांध",
+      "en": "Tikra; Rengali dam"
+     }
+    ],
+    [
+     {
+      "hi": "बैतरणी",
+      "en": "Baitarani"
+     },
+     {
+      "hi": "क्योंझर पहाड़ियाँ, ओडिशा",
+      "en": "Keonjhar hills, Odisha"
+     },
+     {
+      "hi": "बंगाल की खाड़ी (धामरा)",
+      "en": "Bay of Bengal (Dhamra)"
+     },
+     {
+      "hi": "सालंदी",
+      "en": "Salandi"
+     }
+    ],
+    [
+     {
+      "hi": "महानदी",
+      "en": "Mahanadi"
+     },
+     {
+      "hi": "सिहावा, धमतरी (छत्तीसगढ़)",
+      "en": "Sihawa, Dhamtari (Chhattisgarh)"
+     },
+     {
+      "hi": "बंगाल की खाड़ी (पारादीप के निकट)",
+      "en": "Bay of Bengal (near Paradip)"
+     },
+     {
+      "hi": "शिवनाथ, हसदेव, मांड, ईब, जोंक, तेल",
+      "en": "Seonath, Hasdeo, Mand, Ib, Jonk, Tel"
+     }
+    ],
+    [
+     {
+      "hi": "गोदावरी",
+      "en": "Godavari"
+     },
+     {
+      "hi": "त्र्यंबकेश्वर, नासिक",
+      "en": "Trimbakeshwar, Nashik"
+     },
+     {
+      "hi": "बंगाल की खाड़ी",
+      "en": "Bay of Bengal"
+     },
+     {
+      "hi": "प्रवरा, मांजरा, प्राणहिता, इंद्रावती, सबरी",
+      "en": "Pravara, Manjira, Pranhita, Indravati, Sabari"
+     }
+    ],
+    [
+     {
+      "hi": "कृष्णा",
+      "en": "Krishna"
+     },
+     {
+      "hi": "महाबलेश्वर, सातारा",
+      "en": "Mahabaleshwar, Satara"
+     },
+     {
+      "hi": "बंगाल की खाड़ी",
+      "en": "Bay of Bengal"
+     },
+     {
+      "hi": "कोयना, भीमा, घटप्रभा, मलप्रभा, तुंगभद्रा, मूसी",
+      "en": "Koyna, Bhima, Ghataprabha, Malaprabha, Tungabhadra, Musi"
+     }
+    ],
+    [
+     {
+      "hi": "तुंगभद्रा",
+      "en": "Tungabhadra"
+     },
+     {
+      "hi": "तुंगा-भद्रा संगम, कूडली (कर्नाटक)",
+      "en": "Tunga-Bhadra confluence, Kudli (Karnataka)"
+     },
+     {
+      "hi": "कृष्णा (संगमेश्वरम)",
+      "en": "Krishna (Sangameswaram)"
+     },
+     {
+      "hi": "वरदा, वेदवती; हम्पी तट पर",
+      "en": "Varada, Vedavathi; Hampi on its bank"
+     }
+    ],
+    [
+     {
+      "hi": "पेन्नार",
+      "en": "Pennar"
+     },
+     {
+      "hi": "नंदी पहाड़ियाँ, कर्नाटक",
+      "en": "Nandi Hills, Karnataka"
+     },
+     {
+      "hi": "बंगाल की खाड़ी (नेल्लोर)",
+      "en": "Bay of Bengal (Nellore)"
+     },
+     {
+      "hi": "जयमंगली, चित्रावती, पापाग्नि, चेय्येरु",
+      "en": "Jayamangali, Chitravathi, Papagni, Cheyyeru"
+     }
+    ],
+    [
+     {
+      "hi": "कावेरी",
+      "en": "Cauvery"
+     },
+     {
+      "hi": "तलकावेरी, कोडगु (कर्नाटक)",
+      "en": "Talakaveri, Kodagu (Karnataka)"
+     },
+     {
+      "hi": "बंगाल की खाड़ी (पूम्पुहार)",
+      "en": "Bay of Bengal (Poompuhar)"
+     },
+     {
+      "hi": "हेमावती, काबिनी, शिम्शा, भवानी, अमरावती, नोय्यल",
+      "en": "Hemavati, Kabini, Shimsha, Bhavani, Amaravati, Noyyal"
+     }
+    ],
+    [
+     {
+      "hi": "वैगई",
+      "en": "Vaigai"
+     },
+     {
+      "hi": "वरुसनाडु पहाड़ियाँ, तमिलनाडु",
+      "en": "Varusanadu hills, Tamil Nadu"
+     },
+     {
+      "hi": "पाक खाड़ी",
+      "en": "Palk Bay"
+     },
+     {
+      "hi": "सुरुली; मदुरै तट पर",
+      "en": "Suruli; Madurai on its bank"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "पश्चिम की ओर बहने वाली एवं अंतःस्थलीय नदियाँ",
+   "heading_en": "West-flowing and inland rivers",
+   "columns": [
+    {
+     "hi": "नदी",
+     "en": "River"
+    },
+    {
+     "hi": "उद्गम",
+     "en": "Origin"
+    },
+    {
+     "hi": "मुहाना/संगम",
+     "en": "Mouth/outfall"
+    },
+    {
+     "hi": "प्रमुख सहायक नदियाँ/तथ्य",
+     "en": "Main tributaries/fact"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "नर्मदा",
+      "en": "Narmada"
+     },
+     {
+      "hi": "अमरकंटक, मध्य प्रदेश",
+      "en": "Amarkantak, Madhya Pradesh"
+     },
+     {
+      "hi": "खंभात की खाड़ी (भरूच)",
+      "en": "Gulf of Khambhat (Bharuch)"
+     },
+     {
+      "hi": "तवा, हिरन, बुढ़नेर, शेर; भ्रंश घाटी",
+      "en": "Tawa, Hiran, Burhner, Sher; rift valley"
+     }
+    ],
+    [
+     {
+      "hi": "तापी",
+      "en": "Tapi"
+     },
+     {
+      "hi": "मुलताई, बैतूल",
+      "en": "Multai, Betul"
+     },
+     {
+      "hi": "खंभात की खाड़ी (सूरत)",
+      "en": "Gulf of Khambhat (Surat)"
+     },
+     {
+      "hi": "पूर्णा, गिरना, पांझरा",
+      "en": "Purna, Girna, Panjhra"
+     }
+    ],
+    [
+     {
+      "hi": "माही",
+      "en": "Mahi"
+     },
+     {
+      "hi": "विंध्य, धार जिला",
+      "en": "Vindhyas, Dhar district"
+     },
+     {
+      "hi": "खंभात की खाड़ी",
+      "en": "Gulf of Khambhat"
+     },
+     {
+      "hi": "सोम, जाखम, अनास, पानम",
+      "en": "Som, Jakham, Anas, Panam"
+     }
+    ],
+    [
+     {
+      "hi": "साबरमती",
+      "en": "Sabarmati"
+     },
+     {
+      "hi": "अरावली, उदयपुर जिला",
+      "en": "Aravalli, Udaipur district"
+     },
+     {
+      "hi": "खंभात की खाड़ी",
+      "en": "Gulf of Khambhat"
+     },
+     {
+      "hi": "वाकल, हाथमती, वात्रक, सेई",
+      "en": "Wakal, Hathmati, Watrak, Sei"
+     }
+    ],
+    [
+     {
+      "hi": "लूणी",
+      "en": "Luni"
+     },
+     {
+      "hi": "नाग पहाड़, अजमेर",
+      "en": "Naga hills, Ajmer"
+     },
+     {
+      "hi": "कच्छ का रण",
+      "en": "Rann of Kachchh"
+     },
+     {
+      "hi": "जवाई, सूकड़ी, बांडी, जोजड़ी, लीलड़ी",
+      "en": "Jawai, Sukri, Bandi, Jojari, Lilri"
+     }
+    ],
+    [
+     {
+      "hi": "घग्गर",
+      "en": "Ghaggar"
+     },
+     {
+      "hi": "शिवालिक, हिमाचल प्रदेश",
+      "en": "Shivaliks, Himachal Pradesh"
+     },
+     {
+      "hi": "थार मरुस्थल में विलुप्त",
+      "en": "Lost in the Thar desert"
+     },
+     {
+      "hi": "मारकंडा, कौशल्या; अंतःस्थलीय अपवाह",
+      "en": "Markanda, Kaushalya; inland drainage"
+     }
+    ],
+    [
+     {
+      "hi": "मांडवी (महादयी)",
+      "en": "Mandovi (Mahadayi)"
+     },
+     {
+      "hi": "भीमगढ़, बेलगावी (कर्नाटक)",
+      "en": "Bhimgad, Belagavi (Karnataka)"
+     },
+     {
+      "hi": "अरब सागर (पणजी)",
+      "en": "Arabian Sea (Panaji)"
+     },
+     {
+      "hi": "खांडेपार; दूधसागर जलप्रपात",
+      "en": "Khandepar; Dudhsagar falls"
+     }
+    ],
+    [
+     {
+      "hi": "शरावती",
+      "en": "Sharavathi"
+     },
+     {
+      "hi": "अंबुतीर्थ, शिवमोग्गा",
+      "en": "Ambutirtha, Shivamogga"
+     },
+     {
+      "hi": "अरब सागर (होन्नावर)",
+      "en": "Arabian Sea (Honnavar)"
+     },
+     {
+      "hi": "जोग जलप्रपात",
+      "en": "Jog Falls"
+     }
+    ],
+    [
+     {
+      "hi": "नेत्रावती",
+      "en": "Netravati"
+     },
+     {
+      "hi": "कुद्रेमुख क्षेत्र, कर्नाटक",
+      "en": "Kudremukh area, Karnataka"
+     },
+     {
+      "hi": "अरब सागर (मंगलुरु)",
+      "en": "Arabian Sea (Mangaluru)"
+     },
+     {
+      "hi": "कुमारधारा",
+      "en": "Kumaradhara"
+     }
+    ],
+    [
+     {
+      "hi": "भरतपुझा",
+      "en": "Bharathappuzha"
+     },
+     {
+      "hi": "अनामलाई पहाड़ियाँ",
+      "en": "Anaimalai hills"
+     },
+     {
+      "hi": "अरब सागर (पोन्नानी)",
+      "en": "Arabian Sea (Ponnani)"
+     },
+     {
+      "hi": "गायत्रीपुझा, थुथपुझा",
+      "en": "Gayathripuzha, Thuthapuzha"
+     }
+    ],
+    [
+     {
+      "hi": "पेरियार",
+      "en": "Periyar"
+     },
+     {
+      "hi": "शिवगिरि पहाड़ियाँ",
+      "en": "Sivagiri hills"
+     },
+     {
+      "hi": "अरब सागर/वेंबनाड",
+      "en": "Arabian Sea/Vembanad"
+     },
+     {
+      "hi": "मुथिरापुझा, इडमलयार; केरलम की सबसे लंबी नदी",
+      "en": "Muthirapuzha, Idamalayar; longest river of Keralam"
+     }
+    ],
+    [
+     {
+      "hi": "पंबा",
+      "en": "Pamba"
+     },
+     {
+      "hi": "पुलाचीमलाई, पश्चिमी घाट",
+      "en": "Pulachimalai, Western Ghats"
+     },
+     {
+      "hi": "वेंबनाड झील",
+      "en": "Vembanad Lake"
+     },
+     {
+      "hi": "अचनकोविल; सबरीमाला तट पर",
+      "en": "Achankovil; Sabarimala on its bank"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "प्रमुख बांध: उत्तर एवं पश्चिम भारत",
+   "heading_en": "Major dams: North and West India",
+   "columns": [
+    {
+     "hi": "बांध",
+     "en": "Dam"
+    },
+    {
+     "hi": "नदी",
+     "en": "River"
+    },
+    {
+     "hi": "राज्य",
+     "en": "State"
+    },
+    {
+     "hi": "मुख्य तथ्य",
+     "en": "Key fact"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "टिहरी",
+      "en": "Tehri"
+     },
+     {
+      "hi": "भागीरथी",
+      "en": "Bhagirathi"
+     },
+     {
+      "hi": "उत्तराखंड",
+      "en": "Uttarakhand"
+     },
+     {
+      "hi": "भारत का सबसे ऊँचा बांध (260.5 मी)",
+      "en": "Highest dam in India (260.5 m)"
+     }
+    ],
+    [
+     {
+      "hi": "भाखड़ा",
+      "en": "Bhakra"
+     },
+     {
+      "hi": "सतलुज",
+      "en": "Sutlej"
+     },
+     {
+      "hi": "हिमाचल प्रदेश",
+      "en": "Himachal Pradesh"
+     },
+     {
+      "hi": "गोविंद सागर जलाशय; 226 मी ऊँचा",
+      "en": "Gobind Sagar reservoir; 226 m high"
+     }
+    ],
+    [
+     {
+      "hi": "नाथपा",
+      "en": "Nathpa"
+     },
+     {
+      "hi": "सतलुज",
+      "en": "Sutlej"
+     },
+     {
+      "hi": "हिमाचल प्रदेश",
+      "en": "Himachal Pradesh"
+     },
+     {
+      "hi": "नाथपा-झाकड़ी परियोजना, 1,500 MW",
+      "en": "Nathpa Jhakri project, 1,500 MW"
+     }
+    ],
+    [
+     {
+      "hi": "पोंग",
+      "en": "Pong"
+     },
+     {
+      "hi": "ब्यास",
+      "en": "Beas"
+     },
+     {
+      "hi": "हिमाचल प्रदेश",
+      "en": "Himachal Pradesh"
+     },
+     {
+      "hi": "महाराणा प्रताप सागर; रामसर स्थल",
+      "en": "Maharana Pratap Sagar; Ramsar site"
+     }
+    ],
+    [
+     {
+      "hi": "पंडोह",
+      "en": "Pandoh"
+     },
+     {
+      "hi": "ब्यास",
+      "en": "Beas"
+     },
+     {
+      "hi": "हिमाचल प्रदेश",
+      "en": "Himachal Pradesh"
+     },
+     {
+      "hi": "ब्यास-सतलुज लिंक",
+      "en": "Beas-Sutlej link"
+     }
+    ],
+    [
+     {
+      "hi": "रणजीत सागर (थीन)",
+      "en": "Ranjit Sagar (Thein)"
+     },
+     {
+      "hi": "रावी",
+      "en": "Ravi"
+     },
+     {
+      "hi": "पंजाब",
+      "en": "Punjab"
+     },
+     {
+      "hi": "जम्मू-कश्मीर सीमा पर",
+      "en": "On the Jammu & Kashmir border"
+     }
+    ],
+    [
+     {
+      "hi": "सलाल",
+      "en": "Salal"
+     },
+     {
+      "hi": "चिनाब",
+      "en": "Chenab"
+     },
+     {
+      "hi": "जम्मू-कश्मीर",
+      "en": "Jammu & Kashmir"
+     },
+     {
+      "hi": "रियासी जिला",
+      "en": "Reasi district"
+     }
+    ],
+    [
+     {
+      "hi": "बगलिहार",
+      "en": "Baglihar"
+     },
+     {
+      "hi": "चिनाब",
+      "en": "Chenab"
+     },
+     {
+      "hi": "जम्मू-कश्मीर",
+      "en": "Jammu & Kashmir"
+     },
+     {
+      "hi": "रामबन जिला; 900 MW",
+      "en": "Ramban district; 900 MW"
+     }
+    ],
+    [
+     {
+      "hi": "किशनगंगा",
+      "en": "Kishanganga"
+     },
+     {
+      "hi": "किशनगंगा",
+      "en": "Kishanganga"
+     },
+     {
+      "hi": "जम्मू-कश्मीर",
+      "en": "Jammu & Kashmir"
+     },
+     {
+      "hi": "बांदीपोरा; 330 MW",
+      "en": "Bandipora; 330 MW"
+     }
+    ],
+    [
+     {
+      "hi": "रिहंद",
+      "en": "Rihand"
+     },
+     {
+      "hi": "रिहंद",
+      "en": "Rihand"
+     },
+     {
+      "hi": "उत्तर प्रदेश",
+      "en": "Uttar Pradesh"
+     },
+     {
+      "hi": "गोविंद बल्लभ पंत सागर; सोनभद्र",
+      "en": "Govind Ballabh Pant Sagar; Sonbhadra"
+     }
+    ],
+    [
+     {
+      "hi": "माताटीला",
+      "en": "Matatila"
+     },
+     {
+      "hi": "बेतवा",
+      "en": "Betwa"
+     },
+     {
+      "hi": "उत्तर प्रदेश",
+      "en": "Uttar Pradesh"
+     },
+     {
+      "hi": "ललितपुर जिला",
+      "en": "Lalitpur district"
+     }
+    ],
+    [
+     {
+      "hi": "राणा प्रताप सागर",
+      "en": "Rana Pratap Sagar"
+     },
+     {
+      "hi": "चंबल",
+      "en": "Chambal"
+     },
+     {
+      "hi": "राजस्थान",
+      "en": "Rajasthan"
+     },
+     {
+      "hi": "रावतभाटा, चित्तौड़गढ़",
+      "en": "Rawatbhata, Chittorgarh"
+     }
+    ],
+    [
+     {
+      "hi": "जवाहर सागर",
+      "en": "Jawahar Sagar"
+     },
+     {
+      "hi": "चंबल",
+      "en": "Chambal"
+     },
+     {
+      "hi": "राजस्थान",
+      "en": "Rajasthan"
+     },
+     {
+      "hi": "कोटा के निकट; पिकअप बांध",
+      "en": "Near Kota; pick-up dam"
+     }
+    ],
+    [
+     {
+      "hi": "कोटा बैराज",
+      "en": "Kota Barrage"
+     },
+     {
+      "hi": "चंबल",
+      "en": "Chambal"
+     },
+     {
+      "hi": "राजस्थान",
+      "en": "Rajasthan"
+     },
+     {
+      "hi": "सिंचाई नहरें; चंबल का अंतिम बांध",
+      "en": "Irrigation canals; last dam on the Chambal"
+     }
+    ],
+    [
+     {
+      "hi": "बीसलपुर",
+      "en": "Bisalpur"
+     },
+     {
+      "hi": "बनास",
+      "en": "Banas"
+     },
+     {
+      "hi": "राजस्थान",
+      "en": "Rajasthan"
+     },
+     {
+      "hi": "टोंक; जयपुर-अजमेर को पेयजल",
+      "en": "Tonk; drinking water for Jaipur-Ajmer"
+     }
+    ],
+    [
+     {
+      "hi": "माही बजाज सागर",
+      "en": "Mahi Bajaj Sagar"
+     },
+     {
+      "hi": "माही",
+      "en": "Mahi"
+     },
+     {
+      "hi": "राजस्थान",
+      "en": "Rajasthan"
+     },
+     {
+      "hi": "बांसवाड़ा; राज्य का सबसे लंबा बांध",
+      "en": "Banswara; longest dam of the state"
+     }
+    ],
+    [
+     {
+      "hi": "जवाई",
+      "en": "Jawai"
+     },
+     {
+      "hi": "जवाई",
+      "en": "Jawai"
+     },
+     {
+      "hi": "राजस्थान",
+      "en": "Rajasthan"
+     },
+     {
+      "hi": "पाली; 'मारवाड़ का अमृत सरोवर'",
+      "en": "Pali; 'nectar lake of Marwar'"
+     }
+    ],
+    [
+     {
+      "hi": "सरदार सरोवर",
+      "en": "Sardar Sarovar"
+     },
+     {
+      "hi": "नर्मदा",
+      "en": "Narmada"
+     },
+     {
+      "hi": "गुजरात",
+      "en": "Gujarat"
+     },
+     {
+      "hi": "केवड़िया; 138.68 मी ऊँचाई",
+      "en": "Kevadia; height 138.68 m"
+     }
+    ],
+    [
+     {
+      "hi": "उकाई",
+      "en": "Ukai"
+     },
+     {
+      "hi": "तापी",
+      "en": "Tapi"
+     },
+     {
+      "hi": "गुजरात",
+      "en": "Gujarat"
+     },
+     {
+      "hi": "वल्लभ सागर जलाशय",
+      "en": "Vallabh Sagar reservoir"
+     }
+    ],
+    [
+     {
+      "hi": "कडाणा",
+      "en": "Kadana"
+     },
+     {
+      "hi": "माही",
+      "en": "Mahi"
+     },
+     {
+      "hi": "गुजरात",
+      "en": "Gujarat"
+     },
+     {
+      "hi": "महिसागर जिला",
+      "en": "Mahisagar district"
+     }
+    ],
+    [
+     {
+      "hi": "धरोई",
+      "en": "Dharoi"
+     },
+     {
+      "hi": "साबरमती",
+      "en": "Sabarmati"
+     },
+     {
+      "hi": "गुजरात",
+      "en": "Gujarat"
+     },
+     {
+      "hi": "उत्तर गुजरात; 1978",
+      "en": "North Gujarat; 1978"
+     }
+    ],
+    [
+     {
+      "hi": "कोयना",
+      "en": "Koyna"
+     },
+     {
+      "hi": "कोयना",
+      "en": "Koyna"
+     },
+     {
+      "hi": "महाराष्ट्र",
+      "en": "Maharashtra"
+     },
+     {
+      "hi": "शिवसागर झील; 1967 का भूकंप",
+      "en": "Shivsagar lake; 1967 earthquake"
+     }
+    ],
+    [
+     {
+      "hi": "जायकवाड़ी",
+      "en": "Jayakwadi"
+     },
+     {
+      "hi": "गोदावरी",
+      "en": "Godavari"
+     },
+     {
+      "hi": "महाराष्ट्र",
+      "en": "Maharashtra"
+     },
+     {
+      "hi": "नाथ सागर; पैठण",
+      "en": "Nath Sagar; Paithan"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "प्रमुख बांध: मध्य, पूर्वी एवं पूर्वोत्तर भारत",
+   "heading_en": "Major dams: Central, East and North-East India",
+   "columns": [
+    {
+     "hi": "बांध",
+     "en": "Dam"
+    },
+    {
+     "hi": "नदी",
+     "en": "River"
+    },
+    {
+     "hi": "राज्य",
+     "en": "State"
+    },
+    {
+     "hi": "मुख्य तथ्य",
+     "en": "Key fact"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "गांधी सागर",
+      "en": "Gandhi Sagar"
+     },
+     {
+      "hi": "चंबल",
+      "en": "Chambal"
+     },
+     {
+      "hi": "मध्य प्रदेश",
+      "en": "Madhya Pradesh"
+     },
+     {
+      "hi": "चंबल घाटी परियोजना का पहला बांध",
+      "en": "First dam of Chambal Valley Project"
+     }
+    ],
+    [
+     {
+      "hi": "इंदिरा सागर",
+      "en": "Indira Sagar"
+     },
+     {
+      "hi": "नर्मदा",
+      "en": "Narmada"
+     },
+     {
+      "hi": "मध्य प्रदेश",
+      "en": "Madhya Pradesh"
+     },
+     {
+      "hi": "क्षमता में भारत का सबसे बड़ा जलाशय",
+      "en": "Largest reservoir of India by capacity"
+     }
+    ],
+    [
+     {
+      "hi": "ओंकारेश्वर",
+      "en": "Omkareshwar"
+     },
+     {
+      "hi": "नर्मदा",
+      "en": "Narmada"
+     },
+     {
+      "hi": "मध्य प्रदेश",
+      "en": "Madhya Pradesh"
+     },
+     {
+      "hi": "खंडवा; तैरता सौर संयंत्र",
+      "en": "Khandwa; floating solar plant"
+     }
+    ],
+    [
+     {
+      "hi": "बरगी",
+      "en": "Bargi"
+     },
+     {
+      "hi": "नर्मदा",
+      "en": "Narmada"
+     },
+     {
+      "hi": "मध्य प्रदेश",
+      "en": "Madhya Pradesh"
+     },
+     {
+      "hi": "जबलपुर; रानी अवंती बाई सागर",
+      "en": "Jabalpur; Rani Avanti Bai Sagar"
+     }
+    ],
+    [
+     {
+      "hi": "बाणसागर",
+      "en": "Bansagar"
+     },
+     {
+      "hi": "सोन",
+      "en": "Son"
+     },
+     {
+      "hi": "मध्य प्रदेश",
+      "en": "Madhya Pradesh"
+     },
+     {
+      "hi": "मध्य प्रदेश, उत्तर प्रदेश, बिहार की साझी परियोजना",
+      "en": "Joint project with Uttar Pradesh and Bihar"
+     }
+    ],
+    [
+     {
+      "hi": "गंगरेल",
+      "en": "Gangrel"
+     },
+     {
+      "hi": "महानदी",
+      "en": "Mahanadi"
+     },
+     {
+      "hi": "छत्तीसगढ़",
+      "en": "Chhattisgarh"
+     },
+     {
+      "hi": "रविशंकर सागर; धमतरी",
+      "en": "Ravishankar Sagar; Dhamtari"
+     }
+    ],
+    [
+     {
+      "hi": "हसदेव बांगो",
+      "en": "Hasdeo Bango"
+     },
+     {
+      "hi": "हसदेव",
+      "en": "Hasdeo"
+     },
+     {
+      "hi": "छत्तीसगढ़",
+      "en": "Chhattisgarh"
+     },
+     {
+      "hi": "मिनीमाता बांध; कोरबा",
+      "en": "Minimata dam; Korba"
+     }
+    ],
+    [
+     {
+      "hi": "हीराकुंड",
+      "en": "Hirakud"
+     },
+     {
+      "hi": "महानदी",
+      "en": "Mahanadi"
+     },
+     {
+      "hi": "ओडिशा",
+      "en": "Odisha"
+     },
+     {
+      "hi": "1957; तटबंध सहित लगभग 25.8 किमी, सबसे लंबा",
+      "en": "1957; about 25.8 km with dykes, longest"
+     }
+    ],
+    [
+     {
+      "hi": "रेंगाली",
+      "en": "Rengali"
+     },
+     {
+      "hi": "ब्राह्मणी",
+      "en": "Brahmani"
+     },
+     {
+      "hi": "ओडिशा",
+      "en": "Odisha"
+     },
+     {
+      "hi": "अंगुल जिला",
+      "en": "Angul district"
+     }
+    ],
+    [
+     {
+      "hi": "तिलैया",
+      "en": "Tilaiya"
+     },
+     {
+      "hi": "बराकर",
+      "en": "Barakar"
+     },
+     {
+      "hi": "झारखंड",
+      "en": "Jharkhand"
+     },
+     {
+      "hi": "दामोदर घाटी निगम का पहला बांध (1953)",
+      "en": "First dam of Damodar Valley Corporation (1953)"
+     }
+    ],
+    [
+     {
+      "hi": "मैथन",
+      "en": "Maithon"
+     },
+     {
+      "hi": "बराकर",
+      "en": "Barakar"
+     },
+     {
+      "hi": "झारखंड",
+      "en": "Jharkhand"
+     },
+     {
+      "hi": "1957; पश्चिम बंगाल सीमा",
+      "en": "1957; West Bengal border"
+     }
+    ],
+    [
+     {
+      "hi": "पंचेत",
+      "en": "Panchet"
+     },
+     {
+      "hi": "दामोदर",
+      "en": "Damodar"
+     },
+     {
+      "hi": "झारखंड",
+      "en": "Jharkhand"
+     },
+     {
+      "hi": "1959; दामोदर घाटी निगम",
+      "en": "1959; Damodar Valley Corporation"
+     }
+    ],
+    [
+     {
+      "hi": "मसानजोर",
+      "en": "Massanjore"
+     },
+     {
+      "hi": "मयूराक्षी",
+      "en": "Mayurakshi"
+     },
+     {
+      "hi": "झारखंड",
+      "en": "Jharkhand"
+     },
+     {
+      "hi": "कनाडा बांध; दुमका",
+      "en": "Canada Dam; Dumka"
+     }
+    ],
+    [
+     {
+      "hi": "फरक्का बैराज",
+      "en": "Farakka Barrage"
+     },
+     {
+      "hi": "गंगा",
+      "en": "Ganga"
+     },
+     {
+      "hi": "पश्चिम बंगाल",
+      "en": "West Bengal"
+     },
+     {
+      "hi": "1975; हुगली में जल पहुँचाना",
+      "en": "1975; feeds water to the Hooghly"
+     }
+    ],
+    [
+     {
+      "hi": "सुबनसिरी लोअर",
+      "en": "Subansiri Lower"
+     },
+     {
+      "hi": "सुबनसिरी",
+      "en": "Subansiri"
+     },
+     {
+      "hi": "असम-अरुणाचल सीमा",
+      "en": "Assam-Arunachal border"
+     },
+     {
+      "hi": "2,000 MW जलविद्युत परियोजना",
+      "en": "2,000 MW hydropower project"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "प्रमुख बांध: दक्षिण भारत",
+   "heading_en": "Major dams: South India",
+   "columns": [
+    {
+     "hi": "बांध",
+     "en": "Dam"
+    },
+    {
+     "hi": "नदी",
+     "en": "River"
+    },
+    {
+     "hi": "राज्य",
+     "en": "State"
+    },
+    {
+     "hi": "मुख्य तथ्य",
+     "en": "Key fact"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "नागार्जुन सागर",
+      "en": "Nagarjuna Sagar"
+     },
+     {
+      "hi": "कृष्णा",
+      "en": "Krishna"
+     },
+     {
+      "hi": "तेलंगाना-आंध्र प्रदेश",
+      "en": "Telangana-Andhra Pradesh"
+     },
+     {
+      "hi": "1967; विशाल चिनाई बांध (124 मी)",
+      "en": "1967; huge masonry dam (124 m)"
+     }
+    ],
+    [
+     {
+      "hi": "श्रीशैलम",
+      "en": "Srisailam"
+     },
+     {
+      "hi": "कृष्णा",
+      "en": "Krishna"
+     },
+     {
+      "hi": "तेलंगाना-आंध्र प्रदेश",
+      "en": "Telangana-Andhra Pradesh"
+     },
+     {
+      "hi": "नल्लामला पहाड़ियाँ",
+      "en": "Nallamala hills"
+     }
+    ],
+    [
+     {
+      "hi": "श्रीराम सागर",
+      "en": "Sriram Sagar"
+     },
+     {
+      "hi": "गोदावरी",
+      "en": "Godavari"
+     },
+     {
+      "hi": "तेलंगाना",
+      "en": "Telangana"
+     },
+     {
+      "hi": "पोचमपाड परियोजना",
+      "en": "Pochampad project"
+     }
+    ],
+    [
+     {
+      "hi": "निजाम सागर",
+      "en": "Nizam Sagar"
+     },
+     {
+      "hi": "मांजरा",
+      "en": "Manjira"
+     },
+     {
+      "hi": "तेलंगाना",
+      "en": "Telangana"
+     },
+     {
+      "hi": "1931; कामारेड्डी जिला",
+      "en": "1931; Kamareddy district"
+     }
+    ],
+    [
+     {
+      "hi": "पोलावरम",
+      "en": "Polavaram"
+     },
+     {
+      "hi": "गोदावरी",
+      "en": "Godavari"
+     },
+     {
+      "hi": "आंध्र प्रदेश",
+      "en": "Andhra Pradesh"
+     },
+     {
+      "hi": "राष्ट्रीय परियोजना (2014 से)",
+      "en": "National project (since 2014)"
+     }
+    ],
+    [
+     {
+      "hi": "अलमट्टी",
+      "en": "Almatti"
+     },
+     {
+      "hi": "कृष्णा",
+      "en": "Krishna"
+     },
+     {
+      "hi": "कर्नाटक",
+      "en": "Karnataka"
+     },
+     {
+      "hi": "लाल बहादुर शास्त्री सागर",
+      "en": "Lal Bahadur Shastri Sagar"
+     }
+    ],
+    [
+     {
+      "hi": "तुंगभद्रा",
+      "en": "Tungabhadra"
+     },
+     {
+      "hi": "तुंगभद्रा",
+      "en": "Tungabhadra"
+     },
+     {
+      "hi": "कर्नाटक",
+      "en": "Karnataka"
+     },
+     {
+      "hi": "होसपेट; 1953",
+      "en": "Hosapete; 1953"
+     }
+    ],
+    [
+     {
+      "hi": "कृष्णराज सागर",
+      "en": "Krishna Raja Sagara"
+     },
+     {
+      "hi": "कावेरी",
+      "en": "Cauvery"
+     },
+     {
+      "hi": "कर्नाटक",
+      "en": "Karnataka"
+     },
+     {
+      "hi": "मांड्या; वृंदावन उद्यान",
+      "en": "Mandya; Brindavan Gardens"
+     }
+    ],
+    [
+     {
+      "hi": "लिंगनमक्की",
+      "en": "Linganamakki"
+     },
+     {
+      "hi": "शरावती",
+      "en": "Sharavathi"
+     },
+     {
+      "hi": "कर्नाटक",
+      "en": "Karnataka"
+     },
+     {
+      "hi": "जोग जलप्रपात के ऊपर; 1964",
+      "en": "Upstream of Jog Falls; 1964"
+     }
+    ],
+    [
+     {
+      "hi": "सूपा",
+      "en": "Supa"
+     },
+     {
+      "hi": "काली",
+      "en": "Kali"
+     },
+     {
+      "hi": "कर्नाटक",
+      "en": "Karnataka"
+     },
+     {
+      "hi": "उत्तर कन्नड़; 101 मी",
+      "en": "Uttara Kannada; 101 m"
+     }
+    ],
+    [
+     {
+      "hi": "मेट्टूर",
+      "en": "Mettur"
+     },
+     {
+      "hi": "कावेरी",
+      "en": "Cauvery"
+     },
+     {
+      "hi": "तमिलनाडु",
+      "en": "Tamil Nadu"
+     },
+     {
+      "hi": "स्टेनली जलाशय; 1934",
+      "en": "Stanley Reservoir; 1934"
+     }
+    ],
+    [
+     {
+      "hi": "भवानी सागर",
+      "en": "Bhavanisagar"
+     },
+     {
+      "hi": "भवानी",
+      "en": "Bhavani"
+     },
+     {
+      "hi": "तमिलनाडु",
+      "en": "Tamil Nadu"
+     },
+     {
+      "hi": "बड़ा मिट्टी का बांध; इरोड",
+      "en": "Large earthen dam; Erode"
+     }
+    ],
+    [
+     {
+      "hi": "इडुक्की",
+      "en": "Idukki"
+     },
+     {
+      "hi": "पेरियार",
+      "en": "Periyar"
+     },
+     {
+      "hi": "केरलम",
+      "en": "Keralam"
+     },
+     {
+      "hi": "भारत का प्रसिद्ध आर्च (चाप) बांध",
+      "en": "India's famous arch dam"
+     }
+    ],
+    [
+     {
+      "hi": "मुल्लापेरियार",
+      "en": "Mullaperiyar"
+     },
+     {
+      "hi": "पेरियार",
+      "en": "Periyar"
+     },
+     {
+      "hi": "केरलम",
+      "en": "Keralam"
+     },
+     {
+      "hi": "1895; संचालन तमिलनाडु के पास",
+      "en": "1895; operated by Tamil Nadu"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "पंच प्रयाग (ऊपर से नीचे)",
+   "heading_en": "Panch Prayag (upstream to downstream)",
+   "columns": [
+    {
+     "hi": "संगम",
+     "en": "Confluence"
+    },
+    {
+     "hi": "मिलने वाली नदियाँ",
+     "en": "Rivers that meet"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "विष्णुप्रयाग",
+      "en": "Vishnuprayag"
+     },
+     {
+      "hi": "अलकनंदा + धौलीगंगा",
+      "en": "Alaknanda + Dhauliganga"
+     }
+    ],
+    [
+     {
+      "hi": "नंदप्रयाग",
+      "en": "Nandprayag"
+     },
+     {
+      "hi": "अलकनंदा + नंदाकिनी",
+      "en": "Alaknanda + Nandakini"
+     }
+    ],
+    [
+     {
+      "hi": "कर्णप्रयाग",
+      "en": "Karnaprayag"
+     },
+     {
+      "hi": "अलकनंदा + पिंडर",
+      "en": "Alaknanda + Pindar"
+     }
+    ],
+    [
+     {
+      "hi": "रुद्रप्रयाग",
+      "en": "Rudraprayag"
+     },
+     {
+      "hi": "अलकनंदा + मंदाकिनी",
+      "en": "Alaknanda + Mandakini"
+     }
+    ],
+    [
+     {
+      "hi": "देवप्रयाग",
+      "en": "Devprayag"
+     },
+     {
+      "hi": "अलकनंदा + भागीरथी = गंगा",
+      "en": "Alaknanda + Bhagirathi = Ganga"
+     }
+    ]
+   ]
+  }
+ ],
+ "tips": [
+  {
+   "hi": "माही कर्क रेखा को दो बार काटती है। नर्मदा और तापी भ्रंश घाटी में पश्चिम की ओर बहती हैं और डेल्टा नहीं, ज्वारनदमुख बनाती हैं।",
+   "en": "The Mahi crosses the Tropic of Cancer twice. The Narmada and Tapi flow west in rift valleys and form estuaries, not deltas."
+  },
+  {
+   "hi": "लंबाई: गंगा 2,525 किमी; गोदावरी 1,465 किमी (प्रायद्वीप की सबसे लंबी); नर्मदा 1,312 किमी (पश्चिम की ओर बहने वाली सबसे लंबी)।",
+   "en": "Lengths: Ganga 2,525 km; Godavari 1,465 km (longest of the peninsula); Narmada 1,312 km (longest west-flowing)."
+  },
+  {
+   "hi": "अमरकंटक से नर्मदा पश्चिम की ओर निकलती है और सोन उत्तर-पूर्व की ओर बहकर गंगा में मिलती है।",
+   "en": "From the Amarkantak area the Narmada goes west, while the Son flows north-east to join the Ganga."
+  },
+  {
+   "hi": "ब्रह्मपुत्र के नाम: तिब्बत में यारलुंग त्सांगपो, अरुणाचल में सियांग (दिहांग), बांग्लादेश में जमुना।",
+   "en": "Names of the Brahmaputra: Yarlung Tsangpo in Tibet, Siang (Dihang) in Arunachal, Jamuna in Bangladesh."
+  },
+  {
+   "hi": "सिंधु जल संधि (1960): पूर्वी नदियाँ रावी, ब्यास, सतलुज भारत को; पश्चिमी नदियाँ सिंधु, झेलम, चिनाब पाकिस्तान को। भारत ने अप्रैल 2025 में संधि को स्थगित रखा।",
+   "en": "Indus Waters Treaty (1960): eastern rivers Ravi, Beas, Sutlej to India; western rivers Indus, Jhelum, Chenab to Pakistan. India put the treaty in abeyance in April 2025."
+  },
+  {
+   "hi": "भ्रम से बचें: सबसे ऊँचा बांध टिहरी, सबसे लंबा हीराकुंड (तटबंध सहित), सबसे बड़ी जल-क्षमता इंदिरा सागर।",
+   "en": "Avoid confusion: highest dam Tehri, longest Hirakud (with dykes), largest storage Indira Sagar."
+  },
+  {
+   "hi": "केरल का आधिकारिक नाम 25 अगस्त 2026 से केरलम है; पुरानी पुस्तकों में \"केरल\" मिलेगा।",
+   "en": "Kerala has officially been Keralam since 25 August 2026; older books say \"Kerala\"."
+  }
+ ],
+ "sources": [
+  "NCERT Geography, Class 9 and Class 11",
+  "Central Water Commission / India-WRIS",
+  "National Register of Large Dams"
+ ]
+}

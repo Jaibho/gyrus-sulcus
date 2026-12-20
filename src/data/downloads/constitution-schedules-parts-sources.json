@@ -1,0 +1,711 @@
+{
+ "id": "constitution-schedules-parts-sources",
+ "title_hi": "संविधान की अनुसूचियाँ, भाग और स्रोत",
+ "title_en": "Schedules, Parts and Sources of the Constitution",
+ "subject": "polity",
+ "summary_hi": "12 अनुसूचियाँ, 26 भाग-प्रविष्टियाँ (निरसित भाग 7 सहित) और 11 स्रोत",
+ "summary_en": "12 Schedules, 26 Part entries (including repealed Part VII) and 11 sources",
+ "as_of": "December 2026",
+ "sections": [
+  {
+   "heading_hi": "12 अनुसूचियाँ",
+   "heading_en": "The 12 Schedules",
+   "columns": [
+    {
+     "hi": "अनुसूची",
+     "en": "Schedule"
+    },
+    {
+     "hi": "विषय",
+     "en": "Subject"
+    },
+    {
+     "hi": "संबंधित अनुच्छेद",
+     "en": "Related Articles"
+    },
+    {
+     "hi": "याद रखें",
+     "en": "Remember"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "पहली",
+      "en": "First"
+     },
+     {
+      "hi": "राज्यों और संघ राज्यक्षेत्रों के नाम व क्षेत्र",
+      "en": "Names and territories of States and UTs"
+     },
+     "1, 4",
+     {
+      "hi": "28 राज्य, 8 संघ राज्यक्षेत्र; केरल अब केरलम (अगस्त 2026)",
+      "en": "28 States, 8 UTs; Kerala is now Keralam (August 2026)"
+     }
+    ],
+    [
+     {
+      "hi": "दूसरी",
+      "en": "Second"
+     },
+     {
+      "hi": "राष्ट्रपति, राज्यपाल, अध्यक्ष, न्यायाधीश, नियंत्रक-महालेखापरीक्षक के वेतन-भत्ते",
+      "en": "Salaries of President, Governors, Speakers, judges and CAG"
+     },
+     "59, 65, 75, 97, 125, 148, 158, 164, 186, 221",
+     {
+      "hi": "मंत्रियों और सांसदों का वेतन संसद विधि से तय करती है",
+      "en": "Salaries of ministers and MPs are fixed by ordinary law"
+     }
+    ],
+    [
+     {
+      "hi": "तीसरी",
+      "en": "Third"
+     },
+     {
+      "hi": "शपथ और प्रतिज्ञान के प्रारूप",
+      "en": "Forms of oaths and affirmations"
+     },
+     "75, 84, 99, 124, 148, 164, 173, 188, 219",
+     {
+      "hi": "राष्ट्रपति की शपथ अनु. 60 में है, यहाँ नहीं",
+      "en": "President's oath is in Article 60, not here"
+     }
+    ],
+    [
+     {
+      "hi": "चौथी",
+      "en": "Fourth"
+     },
+     {
+      "hi": "राज्य सभा में सीटों का आवंटन",
+      "en": "Allocation of seats in Rajya Sabha"
+     },
+     "4, 80",
+     {
+      "hi": "सर्वाधिक सीटें उत्तर प्रदेश: 31",
+      "en": "Uttar Pradesh has the most seats: 31"
+     }
+    ],
+    [
+     {
+      "hi": "पाँचवीं",
+      "en": "Fifth"
+     },
+     {
+      "hi": "अनुसूचित क्षेत्रों व जनजातियों का प्रशासन",
+      "en": "Administration of Scheduled Areas and Tribes"
+     },
+     "244(1)",
+     {
+      "hi": "जनजाति सलाहकार परिषद का प्रावधान",
+      "en": "Provides for a Tribes Advisory Council"
+     }
+    ],
+    [
+     {
+      "hi": "छठी",
+      "en": "Sixth"
+     },
+     {
+      "hi": "चार राज्यों के जनजातीय क्षेत्र",
+      "en": "Tribal Areas in four States"
+     },
+     "244(2), 275(1)",
+     {
+      "hi": "असम, मेघालय, त्रिपुरा, मिज़ोरम",
+      "en": "Assam, Meghalaya, Tripura, Mizoram"
+     }
+    ],
+    [
+     {
+      "hi": "सातवीं",
+      "en": "Seventh"
+     },
+     {
+      "hi": "संघ, राज्य और समवर्ती सूची",
+      "en": "Union, State and Concurrent Lists"
+     },
+     "246",
+     {
+      "hi": "मूल प्रविष्टियाँ: 97, 66 और 47",
+      "en": "Original entries: 97, 66 and 47"
+     }
+    ],
+    [
+     {
+      "hi": "आठवीं",
+      "en": "Eighth"
+     },
+     {
+      "hi": "मान्यता प्राप्त भाषाएँ",
+      "en": "Recognised languages"
+     },
+     "344(1), 351",
+     {
+      "hi": "मूलतः 14, अब 22 भाषाएँ",
+      "en": "Originally 14, now 22 languages"
+     }
+    ],
+    [
+     {
+      "hi": "नौवीं",
+      "en": "Ninth"
+     },
+     {
+      "hi": "न्यायिक जाँच से संरक्षित अधिनियम",
+      "en": "Acts protected from judicial challenge"
+     },
+     {
+      "hi": "31ख",
+      "en": "31B"
+     },
+     {
+      "hi": "पहला संशोधन, 1951; 24.4.1973 के बाद के अधिनियम जाँच-योग्य",
+      "en": "First Amendment, 1951; additions after 24.4.1973 are reviewable"
+     }
+    ],
+    [
+     {
+      "hi": "दसवीं",
+      "en": "Tenth"
+     },
+     {
+      "hi": "दल-बदल के आधार पर निरर्हता",
+      "en": "Disqualification on ground of defection"
+     },
+     "102(2), 191(2)",
+     {
+      "hi": "52वाँ संशोधन, 1985",
+      "en": "52nd Amendment, 1985"
+     }
+    ],
+    [
+     {
+      "hi": "ग्यारहवीं",
+      "en": "Eleventh"
+     },
+     {
+      "hi": "पंचायतों के 29 विषय",
+      "en": "29 subjects of Panchayats"
+     },
+     {
+      "hi": "243छ",
+      "en": "243G"
+     },
+     {
+      "hi": "73वाँ संशोधन, 1992",
+      "en": "73rd Amendment, 1992"
+     }
+    ],
+    [
+     {
+      "hi": "बारहवीं",
+      "en": "Twelfth"
+     },
+     {
+      "hi": "नगरपालिकाओं के 18 विषय",
+      "en": "18 subjects of Municipalities"
+     },
+     {
+      "hi": "243ब",
+      "en": "243W"
+     },
+     {
+      "hi": "74वाँ संशोधन, 1992",
+      "en": "74th Amendment, 1992"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "संविधान के भाग",
+   "heading_en": "Parts of the Constitution",
+   "columns": [
+    {
+     "hi": "भाग",
+     "en": "Part"
+    },
+    {
+     "hi": "विषय",
+     "en": "Subject"
+    },
+    {
+     "hi": "अनुच्छेद",
+     "en": "Articles"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "1",
+      "en": "I"
+     },
+     {
+      "hi": "संघ और उसका राज्यक्षेत्र",
+      "en": "The Union and its Territory"
+     },
+     "1–4"
+    ],
+    [
+     {
+      "hi": "2",
+      "en": "II"
+     },
+     {
+      "hi": "नागरिकता",
+      "en": "Citizenship"
+     },
+     "5–11"
+    ],
+    [
+     {
+      "hi": "3",
+      "en": "III"
+     },
+     {
+      "hi": "मूल अधिकार",
+      "en": "Fundamental Rights"
+     },
+     "12–35"
+    ],
+    [
+     {
+      "hi": "4",
+      "en": "IV"
+     },
+     {
+      "hi": "राज्य की नीति के निदेशक तत्त्व",
+      "en": "Directive Principles of State Policy"
+     },
+     "36–51"
+    ],
+    [
+     {
+      "hi": "4क",
+      "en": "IVA"
+     },
+     {
+      "hi": "मूल कर्तव्य (42वाँ संशोधन)",
+      "en": "Fundamental Duties (42nd Amendment)"
+     },
+     {
+      "hi": "51क",
+      "en": "51A"
+     }
+    ],
+    [
+     {
+      "hi": "5",
+      "en": "V"
+     },
+     {
+      "hi": "संघ",
+      "en": "The Union"
+     },
+     "52–151"
+    ],
+    [
+     {
+      "hi": "6",
+      "en": "VI"
+     },
+     {
+      "hi": "राज्य",
+      "en": "The States"
+     },
+     "152–237"
+    ],
+    [
+     {
+      "hi": "7",
+      "en": "VII"
+     },
+     {
+      "hi": "पहली अनुसूची के भाग ख के राज्य: 1956 में निरसित",
+      "en": "States in Part B of First Schedule: repealed in 1956"
+     },
+     "238"
+    ],
+    [
+     {
+      "hi": "8",
+      "en": "VIII"
+     },
+     {
+      "hi": "संघ राज्यक्षेत्र",
+      "en": "The Union Territories"
+     },
+     "239–242"
+    ],
+    [
+     {
+      "hi": "9",
+      "en": "IX"
+     },
+     {
+      "hi": "पंचायतें (73वाँ संशोधन)",
+      "en": "The Panchayats (73rd Amendment)"
+     },
+     {
+      "hi": "243–243ण",
+      "en": "243–243O"
+     }
+    ],
+    [
+     {
+      "hi": "9क",
+      "en": "IXA"
+     },
+     {
+      "hi": "नगरपालिकाएँ (74वाँ संशोधन)",
+      "en": "The Municipalities (74th Amendment)"
+     },
+     {
+      "hi": "243त–243यछ",
+      "en": "243P–243ZG"
+     }
+    ],
+    [
+     {
+      "hi": "9ख",
+      "en": "IXB"
+     },
+     {
+      "hi": "सहकारी समितियाँ (97वाँ संशोधन)",
+      "en": "The Co-operative Societies (97th Amendment)"
+     },
+     {
+      "hi": "243यज–243यन",
+      "en": "243ZH–243ZT"
+     }
+    ],
+    [
+     {
+      "hi": "10",
+      "en": "X"
+     },
+     {
+      "hi": "अनुसूचित और जनजाति क्षेत्र",
+      "en": "The Scheduled and Tribal Areas"
+     },
+     {
+      "hi": "244–244क",
+      "en": "244–244A"
+     }
+    ],
+    [
+     {
+      "hi": "11",
+      "en": "XI"
+     },
+     {
+      "hi": "संघ और राज्यों के बीच संबंध",
+      "en": "Relations between the Union and the States"
+     },
+     "245–263"
+    ],
+    [
+     {
+      "hi": "12",
+      "en": "XII"
+     },
+     {
+      "hi": "वित्त, संपत्ति, संविदाएँ और वाद",
+      "en": "Finance, Property, Contracts and Suits"
+     },
+     {
+      "hi": "264–300क",
+      "en": "264–300A"
+     }
+    ],
+    [
+     {
+      "hi": "13",
+      "en": "XIII"
+     },
+     {
+      "hi": "व्यापार, वाणिज्य और समागम",
+      "en": "Trade, Commerce and Intercourse"
+     },
+     "301–307"
+    ],
+    [
+     {
+      "hi": "14",
+      "en": "XIV"
+     },
+     {
+      "hi": "संघ और राज्यों के अधीन सेवाएँ",
+      "en": "Services under the Union and the States"
+     },
+     "308–323"
+    ],
+    [
+     {
+      "hi": "14क",
+      "en": "XIVA"
+     },
+     {
+      "hi": "अधिकरण (42वाँ संशोधन)",
+      "en": "Tribunals (42nd Amendment)"
+     },
+     {
+      "hi": "323क–323ख",
+      "en": "323A–323B"
+     }
+    ],
+    [
+     {
+      "hi": "15",
+      "en": "XV"
+     },
+     {
+      "hi": "निर्वाचन",
+      "en": "Elections"
+     },
+     "324–329"
+    ],
+    [
+     {
+      "hi": "16",
+      "en": "XVI"
+     },
+     {
+      "hi": "कुछ वर्गों के लिए विशेष उपबंध",
+      "en": "Special provisions for certain classes"
+     },
+     {
+      "hi": "330–342क",
+      "en": "330–342A"
+     }
+    ],
+    [
+     {
+      "hi": "17",
+      "en": "XVII"
+     },
+     {
+      "hi": "राजभाषा",
+      "en": "Official Language"
+     },
+     "343–351"
+    ],
+    [
+     {
+      "hi": "18",
+      "en": "XVIII"
+     },
+     {
+      "hi": "आपात उपबंध",
+      "en": "Emergency Provisions"
+     },
+     "352–360"
+    ],
+    [
+     {
+      "hi": "19",
+      "en": "XIX"
+     },
+     {
+      "hi": "प्रकीर्ण",
+      "en": "Miscellaneous"
+     },
+     "361–367"
+    ],
+    [
+     {
+      "hi": "20",
+      "en": "XX"
+     },
+     {
+      "hi": "संविधान का संशोधन",
+      "en": "Amendment of the Constitution"
+     },
+     "368"
+    ],
+    [
+     {
+      "hi": "21",
+      "en": "XXI"
+     },
+     {
+      "hi": "अस्थायी, संक्रमणकालीन और विशेष उपबंध",
+      "en": "Temporary, Transitional and Special Provisions"
+     },
+     "369–392"
+    ],
+    [
+     {
+      "hi": "22",
+      "en": "XXII"
+     },
+     {
+      "hi": "संक्षिप्त नाम, प्रारंभ, हिंदी पाठ और निरसन",
+      "en": "Short title, commencement, Hindi text and repeals"
+     },
+     "393–395"
+    ]
+   ]
+  },
+  {
+   "heading_hi": "संविधान के स्रोत",
+   "heading_en": "Sources of the Constitution",
+   "columns": [
+    {
+     "hi": "स्रोत",
+     "en": "Source"
+    },
+    {
+     "hi": "ली गई मुख्य विशेषताएँ",
+     "en": "Main features borrowed"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "भारत शासन अधिनियम, 1935",
+      "en": "Government of India Act, 1935"
+     },
+     {
+      "hi": "संघीय योजना, राज्यपाल पद, न्यायपालिका, लोक सेवा आयोग, आपात उपबंध",
+      "en": "Federal scheme, Governor's office, judiciary, Public Service Commissions, emergency provisions"
+     }
+    ],
+    [
+     {
+      "hi": "ब्रिटेन",
+      "en": "United Kingdom"
+     },
+     {
+      "hi": "संसदीय शासन, विधि का शासन, एकल नागरिकता, मंत्रिमंडल प्रणाली, द्विसदनवाद, रिट",
+      "en": "Parliamentary government, rule of law, single citizenship, cabinet system, bicameralism, writs"
+     }
+    ],
+    [
+     {
+      "hi": "संयुक्त राज्य अमेरिका",
+      "en": "United States of America"
+     },
+     {
+      "hi": "मूल अधिकार, न्यायिक पुनर्विलोकन, स्वतंत्र न्यायपालिका, महाभियोग, उपराष्ट्रपति पद",
+      "en": "Fundamental Rights, judicial review, independent judiciary, impeachment, Vice-President's post"
+     }
+    ],
+    [
+     {
+      "hi": "आयरलैंड",
+      "en": "Ireland"
+     },
+     {
+      "hi": "निदेशक तत्त्व, राज्य सभा में मनोनयन, राष्ट्रपति के निर्वाचन की विधि",
+      "en": "Directive Principles, nomination to Rajya Sabha, method of electing President"
+     }
+    ],
+    [
+     {
+      "hi": "कनाडा",
+      "en": "Canada"
+     },
+     {
+      "hi": "सशक्त केंद्र वाला संघ, केंद्र की अवशिष्ट शक्तियाँ, परामर्शी अधिकारिता",
+      "en": "Federation with strong Centre, residuary powers with Centre, advisory jurisdiction"
+     }
+    ],
+    [
+     {
+      "hi": "ऑस्ट्रेलिया",
+      "en": "Australia"
+     },
+     {
+      "hi": "समवर्ती सूची, व्यापार की स्वतंत्रता, संयुक्त बैठक",
+      "en": "Concurrent List, freedom of trade, joint sitting"
+     }
+    ],
+    [
+     {
+      "hi": "जर्मनी (वाइमर संविधान)",
+      "en": "Germany (Weimar Constitution)"
+     },
+     {
+      "hi": "आपात के दौरान मूल अधिकारों का निलंबन",
+      "en": "Suspension of Fundamental Rights during Emergency"
+     }
+    ],
+    [
+     {
+      "hi": "सोवियत संघ",
+      "en": "Soviet Union (USSR)"
+     },
+     {
+      "hi": "मूल कर्तव्य; सामाजिक, आर्थिक व राजनीतिक न्याय का आदर्श",
+      "en": "Fundamental Duties; ideal of social, economic and political justice"
+     }
+    ],
+    [
+     {
+      "hi": "फ्रांस",
+      "en": "France"
+     },
+     {
+      "hi": "गणतंत्र; स्वतंत्रता, समता और बंधुता के आदर्श",
+      "en": "Republic; ideals of liberty, equality and fraternity"
+     }
+    ],
+    [
+     {
+      "hi": "दक्षिण अफ्रीका",
+      "en": "South Africa"
+     },
+     {
+      "hi": "संविधान संशोधन की प्रक्रिया; राज्य सभा सदस्यों का निर्वाचन",
+      "en": "Amendment procedure; election of Rajya Sabha members"
+     }
+    ],
+    [
+     {
+      "hi": "जापान",
+      "en": "Japan"
+     },
+     {
+      "hi": "विधि द्वारा स्थापित प्रक्रिया",
+      "en": "Procedure established by law"
+     }
+    ]
+   ]
+  }
+ ],
+ "tips": [
+  {
+   "hi": "मूल संविधान में 8 अनुसूचियाँ, 22 भाग और 395 अनुच्छेद थे; अब 12 अनुसूचियाँ और 25 भाग प्रभावी हैं।",
+   "en": "The original Constitution had 8 Schedules, 22 Parts and 395 Articles; now 12 Schedules and 25 Parts are in force."
+  },
+  {
+   "hi": "बाद में जुड़ी अनुसूचियाँ: 9वीं (1951), 10वीं (1985), 11वीं व 12वीं (1992)।",
+   "en": "Schedules added later: Ninth (1951), Tenth (1985), Eleventh and Twelfth (1992)."
+  },
+  {
+   "hi": "पाँचवीं अनुसूची असम, मेघालय, त्रिपुरा, मिज़ोरम पर लागू नहीं; इनके जनजातीय क्षेत्र छठी अनुसूची में हैं।",
+   "en": "The Fifth Schedule does not apply to Assam, Meghalaya, Tripura and Mizoram; their Tribal Areas fall under the Sixth."
+  },
+  {
+   "hi": "समवर्ती सूची ऑस्ट्रेलिया से, पर अवशिष्ट शक्तियाँ केंद्र को देने का विचार कनाडा से है।",
+   "en": "The Concurrent List comes from Australia, but residuary powers with the Centre come from Canada."
+  },
+  {
+   "hi": "107वें संशोधन (2026) से न कोई नई अनुसूची जुड़ी, न कोई नया भाग।",
+   "en": "The 107th Amendment (2026) added no new Schedule and no new Part."
+  },
+  {
+   "hi": "केरल (नाम परिवर्तन) अधिनियम, 2026 ने पहली और चौथी अनुसूची में नाम \"केरलम\" किया।",
+   "en": "The Kerala (Alteration of Name) Act, 2026 changed the name to Keralam in the First and Fourth Schedules."
+  }
+ ],
+ "sources": [
+  "Constitution of India (Legislative Department)",
+  "Kerala (Alteration of Name) Act, 2026: LiveLaw, Drishti IAS",
+  "PRS Legislative Research"
+ ]
+}

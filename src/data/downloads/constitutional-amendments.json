@@ -1,0 +1,984 @@
+{
+ "id": "constitutional-amendments",
+ "title_hi": "भारतीय संविधान के महत्त्वपूर्ण संशोधन",
+ "title_en": "Important Amendments to the Indian Constitution",
+ "subject": "polity",
+ "summary_hi": "66 महत्त्वपूर्ण संशोधन (1951–2026) और 107वें संशोधन के 8 अनुच्छेदवार परिवर्तन",
+ "summary_en": "66 important amendments (1951–2026) plus 8 Article-wise changes of the 107th",
+ "as_of": "December 2026",
+ "sections": [
+  {
+   "heading_hi": "1951–1970: आरंभिक संशोधन और राज्यों का पुनर्गठन",
+   "heading_en": "1951–1970: Early amendments and reorganisation of States",
+   "columns": [
+    {
+     "hi": "संशोधन",
+     "en": "Amendment"
+    },
+    {
+     "hi": "अधिनियम वर्ष",
+     "en": "Act year"
+    },
+    {
+     "hi": "मुख्य परिवर्तन",
+     "en": "Key change"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "पहला",
+      "en": "1st"
+     },
+     "1951",
+     {
+      "hi": "नौवीं अनुसूची, अनु. 31क, 31ख, 15(4); वाक् स्वतंत्रता पर युक्तियुक्त निर्बंधन",
+      "en": "Ninth Schedule, Articles 31A, 31B, 15(4); reasonable restrictions on speech"
+     }
+    ],
+    [
+     {
+      "hi": "चौथा",
+      "en": "4th"
+     },
+     "1955",
+     {
+      "hi": "संपत्ति अधिग्रहण के प्रतिकर की पर्याप्तता न्यायिक जाँच से बाहर",
+      "en": "Adequacy of compensation for acquired property placed beyond courts"
+     }
+    ],
+    [
+     {
+      "hi": "7वाँ",
+      "en": "7th"
+     },
+     "1956",
+     {
+      "hi": "राज्यों का भाषायी पुनर्गठन; भाग क-घ राज्य समाप्त; संघ राज्यक्षेत्र बने",
+      "en": "States reorganised; Part A–D States abolished; Union Territories created"
+     }
+    ],
+    [
+     {
+      "hi": "नौवाँ",
+      "en": "9th"
+     },
+     "1960",
+     {
+      "hi": "बेरूबाड़ी का भाग पाकिस्तान को देने हेतु क्षेत्रीय समायोजन",
+      "en": "Territorial adjustment to transfer part of Berubari to Pakistan"
+     }
+    ],
+    [
+     {
+      "hi": "10वाँ",
+      "en": "10th"
+     },
+     "1961",
+     {
+      "hi": "दादरा और नगर हवेली संघ राज्यक्षेत्र बना",
+      "en": "Dadra and Nagar Haveli made a Union Territory"
+     }
+    ],
+    [
+     {
+      "hi": "11वाँ",
+      "en": "11th"
+     },
+     "1961",
+     {
+      "hi": "उपराष्ट्रपति निर्वाचन की रीति बदली; निर्वाचक मंडल की रिक्ति आधार नहीं",
+      "en": "Vice-President's election procedure changed; electoral-college vacancy no ground for challenge"
+     }
+    ],
+    [
+     {
+      "hi": "12वाँ",
+      "en": "12th"
+     },
+     "1962",
+     {
+      "hi": "गोवा, दमन और दीव संघ राज्यक्षेत्र बने",
+      "en": "Goa, Daman and Diu made a Union Territory"
+     }
+    ],
+    [
+     {
+      "hi": "13वाँ",
+      "en": "13th"
+     },
+     "1962",
+     {
+      "hi": "नागालैंड के लिए अनु. 371क",
+      "en": "Article 371A for Nagaland"
+     }
+    ],
+    [
+     {
+      "hi": "14वाँ",
+      "en": "14th"
+     },
+     "1962",
+     {
+      "hi": "पांडिचेरी शामिल; कुछ संघ राज्यक्षेत्रों में विधानमंडल",
+      "en": "Pondicherry included; legislatures for some Union Territories"
+     }
+    ],
+    [
+     {
+      "hi": "15वाँ",
+      "en": "15th"
+     },
+     "1963",
+     {
+      "hi": "उच्च न्यायालय न्यायाधीशों की सेवानिवृत्ति आयु 60 से 62",
+      "en": "High Court judges' retirement age raised from 60 to 62"
+     }
+    ],
+    [
+     {
+      "hi": "16वाँ",
+      "en": "16th"
+     },
+     "1963",
+     {
+      "hi": "भारत की प्रभुता-अखंडता के हित में निर्बंधन और शपथ",
+      "en": "Restrictions and oaths for sovereignty and integrity of India"
+     }
+    ],
+    [
+     {
+      "hi": "18वाँ",
+      "en": "18th"
+     },
+     "1966",
+     {
+      "hi": "अनु. 3 में \"राज्य\" में संघ राज्यक्षेत्र शामिल",
+      "en": "\"State\" in Article 3 includes Union Territories"
+     }
+    ],
+    [
+     {
+      "hi": "19वाँ",
+      "en": "19th"
+     },
+     "1966",
+     {
+      "hi": "निर्वाचन अधिकरण समाप्त; चुनाव याचिकाएँ उच्च न्यायालय में",
+      "en": "Election tribunals abolished; election petitions go to High Courts"
+     }
+    ],
+    [
+     {
+      "hi": "21वाँ",
+      "en": "21st"
+     },
+     "1967",
+     {
+      "hi": "आठवीं अनुसूची में सिंधी (15वीं भाषा)",
+      "en": "Sindhi added to the Eighth Schedule (15th language)"
+     }
+    ],
+    [
+     {
+      "hi": "22वाँ",
+      "en": "22nd"
+     },
+     "1969",
+     {
+      "hi": "असम के भीतर स्वायत्त राज्य मेघालय का प्रावधान",
+      "en": "Enabled autonomous State of Meghalaya within Assam"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "1971–1979: संसद बनाम न्यायपालिका और आपातकाल",
+   "heading_en": "1971–1979: Parliament versus judiciary, and the Emergency",
+   "columns": [
+    {
+     "hi": "संशोधन",
+     "en": "Amendment"
+    },
+    {
+     "hi": "अधिनियम वर्ष",
+     "en": "Act year"
+    },
+    {
+     "hi": "मुख्य परिवर्तन",
+     "en": "Key change"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "24वाँ",
+      "en": "24th"
+     },
+     "1971",
+     {
+      "hi": "संसद मूल अधिकारों सहित किसी भी भाग का संशोधन कर सकती है; अनुमति अनिवार्य",
+      "en": "Parliament can amend any part, including rights; President's assent compulsory"
+     }
+    ],
+    [
+     {
+      "hi": "25वाँ",
+      "en": "25th"
+     },
+     "1971",
+     {
+      "hi": "अनु. 31ग: कुछ निदेशक तत्त्वों को मूल अधिकारों पर वरीयता",
+      "en": "Article 31C: certain Directive Principles given priority over rights"
+     }
+    ],
+    [
+     {
+      "hi": "26वाँ",
+      "en": "26th"
+     },
+     "1971",
+     {
+      "hi": "पूर्व शासकों के प्रिवी पर्स और विशेषाधिकार समाप्त",
+      "en": "Privy purses and privileges of former rulers abolished"
+     }
+    ],
+    [
+     {
+      "hi": "31वाँ",
+      "en": "31st"
+     },
+     "1973",
+     {
+      "hi": "लोक सभा की निर्वाचित सीटें 525 से 545",
+      "en": "Elective strength of Lok Sabha raised from 525 to 545"
+     }
+    ],
+    [
+     {
+      "hi": "32वाँ",
+      "en": "32nd"
+     },
+     "1973",
+     {
+      "hi": "आंध्र प्रदेश हेतु अनु. 371घ और 371ङ",
+      "en": "Articles 371D and 371E for Andhra Pradesh"
+     }
+    ],
+    [
+     {
+      "hi": "35वाँ",
+      "en": "35th"
+     },
+     "1974",
+     {
+      "hi": "सिक्किम सहयुक्त राज्य बना (अनु. 2क)",
+      "en": "Sikkim made an associate State (Article 2A)"
+     }
+    ],
+    [
+     {
+      "hi": "36वाँ",
+      "en": "36th"
+     },
+     "1975",
+     {
+      "hi": "सिक्किम पूर्ण राज्य; अनु. 371च",
+      "en": "Sikkim made a full State; Article 371F"
+     }
+    ],
+    [
+     {
+      "hi": "38वाँ",
+      "en": "38th"
+     },
+     "1975",
+     {
+      "hi": "आपात और अध्यादेश पर राष्ट्रपति की संतुष्टि न्यायिक जाँच से बाहर",
+      "en": "President's satisfaction on emergency and ordinances made non-justiciable"
+     }
+    ],
+    [
+     {
+      "hi": "39वाँ",
+      "en": "39th"
+     },
+     "1975",
+     {
+      "hi": "प्रधानमंत्री व अध्यक्ष के निर्वाचन विवाद न्यायालय से बाहर",
+      "en": "Election disputes of PM and Speaker placed beyond courts"
+     }
+    ],
+    [
+     {
+      "hi": "42वाँ",
+      "en": "42nd"
+     },
+     "1976",
+     {
+      "hi": "\"समाजवादी, पंथनिरपेक्ष, अखंडता\"; मूल कर्तव्य; \"लघु संविधान\"",
+      "en": "\"Socialist, secular, integrity\"; Fundamental Duties; called the \"mini-Constitution\""
+     }
+    ],
+    [
+     {
+      "hi": "43वाँ",
+      "en": "43rd"
+     },
+     "1977",
+     {
+      "hi": "न्यायपालिका की घटाई गई अधिकारिता बहाल",
+      "en": "Restored jurisdiction of courts curtailed by the 42nd Amendment"
+     }
+    ],
+    [
+     {
+      "hi": "44वाँ",
+      "en": "44th"
+     },
+     "1978",
+     {
+      "hi": "संपत्ति विधिक अधिकार बनी; आपात का आधार \"सशस्त्र विद्रोह\"",
+      "en": "Property became a legal right; \"armed rebellion\" replaced \"internal disturbance\""
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "1980–1999: मताधिकार, नए राज्य, स्थानीय शासन",
+   "heading_en": "1980–1999: Franchise, new States, local government",
+   "columns": [
+    {
+     "hi": "संशोधन",
+     "en": "Amendment"
+    },
+    {
+     "hi": "अधिनियम वर्ष",
+     "en": "Act year"
+    },
+    {
+     "hi": "मुख्य परिवर्तन",
+     "en": "Key change"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "46वाँ",
+      "en": "46th"
+     },
+     "1982",
+     {
+      "hi": "कुछ लेनदेन पर विक्रय कर; खेप (प्रेषण) कर",
+      "en": "Sales tax on certain transactions; consignment tax"
+     }
+    ],
+    [
+     {
+      "hi": "52वाँ",
+      "en": "52nd"
+     },
+     "1985",
+     {
+      "hi": "दसवीं अनुसूची: दल-बदल विरोधी कानून",
+      "en": "Tenth Schedule: anti-defection law"
+     }
+    ],
+    [
+     {
+      "hi": "53वाँ",
+      "en": "53rd"
+     },
+     "1986",
+     {
+      "hi": "मिज़ोरम हेतु अनु. 371छ",
+      "en": "Article 371G for Mizoram"
+     }
+    ],
+    [
+     {
+      "hi": "55वाँ",
+      "en": "55th"
+     },
+     "1986",
+     {
+      "hi": "अरुणाचल प्रदेश हेतु अनु. 371ज",
+      "en": "Article 371H for Arunachal Pradesh"
+     }
+    ],
+    [
+     {
+      "hi": "56वाँ",
+      "en": "56th"
+     },
+     "1987",
+     {
+      "hi": "गोवा हेतु अनु. 371झ",
+      "en": "Article 371I for Goa"
+     }
+    ],
+    [
+     {
+      "hi": "58वाँ",
+      "en": "58th"
+     },
+     "1987",
+     {
+      "hi": "संविधान का प्राधिकृत हिंदी पाठ (अनु. 394क)",
+      "en": "Authoritative Hindi text of the Constitution (Article 394A)"
+     }
+    ],
+    [
+     {
+      "hi": "61वाँ",
+      "en": "61st"
+     },
+     "1988",
+     {
+      "hi": "मतदान आयु 21 से 18 वर्ष",
+      "en": "Voting age reduced from 21 to 18 years"
+     }
+    ],
+    [
+     {
+      "hi": "65वाँ",
+      "en": "65th"
+     },
+     "1990",
+     {
+      "hi": "अनुसूचित जाति व जनजाति हेतु बहुसदस्यीय राष्ट्रीय आयोग",
+      "en": "Multi-member National Commission for SCs and STs"
+     }
+    ],
+    [
+     {
+      "hi": "69वाँ",
+      "en": "69th"
+     },
+     "1991",
+     {
+      "hi": "दिल्ली को राष्ट्रीय राजधानी राज्यक्षेत्र का दर्जा; विधानसभा",
+      "en": "Delhi made National Capital Territory with an Assembly"
+     }
+    ],
+    [
+     {
+      "hi": "70वाँ",
+      "en": "70th"
+     },
+     "1992",
+     {
+      "hi": "राष्ट्रपति के निर्वाचक मंडल में दिल्ली और पुडुचेरी",
+      "en": "Delhi and Puducherry added to presidential electoral college"
+     }
+    ],
+    [
+     {
+      "hi": "71वाँ",
+      "en": "71st"
+     },
+     "1992",
+     {
+      "hi": "कोंकणी, मणिपुरी और नेपाली आठवीं अनुसूची में",
+      "en": "Konkani, Manipuri and Nepali added to the Eighth Schedule"
+     }
+    ],
+    [
+     {
+      "hi": "73वाँ",
+      "en": "73rd"
+     },
+     "1992",
+     {
+      "hi": "पंचायती राज: भाग 9, ग्यारहवीं अनुसूची",
+      "en": "Panchayati Raj: Part IX, Eleventh Schedule"
+     }
+    ],
+    [
+     {
+      "hi": "74वाँ",
+      "en": "74th"
+     },
+     "1992",
+     {
+      "hi": "नगरपालिकाएँ: भाग 9क, बारहवीं अनुसूची",
+      "en": "Municipalities: Part IXA, Twelfth Schedule"
+     }
+    ],
+    [
+     {
+      "hi": "76वाँ",
+      "en": "76th"
+     },
+     "1994",
+     {
+      "hi": "तमिलनाडु का 69% आरक्षण कानून नौवीं अनुसूची में",
+      "en": "Tamil Nadu's 69% reservation law placed in Ninth Schedule"
+     }
+    ],
+    [
+     {
+      "hi": "77वाँ",
+      "en": "77th"
+     },
+     "1995",
+     {
+      "hi": "अनुसूचित जाति-जनजाति को पदोन्नति में आरक्षण: अनु. 16(4क)",
+      "en": "Reservation in promotion for SCs and STs: Article 16(4A)"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "2000–2012: आरक्षण, शिक्षा, भाषाएँ",
+   "heading_en": "2000–2012: Reservation, education, languages",
+   "columns": [
+    {
+     "hi": "संशोधन",
+     "en": "Amendment"
+    },
+    {
+     "hi": "अधिनियम वर्ष",
+     "en": "Act year"
+    },
+    {
+     "hi": "मुख्य परिवर्तन",
+     "en": "Key change"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "80वाँ",
+      "en": "80th"
+     },
+     "2000",
+     {
+      "hi": "केंद्रीय करों में राज्यों की हिस्सेदारी की वैकल्पिक योजना",
+      "en": "Alternative scheme for sharing central taxes with States"
+     }
+    ],
+    [
+     {
+      "hi": "81वाँ",
+      "en": "81st"
+     },
+     "2000",
+     {
+      "hi": "बैकलॉग रिक्तियाँ 50% सीमा से बाहर: अनु. 16(4ख)",
+      "en": "Backlog vacancies outside the 50% limit: Article 16(4B)"
+     }
+    ],
+    [
+     {
+      "hi": "82वाँ",
+      "en": "82nd"
+     },
+     "2000",
+     {
+      "hi": "पदोन्नति में अनुसूचित जाति-जनजाति को अर्हक अंकों में छूट",
+      "en": "Relaxed qualifying marks for SCs and STs in promotion"
+     }
+    ],
+    [
+     {
+      "hi": "84वाँ",
+      "en": "84th"
+     },
+     "2001",
+     {
+      "hi": "सीटों के आवंटन पर रोक 2026 के बाद की पहली जनगणना तक",
+      "en": "Seat allocation frozen until first census after 2026"
+     }
+    ],
+    [
+     {
+      "hi": "85वाँ",
+      "en": "85th"
+     },
+     "2001",
+     {
+      "hi": "पदोन्नति में पारिणामिक वरिष्ठता",
+      "en": "Consequential seniority in promotion for SCs and STs"
+     }
+    ],
+    [
+     {
+      "hi": "86वाँ",
+      "en": "86th"
+     },
+     "2002",
+     {
+      "hi": "शिक्षा का अधिकार: अनु. 21क; 11वाँ मूल कर्तव्य",
+      "en": "Right to education: Article 21A; eleventh Fundamental Duty"
+     }
+    ],
+    [
+     {
+      "hi": "87वाँ",
+      "en": "87th"
+     },
+     "2003",
+     {
+      "hi": "परिसीमन हेतु 2001 की जनगणना का आधार",
+      "en": "2001 Census made the basis for redrawing constituencies"
+     }
+    ],
+    [
+     {
+      "hi": "89वाँ",
+      "en": "89th"
+     },
+     "2003",
+     {
+      "hi": "अनुसूचित जाति और जनजाति के अलग आयोग: अनु. 338क",
+      "en": "Separate commissions for SCs and STs: Article 338A"
+     }
+    ],
+    [
+     {
+      "hi": "91वाँ",
+      "en": "91st"
+     },
+     "2003",
+     {
+      "hi": "मंत्रिपरिषद अधिकतम 15%; दल-बदल कानून सख़्त",
+      "en": "Council of Ministers capped at 15%; anti-defection law tightened"
+     }
+    ],
+    [
+     {
+      "hi": "92वाँ",
+      "en": "92nd"
+     },
+     "2003",
+     {
+      "hi": "बोडो, डोगरी, मैथिली, संथाली जुड़ीं; कुल 22 भाषाएँ",
+      "en": "Bodo, Dogri, Maithili, Santhali added; 22 languages in all"
+     }
+    ],
+    [
+     {
+      "hi": "93वाँ",
+      "en": "93rd"
+     },
+     "2005",
+     {
+      "hi": "शिक्षण संस्थाओं में पिछड़े वर्गों को आरक्षण: अनु. 15(5)",
+      "en": "Backward-class quota in educational institutions: Article 15(5)"
+     }
+    ],
+    [
+     {
+      "hi": "95वाँ",
+      "en": "95th"
+     },
+     "2009",
+     {
+      "hi": "अनुसूचित जाति-जनजाति सीट आरक्षण 2020 तक",
+      "en": "SC/ST seat reservation extended to 2020"
+     }
+    ],
+    [
+     {
+      "hi": "96वाँ",
+      "en": "96th"
+     },
+     "2011",
+     {
+      "hi": "\"उड़िया\" की जगह \"ओड़िआ\"",
+      "en": "\"Oriya\" replaced by \"Odia\""
+     }
+    ],
+    [
+     {
+      "hi": "97वाँ",
+      "en": "97th"
+     },
+     "2011",
+     {
+      "hi": "सहकारी समितियाँ: अनु. 19(1)(ग), 43ख, भाग 9ख",
+      "en": "Co-operative societies: Articles 19(1)(c), 43B, Part IXB"
+     }
+    ],
+    [
+     {
+      "hi": "98वाँ",
+      "en": "98th"
+     },
+     "2012",
+     {
+      "hi": "हैदराबाद-कर्नाटक क्षेत्र हेतु अनु. 371ञ",
+      "en": "Article 371J for Hyderabad-Karnataka region"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "2014–2026: हाल के संशोधन",
+   "heading_en": "2014–2026: Recent amendments",
+   "columns": [
+    {
+     "hi": "संशोधन",
+     "en": "Amendment"
+    },
+    {
+     "hi": "अधिनियम वर्ष",
+     "en": "Act year"
+    },
+    {
+     "hi": "मुख्य परिवर्तन",
+     "en": "Key change"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "99वाँ",
+      "en": "99th"
+     },
+     "2014",
+     {
+      "hi": "राष्ट्रीय न्यायिक नियुक्ति आयोग; 2015 में असंवैधानिक घोषित",
+      "en": "National Judicial Appointments Commission; struck down in 2015"
+     }
+    ],
+    [
+     {
+      "hi": "100वाँ",
+      "en": "100th"
+     },
+     "2015",
+     {
+      "hi": "भारत-बांग्लादेश भूमि सीमा समझौता; विदेशी अंतःक्षेत्रों का विनिमय",
+      "en": "India–Bangladesh land boundary agreement; exchange of enclaves"
+     }
+    ],
+    [
+     {
+      "hi": "101वाँ",
+      "en": "101st"
+     },
+     "2016",
+     {
+      "hi": "वस्तु एवं सेवा कर; अनु. 246क, 269क, 279क",
+      "en": "Goods and Services Tax; Articles 246A, 269A, 279A"
+     }
+    ],
+    [
+     {
+      "hi": "102वाँ",
+      "en": "102nd"
+     },
+     "2018",
+     {
+      "hi": "राष्ट्रीय पिछड़ा वर्ग आयोग को सांविधानिक दर्जा",
+      "en": "Constitutional status for National Commission for Backward Classes"
+     }
+    ],
+    [
+     {
+      "hi": "103वाँ",
+      "en": "103rd"
+     },
+     "2019",
+     {
+      "hi": "आर्थिक रूप से कमज़ोर वर्गों को 10% तक आरक्षण",
+      "en": "Up to 10% reservation for Economically Weaker Sections"
+     }
+    ],
+    [
+     {
+      "hi": "104वाँ",
+      "en": "104th"
+     },
+     "2019",
+     {
+      "hi": "सीट आरक्षण 2030 तक; आंग्ल-भारतीय मनोनयन समाप्त",
+      "en": "SC/ST seat reservation to 2030; Anglo-Indian nomination ended"
+     }
+    ],
+    [
+     {
+      "hi": "105वाँ",
+      "en": "105th"
+     },
+     "2021",
+     {
+      "hi": "राज्यों को अपनी पिछड़ा वर्ग सूची बनाने की शक्ति बहाल",
+      "en": "States' power to list their own backward classes restored"
+     }
+    ],
+    [
+     {
+      "hi": "106वाँ",
+      "en": "106th"
+     },
+     "2023",
+     {
+      "hi": "महिलाओं को एक-तिहाई सीटें: अनु. 330क, 332क, 334क",
+      "en": "One-third seats for women: Articles 330A, 332A, 334A"
+     }
+    ],
+    [
+     {
+      "hi": "107वाँ",
+      "en": "107th"
+     },
+     "2026",
+     {
+      "hi": "लोक सभा अधिकतम 850; विधान सभा अधिकतम 650; पहले परिसीमन से महिला आरक्षण",
+      "en": "Lok Sabha maximum 850; Assembly maximum 650; women's quota from first delimitation"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "107वाँ संशोधन अधिनियम, 2026: अनुच्छेदवार परिवर्तन",
+   "heading_en": "107th Amendment Act, 2026: Article-wise changes",
+   "columns": [
+    {
+     "hi": "अनुच्छेद",
+     "en": "Article"
+    },
+    {
+     "hi": "पहले",
+     "en": "Before"
+    },
+    {
+     "hi": "अब",
+     "en": "Now"
+    }
+   ],
+   "rows": [
+    [
+     "54",
+     {
+      "hi": "निर्वाचक मंडल में दिल्ली व पुडुचेरी विधानसभाएँ",
+      "en": "Delhi and Puducherry Assemblies in electoral college"
+     },
+     {
+      "hi": "जम्मू-कश्मीर विधानसभा भी शामिल",
+      "en": "J&K Assembly also included"
+     }
+    ],
+    [
+     "55",
+     {
+      "hi": "1971 जनसंख्या आधार 2026 के बाद की जनगणना तक",
+      "en": "1971 population base until first census after 2026"
+     },
+     {
+      "hi": "1971 आधार वर्ष 2051 तक",
+      "en": "1971 base until the year 2051"
+     }
+    ],
+    [
+     "81",
+     {
+      "hi": "लोक सभा अधिकतम 550 (530 + 20)",
+      "en": "Lok Sabha maximum 550 (530 + 20)"
+     },
+     {
+      "hi": "अधिकतम 850 (815 राज्य + 35 केंद्रशासित)",
+      "en": "Maximum 850 (815 States + 35 UTs)"
+     }
+    ],
+    [
+     "82",
+     {
+      "hi": "सीटें 1971 व निर्वाचन क्षेत्र 2001 की जनगणना पर",
+      "en": "Seats on 1971 and constituencies on 2001 Census"
+     },
+     {
+      "hi": "सीटें अनु. 334क से; सीमाएँ नवीनतम प्रकाशित (2011) जनगणना से; 2051 तक",
+      "en": "Seats by Article 334A; boundaries by latest published (2011) Census; until 2051"
+     }
+    ],
+    [
+     "170",
+     {
+      "hi": "विधान सभा अधिकतम 500",
+      "en": "Assembly maximum 500"
+     },
+     {
+      "hi": "अधिकतम 650; न्यूनतम 60 यथावत",
+      "en": "Maximum 650; minimum 60 unchanged"
+     }
+    ],
+    [
+     "330",
+     {
+      "hi": "आरक्षित सीटें 2001 की जनगणना पर",
+      "en": "Reserved seats based on 2001 Census"
+     },
+     {
+      "hi": "नवीनतम प्रकाशित जनगणना पर, 2051 तक",
+      "en": "Based on latest published census, until 2051"
+     }
+    ],
+    [
+     "332",
+     {
+      "hi": "पूर्वोत्तर के जनजाति आरक्षण की विशेष सुरक्षा 2026 के बाद तक",
+      "en": "Special North-East ST seat protection until after 2026 census"
+     },
+     {
+      "hi": "सुरक्षा 2051 के बाद के पुनःसमायोजन तक",
+      "en": "Protection until readjustment after 2051"
+     }
+    ],
+    [
+     {
+      "hi": "334क",
+      "en": "334A"
+     },
+     {
+      "hi": "महिला आरक्षण नई जनगणना के बाद के परिसीमन से",
+      "en": "Women's quota after delimitation following a new census"
+     },
+     {
+      "hi": "पहले परिसीमन से, सीटों में 50% वृद्धि सहित",
+      "en": "After first delimitation, with a 50% increase in seats"
+     }
+    ]
+   ]
+  }
+ ],
+ "tips": [
+  {
+   "hi": "107वाँ संशोधन अधिनियम 132वें संशोधन विधेयक से बना; राष्ट्रपति की अनुमति 12 दिसंबर 2026 को मिली।",
+   "en": "The 107th Amendment Act came from the 132nd Amendment Bill; the President gave assent on 12 December 2026."
+  },
+  {
+   "hi": "इससे पहले 131वाँ संशोधन विधेयक 17 अप्रैल 2026 को लोक सभा में गिर गया था।",
+   "en": "The earlier 131st Amendment Bill was defeated in the Lok Sabha on 17 April 2026."
+  },
+  {
+   "hi": "लोक सभा ने विधेयक 1 दिसंबर और राज्य सभा ने 3 दिसंबर 2026 को पारित किया; आधे से अधिक राज्यों ने अनुसमर्थन किया।",
+   "en": "Lok Sabha passed the Bill on 1 December and Rajya Sabha on 3 December 2026; more than half the States ratified it."
+  },
+  {
+   "hi": "महिला आरक्षण की 15 वर्ष की अवधि 106वें संशोधन के प्रारंभ (16 अप्रैल 2026) से गिनी जाती है।",
+   "en": "The 15-year term of women's reservation counts from the start of the 106th Amendment (16 April 2026)."
+  },
+  {
+   "hi": "भ्रम से बचें: 61वाँ संशोधन अधिनियम 1988 का है, लागू मार्च 1989 में हुआ; 86वाँ 2002 का, पर अनु. 21क अप्रैल 2010 से लागू।",
+   "en": "Avoid confusion: the 61st Amendment is of 1988 but in force from March 1989; the 86th is of 2002, but Article 21A from April 2010."
+  },
+  {
+   "hi": "अनु. 368 में दो रास्ते हैं: विशेष बहुमत, तथा संघीय विषयों पर विशेष बहुमत के साथ आधे राज्यों का अनुसमर्थन।",
+   "en": "Article 368 has two routes: special majority, and for federal matters special majority plus ratification by half the States."
+  },
+  {
+   "hi": "केरल का नाम केरलम करना (2026) अनु. 3 का साधारण कानून था, संविधान संशोधन अधिनियम नहीं।",
+   "en": "Renaming Kerala as Keralam (2026) was an ordinary law under Article 3, not a Constitution Amendment Act."
+  }
+ ],
+ "sources": [
+  "Constitution of India (Legislative Department)",
+  "Constitution (132nd Amendment) Bill text, PRS Legislative Research",
+  "SCC Online (15 December 2026)",
+  "Wikipedia: List of amendments"
+ ]
+}

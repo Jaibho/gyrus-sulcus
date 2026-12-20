@@ -1,0 +1,1082 @@
+{
+ "id": "constitutional-statutory-bodies",
+ "title_hi": "सांविधानिक, वैधानिक और कार्यकारी निकाय",
+ "title_en": "Constitutional, Statutory and Executive Bodies",
+ "subject": "polity",
+ "summary_hi": "60 निकाय: अनुच्छेद या अधिनियम, वर्ष, नियुक्ति और कार्यकाल",
+ "summary_en": "60 bodies with Article or Act, year, appointment and tenure",
+ "as_of": "December 2026",
+ "sections": [
+  {
+   "heading_hi": "सांविधानिक निकाय और पद",
+   "heading_en": "Constitutional bodies and offices",
+   "columns": [
+    {
+     "hi": "निकाय",
+     "en": "Body"
+    },
+    {
+     "hi": "अनुच्छेद / अधिनियम",
+     "en": "Article / Act"
+    },
+    {
+     "hi": "वर्ष",
+     "en": "Year"
+    },
+    {
+     "hi": "नियुक्ति और कार्यकाल",
+     "en": "Appointment and tenure"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "भारत निर्वाचन आयोग",
+      "en": "Election Commission of India"
+     },
+     {
+      "hi": "अनु. 324",
+      "en": "Article 324"
+     },
+     "1950",
+     {
+      "hi": "चयन समिति की सिफ़ारिश पर राष्ट्रपति; 6 वर्ष या 65 वर्ष आयु",
+      "en": "President on selection committee's recommendation; 6 years or age 65"
+     }
+    ],
+    [
+     {
+      "hi": "संघ लोक सेवा आयोग",
+      "en": "Union Public Service Commission"
+     },
+     {
+      "hi": "अनु. 315–323",
+      "en": "Articles 315–323"
+     },
+     "1926",
+     {
+      "hi": "राष्ट्रपति; 6 वर्ष या 65 वर्ष आयु",
+      "en": "President; 6 years or age 65"
+     }
+    ],
+    [
+     {
+      "hi": "राज्य लोक सेवा आयोग",
+      "en": "State Public Service Commission"
+     },
+     {
+      "hi": "अनु. 315–323",
+      "en": "Articles 315–323"
+     },
+     {
+      "hi": "राज्यवार भिन्न",
+      "en": "Varies by State"
+     },
+     {
+      "hi": "राज्यपाल नियुक्त, राष्ट्रपति हटाते हैं; 6 वर्ष या 62 वर्ष",
+      "en": "Appointed by Governor, removed by President; 6 years or 62"
+     }
+    ],
+    [
+     {
+      "hi": "वित्त आयोग",
+      "en": "Finance Commission"
+     },
+     {
+      "hi": "अनु. 280",
+      "en": "Article 280"
+     },
+     "1951",
+     {
+      "hi": "राष्ट्रपति; हर पाँचवें वर्ष; अध्यक्ष और 4 सदस्य",
+      "en": "President; every fifth year; Chairman and 4 members"
+     }
+    ],
+    [
+     {
+      "hi": "नियंत्रक-महालेखापरीक्षक",
+      "en": "Comptroller and Auditor General"
+     },
+     {
+      "hi": "अनु. 148–151",
+      "en": "Articles 148–151"
+     },
+     "1950",
+     {
+      "hi": "राष्ट्रपति; 6 वर्ष या 65 वर्ष आयु",
+      "en": "President; 6 years or age 65"
+     }
+    ],
+    [
+     {
+      "hi": "महान्यायवादी",
+      "en": "Attorney General for India"
+     },
+     {
+      "hi": "अनु. 76",
+      "en": "Article 76"
+     },
+     "1950",
+     {
+      "hi": "राष्ट्रपति; राष्ट्रपति के प्रसादपर्यंत",
+      "en": "President; holds office during President's pleasure"
+     }
+    ],
+    [
+     {
+      "hi": "महाधिवक्ता (राज्य)",
+      "en": "Advocate General (State)"
+     },
+     {
+      "hi": "अनु. 165",
+      "en": "Article 165"
+     },
+     "1950",
+     {
+      "hi": "राज्यपाल; राज्यपाल के प्रसादपर्यंत",
+      "en": "Governor; holds office during Governor's pleasure"
+     }
+    ],
+    [
+     {
+      "hi": "राष्ट्रीय अनुसूचित जाति आयोग",
+      "en": "National Commission for Scheduled Castes"
+     },
+     {
+      "hi": "अनु. 338",
+      "en": "Article 338"
+     },
+     "2004",
+     {
+      "hi": "राष्ट्रपति; नियमों के अनुसार 3 वर्ष",
+      "en": "President; 3 years under the rules"
+     }
+    ],
+    [
+     {
+      "hi": "राष्ट्रीय अनुसूचित जनजाति आयोग",
+      "en": "National Commission for Scheduled Tribes"
+     },
+     {
+      "hi": "अनु. 338क",
+      "en": "Article 338A"
+     },
+     "2004",
+     {
+      "hi": "राष्ट्रपति; नियमों के अनुसार 3 वर्ष",
+      "en": "President; 3 years under the rules"
+     }
+    ],
+    [
+     {
+      "hi": "राष्ट्रीय पिछड़ा वर्ग आयोग",
+      "en": "National Commission for Backward Classes"
+     },
+     {
+      "hi": "अनु. 338ख",
+      "en": "Article 338B"
+     },
+     "2018",
+     {
+      "hi": "राष्ट्रपति; 3 वर्ष; 1993 से वैधानिक था",
+      "en": "President; 3 years; statutory body since 1993"
+     }
+    ],
+    [
+     {
+      "hi": "भाषाई अल्पसंख्यक विशेष अधिकारी",
+      "en": "Special Officer for Linguistic Minorities"
+     },
+     {
+      "hi": "अनु. 350ख",
+      "en": "Article 350B"
+     },
+     "1957",
+     {
+      "hi": "राष्ट्रपति; कार्यकाल संविधान में नियत नहीं",
+      "en": "President; no tenure fixed in the Constitution"
+     }
+    ],
+    [
+     {
+      "hi": "वस्तु एवं सेवा कर परिषद",
+      "en": "GST Council"
+     },
+     {
+      "hi": "अनु. 279क",
+      "en": "Article 279A"
+     },
+     "2016",
+     {
+      "hi": "राष्ट्रपति द्वारा गठित; अध्यक्ष केंद्रीय वित्त मंत्री",
+      "en": "Constituted by President; chaired by Union Finance Minister"
+     }
+    ],
+    [
+     {
+      "hi": "अंतरराज्यीय परिषद",
+      "en": "Inter-State Council"
+     },
+     {
+      "hi": "अनु. 263",
+      "en": "Article 263"
+     },
+     "1990",
+     {
+      "hi": "राष्ट्रपति के आदेश से; अध्यक्ष प्रधानमंत्री",
+      "en": "Set up by President's order; chaired by Prime Minister"
+     }
+    ],
+    [
+     {
+      "hi": "राज्य निर्वाचन आयोग",
+      "en": "State Election Commission"
+     },
+     {
+      "hi": "अनु. 243ट, 243यक",
+      "en": "Articles 243K, 243ZA"
+     },
+     {
+      "hi": "73वें-74वें संशोधन से",
+      "en": "From 73rd–74th Amendments"
+     },
+     {
+      "hi": "राज्यपाल; उच्च न्यायालय न्यायाधीश की भाँति हटाए जाते हैं",
+      "en": "Governor; removable only like a High Court judge"
+     }
+    ],
+    [
+     {
+      "hi": "राज्य वित्त आयोग",
+      "en": "State Finance Commission"
+     },
+     {
+      "hi": "अनु. 243झ, 243म",
+      "en": "Articles 243I, 243Y"
+     },
+     {
+      "hi": "73वें-74वें संशोधन से",
+      "en": "From 73rd–74th Amendments"
+     },
+     {
+      "hi": "राज्यपाल; हर पाँचवें वर्ष",
+      "en": "Governor; every fifth year"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "वैधानिक निकाय: अधिकार, पारदर्शिता और न्याय",
+   "heading_en": "Statutory bodies: rights, transparency and justice",
+   "columns": [
+    {
+     "hi": "निकाय",
+     "en": "Body"
+    },
+    {
+     "hi": "अनुच्छेद / अधिनियम",
+     "en": "Article / Act"
+    },
+    {
+     "hi": "वर्ष",
+     "en": "Year"
+    },
+    {
+     "hi": "नियुक्ति और कार्यकाल",
+     "en": "Appointment and tenure"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "राष्ट्रीय मानवाधिकार आयोग",
+      "en": "National Human Rights Commission"
+     },
+     {
+      "hi": "मानवाधिकार संरक्षण अधिनियम, 1993",
+      "en": "Protection of Human Rights Act, 1993"
+     },
+     "1993",
+     {
+      "hi": "समिति की सिफ़ारिश पर राष्ट्रपति; 3 वर्ष या 70 वर्ष आयु",
+      "en": "President on committee's recommendation; 3 years or age 70"
+     }
+    ],
+    [
+     {
+      "hi": "राज्य मानवाधिकार आयोग",
+      "en": "State Human Rights Commission"
+     },
+     {
+      "hi": "मानवाधिकार संरक्षण अधिनियम, 1993",
+      "en": "Protection of Human Rights Act, 1993"
+     },
+     {
+      "hi": "राज्यवार भिन्न",
+      "en": "Varies by State"
+     },
+     {
+      "hi": "राज्यपाल नियुक्त, राष्ट्रपति हटाते हैं; 3 वर्ष या 70 वर्ष",
+      "en": "Appointed by Governor, removed by President; 3 years or 70"
+     }
+    ],
+    [
+     {
+      "hi": "केंद्रीय सूचना आयोग",
+      "en": "Central Information Commission"
+     },
+     {
+      "hi": "सूचना का अधिकार अधिनियम, 2005",
+      "en": "Right to Information Act, 2005"
+     },
+     "2005",
+     {
+      "hi": "राष्ट्रपति; 3 वर्ष (2019 के नियम) या 65 वर्ष आयु",
+      "en": "President; 3 years (2019 Rules) or age 65"
+     }
+    ],
+    [
+     {
+      "hi": "राज्य सूचना आयोग",
+      "en": "State Information Commission"
+     },
+     {
+      "hi": "सूचना का अधिकार अधिनियम, 2005",
+      "en": "Right to Information Act, 2005"
+     },
+     {
+      "hi": "राज्यवार भिन्न",
+      "en": "Varies by State"
+     },
+     {
+      "hi": "राज्यपाल; 3 वर्ष (2019 के नियम) या 65 वर्ष आयु",
+      "en": "Governor; 3 years (2019 Rules) or age 65"
+     }
+    ],
+    [
+     {
+      "hi": "केंद्रीय सतर्कता आयोग",
+      "en": "Central Vigilance Commission"
+     },
+     {
+      "hi": "केंद्रीय सतर्कता आयोग अधिनियम, 2003",
+      "en": "Central Vigilance Commission Act, 2003"
+     },
+     "1964",
+     {
+      "hi": "राष्ट्रपति; 4 वर्ष या 65 वर्ष आयु",
+      "en": "President; 4 years or age 65"
+     }
+    ],
+    [
+     {
+      "hi": "लोकपाल",
+      "en": "Lokpal"
+     },
+     {
+      "hi": "लोकपाल और लोकायुक्त अधिनियम, 2013",
+      "en": "Lokpal and Lokayuktas Act, 2013"
+     },
+     "2019",
+     {
+      "hi": "राष्ट्रपति; 5 वर्ष या 70 वर्ष आयु",
+      "en": "President; 5 years or age 70"
+     }
+    ],
+    [
+     {
+      "hi": "राष्ट्रीय महिला आयोग",
+      "en": "National Commission for Women"
+     },
+     {
+      "hi": "राष्ट्रीय महिला आयोग अधिनियम, 1990",
+      "en": "National Commission for Women Act, 1990"
+     },
+     "1992",
+     {
+      "hi": "केंद्र सरकार; अधिकतम 3 वर्ष",
+      "en": "Central Government; up to 3 years"
+     }
+    ],
+    [
+     {
+      "hi": "राष्ट्रीय अल्पसंख्यक आयोग",
+      "en": "National Commission for Minorities"
+     },
+     {
+      "hi": "राष्ट्रीय अल्पसंख्यक आयोग अधिनियम, 1992",
+      "en": "National Commission for Minorities Act, 1992"
+     },
+     "1993",
+     {
+      "hi": "केंद्र सरकार; 3 वर्ष",
+      "en": "Central Government; 3 years"
+     }
+    ],
+    [
+     {
+      "hi": "राष्ट्रीय बाल अधिकार संरक्षण आयोग",
+      "en": "National Commission for Protection of Child Rights"
+     },
+     {
+      "hi": "बाल अधिकार संरक्षण आयोग अधिनियम, 2005",
+      "en": "Commissions for Protection of Child Rights Act, 2005"
+     },
+     "2007",
+     {
+      "hi": "केंद्र सरकार; 3 वर्ष; अध्यक्ष की आयु सीमा 65",
+      "en": "Central Government; 3 years; Chairperson's age limit 65"
+     }
+    ],
+    [
+     {
+      "hi": "राष्ट्रीय विधिक सेवा प्राधिकरण",
+      "en": "National Legal Services Authority"
+     },
+     {
+      "hi": "विधिक सेवा प्राधिकरण अधिनियम, 1987",
+      "en": "Legal Services Authorities Act, 1987"
+     },
+     "1995",
+     {
+      "hi": "मुख्य संरक्षक: भारत के मुख्य न्यायाधीश",
+      "en": "Patron-in-Chief: Chief Justice of India"
+     }
+    ],
+    [
+     {
+      "hi": "राष्ट्रीय अन्वेषण अभिकरण",
+      "en": "National Investigation Agency"
+     },
+     {
+      "hi": "राष्ट्रीय अन्वेषण अभिकरण अधिनियम, 2008",
+      "en": "National Investigation Agency Act, 2008"
+     },
+     "2009",
+     {
+      "hi": "महानिदेशक की नियुक्ति केंद्र सरकार द्वारा",
+      "en": "Director General appointed by Central Government"
+     }
+    ],
+    [
+     {
+      "hi": "परिसीमन आयोग",
+      "en": "Delimitation Commission"
+     },
+     {
+      "hi": "परिसीमन अधिनियम, 2026",
+      "en": "Delimitation Act, 2026"
+     },
+     {
+      "hi": "गठन अपेक्षित",
+      "en": "To be constituted"
+     },
+     {
+      "hi": "केंद्र सरकार; अध्यक्ष उच्चतम न्यायालय के वर्तमान या पूर्व न्यायाधीश",
+      "en": "Central Government; headed by serving or former Supreme Court judge"
+     }
+    ],
+    [
+     {
+      "hi": "क्षेत्रीय परिषदें (5)",
+      "en": "Zonal Councils (5)"
+     },
+     {
+      "hi": "राज्य पुनर्गठन अधिनियम, 1956",
+      "en": "States Reorganisation Act, 1956"
+     },
+     "1956",
+     {
+      "hi": "प्रत्येक के अध्यक्ष केंद्रीय गृह मंत्री",
+      "en": "Each chaired by the Union Home Minister"
+     }
+    ],
+    [
+     {
+      "hi": "भारतीय प्रेस परिषद",
+      "en": "Press Council of India"
+     },
+     {
+      "hi": "प्रेस परिषद अधिनियम, 1978",
+      "en": "Press Council Act, 1978"
+     },
+     "1966",
+     {
+      "hi": "अध्यक्ष तीन सदस्यीय समिति से मनोनीत; 3 वर्ष",
+      "en": "Chairman nominated by three-member committee; 3 years"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "वैधानिक निकाय: अर्थव्यवस्था और विनियमन",
+   "heading_en": "Statutory bodies: economy and regulation",
+   "columns": [
+    {
+     "hi": "निकाय",
+     "en": "Body"
+    },
+    {
+     "hi": "अनुच्छेद / अधिनियम",
+     "en": "Article / Act"
+    },
+    {
+     "hi": "वर्ष",
+     "en": "Year"
+    },
+    {
+     "hi": "नियुक्ति और कार्यकाल",
+     "en": "Appointment and tenure"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "भारतीय रिज़र्व बैंक",
+      "en": "Reserve Bank of India"
+     },
+     {
+      "hi": "भारतीय रिज़र्व बैंक अधिनियम, 1934",
+      "en": "Reserve Bank of India Act, 1934"
+     },
+     "1935",
+     {
+      "hi": "गवर्नर: केंद्र सरकार; एक बार में अधिकतम 5 वर्ष",
+      "en": "Governor: Central Government; up to 5 years at a time"
+     }
+    ],
+    [
+     {
+      "hi": "भारतीय प्रतिभूति और विनिमय बोर्ड (सेबी)",
+      "en": "Securities and Exchange Board of India (SEBI)"
+     },
+     {
+      "hi": "सेबी अधिनियम, 1992",
+      "en": "SEBI Act, 1992"
+     },
+     "1988",
+     {
+      "hi": "केंद्र सरकार; 1992 में वैधानिक दर्जा",
+      "en": "Central Government; statutory since 1992"
+     }
+    ],
+    [
+     {
+      "hi": "भारतीय बीमा विनियामक और विकास प्राधिकरण",
+      "en": "Insurance Regulatory and Development Authority of India"
+     },
+     {
+      "hi": "बीमा विनियामक अधिनियम, 1999",
+      "en": "IRDA Act, 1999"
+     },
+     "2000",
+     {
+      "hi": "केंद्र सरकार; 5 वर्ष; अध्यक्ष 65 वर्ष तक",
+      "en": "Central Government; 5 years; Chairperson up to age 65"
+     }
+    ],
+    [
+     {
+      "hi": "पेंशन निधि विनियामक और विकास प्राधिकरण",
+      "en": "Pension Fund Regulatory and Development Authority"
+     },
+     {
+      "hi": "पेंशन निधि विनियामक अधिनियम, 2013",
+      "en": "PFRDA Act, 2013"
+     },
+     "2003",
+     {
+      "hi": "केंद्र सरकार; 5 वर्ष; अध्यक्ष 65 वर्ष तक",
+      "en": "Central Government; 5 years; Chairperson up to age 65"
+     }
+    ],
+    [
+     {
+      "hi": "भारतीय दूरसंचार विनियामक प्राधिकरण",
+      "en": "Telecom Regulatory Authority of India"
+     },
+     {
+      "hi": "दूरसंचार विनियामक अधिनियम, 1997",
+      "en": "TRAI Act, 1997"
+     },
+     "1997",
+     {
+      "hi": "केंद्र सरकार; 3 वर्ष या 65 वर्ष आयु",
+      "en": "Central Government; 3 years or age 65"
+     }
+    ],
+    [
+     {
+      "hi": "भारतीय प्रतिस्पर्धा आयोग",
+      "en": "Competition Commission of India"
+     },
+     {
+      "hi": "प्रतिस्पर्धा अधिनियम, 2002",
+      "en": "Competition Act, 2002"
+     },
+     "2003",
+     {
+      "hi": "केंद्र सरकार; 5 वर्ष या 65 वर्ष आयु",
+      "en": "Central Government; 5 years or age 65"
+     }
+    ],
+    [
+     {
+      "hi": "भारतीय दिवाला और शोधन अक्षमता बोर्ड",
+      "en": "Insolvency and Bankruptcy Board of India"
+     },
+     {
+      "hi": "दिवाला और शोधन अक्षमता संहिता, 2016",
+      "en": "Insolvency and Bankruptcy Code, 2016"
+     },
+     "2016",
+     {
+      "hi": "केंद्र सरकार; 5 वर्ष या 65 वर्ष आयु",
+      "en": "Central Government; 5 years or age 65"
+     }
+    ],
+    [
+     {
+      "hi": "भारतीय खाद्य सुरक्षा और मानक प्राधिकरण",
+      "en": "Food Safety and Standards Authority of India"
+     },
+     {
+      "hi": "खाद्य सुरक्षा और मानक अधिनियम, 2006",
+      "en": "Food Safety and Standards Act, 2006"
+     },
+     "2008",
+     {
+      "hi": "केंद्र सरकार; 3 वर्ष; अध्यक्ष 65 वर्ष तक",
+      "en": "Central Government; 3 years; Chairperson up to age 65"
+     }
+    ],
+    [
+     {
+      "hi": "भारतीय मानक ब्यूरो",
+      "en": "Bureau of Indian Standards"
+     },
+     {
+      "hi": "भारतीय मानक ब्यूरो अधिनियम, 2016",
+      "en": "BIS Act, 2016"
+     },
+     "1987",
+     {
+      "hi": "पदेन अध्यक्ष: संबंधित केंद्रीय मंत्री",
+      "en": "Ex officio President: Union Minister in charge"
+     }
+    ],
+    [
+     {
+      "hi": "भारतीय विशिष्ट पहचान प्राधिकरण",
+      "en": "Unique Identification Authority of India"
+     },
+     {
+      "hi": "आधार अधिनियम, 2016",
+      "en": "Aadhaar Act, 2016"
+     },
+     "2009",
+     {
+      "hi": "केंद्र सरकार; 2016 में वैधानिक दर्जा",
+      "en": "Central Government; statutory since 2016"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "वैधानिक निकाय: पर्यावरण, शिक्षा, स्वास्थ्य, विज्ञान",
+   "heading_en": "Statutory bodies: environment, education, health, science",
+   "columns": [
+    {
+     "hi": "निकाय",
+     "en": "Body"
+    },
+    {
+     "hi": "अनुच्छेद / अधिनियम",
+     "en": "Article / Act"
+    },
+    {
+     "hi": "वर्ष",
+     "en": "Year"
+    },
+    {
+     "hi": "नियुक्ति और कार्यकाल",
+     "en": "Appointment and tenure"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "केंद्रीय प्रदूषण नियंत्रण बोर्ड",
+      "en": "Central Pollution Control Board"
+     },
+     {
+      "hi": "जल अधिनियम, 1974",
+      "en": "Water Act, 1974"
+     },
+     "1974",
+     {
+      "hi": "केंद्र सरकार द्वारा गठित",
+      "en": "Constituted by Central Government"
+     }
+    ],
+    [
+     {
+      "hi": "राष्ट्रीय जैव विविधता प्राधिकरण",
+      "en": "National Biodiversity Authority"
+     },
+     {
+      "hi": "जैव विविधता अधिनियम, 2002",
+      "en": "Biological Diversity Act, 2002"
+     },
+     "2003",
+     {
+      "hi": "केंद्र सरकार; मुख्यालय चेन्नई",
+      "en": "Central Government; headquarters at Chennai"
+     }
+    ],
+    [
+     {
+      "hi": "राष्ट्रीय बाघ संरक्षण प्राधिकरण",
+      "en": "National Tiger Conservation Authority"
+     },
+     {
+      "hi": "वन्य जीव (संरक्षण) अधिनियम, 1972 (2006 संशोधन)",
+      "en": "Wild Life (Protection) Act, 1972 (2006 amendment)"
+     },
+     "2005",
+     {
+      "hi": "अध्यक्ष: केंद्रीय पर्यावरण मंत्री",
+      "en": "Chairperson: Union Environment Minister"
+     }
+    ],
+    [
+     {
+      "hi": "राष्ट्रीय हरित अधिकरण",
+      "en": "National Green Tribunal"
+     },
+     {
+      "hi": "राष्ट्रीय हरित अधिकरण अधिनियम, 2010",
+      "en": "National Green Tribunal Act, 2010"
+     },
+     "2010",
+     {
+      "hi": "अध्यक्ष: केंद्र सरकार, मुख्य न्यायाधीश से परामर्श कर",
+      "en": "Chairperson: Central Government in consultation with CJI"
+     }
+    ],
+    [
+     {
+      "hi": "राष्ट्रीय आपदा प्रबंधन प्राधिकरण",
+      "en": "National Disaster Management Authority"
+     },
+     {
+      "hi": "आपदा प्रबंधन अधिनियम, 2005",
+      "en": "Disaster Management Act, 2005"
+     },
+     "2006",
+     {
+      "hi": "पदेन अध्यक्ष: प्रधानमंत्री",
+      "en": "Ex officio Chairperson: Prime Minister"
+     }
+    ],
+    [
+     {
+      "hi": "विश्वविद्यालय अनुदान आयोग",
+      "en": "University Grants Commission"
+     },
+     {
+      "hi": "विश्वविद्यालय अनुदान आयोग अधिनियम, 1956",
+      "en": "UGC Act, 1956"
+     },
+     "1953",
+     {
+      "hi": "केंद्र सरकार; 1956 में वैधानिक दर्जा",
+      "en": "Central Government; statutory since 1956"
+     }
+    ],
+    [
+     {
+      "hi": "अखिल भारतीय तकनीकी शिक्षा परिषद",
+      "en": "All India Council for Technical Education"
+     },
+     {
+      "hi": "तकनीकी शिक्षा परिषद अधिनियम, 1987",
+      "en": "AICTE Act, 1987"
+     },
+     "1945",
+     {
+      "hi": "केंद्र सरकार; 1987 के अधिनियम से वैधानिक",
+      "en": "Central Government; statutory under the 1987 Act"
+     }
+    ],
+    [
+     {
+      "hi": "राष्ट्रीय अध्यापक शिक्षा परिषद",
+      "en": "National Council for Teacher Education"
+     },
+     {
+      "hi": "अध्यापक शिक्षा परिषद अधिनियम, 1993",
+      "en": "NCTE Act, 1993"
+     },
+     "1995",
+     {
+      "hi": "केंद्र सरकार",
+      "en": "Central Government"
+     }
+    ],
+    [
+     {
+      "hi": "राष्ट्रीय आयुर्विज्ञान आयोग",
+      "en": "National Medical Commission"
+     },
+     {
+      "hi": "राष्ट्रीय आयुर्विज्ञान आयोग अधिनियम, 2019",
+      "en": "National Medical Commission Act, 2019"
+     },
+     "2020",
+     {
+      "hi": "केंद्र सरकार; 4 वर्ष; पुनर्नियुक्ति नहीं",
+      "en": "Central Government; 4 years; no reappointment"
+     }
+    ],
+    [
+     {
+      "hi": "अनुसंधान राष्ट्रीय अनुसंधान फाउंडेशन",
+      "en": "Anusandhan National Research Foundation"
+     },
+     {
+      "hi": "अनुसंधान फाउंडेशन अधिनियम, 2023",
+      "en": "ANRF Act, 2023"
+     },
+     "2024",
+     {
+      "hi": "शासी बोर्ड के पदेन अध्यक्ष: प्रधानमंत्री",
+      "en": "Ex officio President of Governing Board: Prime Minister"
+     }
+    ],
+    [
+     {
+      "hi": "परमाणु ऊर्जा नियामक बोर्ड",
+      "en": "Atomic Energy Regulatory Board"
+     },
+     {
+      "hi": "शांति अधिनियम, 2025",
+      "en": "SHANTI Act, 2025"
+     },
+     "1983",
+     {
+      "hi": "केंद्र सरकार; 2025 के अधिनियम से वैधानिक दर्जा",
+      "en": "Central Government; statutory status under the 2025 Act"
+     }
+    ],
+    [
+     {
+      "hi": "राष्ट्रीय खेल बोर्ड",
+      "en": "National Sports Board"
+     },
+     {
+      "hi": "राष्ट्रीय खेल शासन अधिनियम, 2025",
+      "en": "National Sports Governance Act, 2025"
+     },
+     "2026",
+     {
+      "hi": "चयन समिति की सिफ़ारिश पर केंद्र सरकार",
+      "en": "Central Government on selection committee's recommendation"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "कार्यपालिका आदेश से बने निकाय",
+   "heading_en": "Bodies created by executive order",
+   "columns": [
+    {
+     "hi": "निकाय",
+     "en": "Body"
+    },
+    {
+     "hi": "आधार",
+     "en": "Basis"
+    },
+    {
+     "hi": "वर्ष",
+     "en": "Year"
+    },
+    {
+     "hi": "अध्यक्षता / नियुक्ति",
+     "en": "Head / appointment"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "नीति आयोग",
+      "en": "NITI Aayog"
+     },
+     {
+      "hi": "मंत्रिमंडल का संकल्प",
+      "en": "Cabinet resolution"
+     },
+     "2015",
+     {
+      "hi": "पदेन अध्यक्ष: प्रधानमंत्री; योजना आयोग का स्थान लिया",
+      "en": "Ex officio Chairperson: Prime Minister; replaced Planning Commission"
+     }
+    ],
+    [
+     {
+      "hi": "राष्ट्रीय विकास परिषद",
+      "en": "National Development Council"
+     },
+     {
+      "hi": "कार्यपालिका आदेश",
+      "en": "Executive order"
+     },
+     "1952",
+     {
+      "hi": "अध्यक्ष: प्रधानमंत्री",
+      "en": "Chairperson: Prime Minister"
+     }
+    ],
+    [
+     {
+      "hi": "केंद्रीय अन्वेषण ब्यूरो",
+      "en": "Central Bureau of Investigation"
+     },
+     {
+      "hi": "गृह मंत्रालय का संकल्प",
+      "en": "Home Ministry resolution"
+     },
+     "1963",
+     {
+      "hi": "निदेशक: प्रधानमंत्री की अध्यक्षता वाली समिति; 2 वर्ष, विस्तार 5 तक",
+      "en": "Director: PM-led committee; 2 years, extendable to 5"
+     }
+    ],
+    [
+     {
+      "hi": "प्रवर्तन निदेशालय",
+      "en": "Directorate of Enforcement"
+     },
+     {
+      "hi": "कार्यपालिका आदेश",
+      "en": "Executive order"
+     },
+     "1956",
+     {
+      "hi": "निदेशक: केंद्र सरकार; 2 वर्ष, विस्तार 5 वर्ष तक",
+      "en": "Director: Central Government; 2 years, extendable to 5"
+     }
+    ],
+    [
+     {
+      "hi": "राष्ट्रीय सुरक्षा परिषद",
+      "en": "National Security Council"
+     },
+     {
+      "hi": "कार्यपालिका आदेश",
+      "en": "Executive order"
+     },
+     "1998",
+     {
+      "hi": "अध्यक्ष: प्रधानमंत्री",
+      "en": "Chairperson: Prime Minister"
+     }
+    ],
+    [
+     {
+      "hi": "अनुसंधान और विश्लेषण विंग (रॉ)",
+      "en": "Research and Analysis Wing (R&AW)"
+     },
+     {
+      "hi": "कार्यपालिका आदेश",
+      "en": "Executive order"
+     },
+     "1968",
+     {
+      "hi": "मंत्रिमंडल सचिवालय के अधीन",
+      "en": "Under the Cabinet Secretariat"
+     }
+    ],
+    [
+     {
+      "hi": "विधि आयोग",
+      "en": "Law Commission of India"
+     },
+     {
+      "hi": "कार्यपालिका आदेश",
+      "en": "Executive order"
+     },
+     "1955",
+     {
+      "hi": "केंद्र सरकार; प्रायः 3 वर्ष का कार्यकाल",
+      "en": "Central Government; usually a 3-year term"
+     }
+    ],
+    [
+     {
+      "hi": "कृषि लागत और मूल्य आयोग",
+      "en": "Commission for Agricultural Costs and Prices"
+     },
+     {
+      "hi": "कार्यपालिका आदेश",
+      "en": "Executive order"
+     },
+     "1965",
+     {
+      "hi": "न्यूनतम समर्थन मूल्य की सिफ़ारिश करता है",
+      "en": "Recommends Minimum Support Prices"
+     }
+    ],
+    [
+     {
+      "hi": "राष्ट्रीय अपराध रिकॉर्ड ब्यूरो",
+      "en": "National Crime Records Bureau"
+     },
+     {
+      "hi": "कार्यपालिका आदेश",
+      "en": "Executive order"
+     },
+     "1986",
+     {
+      "hi": "गृह मंत्रालय के अधीन",
+      "en": "Under the Ministry of Home Affairs"
+     }
+    ]
+   ]
+  }
+ ],
+ "tips": [
+  {
+   "hi": "\"वर्ष\" निकाय की स्थापना का है; सेबी, यूजीसी और विशिष्ट पहचान प्राधिकरण जैसे निकाय पहले बने, वैधानिक बाद में हुए।",
+   "en": "\"Year\" is when the body was set up; SEBI, UGC and UIDAI were created first and became statutory later."
+  },
+  {
+   "hi": "राज्य लोक सेवा आयोग और राज्य मानवाधिकार आयोग: नियुक्ति राज्यपाल करते हैं, पर हटाते राष्ट्रपति हैं।",
+   "en": "State PSC and State Human Rights Commission: appointed by the Governor but removed by the President."
+  },
+  {
+   "hi": "नीति आयोग न सांविधानिक है, न वैधानिक; वित्त आयोग सांविधानिक है।",
+   "en": "NITI Aayog is neither constitutional nor statutory; the Finance Commission is constitutional."
+  },
+  {
+   "hi": "केंद्रीय अन्वेषण ब्यूरो की शक्तियाँ दिल्ली विशेष पुलिस स्थापन अधिनियम, 1946 से आती हैं, पर वह स्वयं वैधानिक निकाय नहीं।",
+   "en": "CBI draws its powers from the Delhi Special Police Establishment Act, 1946, but is not itself a statutory body."
+  },
+  {
+   "hi": "निर्वाचन आयुक्त चयन समिति (2023 अधिनियम): प्रधानमंत्री, लोक सभा में विपक्ष के नेता, एक केंद्रीय मंत्री।",
+   "en": "Election Commissioner selection committee (2023 Act): Prime Minister, Leader of Opposition in Lok Sabha and one Union Minister."
+  },
+  {
+   "hi": "विकसित भारत शिक्षा अधिष्ठान विधेयक दिसंबर 2026 तक संयुक्त समिति के पास है; यूजीसी बना हुआ है।",
+   "en": "The Viksit Bharat Shiksha Adhishthan Bill is still with a joint committee in December 2026, so UGC continues."
+  }
+ ],
+ "sources": [
+  "Constitution of India",
+  "India Code (indiacode.nic.in)",
+  "PIB",
+  "PRS Legislative Research",
+  "SCC Online"
+ ]
+}

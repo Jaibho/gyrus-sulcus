@@ -1,0 +1,2264 @@
+{
+ "id": "world-history-dates",
+ "subject": "history",
+ "title_hi": "विश्व इतिहास: महत्वपूर्ण तिथियाँ",
+ "title_en": "World History: Important Dates",
+ "summary_hi": "प्राचीन काल से आज तक 155 घटनाएँ: क्रांतियाँ, विश्व युद्ध, शीत युद्ध, उपनिवेश-मुक्ति",
+ "summary_en": "155 events from antiquity onward: revolutions, world wars, Cold War, decolonisation",
+ "as_of": "December 2026",
+ "sections": [
+  {
+   "heading_hi": "प्राचीन और मध्यकाल",
+   "heading_en": "Ancient and medieval world",
+   "columns": [
+    {
+     "hi": "तिथि",
+     "en": "Date"
+    },
+    {
+     "hi": "घटना",
+     "en": "Event"
+    },
+    {
+     "hi": "मुख्य तथ्य",
+     "en": "Key fact"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "776 ईसा पूर्व",
+      "en": "776 BCE"
+     },
+     {
+      "hi": "पहले ओलंपिक खेल",
+      "en": "First Olympic Games"
+     },
+     {
+      "hi": "ओलंपिया, यूनान",
+      "en": "Olympia, Greece"
+     }
+    ],
+    [
+     {
+      "hi": "490 ईसा पूर्व",
+      "en": "490 BCE"
+     },
+     {
+      "hi": "मैराथन का युद्ध",
+      "en": "Battle of Marathon"
+     },
+     {
+      "hi": "एथेंस ने फारस को हराया",
+      "en": "Athens defeated Persia"
+     }
+    ],
+    [
+     {
+      "hi": "44 ईसा पूर्व",
+      "en": "44 BCE"
+     },
+     {
+      "hi": "जूलियस सीजर की हत्या",
+      "en": "Assassination of Julius Caesar"
+     },
+     {
+      "hi": "15 मार्च, रोम",
+      "en": "15 March, Rome"
+     }
+    ],
+    [
+     {
+      "hi": "27 ईसा पूर्व",
+      "en": "27 BCE"
+     },
+     {
+      "hi": "रोमन साम्राज्य का आरंभ",
+      "en": "Roman Empire began"
+     },
+     {
+      "hi": "पहला सम्राट ऑगस्टस",
+      "en": "First emperor Augustus"
+     }
+    ],
+    [
+     {
+      "hi": "476 ई.",
+      "en": "476 CE"
+     },
+     {
+      "hi": "पश्चिमी रोमन साम्राज्य का पतन",
+      "en": "Fall of the Western Roman Empire"
+     },
+     {
+      "hi": "अंतिम सम्राट रोमुलस ऑगस्टुलस",
+      "en": "Last emperor Romulus Augustulus"
+     }
+    ],
+    [
+     {
+      "hi": "622 ई.",
+      "en": "622 CE"
+     },
+     {
+      "hi": "हिजरत; हिजरी संवत् का आरंभ",
+      "en": "Hijra; start of the Hijri era"
+     },
+     {
+      "hi": "पैगंबर मुहम्मद मक्का से मदीना",
+      "en": "Prophet Muhammad, Mecca to Medina"
+     }
+    ],
+    [
+     "1066",
+     {
+      "hi": "हेस्टिंग्स का युद्ध",
+      "en": "Battle of Hastings"
+     },
+     {
+      "hi": "विलियम ने इंग्लैंड जीता",
+      "en": "William conquered England"
+     }
+    ],
+    [
+     "1095–1099",
+     {
+      "hi": "प्रथम धर्मयुद्ध",
+      "en": "First Crusade"
+     },
+     {
+      "hi": "यरूशलम पर अधिकार",
+      "en": "Capture of Jerusalem"
+     }
+    ],
+    [
+     "1206",
+     {
+      "hi": "चंगेज खाँ महान खान बना",
+      "en": "Genghis Khan proclaimed Great Khan"
+     },
+     {
+      "hi": "मंगोल साम्राज्य की स्थापना",
+      "en": "Mongol Empire founded"
+     }
+    ],
+    [
+     {
+      "hi": "15 जून 1215",
+      "en": "15 June 1215"
+     },
+     {
+      "hi": "मैग्ना कार्टा",
+      "en": "Magna Carta"
+     },
+     {
+      "hi": "इंग्लैंड का राजा जॉन",
+      "en": "King John of England"
+     }
+    ],
+    [
+     "1337–1453",
+     {
+      "hi": "सौ वर्षीय युद्ध",
+      "en": "Hundred Years' War"
+     },
+     {
+      "hi": "इंग्लैंड और फ्रांस",
+      "en": "England and France"
+     }
+    ],
+    [
+     "1347–1351",
+     {
+      "hi": "यूरोप में काली मौत (प्लेग)",
+      "en": "Black Death (plague) in Europe"
+     },
+     {
+      "hi": "एक-तिहाई या अधिक आबादी की मृत्यु",
+      "en": "Killed a third or more of the population"
+     }
+    ],
+    [
+     {
+      "hi": "29 मई 1453",
+      "en": "29 May 1453"
+     },
+     {
+      "hi": "कुस्तुनतुनिया का पतन",
+      "en": "Fall of Constantinople"
+     },
+     {
+      "hi": "उस्मानी सुल्तान मेहमद द्वितीय",
+      "en": "Ottoman Sultan Mehmed II"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "पुनर्जागरण, खोज और सुधार",
+   "heading_en": "Renaissance, exploration and Reformation",
+   "columns": [
+    {
+     "hi": "तिथि",
+     "en": "Date"
+    },
+    {
+     "hi": "घटना",
+     "en": "Event"
+    },
+    {
+     "hi": "मुख्य तथ्य",
+     "en": "Key fact"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "लगभग 1455",
+      "en": "c. 1455"
+     },
+     {
+      "hi": "गुटेनबर्ग बाइबिल",
+      "en": "Gutenberg Bible"
+     },
+     {
+      "hi": "यूरोप में चल टाइप से मुद्रण",
+      "en": "Movable-type printing in Europe"
+     }
+    ],
+    [
+     "1492",
+     {
+      "hi": "कोलंबस अमेरिका पहुँचा",
+      "en": "Columbus reached the Americas"
+     },
+     {
+      "hi": "स्पेन के समर्थन से",
+      "en": "Sponsored by Spain"
+     }
+    ],
+    [
+     "1494",
+     {
+      "hi": "टोर्डेसिलस की संधि",
+      "en": "Treaty of Tordesillas"
+     },
+     {
+      "hi": "स्पेन-पुर्तगाल के बीच नई भूमि बँटी",
+      "en": "Spain and Portugal divided new lands"
+     }
+    ],
+    [
+     "1498",
+     {
+      "hi": "वास्को द गामा भारत पहुँचा",
+      "en": "Vasco da Gama reached India"
+     },
+     {
+      "hi": "उत्तमाशा अंतरीप होकर",
+      "en": "Via the Cape of Good Hope"
+     }
+    ],
+    [
+     {
+      "hi": "31 अक्टूबर 1517",
+      "en": "31 October 1517"
+     },
+     {
+      "hi": "प्रोटेस्टेंट सुधार आंदोलन",
+      "en": "Protestant Reformation"
+     },
+     {
+      "hi": "मार्टिन लूथर के 95 सिद्धांत",
+      "en": "Martin Luther's 95 Theses"
+     }
+    ],
+    [
+     "1519–1522",
+     {
+      "hi": "पृथ्वी की पहली परिक्रमा",
+      "en": "First voyage round the world"
+     },
+     {
+      "hi": "मैगलन ने आरंभ, एल्कानो ने पूर्ण",
+      "en": "Begun by Magellan, completed by Elcano"
+     }
+    ],
+    [
+     "1588",
+     {
+      "hi": "स्पेनिश आर्मडा की पराजय",
+      "en": "Defeat of the Spanish Armada"
+     },
+     {
+      "hi": "एलिजाबेथ प्रथम का इंग्लैंड",
+      "en": "England under Elizabeth I"
+     }
+    ],
+    [
+     "1618–1648",
+     {
+      "hi": "तीस वर्षीय युद्ध",
+      "en": "Thirty Years' War"
+     },
+     {
+      "hi": "वेस्टफेलिया की शांति से अंत",
+      "en": "Ended by the Peace of Westphalia"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "इंग्लैंड और अमेरिका की क्रांतियाँ",
+   "heading_en": "English and American revolutions",
+   "columns": [
+    {
+     "hi": "तिथि",
+     "en": "Date"
+    },
+    {
+     "hi": "घटना",
+     "en": "Event"
+    },
+    {
+     "hi": "मुख्य तथ्य",
+     "en": "Key fact"
+    }
+   ],
+   "rows": [
+    [
+     "1642–1651",
+     {
+      "hi": "अंग्रेजी गृहयुद्ध",
+      "en": "English Civil War"
+     },
+     {
+      "hi": "1649 में चार्ल्स प्रथम को मृत्युदंड",
+      "en": "Charles I executed in 1649"
+     }
+    ],
+    [
+     "1688",
+     {
+      "hi": "गौरवपूर्ण क्रांति",
+      "en": "Glorious Revolution"
+     },
+     {
+      "hi": "जेम्स द्वितीय हटे; विलियम और मेरी",
+      "en": "James II removed; William and Mary"
+     }
+    ],
+    [
+     "1689",
+     {
+      "hi": "अंग्रेजी अधिकार पत्र",
+      "en": "English Bill of Rights"
+     },
+     {
+      "hi": "संसद की सर्वोच्चता",
+      "en": "Strengthened Parliament's supremacy"
+     }
+    ],
+    [
+     {
+      "hi": "16 दिसंबर 1773",
+      "en": "16 December 1773"
+     },
+     {
+      "hi": "बोस्टन चाय पार्टी",
+      "en": "Boston Tea Party"
+     },
+     {
+      "hi": "चाय कर का विरोध",
+      "en": "Protest against the tea duty"
+     }
+    ],
+    [
+     "1775–1783",
+     {
+      "hi": "अमेरिकी स्वतंत्रता संग्राम",
+      "en": "American War of Independence"
+     },
+     {
+      "hi": "सेनापति जॉर्ज वॉशिंगटन",
+      "en": "Commander George Washington"
+     }
+    ],
+    [
+     {
+      "hi": "4 जुलाई 1776",
+      "en": "4 July 1776"
+     },
+     {
+      "hi": "अमेरिकी स्वतंत्रता की घोषणा",
+      "en": "US Declaration of Independence"
+     },
+     {
+      "hi": "मुख्य लेखक टॉमस जेफरसन",
+      "en": "Main author Thomas Jefferson"
+     }
+    ],
+    [
+     "1781",
+     {
+      "hi": "यॉर्कटाउन में ब्रिटिश समर्पण",
+      "en": "British surrender at Yorktown"
+     },
+     {
+      "hi": "लॉर्ड कॉर्नवालिस",
+      "en": "Lord Cornwallis"
+     }
+    ],
+    [
+     {
+      "hi": "3 सितंबर 1783",
+      "en": "3 September 1783"
+     },
+     {
+      "hi": "पेरिस की संधि",
+      "en": "Treaty of Paris"
+     },
+     {
+      "hi": "अमेरिका की स्वतंत्रता मान्य",
+      "en": "Recognised US independence"
+     }
+    ],
+    [
+     "1787",
+     {
+      "hi": "अमेरिकी संविधान पर हस्ताक्षर",
+      "en": "US Constitution signed"
+     },
+     {
+      "hi": "फिलाडेल्फिया; 1789 से लागू",
+      "en": "Philadelphia; in force from 1789"
+     }
+    ],
+    [
+     "1861–1865",
+     {
+      "hi": "अमेरिकी गृहयुद्ध",
+      "en": "American Civil War"
+     },
+     {
+      "hi": "दासता समाप्त; राष्ट्रपति लिंकन",
+      "en": "Slavery ended; President Lincoln"
+     }
+    ],
+    [
+     {
+      "hi": "1 जनवरी 1863",
+      "en": "1 January 1863"
+     },
+     {
+      "hi": "दास-मुक्ति घोषणा",
+      "en": "Emancipation Proclamation"
+     },
+     {
+      "hi": "अब्राहम लिंकन",
+      "en": "Abraham Lincoln"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "फ्रांसीसी क्रांति और नेपोलियन",
+   "heading_en": "French Revolution and Napoleon",
+   "columns": [
+    {
+     "hi": "तिथि",
+     "en": "Date"
+    },
+    {
+     "hi": "घटना",
+     "en": "Event"
+    },
+    {
+     "hi": "मुख्य तथ्य",
+     "en": "Key fact"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "5 मई 1789",
+      "en": "5 May 1789"
+     },
+     {
+      "hi": "एस्टेट्स जनरल की बैठक",
+      "en": "Estates-General met"
+     },
+     {
+      "hi": "1614 के बाद पहली बार",
+      "en": "First time since 1614"
+     }
+    ],
+    [
+     {
+      "hi": "20 जून 1789",
+      "en": "20 June 1789"
+     },
+     {
+      "hi": "टेनिस कोर्ट की शपथ",
+      "en": "Tennis Court Oath"
+     },
+     {
+      "hi": "तृतीय एस्टेट",
+      "en": "Taken by the Third Estate"
+     }
+    ],
+    [
+     {
+      "hi": "14 जुलाई 1789",
+      "en": "14 July 1789"
+     },
+     {
+      "hi": "बास्तील का पतन",
+      "en": "Fall of the Bastille"
+     },
+     {
+      "hi": "फ्रांस का राष्ट्रीय दिवस",
+      "en": "France's national day"
+     }
+    ],
+    [
+     {
+      "hi": "26 अगस्त 1789",
+      "en": "26 August 1789"
+     },
+     {
+      "hi": "मानव और नागरिक अधिकारों की घोषणा",
+      "en": "Declaration of the Rights of Man and Citizen"
+     },
+     {
+      "hi": "राष्ट्रीय संविधान सभा",
+      "en": "National Constituent Assembly"
+     }
+    ],
+    [
+     {
+      "hi": "सितंबर 1792",
+      "en": "September 1792"
+     },
+     {
+      "hi": "फ्रांस गणतंत्र बना",
+      "en": "France became a republic"
+     },
+     {
+      "hi": "राजतंत्र समाप्त",
+      "en": "Monarchy abolished"
+     }
+    ],
+    [
+     {
+      "hi": "21 जनवरी 1793",
+      "en": "21 January 1793"
+     },
+     {
+      "hi": "लुई सोलहवें को मृत्युदंड",
+      "en": "Execution of Louis XVI"
+     },
+     {
+      "hi": "गिलोटिन द्वारा, पेरिस",
+      "en": "By guillotine, Paris"
+     }
+    ],
+    [
+     "1793–1794",
+     {
+      "hi": "आतंक का राज",
+      "en": "Reign of Terror"
+     },
+     {
+      "hi": "रोबेस्पियर, जैकोबिन",
+      "en": "Robespierre, Jacobins"
+     }
+    ],
+    [
+     "1799",
+     {
+      "hi": "नेपोलियन का तख्तापलट",
+      "en": "Napoleon's coup"
+     },
+     {
+      "hi": "9 नवंबर; डायरेक्टरी समाप्त",
+      "en": "9 November; ended the Directory"
+     }
+    ],
+    [
+     {
+      "hi": "1 जनवरी 1804",
+      "en": "1 January 1804"
+     },
+     {
+      "hi": "हैती स्वतंत्र",
+      "en": "Haiti independent"
+     },
+     {
+      "hi": "सफल दास क्रांति से बना देश",
+      "en": "State born of a successful slave revolution"
+     }
+    ],
+    [
+     "1804",
+     {
+      "hi": "नेपोलियन सम्राट बना",
+      "en": "Napoleon became emperor"
+     },
+     {
+      "hi": "नेपोलियन संहिता भी 1804 में",
+      "en": "Napoleonic Code also in 1804"
+     }
+    ],
+    [
+     {
+      "hi": "21 अक्टूबर 1805",
+      "en": "21 October 1805"
+     },
+     {
+      "hi": "ट्राफलगर का युद्ध",
+      "en": "Battle of Trafalgar"
+     },
+     {
+      "hi": "नेल्सन की नौसैनिक विजय",
+      "en": "Nelson's naval victory"
+     }
+    ],
+    [
+     {
+      "hi": "18 जून 1815",
+      "en": "18 June 1815"
+     },
+     {
+      "hi": "वाटरलू का युद्ध",
+      "en": "Battle of Waterloo"
+     },
+     {
+      "hi": "नेपोलियन की अंतिम पराजय",
+      "en": "Napoleon's final defeat"
+     }
+    ],
+    [
+     "1814–1815",
+     {
+      "hi": "वियना कांग्रेस",
+      "en": "Congress of Vienna"
+     },
+     {
+      "hi": "मेजबान मेटरनिख, ऑस्ट्रिया",
+      "en": "Hosted by Metternich, Austria"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "औद्योगिक युग, राष्ट्रवाद और साम्राज्यवाद",
+   "heading_en": "Industrial age, nationalism and imperialism",
+   "columns": [
+    {
+     "hi": "तिथि",
+     "en": "Date"
+    },
+    {
+     "hi": "घटना",
+     "en": "Event"
+    },
+    {
+     "hi": "मुख्य तथ्य",
+     "en": "Key fact"
+    }
+   ],
+   "rows": [
+    [
+     "1769",
+     {
+      "hi": "भाप इंजन का पेटेंट",
+      "en": "Steam engine patent"
+     },
+     {
+      "hi": "जेम्स वॉट",
+      "en": "James Watt"
+     }
+    ],
+    [
+     "1825",
+     {
+      "hi": "पहली सार्वजनिक भाप रेल",
+      "en": "First public steam railway"
+     },
+     {
+      "hi": "स्टॉकटन-डार्लिंगटन, इंग्लैंड",
+      "en": "Stockton–Darlington, England"
+     }
+    ],
+    [
+     "1833",
+     {
+      "hi": "दासता उन्मूलन अधिनियम",
+      "en": "Slavery Abolition Act"
+     },
+     {
+      "hi": "ब्रिटिश साम्राज्य; 1834 से लागू",
+      "en": "British Empire; in force from 1834"
+     }
+    ],
+    [
+     "1839–1842",
+     {
+      "hi": "प्रथम अफीम युद्ध",
+      "en": "First Opium War"
+     },
+     {
+      "hi": "नानकिंग की संधि; हांगकांग ब्रिटेन को",
+      "en": "Treaty of Nanking; Hong Kong to Britain"
+     }
+    ],
+    [
+     "1848",
+     {
+      "hi": "कम्युनिस्ट घोषणापत्र; यूरोपीय क्रांतियाँ",
+      "en": "Communist Manifesto; European revolutions"
+     },
+     {
+      "hi": "मार्क्स और एंगेल्स",
+      "en": "Marx and Engels"
+     }
+    ],
+    [
+     "1853–1856",
+     {
+      "hi": "क्रीमिया युद्ध",
+      "en": "Crimean War"
+     },
+     {
+      "hi": "रूस पराजित; फ्लोरेंस नाइटिंगेल",
+      "en": "Russia defeated; Florence Nightingale"
+     }
+    ],
+    [
+     "1861",
+     {
+      "hi": "रूस में भूदास प्रथा समाप्त",
+      "en": "Serfdom abolished in Russia"
+     },
+     {
+      "hi": "जार अलेक्जेंडर द्वितीय",
+      "en": "Tsar Alexander II"
+     }
+    ],
+    [
+     "1861",
+     {
+      "hi": "इटली राज्य की घोषणा",
+      "en": "Kingdom of Italy proclaimed"
+     },
+     {
+      "hi": "रोम 1870 में शामिल; मेजिनी, कैवूर, गैरीबाल्डी",
+      "en": "Rome joined in 1870; Mazzini, Cavour, Garibaldi"
+     }
+    ],
+    [
+     "1868",
+     {
+      "hi": "मेइजी पुनर्स्थापना",
+      "en": "Meiji Restoration"
+     },
+     {
+      "hi": "जापान का आधुनिकीकरण",
+      "en": "Modernisation of Japan"
+     }
+    ],
+    [
+     {
+      "hi": "17 नवंबर 1869",
+      "en": "17 November 1869"
+     },
+     {
+      "hi": "स्वेज नहर खुली",
+      "en": "Suez Canal opened"
+     },
+     {
+      "hi": "फर्डिनेंड डी लेसेप्स",
+      "en": "Ferdinand de Lesseps"
+     }
+    ],
+    [
+     {
+      "hi": "18 जनवरी 1871",
+      "en": "18 January 1871"
+     },
+     {
+      "hi": "जर्मनी का एकीकरण",
+      "en": "Unification of Germany"
+     },
+     {
+      "hi": "बिस्मार्क; वर्साय में घोषणा",
+      "en": "Bismarck; proclaimed at Versailles"
+     }
+    ],
+    [
+     "1871",
+     {
+      "hi": "पेरिस कम्यून",
+      "en": "Paris Commune"
+     },
+     {
+      "hi": "मार्च से मई तक",
+      "en": "March to May"
+     }
+    ],
+    [
+     "1884–85",
+     {
+      "hi": "बर्लिन सम्मेलन",
+      "en": "Berlin Conference"
+     },
+     {
+      "hi": "अफ्रीका के बँटवारे के नियम",
+      "en": "Rules for the partition of Africa"
+     }
+    ],
+    [
+     {
+      "hi": "1 मार्च 1896",
+      "en": "1 March 1896"
+     },
+     {
+      "hi": "अडोवा का युद्ध",
+      "en": "Battle of Adwa"
+     },
+     {
+      "hi": "इथियोपिया ने इटली को हराया",
+      "en": "Ethiopia defeated Italy"
+     }
+    ],
+    [
+     "1899–1901",
+     {
+      "hi": "बॉक्सर विद्रोह",
+      "en": "Boxer Rebellion"
+     },
+     {
+      "hi": "चीन में विदेशी प्रभाव के विरुद्ध",
+      "en": "Against foreign influence in China"
+     }
+    ],
+    [
+     "1899–1902",
+     {
+      "hi": "बोअर युद्ध",
+      "en": "(Second) Boer War"
+     },
+     {
+      "hi": "दक्षिण अफ्रीका; ब्रिटेन विजयी",
+      "en": "South Africa; Britain won"
+     }
+    ],
+    [
+     "1904–05",
+     {
+      "hi": "रूस-जापान युद्ध",
+      "en": "Russo-Japanese War"
+     },
+     {
+      "hi": "जापान विजयी; पोर्ट्समाउथ संधि",
+      "en": "Japan won; Treaty of Portsmouth"
+     }
+    ],
+    [
+     "1911",
+     {
+      "hi": "चीनी क्रांति",
+      "en": "Chinese (Xinhai) Revolution"
+     },
+     {
+      "hi": "छिंग वंश का अंत; सुन यात-सेन",
+      "en": "End of the Qing; Sun Yat-sen"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "प्रथम विश्व युद्ध और रूसी क्रांति",
+   "heading_en": "First World War and the Russian Revolution",
+   "columns": [
+    {
+     "hi": "तिथि",
+     "en": "Date"
+    },
+    {
+     "hi": "घटना",
+     "en": "Event"
+    },
+    {
+     "hi": "मुख्य तथ्य",
+     "en": "Key fact"
+    }
+   ],
+   "rows": [
+    [
+     "1882",
+     {
+      "hi": "त्रिगुट",
+      "en": "Triple Alliance"
+     },
+     {
+      "hi": "जर्मनी, ऑस्ट्रिया-हंगरी, इटली",
+      "en": "Germany, Austria-Hungary, Italy"
+     }
+    ],
+    [
+     "1907",
+     {
+      "hi": "त्रिराष्ट्रीय मैत्री पूर्ण",
+      "en": "Triple Entente completed"
+     },
+     {
+      "hi": "ब्रिटेन, फ्रांस, रूस",
+      "en": "Britain, France, Russia"
+     }
+    ],
+    [
+     {
+      "hi": "जनवरी 1905",
+      "en": "January 1905"
+     },
+     {
+      "hi": "खूनी रविवार; 1905 की क्रांति",
+      "en": "Bloody Sunday; 1905 Revolution"
+     },
+     {
+      "hi": "सेंट पीटर्सबर्ग, रूस",
+      "en": "St Petersburg, Russia"
+     }
+    ],
+    [
+     {
+      "hi": "28 जून 1914",
+      "en": "28 June 1914"
+     },
+     {
+      "hi": "आर्कड्यूक फर्डिनेंड की हत्या",
+      "en": "Archduke Franz Ferdinand assassinated"
+     },
+     {
+      "hi": "साराजेवो; गैवरिलो प्रिंसिप",
+      "en": "Sarajevo; Gavrilo Princip"
+     }
+    ],
+    [
+     {
+      "hi": "28 जुलाई 1914",
+      "en": "28 July 1914"
+     },
+     {
+      "hi": "प्रथम विश्व युद्ध आरंभ",
+      "en": "First World War began"
+     },
+     {
+      "hi": "ऑस्ट्रिया-हंगरी का सर्बिया पर युद्ध",
+      "en": "Austria-Hungary declared war on Serbia"
+     }
+    ],
+    [
+     {
+      "hi": "मार्च 1917",
+      "en": "March 1917"
+     },
+     {
+      "hi": "रूस की फरवरी क्रांति",
+      "en": "Russia's February Revolution"
+     },
+     {
+      "hi": "जार निकोलस द्वितीय का त्याग",
+      "en": "Tsar Nicholas II abdicated"
+     }
+    ],
+    [
+     {
+      "hi": "6 अप्रैल 1917",
+      "en": "6 April 1917"
+     },
+     {
+      "hi": "अमेरिका युद्ध में शामिल",
+      "en": "USA entered the war"
+     },
+     {
+      "hi": "राष्ट्रपति वुडरो विल्सन",
+      "en": "President Woodrow Wilson"
+     }
+    ],
+    [
+     {
+      "hi": "2 नवंबर 1917",
+      "en": "2 November 1917"
+     },
+     {
+      "hi": "बालफोर घोषणा",
+      "en": "Balfour Declaration"
+     },
+     {
+      "hi": "फिलिस्तीन में यहूदी \"राष्ट्रीय घर\"",
+      "en": "Jewish national home in Palestine"
+     }
+    ],
+    [
+     {
+      "hi": "7 नवंबर 1917",
+      "en": "7 November 1917"
+     },
+     {
+      "hi": "बोल्शेविक (अक्टूबर) क्रांति",
+      "en": "Bolshevik (October) Revolution"
+     },
+     {
+      "hi": "नेता लेनिन; पुराने कैलेंडर में 25 अक्टूबर",
+      "en": "Led by Lenin; 25 October, old calendar"
+     }
+    ],
+    [
+     {
+      "hi": "3 मार्च 1918",
+      "en": "3 March 1918"
+     },
+     {
+      "hi": "ब्रेस्ट-लितोव्स्क की संधि",
+      "en": "Treaty of Brest-Litovsk"
+     },
+     {
+      "hi": "रूस युद्ध से बाहर",
+      "en": "Russia left the war"
+     }
+    ],
+    [
+     {
+      "hi": "11 नवंबर 1918",
+      "en": "11 November 1918"
+     },
+     {
+      "hi": "युद्धविराम",
+      "en": "Armistice"
+     },
+     {
+      "hi": "प्रथम विश्व युद्ध की लड़ाई समाप्त",
+      "en": "Fighting in the First World War ended"
+     }
+    ],
+    [
+     {
+      "hi": "28 जून 1919",
+      "en": "28 June 1919"
+     },
+     {
+      "hi": "वर्साय की संधि",
+      "en": "Treaty of Versailles"
+     },
+     {
+      "hi": "जर्मनी के साथ; युद्ध-अपराध धारा",
+      "en": "With Germany; war-guilt clause"
+     }
+    ],
+    [
+     {
+      "hi": "10 जनवरी 1920",
+      "en": "10 January 1920"
+     },
+     {
+      "hi": "राष्ट्र संघ की स्थापना",
+      "en": "League of Nations established"
+     },
+     {
+      "hi": "मुख्यालय जिनेवा",
+      "en": "Headquarters at Geneva"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "दो युद्धों के बीच का काल",
+   "heading_en": "Interwar years",
+   "columns": [
+    {
+     "hi": "तिथि",
+     "en": "Date"
+    },
+    {
+     "hi": "घटना",
+     "en": "Event"
+    },
+    {
+     "hi": "मुख्य तथ्य",
+     "en": "Key fact"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "4 मई 1919",
+      "en": "4 May 1919"
+     },
+     {
+      "hi": "चार मई आंदोलन",
+      "en": "May Fourth Movement"
+     },
+     {
+      "hi": "चीन में छात्र विरोध",
+      "en": "Student protests in China"
+     }
+    ],
+    [
+     {
+      "hi": "अक्टूबर 1922",
+      "en": "October 1922"
+     },
+     {
+      "hi": "रोम पर मार्च",
+      "en": "March on Rome"
+     },
+     {
+      "hi": "मुसोलिनी सत्ता में",
+      "en": "Mussolini came to power"
+     }
+    ],
+    [
+     {
+      "hi": "30 दिसंबर 1922",
+      "en": "30 December 1922"
+     },
+     {
+      "hi": "सोवियत संघ का गठन",
+      "en": "USSR formed"
+     },
+     {
+      "hi": "लेनिन के काल में",
+      "en": "Under Lenin"
+     }
+    ],
+    [
+     {
+      "hi": "24 जुलाई 1923",
+      "en": "24 July 1923"
+     },
+     {
+      "hi": "लोजान की संधि",
+      "en": "Treaty of Lausanne"
+     },
+     {
+      "hi": "आधुनिक तुर्की की सीमाएँ",
+      "en": "Settled the borders of modern Turkey"
+     }
+    ],
+    [
+     {
+      "hi": "29 अक्टूबर 1923",
+      "en": "29 October 1923"
+     },
+     {
+      "hi": "तुर्की गणराज्य",
+      "en": "Republic of Turkey"
+     },
+     {
+      "hi": "मुस्तफा कमाल अतातुर्क; 1924 में खिलाफत समाप्त",
+      "en": "Mustafa Kemal Atatürk; caliphate abolished in 1924"
+     }
+    ],
+    [
+     "1928",
+     {
+      "hi": "केलॉग-ब्रियाँ समझौता",
+      "en": "Kellogg–Briand Pact"
+     },
+     {
+      "hi": "युद्ध को नीति के रूप में त्यागना",
+      "en": "Renounced war as national policy"
+     }
+    ],
+    [
+     {
+      "hi": "अक्टूबर 1929",
+      "en": "October 1929"
+     },
+     {
+      "hi": "वॉल स्ट्रीट पतन; महामंदी",
+      "en": "Wall Street Crash; Great Depression"
+     },
+     {
+      "hi": "न्यूयॉर्क शेयर बाजार",
+      "en": "New York stock market"
+     }
+    ],
+    [
+     "1931",
+     {
+      "hi": "जापान का मंचूरिया पर आक्रमण",
+      "en": "Japan invaded Manchuria"
+     },
+     {
+      "hi": "मुकदेन घटना के बाद",
+      "en": "After the Mukden Incident"
+     }
+    ],
+    [
+     {
+      "hi": "30 जनवरी 1933",
+      "en": "30 January 1933"
+     },
+     {
+      "hi": "हिटलर चांसलर बना",
+      "en": "Hitler became Chancellor"
+     },
+     {
+      "hi": "जर्मनी में नाजी शासन",
+      "en": "Nazi rule in Germany"
+     }
+    ],
+    [
+     "1933",
+     {
+      "hi": "न्यू डील",
+      "en": "New Deal"
+     },
+     {
+      "hi": "राष्ट्रपति फ्रैंकलिन रूजवेल्ट",
+      "en": "President Franklin D. Roosevelt"
+     }
+    ],
+    [
+     "1934–1935",
+     {
+      "hi": "चीन का लंबा मार्च",
+      "en": "Long March in China"
+     },
+     {
+      "hi": "माओ का नेतृत्व उभरा",
+      "en": "Mao emerged as leader"
+     }
+    ],
+    [
+     "1935",
+     {
+      "hi": "इटली का इथियोपिया पर आक्रमण",
+      "en": "Italy invaded Ethiopia"
+     },
+     {
+      "hi": "राष्ट्र संघ विफल",
+      "en": "The League failed to stop it"
+     }
+    ],
+    [
+     "1936–1939",
+     {
+      "hi": "स्पेन का गृहयुद्ध",
+      "en": "Spanish Civil War"
+     },
+     {
+      "hi": "फ्रैंको की विजय",
+      "en": "Victory of Franco"
+     }
+    ],
+    [
+     {
+      "hi": "सितंबर 1938",
+      "en": "September 1938"
+     },
+     {
+      "hi": "म्यूनिख समझौता",
+      "en": "Munich Agreement"
+     },
+     {
+      "hi": "सुडेटनलैंड जर्मनी को; तुष्टीकरण",
+      "en": "Sudetenland to Germany; appeasement"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "द्वितीय विश्व युद्ध",
+   "heading_en": "Second World War",
+   "columns": [
+    {
+     "hi": "तिथि",
+     "en": "Date"
+    },
+    {
+     "hi": "घटना",
+     "en": "Event"
+    },
+    {
+     "hi": "मुख्य तथ्य",
+     "en": "Key fact"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "23 अगस्त 1939",
+      "en": "23 August 1939"
+     },
+     {
+      "hi": "नाजी-सोवियत अनाक्रमण समझौता",
+      "en": "Nazi–Soviet Non-Aggression Pact"
+     },
+     {
+      "hi": "मोलोतोव-रिबेनट्रॉप",
+      "en": "Molotov–Ribbentrop"
+     }
+    ],
+    [
+     {
+      "hi": "1 सितंबर 1939",
+      "en": "1 September 1939"
+     },
+     {
+      "hi": "जर्मनी का पोलैंड पर आक्रमण",
+      "en": "Germany invaded Poland"
+     },
+     {
+      "hi": "3 सितंबर को ब्रिटेन-फ्रांस का युद्ध घोषित",
+      "en": "Britain and France declared war on 3 September"
+     }
+    ],
+    [
+     {
+      "hi": "जून 1940",
+      "en": "June 1940"
+     },
+     {
+      "hi": "फ्रांस का पतन",
+      "en": "Fall of France"
+     },
+     {
+      "hi": "जर्मनी के साथ युद्धविराम 22 जून",
+      "en": "Armistice with Germany on 22 June"
+     }
+    ],
+    [
+     {
+      "hi": "22 जून 1941",
+      "en": "22 June 1941"
+     },
+     {
+      "hi": "ऑपरेशन बारबरोसा",
+      "en": "Operation Barbarossa"
+     },
+     {
+      "hi": "जर्मनी का सोवियत संघ पर आक्रमण",
+      "en": "Germany invaded the USSR"
+     }
+    ],
+    [
+     {
+      "hi": "अगस्त 1941",
+      "en": "August 1941"
+     },
+     {
+      "hi": "अटलांटिक चार्टर",
+      "en": "Atlantic Charter"
+     },
+     {
+      "hi": "रूजवेल्ट और चर्चिल",
+      "en": "Roosevelt and Churchill"
+     }
+    ],
+    [
+     {
+      "hi": "7 दिसंबर 1941",
+      "en": "7 December 1941"
+     },
+     {
+      "hi": "पर्ल हार्बर पर हमला",
+      "en": "Attack on Pearl Harbor"
+     },
+     {
+      "hi": "जापान; अमेरिका युद्ध में",
+      "en": "By Japan; the USA entered the war"
+     }
+    ],
+    [
+     {
+      "hi": "जून 1942",
+      "en": "June 1942"
+     },
+     {
+      "hi": "मिडवे का युद्ध",
+      "en": "Battle of Midway"
+     },
+     {
+      "hi": "प्रशांत क्षेत्र में निर्णायक मोड़",
+      "en": "Turning point in the Pacific"
+     }
+    ],
+    [
+     {
+      "hi": "फ़रवरी 1943",
+      "en": "February 1943"
+     },
+     {
+      "hi": "स्टालिनग्राद में जर्मन समर्पण",
+      "en": "German surrender at Stalingrad"
+     },
+     {
+      "hi": "पूर्वी मोर्चे का निर्णायक मोड़",
+      "en": "Turning point on the Eastern Front"
+     }
+    ],
+    [
+     {
+      "hi": "6 जून 1944",
+      "en": "6 June 1944"
+     },
+     {
+      "hi": "डी-डे",
+      "en": "D-Day"
+     },
+     {
+      "hi": "नॉर्मंडी, फ्रांस",
+      "en": "Normandy, France"
+     }
+    ],
+    [
+     {
+      "hi": "जुलाई 1944",
+      "en": "July 1944"
+     },
+     {
+      "hi": "ब्रेटन वुड्स सम्मेलन",
+      "en": "Bretton Woods Conference"
+     },
+     {
+      "hi": "आईएमएफ और विश्व बैंक की नींव",
+      "en": "Basis of the IMF and World Bank"
+     }
+    ],
+    [
+     {
+      "hi": "फ़रवरी 1945",
+      "en": "February 1945"
+     },
+     {
+      "hi": "याल्टा सम्मेलन",
+      "en": "Yalta Conference"
+     },
+     {
+      "hi": "रूजवेल्ट, चर्चिल, स्टालिन",
+      "en": "Roosevelt, Churchill, Stalin"
+     }
+    ],
+    [
+     {
+      "hi": "8 मई 1945",
+      "en": "8 May 1945"
+     },
+     {
+      "hi": "यूरोप विजय दिवस",
+      "en": "Victory in Europe Day"
+     },
+     {
+      "hi": "जर्मनी का समर्पण",
+      "en": "Germany surrendered"
+     }
+    ],
+    [
+     {
+      "hi": "6 अगस्त 1945",
+      "en": "6 August 1945"
+     },
+     {
+      "hi": "हिरोशिमा पर परमाणु बम",
+      "en": "Atom bomb on Hiroshima"
+     },
+     {
+      "hi": "नागासाकी पर 9 अगस्त को",
+      "en": "Nagasaki followed on 9 August"
+     }
+    ],
+    [
+     {
+      "hi": "2 सितंबर 1945",
+      "en": "2 September 1945"
+     },
+     {
+      "hi": "जापान का औपचारिक समर्पण",
+      "en": "Japan's formal surrender"
+     },
+     {
+      "hi": "युद्ध समाप्त; जहाज यूएसएस मिसौरी",
+      "en": "War ended; aboard USS Missouri"
+     }
+    ],
+    [
+     {
+      "hi": "24 अक्टूबर 1945",
+      "en": "24 October 1945"
+     },
+     {
+      "hi": "संयुक्त राष्ट्र की स्थापना",
+      "en": "United Nations established"
+     },
+     {
+      "hi": "चार्टर पर हस्ताक्षर 26 जून 1945",
+      "en": "Charter signed on 26 June 1945"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "शीत युद्ध",
+   "heading_en": "Cold War",
+   "columns": [
+    {
+     "hi": "तिथि",
+     "en": "Date"
+    },
+    {
+     "hi": "घटना",
+     "en": "Event"
+    },
+    {
+     "hi": "मुख्य तथ्य",
+     "en": "Key fact"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "5 मार्च 1946",
+      "en": "5 March 1946"
+     },
+     {
+      "hi": "चर्चिल का \"लौह आवरण\" भाषण",
+      "en": "Churchill's Iron Curtain speech"
+     },
+     {
+      "hi": "फुल्टन, अमेरिका",
+      "en": "Fulton, USA"
+     }
+    ],
+    [
+     {
+      "hi": "मार्च 1947",
+      "en": "March 1947"
+     },
+     {
+      "hi": "ट्रूमैन सिद्धांत",
+      "en": "Truman Doctrine"
+     },
+     {
+      "hi": "यूनान और तुर्की को सहायता",
+      "en": "Aid to Greece and Turkey"
+     }
+    ],
+    [
+     "1948–49",
+     {
+      "hi": "बर्लिन की नाकेबंदी",
+      "en": "Berlin Blockade"
+     },
+     {
+      "hi": "पश्चिमी देशों की हवाई आपूर्ति",
+      "en": "Met by the Western airlift"
+     }
+    ],
+    [
+     "1948",
+     {
+      "hi": "मार्शल योजना लागू",
+      "en": "Marshall Plan enacted"
+     },
+     {
+      "hi": "पश्चिमी यूरोप का पुनर्निर्माण",
+      "en": "Rebuilding Western Europe"
+     }
+    ],
+    [
+     {
+      "hi": "4 अप्रैल 1949",
+      "en": "4 April 1949"
+     },
+     {
+      "hi": "नाटो की स्थापना",
+      "en": "NATO founded"
+     },
+     {
+      "hi": "वॉशिंगटन संधि; 12 संस्थापक देश",
+      "en": "Washington Treaty; 12 founding members"
+     }
+    ],
+    [
+     {
+      "hi": "1 अक्टूबर 1949",
+      "en": "1 October 1949"
+     },
+     {
+      "hi": "चीन जनवादी गणराज्य",
+      "en": "People's Republic of China"
+     },
+     {
+      "hi": "माओ त्से-तुंग",
+      "en": "Mao Zedong"
+     }
+    ],
+    [
+     "1950–1953",
+     {
+      "hi": "कोरियाई युद्ध",
+      "en": "Korean War"
+     },
+     {
+      "hi": "27 जुलाई 1953 को युद्धविराम",
+      "en": "Armistice on 27 July 1953"
+     }
+    ],
+    [
+     {
+      "hi": "14 मई 1955",
+      "en": "14 May 1955"
+     },
+     {
+      "hi": "वारसा संधि",
+      "en": "Warsaw Pact"
+     },
+     {
+      "hi": "सोवियत गुट का सैन्य संगठन",
+      "en": "Military alliance of the Soviet bloc"
+     }
+    ],
+    [
+     "1956",
+     {
+      "hi": "स्वेज संकट",
+      "en": "Suez Crisis"
+     },
+     {
+      "hi": "नासिर ने नहर का राष्ट्रीयकरण किया",
+      "en": "Nasser nationalised the canal"
+     }
+    ],
+    [
+     {
+      "hi": "4 अक्टूबर 1957",
+      "en": "4 October 1957"
+     },
+     {
+      "hi": "स्पुतनिक-1",
+      "en": "Sputnik 1"
+     },
+     {
+      "hi": "पहला कृत्रिम उपग्रह, सोवियत संघ",
+      "en": "First artificial satellite, USSR"
+     }
+    ],
+    [
+     {
+      "hi": "1 जनवरी 1959",
+      "en": "1 January 1959"
+     },
+     {
+      "hi": "क्यूबा की क्रांति सफल",
+      "en": "Cuban Revolution triumphed"
+     },
+     {
+      "hi": "फिदेल कास्त्रो; बतिस्ता हटा",
+      "en": "Fidel Castro; Batista overthrown"
+     }
+    ],
+    [
+     {
+      "hi": "13 अगस्त 1961",
+      "en": "13 August 1961"
+     },
+     {
+      "hi": "बर्लिन की दीवार बननी आरंभ",
+      "en": "Berlin Wall begun"
+     },
+     {
+      "hi": "पूर्वी जर्मनी",
+      "en": "Built by East Germany"
+     }
+    ],
+    [
+     {
+      "hi": "अक्टूबर 1962",
+      "en": "October 1962"
+     },
+     {
+      "hi": "क्यूबा मिसाइल संकट",
+      "en": "Cuban Missile Crisis"
+     },
+     {
+      "hi": "कैनेडी और ख्रुश्चेव",
+      "en": "Kennedy and Khrushchev"
+     }
+    ],
+    [
+     {
+      "hi": "1 जुलाई 1968",
+      "en": "1 July 1968"
+     },
+     {
+      "hi": "परमाणु अप्रसार संधि पर हस्ताक्षर",
+      "en": "NPT opened for signature"
+     },
+     {
+      "hi": "5 मार्च 1970 से लागू",
+      "en": "In force from 5 March 1970"
+     }
+    ],
+    [
+     {
+      "hi": "20 जुलाई 1969",
+      "en": "20 July 1969"
+     },
+     {
+      "hi": "चंद्रमा पर पहला मानव",
+      "en": "First humans on the Moon"
+     },
+     {
+      "hi": "अपोलो-11; नील आर्मस्ट्रांग",
+      "en": "Apollo 11; Neil Armstrong"
+     }
+    ],
+    [
+     "1972",
+     {
+      "hi": "साल्ट-1 समझौता",
+      "en": "SALT I agreement"
+     },
+     {
+      "hi": "निक्सन और ब्रेझनेव",
+      "en": "Nixon and Brezhnev"
+     }
+    ],
+    [
+     {
+      "hi": "30 अप्रैल 1975",
+      "en": "30 April 1975"
+     },
+     {
+      "hi": "वियतनाम युद्ध का अंत",
+      "en": "End of the Vietnam War"
+     },
+     {
+      "hi": "साइगॉन का पतन",
+      "en": "Fall of Saigon"
+     }
+    ],
+    [
+     "1979",
+     {
+      "hi": "ईरान की इस्लामी क्रांति",
+      "en": "Iranian Islamic Revolution"
+     },
+     {
+      "hi": "आयतुल्लाह खुमैनी",
+      "en": "Ayatollah Khomeini"
+     }
+    ],
+    [
+     {
+      "hi": "दिसंबर 1979",
+      "en": "December 1979"
+     },
+     {
+      "hi": "सोवियत सेना अफगानिस्तान में",
+      "en": "Soviet troops entered Afghanistan"
+     },
+     {
+      "hi": "1989 में वापसी पूरी",
+      "en": "Withdrawal completed in 1989"
+     }
+    ],
+    [
+     {
+      "hi": "8 दिसंबर 1987",
+      "en": "8 December 1987"
+     },
+     {
+      "hi": "आईएनएफ संधि",
+      "en": "INF Treaty"
+     },
+     {
+      "hi": "रीगन और गोर्बाचेव",
+      "en": "Reagan and Gorbachev"
+     }
+    ],
+    [
+     {
+      "hi": "9 नवंबर 1989",
+      "en": "9 November 1989"
+     },
+     {
+      "hi": "बर्लिन की दीवार खुली",
+      "en": "Berlin Wall opened"
+     },
+     {
+      "hi": "पूर्वी यूरोप में साम्यवाद का पतन",
+      "en": "Communism collapsing in Eastern Europe"
+     }
+    ],
+    [
+     {
+      "hi": "3 अक्टूबर 1990",
+      "en": "3 October 1990"
+     },
+     {
+      "hi": "जर्मनी का पुनः एकीकरण",
+      "en": "German reunification"
+     },
+     {
+      "hi": "जर्मन एकता दिवस",
+      "en": "Day of German Unity"
+     }
+    ],
+    [
+     {
+      "hi": "दिसंबर 1991",
+      "en": "December 1991"
+     },
+     {
+      "hi": "सोवियत संघ का विघटन",
+      "en": "Dissolution of the USSR"
+     },
+     {
+      "hi": "15 स्वतंत्र गणराज्य",
+      "en": "15 independent republics"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "उपनिवेश-मुक्ति और एशिया-अफ्रीका",
+   "heading_en": "Decolonisation, Asia and Africa",
+   "columns": [
+    {
+     "hi": "तिथि",
+     "en": "Date"
+    },
+    {
+     "hi": "घटना",
+     "en": "Event"
+    },
+    {
+     "hi": "मुख्य तथ्य",
+     "en": "Key fact"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "17 अगस्त 1945",
+      "en": "17 August 1945"
+     },
+     {
+      "hi": "इंडोनेशिया की स्वतंत्रता घोषणा",
+      "en": "Indonesia declared independence"
+     },
+     {
+      "hi": "सुकर्णो; डच शासन से",
+      "en": "Sukarno; from the Dutch"
+     }
+    ],
+    [
+     "1947",
+     {
+      "hi": "भारत और पाकिस्तान स्वतंत्र",
+      "en": "India and Pakistan independent"
+     },
+     {
+      "hi": "ब्रिटेन से",
+      "en": "From Britain"
+     }
+    ],
+    [
+     {
+      "hi": "4 जनवरी 1948",
+      "en": "4 January 1948"
+     },
+     {
+      "hi": "बर्मा (म्यांमार) स्वतंत्र",
+      "en": "Burma (Myanmar) independent"
+     },
+     {
+      "hi": "ब्रिटेन से",
+      "en": "From Britain"
+     }
+    ],
+    [
+     {
+      "hi": "4 फ़रवरी 1948",
+      "en": "4 February 1948"
+     },
+     {
+      "hi": "सीलोन (श्रीलंका) स्वतंत्र",
+      "en": "Ceylon (Sri Lanka) independent"
+     },
+     {
+      "hi": "ब्रिटेन से",
+      "en": "From Britain"
+     }
+    ],
+    [
+     {
+      "hi": "14 मई 1948",
+      "en": "14 May 1948"
+     },
+     {
+      "hi": "इजराइल की स्थापना",
+      "en": "State of Israel proclaimed"
+     },
+     {
+      "hi": "डेविड बेन-गुरियन",
+      "en": "David Ben-Gurion"
+     }
+    ],
+    [
+     {
+      "hi": "मई 1954",
+      "en": "May 1954"
+     },
+     {
+      "hi": "दिएन बिएन फू में फ्रांस की हार",
+      "en": "French defeat at Dien Bien Phu"
+     },
+     {
+      "hi": "वियतनाम; हो ची मिन्ह",
+      "en": "Vietnam; Ho Chi Minh"
+     }
+    ],
+    [
+     {
+      "hi": "अप्रैल 1955",
+      "en": "April 1955"
+     },
+     {
+      "hi": "बांडुंग सम्मेलन",
+      "en": "Bandung Conference"
+     },
+     {
+      "hi": "एशियाई-अफ्रीकी देश, इंडोनेशिया",
+      "en": "Asian–African nations, Indonesia"
+     }
+    ],
+    [
+     {
+      "hi": "6 मार्च 1957",
+      "en": "6 March 1957"
+     },
+     {
+      "hi": "घाना स्वतंत्र",
+      "en": "Ghana independent"
+     },
+     {
+      "hi": "क्वामे एनक्रूमा",
+      "en": "Kwame Nkrumah"
+     }
+    ],
+    [
+     "1960",
+     {
+      "hi": "अफ्रीका का वर्ष",
+      "en": "Year of Africa"
+     },
+     {
+      "hi": "17 अफ्रीकी देश स्वतंत्र",
+      "en": "17 African countries became independent"
+     }
+    ],
+    [
+     {
+      "hi": "सितंबर 1961",
+      "en": "September 1961"
+     },
+     {
+      "hi": "गुटनिरपेक्ष आंदोलन का पहला शिखर सम्मेलन",
+      "en": "First Non-Aligned Movement summit"
+     },
+     {
+      "hi": "बेलग्रेड, यूगोस्लाविया",
+      "en": "Belgrade, Yugoslavia"
+     }
+    ],
+    [
+     {
+      "hi": "5 जुलाई 1962",
+      "en": "5 July 1962"
+     },
+     {
+      "hi": "अल्जीरिया स्वतंत्र",
+      "en": "Algeria independent"
+     },
+     {
+      "hi": "फ्रांस से, लंबे युद्ध के बाद",
+      "en": "From France, after a long war"
+     }
+    ],
+    [
+     {
+      "hi": "25 मई 1963",
+      "en": "25 May 1963"
+     },
+     {
+      "hi": "अफ्रीकी एकता संगठन",
+      "en": "Organisation of African Unity"
+     },
+     {
+      "hi": "अदीस अबाबा; अब अफ्रीकी संघ",
+      "en": "Addis Ababa; now the African Union"
+     }
+    ],
+    [
+     {
+      "hi": "16 दिसंबर 1971",
+      "en": "16 December 1971"
+     },
+     {
+      "hi": "बांग्लादेश मुक्त",
+      "en": "Bangladesh liberated"
+     },
+     {
+      "hi": "ढाका में पाकिस्तानी समर्पण",
+      "en": "Pakistani surrender at Dhaka"
+     }
+    ],
+    [
+     "1975",
+     {
+      "hi": "अंगोला और मोजाम्बिक स्वतंत्र",
+      "en": "Angola and Mozambique independent"
+     },
+     {
+      "hi": "पुर्तगाल की 1974 की क्रांति के बाद",
+      "en": "After Portugal's 1974 revolution"
+     }
+    ],
+    [
+     {
+      "hi": "18 अप्रैल 1980",
+      "en": "18 April 1980"
+     },
+     {
+      "hi": "जिम्बाब्वे स्वतंत्र",
+      "en": "Zimbabwe independent"
+     },
+     {
+      "hi": "रॉबर्ट मुगाबे",
+      "en": "Robert Mugabe"
+     }
+    ],
+    [
+     {
+      "hi": "21 मार्च 1990",
+      "en": "21 March 1990"
+     },
+     {
+      "hi": "नामीबिया स्वतंत्र",
+      "en": "Namibia independent"
+     },
+     {
+      "hi": "दक्षिण अफ्रीका से",
+      "en": "From South Africa"
+     }
+    ],
+    [
+     {
+      "hi": "अप्रैल 1994",
+      "en": "April 1994"
+     },
+     {
+      "hi": "दक्षिण अफ्रीका में पहला सर्वजातीय चुनाव",
+      "en": "South Africa's first all-race election"
+     },
+     {
+      "hi": "नेल्सन मंडेला राष्ट्रपति",
+      "en": "Nelson Mandela became President"
+     }
+    ],
+    [
+     {
+      "hi": "1 जुलाई 1997",
+      "en": "1 July 1997"
+     },
+     {
+      "hi": "हांगकांग चीन को लौटा",
+      "en": "Hong Kong returned to China"
+     },
+     {
+      "hi": "ब्रिटेन से",
+      "en": "From Britain"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "समकालीन विश्व",
+   "heading_en": "Contemporary world",
+   "columns": [
+    {
+     "hi": "तिथि",
+     "en": "Date"
+    },
+    {
+     "hi": "घटना",
+     "en": "Event"
+    },
+    {
+     "hi": "मुख्य तथ्य",
+     "en": "Key fact"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "1 नवंबर 1993",
+      "en": "1 November 1993"
+     },
+     {
+      "hi": "यूरोपीय संघ अस्तित्व में आया",
+      "en": "European Union came into being"
+     },
+     {
+      "hi": "मास्ट्रिख्ट संधि (1992)",
+      "en": "Maastricht Treaty (1992)"
+     }
+    ],
+    [
+     {
+      "hi": "1 जनवरी 1995",
+      "en": "1 January 1995"
+     },
+     {
+      "hi": "विश्व व्यापार संगठन",
+      "en": "World Trade Organization"
+     },
+     {
+      "hi": "गैट का उत्तराधिकारी",
+      "en": "Successor to GATT"
+     }
+    ],
+    [
+     {
+      "hi": "11 सितंबर 2001",
+      "en": "11 September 2001"
+     },
+     {
+      "hi": "अमेरिका पर आतंकी हमले",
+      "en": "Terror attacks on the USA"
+     },
+     {
+      "hi": "न्यूयॉर्क और पेंटागन",
+      "en": "New York and the Pentagon"
+     }
+    ],
+    [
+     "2003",
+     {
+      "hi": "इराक युद्ध आरंभ",
+      "en": "Iraq War began"
+     },
+     {
+      "hi": "सद्दाम हुसैन सत्ता से हटे",
+      "en": "Saddam Hussein removed"
+     }
+    ],
+    [
+     {
+      "hi": "सितंबर 2008",
+      "en": "September 2008"
+     },
+     {
+      "hi": "वैश्विक वित्तीय संकट",
+      "en": "Global financial crisis"
+     },
+     {
+      "hi": "लेहमैन ब्रदर्स का पतन",
+      "en": "Collapse of Lehman Brothers"
+     }
+    ],
+    [
+     {
+      "hi": "दिसंबर 2010",
+      "en": "December 2010"
+     },
+     {
+      "hi": "अरब स्प्रिंग आरंभ",
+      "en": "Arab Spring began"
+     },
+     {
+      "hi": "ट्यूनीशिया से",
+      "en": "Started in Tunisia"
+     }
+    ],
+    [
+     {
+      "hi": "31 जनवरी 2020",
+      "en": "31 January 2020"
+     },
+     {
+      "hi": "ब्रिटेन यूरोपीय संघ से बाहर",
+      "en": "UK left the European Union"
+     },
+     {
+      "hi": "ब्रेक्जिट",
+      "en": "Brexit"
+     }
+    ],
+    [
+     {
+      "hi": "11 मार्च 2020",
+      "en": "11 March 2020"
+     },
+     {
+      "hi": "कोविड-19 वैश्विक महामारी घोषित",
+      "en": "COVID-19 declared a pandemic"
+     },
+     {
+      "hi": "विश्व स्वास्थ्य संगठन",
+      "en": "World Health Organization"
+     }
+    ],
+    [
+     {
+      "hi": "24 फ़रवरी 2022",
+      "en": "24 February 2022"
+     },
+     {
+      "hi": "रूस का यूक्रेन पर पूर्ण आक्रमण",
+      "en": "Russia's full-scale invasion of Ukraine"
+     },
+     {
+      "hi": "क्रीमिया 2014 में लिया गया था",
+      "en": "Crimea had been annexed in 2014"
+     }
+    ]
+   ]
+  }
+ ],
+ "tips": [
+  {
+   "hi": "रूस की \"फरवरी\" और \"अक्टूबर\" क्रांतियाँ नए कैलेंडर में मार्च और नवंबर 1917 में हुईं।",
+   "en": "Russia's February and October Revolutions fell in March and November 1917 in the modern calendar."
+  },
+  {
+   "hi": "इटली त्रिगुट का सदस्य था, पर 1915 में मित्र राष्ट्रों की ओर से युद्ध में उतरा।",
+   "en": "Italy belonged to the Triple Alliance but entered the war in 1915 on the Allied side."
+  },
+  {
+   "hi": "संयुक्त राष्ट्र चार्टर पर हस्ताक्षर 26 जून 1945 को हुए; यह 24 अक्टूबर 1945 को लागू हुआ।",
+   "en": "The UN Charter was signed on 26 June 1945 and came into force on 24 October 1945."
+  },
+  {
+   "hi": "बांडुंग (1955) गुटनिरपेक्ष आंदोलन की पृष्ठभूमि था; पहला शिखर सम्मेलन बेलग्रेड (1961) में हुआ।",
+   "en": "Bandung (1955) prepared the ground for the Non-Aligned Movement; its first summit was at Belgrade (1961)."
+  },
+  {
+   "hi": "अमेरिका राष्ट्र संघ का सदस्य कभी नहीं बना, यद्यपि विचार राष्ट्रपति विल्सन का था।",
+   "en": "The USA never joined the League of Nations, although President Wilson had championed it."
+  }
+ ],
+ "sources": [
+  "NCERT World History textbooks",
+  "United Nations",
+  "Encyclopaedia Britannica",
+  "NATO"
+ ]
+}

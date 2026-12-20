@@ -1,0 +1,1522 @@
+{
+ "id": "international-organisations-headquarters",
+ "title_hi": "अंतरराष्ट्रीय संगठन और मुख्यालय",
+ "title_en": "International Organisations and Headquarters",
+ "subject": "gk",
+ "summary_hi": "88 संगठन और समूह: स्थापना वर्ष, मुख्यालय, सदस्य या उद्देश्य",
+ "summary_en": "88 organisations and groups: year founded, headquarters, members or purpose",
+ "as_of": "December 2026",
+ "sections": [
+  {
+   "heading_hi": "संयुक्त राष्ट्र और विशिष्ट एजेंसियाँ",
+   "heading_en": "United Nations and specialised agencies",
+   "columns": [
+    {
+     "hi": "संगठन",
+     "en": "Organisation"
+    },
+    {
+     "hi": "स्थापना",
+     "en": "Founded"
+    },
+    {
+     "hi": "मुख्यालय",
+     "en": "Headquarters"
+    },
+    {
+     "hi": "सदस्य / उद्देश्य",
+     "en": "Members / purpose"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "संयुक्त राष्ट्र (UN)",
+      "en": "United Nations (UN)"
+     },
+     "1945",
+     {
+      "hi": "न्यूयॉर्क",
+      "en": "New York"
+     },
+     {
+      "hi": "193 सदस्य",
+      "en": "193 members"
+     }
+    ],
+    [
+     {
+      "hi": "अंतरराष्ट्रीय न्यायालय (ICJ)",
+      "en": "International Court of Justice (ICJ)"
+     },
+     "1945",
+     {
+      "hi": "द हेग, नीदरलैंड्स",
+      "en": "The Hague, Netherlands"
+     },
+     {
+      "hi": "15 न्यायाधीश; कार्यकाल 9 वर्ष",
+      "en": "15 judges; 9-year term"
+     }
+    ],
+    [
+     {
+      "hi": "अंतरराष्ट्रीय श्रम संगठन (ILO)",
+      "en": "International Labour Organization (ILO)"
+     },
+     "1919",
+     {
+      "hi": "जिनेवा",
+      "en": "Geneva"
+     },
+     {
+      "hi": "श्रम मानक और श्रमिक अधिकार",
+      "en": "Labour standards and workers' rights"
+     }
+    ],
+    [
+     {
+      "hi": "खाद्य एवं कृषि संगठन (FAO)",
+      "en": "Food and Agriculture Organization (FAO)"
+     },
+     "1945",
+     {
+      "hi": "रोम",
+      "en": "Rome"
+     },
+     {
+      "hi": "कृषि और भूख से मुक्ति",
+      "en": "Agriculture and ending hunger"
+     }
+    ],
+    [
+     {
+      "hi": "यूनेस्को (UNESCO)",
+      "en": "UNESCO"
+     },
+     "1945",
+     {
+      "hi": "पेरिस",
+      "en": "Paris"
+     },
+     {
+      "hi": "शिक्षा, विज्ञान, संस्कृति; विश्व धरोहर",
+      "en": "Education, science, culture; World Heritage"
+     }
+    ],
+    [
+     {
+      "hi": "विश्व स्वास्थ्य संगठन (WHO)",
+      "en": "World Health Organization (WHO)"
+     },
+     "1948",
+     {
+      "hi": "जिनेवा",
+      "en": "Geneva"
+     },
+     {
+      "hi": "अपनी सूची में 194 सदस्य (टिप देखें)",
+      "en": "Lists 194 members (see tip)"
+     }
+    ],
+    [
+     {
+      "hi": "अंतरराष्ट्रीय मुद्रा कोष (IMF)",
+      "en": "International Monetary Fund (IMF)"
+     },
+     "1944",
+     {
+      "hi": "वाशिंगटन डी.सी.",
+      "en": "Washington DC"
+     },
+     {
+      "hi": "191 सदस्य",
+      "en": "191 members"
+     }
+    ],
+    [
+     {
+      "hi": "विश्व बैंक (IBRD)",
+      "en": "World Bank (IBRD)"
+     },
+     "1944",
+     {
+      "hi": "वाशिंगटन डी.सी.",
+      "en": "Washington DC"
+     },
+     {
+      "hi": "189 सदस्य",
+      "en": "189 members"
+     }
+    ],
+    [
+     {
+      "hi": "अंतरराष्ट्रीय विकास संघ (IDA)",
+      "en": "International Development Association (IDA)"
+     },
+     "1960",
+     {
+      "hi": "वाशिंगटन डी.सी.",
+      "en": "Washington DC"
+     },
+     {
+      "hi": "सबसे गरीब देशों को रियायती ऋण",
+      "en": "Concessional loans to the poorest countries"
+     }
+    ],
+    [
+     {
+      "hi": "अंतरराष्ट्रीय वित्त निगम (IFC)",
+      "en": "International Finance Corporation (IFC)"
+     },
+     "1956",
+     {
+      "hi": "वाशिंगटन डी.सी.",
+      "en": "Washington DC"
+     },
+     {
+      "hi": "निजी क्षेत्र को वित्त",
+      "en": "Finance for the private sector"
+     }
+    ],
+    [
+     {
+      "hi": "अंतरराष्ट्रीय नागर विमानन संगठन (ICAO)",
+      "en": "International Civil Aviation Organization (ICAO)"
+     },
+     "1944",
+     {
+      "hi": "मॉन्ट्रियल, कनाडा",
+      "en": "Montreal, Canada"
+     },
+     {
+      "hi": "नागरिक उड्डयन मानक",
+      "en": "Civil aviation standards"
+     }
+    ],
+    [
+     {
+      "hi": "अंतरराष्ट्रीय समुद्री संगठन (IMO)",
+      "en": "International Maritime Organization (IMO)"
+     },
+     "1948",
+     {
+      "hi": "लंदन",
+      "en": "London"
+     },
+     {
+      "hi": "जहाज़ों की सुरक्षा, समुद्री प्रदूषण",
+      "en": "Ship safety and marine pollution"
+     }
+    ],
+    [
+     {
+      "hi": "अंतरराष्ट्रीय दूरसंचार संघ (ITU)",
+      "en": "International Telecommunication Union (ITU)"
+     },
+     "1865",
+     {
+      "hi": "जिनेवा",
+      "en": "Geneva"
+     },
+     {
+      "hi": "संयुक्त राष्ट्र की सबसे पुरानी एजेंसी",
+      "en": "Oldest UN agency"
+     }
+    ],
+    [
+     {
+      "hi": "सार्वभौमिक डाक संघ (UPU)",
+      "en": "Universal Postal Union (UPU)"
+     },
+     "1874",
+     {
+      "hi": "बर्न, स्विट्ज़रलैंड",
+      "en": "Bern, Switzerland"
+     },
+     {
+      "hi": "अंतरराष्ट्रीय डाक",
+      "en": "International mail"
+     }
+    ],
+    [
+     {
+      "hi": "विश्व मौसम विज्ञान संगठन (WMO)",
+      "en": "World Meteorological Organization (WMO)"
+     },
+     "1950",
+     {
+      "hi": "जिनेवा",
+      "en": "Geneva"
+     },
+     {
+      "hi": "मौसम, जलवायु और जल",
+      "en": "Weather, climate and water"
+     }
+    ],
+    [
+     {
+      "hi": "विश्व बौद्धिक संपदा संगठन (WIPO)",
+      "en": "World Intellectual Property Organization (WIPO)"
+     },
+     "1967",
+     {
+      "hi": "जिनेवा",
+      "en": "Geneva"
+     },
+     {
+      "hi": "पेटेंट, कॉपीराइट, ट्रेडमार्क",
+      "en": "Patents, copyright, trademarks"
+     }
+    ],
+    [
+     {
+      "hi": "अंतरराष्ट्रीय कृषि विकास कोष (IFAD)",
+      "en": "Intl Fund for Agricultural Development (IFAD)"
+     },
+     "1977",
+     {
+      "hi": "रोम",
+      "en": "Rome"
+     },
+     {
+      "hi": "ग्रामीण गरीबों को वित्त",
+      "en": "Finance for the rural poor"
+     }
+    ],
+    [
+     {
+      "hi": "संयुक्त राष्ट्र औद्योगिक विकास संगठन (UNIDO)",
+      "en": "UN Industrial Development Organization (UNIDO)"
+     },
+     "1966",
+     {
+      "hi": "वियना",
+      "en": "Vienna"
+     },
+     {
+      "hi": "समावेशी औद्योगिक विकास",
+      "en": "Inclusive industrial development"
+     }
+    ],
+    [
+     {
+      "hi": "संयुक्त राष्ट्र पर्यटन (पूर्व UNWTO)",
+      "en": "UN Tourism (formerly UNWTO)"
+     },
+     "1975",
+     {
+      "hi": "मैड्रिड",
+      "en": "Madrid"
+     },
+     {
+      "hi": "सतत पर्यटन",
+      "en": "Sustainable tourism"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "संयुक्त राष्ट्र के कार्यक्रम, कोष और संबद्ध निकाय",
+   "heading_en": "UN programmes, funds and related bodies",
+   "columns": [
+    {
+     "hi": "संगठन",
+     "en": "Organisation"
+    },
+    {
+     "hi": "स्थापना",
+     "en": "Founded"
+    },
+    {
+     "hi": "मुख्यालय",
+     "en": "Headquarters"
+    },
+    {
+     "hi": "सदस्य / उद्देश्य",
+     "en": "Members / purpose"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "यूनिसेफ (UNICEF)",
+      "en": "UNICEF"
+     },
+     "1946",
+     {
+      "hi": "न्यूयॉर्क",
+      "en": "New York"
+     },
+     {
+      "hi": "बच्चों का कल्याण; नोबेल 1965",
+      "en": "Children's welfare; Nobel 1965"
+     }
+    ],
+    [
+     {
+      "hi": "संयुक्त राष्ट्र विकास कार्यक्रम (UNDP)",
+      "en": "UN Development Programme (UNDP)"
+     },
+     "1965",
+     {
+      "hi": "न्यूयॉर्क",
+      "en": "New York"
+     },
+     {
+      "hi": "मानव विकास रिपोर्ट",
+      "en": "Human Development Report"
+     }
+    ],
+    [
+     {
+      "hi": "संयुक्त राष्ट्र जनसंख्या कोष (UNFPA)",
+      "en": "UN Population Fund (UNFPA)"
+     },
+     "1969",
+     {
+      "hi": "न्यूयॉर्क",
+      "en": "New York"
+     },
+     {
+      "hi": "विश्व जनसंख्या स्थिति रिपोर्ट",
+      "en": "State of World Population report"
+     }
+    ],
+    [
+     {
+      "hi": "यूएन वीमेन",
+      "en": "UN Women"
+     },
+     "2010",
+     {
+      "hi": "न्यूयॉर्क",
+      "en": "New York"
+     },
+     {
+      "hi": "लैंगिक समानता",
+      "en": "Gender equality"
+     }
+    ],
+    [
+     {
+      "hi": "संयुक्त राष्ट्र पर्यावरण कार्यक्रम (UNEP)",
+      "en": "UN Environment Programme (UNEP)"
+     },
+     "1972",
+     {
+      "hi": "नैरोबी, केन्या",
+      "en": "Nairobi, Kenya"
+     },
+     {
+      "hi": "स्टॉकहोम सम्मेलन के बाद बना",
+      "en": "Set up after the Stockholm Conference"
+     }
+    ],
+    [
+     {
+      "hi": "यूएन-हैबिटैट",
+      "en": "UN-Habitat"
+     },
+     "1978",
+     {
+      "hi": "नैरोबी, केन्या",
+      "en": "Nairobi, Kenya"
+     },
+     {
+      "hi": "सतत मानव बस्तियाँ",
+      "en": "Sustainable human settlements"
+     }
+    ],
+    [
+     {
+      "hi": "संयुक्त राष्ट्र शरणार्थी उच्चायुक्त (UNHCR)",
+      "en": "UN Refugee Agency (UNHCR)"
+     },
+     "1950",
+     {
+      "hi": "जिनेवा",
+      "en": "Geneva"
+     },
+     {
+      "hi": "शरणार्थी; नोबेल 1954, 1981",
+      "en": "Refugees; Nobel 1954, 1981"
+     }
+    ],
+    [
+     {
+      "hi": "अंकटाड (UNCTAD)",
+      "en": "UN Trade and Development (UNCTAD)"
+     },
+     "1964",
+     {
+      "hi": "जिनेवा",
+      "en": "Geneva"
+     },
+     {
+      "hi": "विश्व निवेश रिपोर्ट",
+      "en": "World Investment Report"
+     }
+    ],
+    [
+     {
+      "hi": "विश्व खाद्य कार्यक्रम (WFP)",
+      "en": "World Food Programme (WFP)"
+     },
+     "1961",
+     {
+      "hi": "रोम",
+      "en": "Rome"
+     },
+     {
+      "hi": "खाद्य सहायता; नोबेल 2020",
+      "en": "Food aid; Nobel 2020"
+     }
+    ],
+    [
+     {
+      "hi": "यूएनएड्स (UNAIDS)",
+      "en": "UNAIDS"
+     },
+     "1996",
+     {
+      "hi": "जिनेवा",
+      "en": "Geneva"
+     },
+     {
+      "hi": "एचआईवी/एड्स पर संयुक्त कार्यक्रम",
+      "en": "Joint programme on HIV/AIDS"
+     }
+    ],
+    [
+     {
+      "hi": "मादक पदार्थ एवं अपराध कार्यालय (UNODC)",
+      "en": "UN Office on Drugs and Crime (UNODC)"
+     },
+     "1997",
+     {
+      "hi": "वियना",
+      "en": "Vienna"
+     },
+     {
+      "hi": "नशा और संगठित अपराध",
+      "en": "Drugs and organised crime"
+     }
+    ],
+    [
+     {
+      "hi": "संयुक्त राष्ट्र विश्वविद्यालय (UNU)",
+      "en": "United Nations University (UNU)"
+     },
+     "1973",
+     {
+      "hi": "टोक्यो, जापान",
+      "en": "Tokyo, Japan"
+     },
+     {
+      "hi": "शोध और प्रशिक्षण",
+      "en": "Research and training"
+     }
+    ],
+    [
+     {
+      "hi": "अंतरराष्ट्रीय परमाणु ऊर्जा एजेंसी (IAEA)",
+      "en": "International Atomic Energy Agency (IAEA)"
+     },
+     "1957",
+     {
+      "hi": "वियना",
+      "en": "Vienna"
+     },
+     {
+      "hi": "182 सदस्य; नोबेल 2005",
+      "en": "182 members; Nobel 2005"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "आर्थिक, व्यापार और बैंक",
+   "heading_en": "Economy, trade and banks",
+   "columns": [
+    {
+     "hi": "संगठन",
+     "en": "Organisation"
+    },
+    {
+     "hi": "स्थापना",
+     "en": "Founded"
+    },
+    {
+     "hi": "मुख्यालय",
+     "en": "Headquarters"
+    },
+    {
+     "hi": "सदस्य / उद्देश्य",
+     "en": "Members / purpose"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "विश्व व्यापार संगठन (WTO)",
+      "en": "World Trade Organization (WTO)"
+     },
+     "1995",
+     {
+      "hi": "जिनेवा",
+      "en": "Geneva"
+     },
+     {
+      "hi": "166 सदस्य; गैट (GATT) का स्थान लिया",
+      "en": "166 members; replaced GATT"
+     }
+    ],
+    [
+     {
+      "hi": "एशियाई विकास बैंक (ADB)",
+      "en": "Asian Development Bank (ADB)"
+     },
+     "1966",
+     {
+      "hi": "मनीला, फ़िलीपींस",
+      "en": "Manila, Philippines"
+     },
+     {
+      "hi": "एशिया-प्रशांत में विकास वित्त",
+      "en": "Development finance in Asia-Pacific"
+     }
+    ],
+    [
+     {
+      "hi": "एशियाई अवसंरचना निवेश बैंक (AIIB)",
+      "en": "Asian Infrastructure Investment Bank (AIIB)"
+     },
+     "2016",
+     {
+      "hi": "बीजिंग",
+      "en": "Beijing"
+     },
+     {
+      "hi": "111 स्वीकृत सदस्य",
+      "en": "111 approved members"
+     }
+    ],
+    [
+     {
+      "hi": "न्यू डेवलपमेंट बैंक (NDB)",
+      "en": "New Development Bank (NDB)"
+     },
+     "2015",
+     {
+      "hi": "शंघाई",
+      "en": "Shanghai"
+     },
+     {
+      "hi": "ब्रिक्स देशों का बनाया बैंक",
+      "en": "Bank set up by BRICS"
+     }
+    ],
+    [
+     {
+      "hi": "अफ्रीकी विकास बैंक (AfDB)",
+      "en": "African Development Bank (AfDB)"
+     },
+     "1964",
+     {
+      "hi": "आबिदजान, कोत दिव्वार",
+      "en": "Abidjan, Côte d'Ivoire"
+     },
+     {
+      "hi": "अफ्रीका में विकास वित्त",
+      "en": "Development finance in Africa"
+     }
+    ],
+    [
+     {
+      "hi": "अंतरराष्ट्रीय निपटान बैंक (BIS)",
+      "en": "Bank for International Settlements (BIS)"
+     },
+     "1930",
+     {
+      "hi": "बासेल, स्विट्ज़रलैंड",
+      "en": "Basel, Switzerland"
+     },
+     {
+      "hi": "केंद्रीय बैंकों का बैंक",
+      "en": "Bank of central banks"
+     }
+    ],
+    [
+     {
+      "hi": "आर्थिक सहयोग एवं विकास संगठन (OECD)",
+      "en": "Organisation for Economic Co-operation and Development (OECD)"
+     },
+     "1961",
+     {
+      "hi": "पेरिस",
+      "en": "Paris"
+     },
+     {
+      "hi": "38 सदस्य; भारत सदस्य नहीं",
+      "en": "38 members; India not a member"
+     }
+    ],
+    [
+     {
+      "hi": "वित्तीय कार्रवाई कार्यबल (FATF)",
+      "en": "Financial Action Task Force (FATF)"
+     },
+     "1989",
+     {
+      "hi": "पेरिस",
+      "en": "Paris"
+     },
+     {
+      "hi": "धन-शोधन और आतंकी वित्त पर रोक",
+      "en": "Against money laundering and terror finance"
+     }
+    ],
+    [
+     {
+      "hi": "विश्व आर्थिक मंच (WEF)",
+      "en": "World Economic Forum (WEF)"
+     },
+     "1971",
+     {
+      "hi": "जिनेवा (कोलोनी)",
+      "en": "Geneva (Cologny)"
+     },
+     {
+      "hi": "वार्षिक बैठक दावोस में",
+      "en": "Annual meeting at Davos"
+     }
+    ],
+    [
+     {
+      "hi": "पेट्रोलियम निर्यातक देशों का संगठन (OPEC)",
+      "en": "Organization of the Petroleum Exporting Countries (OPEC)"
+     },
+     "1960",
+     {
+      "hi": "वियना",
+      "en": "Vienna"
+     },
+     {
+      "hi": "11 सदस्य; यूएई मई 2026 में अलग",
+      "en": "11 members; UAE left in May 2026"
+     }
+    ],
+    [
+     {
+      "hi": "विश्व सीमा शुल्क संगठन (WCO)",
+      "en": "World Customs Organization (WCO)"
+     },
+     "1952",
+     {
+      "hi": "ब्रुसेल्स",
+      "en": "Brussels"
+     },
+     {
+      "hi": "सीमा शुल्क सहयोग",
+      "en": "Customs cooperation"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "क्षेत्रीय और राजनीतिक समूह",
+   "heading_en": "Regional and political groupings",
+   "columns": [
+    {
+     "hi": "संगठन",
+     "en": "Organisation"
+    },
+    {
+     "hi": "स्थापना",
+     "en": "Founded"
+    },
+    {
+     "hi": "मुख्यालय",
+     "en": "Headquarters"
+    },
+    {
+     "hi": "सदस्य / उद्देश्य",
+     "en": "Members / purpose"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "सार्क (SAARC)",
+      "en": "SAARC"
+     },
+     "1985",
+     {
+      "hi": "काठमांडू, नेपाल",
+      "en": "Kathmandu, Nepal"
+     },
+     {
+      "hi": "8 सदस्य",
+      "en": "8 members"
+     }
+    ],
+    [
+     {
+      "hi": "बिम्सटेक (BIMSTEC)",
+      "en": "BIMSTEC"
+     },
+     "1997",
+     {
+      "hi": "ढाका, बांग्लादेश",
+      "en": "Dhaka, Bangladesh"
+     },
+     {
+      "hi": "7 सदस्य",
+      "en": "7 members"
+     }
+    ],
+    [
+     {
+      "hi": "आसियान (ASEAN)",
+      "en": "ASEAN"
+     },
+     "1967",
+     {
+      "hi": "जकार्ता, इंडोनेशिया",
+      "en": "Jakarta, Indonesia"
+     },
+     {
+      "hi": "11 सदस्य; तिमोर-लेस्ते 2025 में",
+      "en": "11 members; Timor-Leste joined 2025"
+     }
+    ],
+    [
+     {
+      "hi": "शंघाई सहयोग संगठन (SCO)",
+      "en": "Shanghai Cooperation Organisation (SCO)"
+     },
+     "2001",
+     {
+      "hi": "बीजिंग",
+      "en": "Beijing"
+     },
+     {
+      "hi": "10 सदस्य; बेलारूस 2024 में",
+      "en": "10 members; Belarus joined 2024"
+     }
+    ],
+    [
+     {
+      "hi": "हिंद महासागर रिम संघ (IORA)",
+      "en": "Indian Ocean Rim Association (IORA)"
+     },
+     "1997",
+     {
+      "hi": "एबेन, मॉरीशस",
+      "en": "Ebene, Mauritius"
+     },
+     {
+      "hi": "23 सदस्य",
+      "en": "23 members"
+     }
+    ],
+    [
+     {
+      "hi": "एशिया-प्रशांत आर्थिक सहयोग (APEC)",
+      "en": "Asia-Pacific Economic Cooperation (APEC)"
+     },
+     "1989",
+     {
+      "hi": "सिंगापुर",
+      "en": "Singapore"
+     },
+     {
+      "hi": "21 अर्थव्यवस्थाएँ; भारत सदस्य नहीं",
+      "en": "21 economies; India not a member"
+     }
+    ],
+    [
+     {
+      "hi": "राष्ट्रमंडल",
+      "en": "Commonwealth of Nations"
+     },
+     "1931",
+     {
+      "hi": "लंदन",
+      "en": "London"
+     },
+     {
+      "hi": "56 सदस्य",
+      "en": "56 members"
+     }
+    ],
+    [
+     {
+      "hi": "यूरोपीय संघ (EU)",
+      "en": "European Union (EU)"
+     },
+     "1993",
+     {
+      "hi": "ब्रुसेल्स",
+      "en": "Brussels"
+     },
+     {
+      "hi": "27 सदस्य; मास्ट्रिख्ट संधि",
+      "en": "27 members; Maastricht Treaty"
+     }
+    ],
+    [
+     {
+      "hi": "नाटो (NATO)",
+      "en": "NATO"
+     },
+     "1949",
+     {
+      "hi": "ब्रुसेल्स",
+      "en": "Brussels"
+     },
+     {
+      "hi": "32 सदस्य; स्वीडन 2024 में",
+      "en": "32 members; Sweden joined 2024"
+     }
+    ],
+    [
+     {
+      "hi": "अफ्रीकी संघ (AU)",
+      "en": "African Union (AU)"
+     },
+     "2002",
+     {
+      "hi": "अदीस अबाबा, इथियोपिया",
+      "en": "Addis Ababa, Ethiopia"
+     },
+     {
+      "hi": "55 सदस्य; अफ्रीकी एकता संगठन का उत्तराधिकारी",
+      "en": "55 members; replaced the OAU"
+     }
+    ],
+    [
+     {
+      "hi": "अरब लीग",
+      "en": "Arab League"
+     },
+     "1945",
+     {
+      "hi": "काहिरा, मिस्र",
+      "en": "Cairo, Egypt"
+     },
+     {
+      "hi": "22 सदस्य",
+      "en": "22 members"
+     }
+    ],
+    [
+     {
+      "hi": "इस्लामी सहयोग संगठन (OIC)",
+      "en": "Organisation of Islamic Cooperation (OIC)"
+     },
+     "1969",
+     {
+      "hi": "जेद्दा, सऊदी अरब",
+      "en": "Jeddah, Saudi Arabia"
+     },
+     {
+      "hi": "57 सदस्य",
+      "en": "57 members"
+     }
+    ],
+    [
+     {
+      "hi": "खाड़ी सहयोग परिषद (GCC)",
+      "en": "Gulf Cooperation Council (GCC)"
+     },
+     "1981",
+     {
+      "hi": "रियाद, सऊदी अरब",
+      "en": "Riyadh, Saudi Arabia"
+     },
+     {
+      "hi": "6 सदस्य",
+      "en": "6 members"
+     }
+    ],
+    [
+     {
+      "hi": "स्वतंत्र राज्यों का राष्ट्रकुल (CIS)",
+      "en": "Commonwealth of Independent States (CIS)"
+     },
+     "1991",
+     {
+      "hi": "मिन्स्क, बेलारूस",
+      "en": "Minsk, Belarus"
+     },
+     {
+      "hi": "पूर्व सोवियत देशों का समूह",
+      "en": "Group of former Soviet states"
+     }
+    ],
+    [
+     {
+      "hi": "मर्कोसुर (MERCOSUR)",
+      "en": "MERCOSUR"
+     },
+     "1991",
+     {
+      "hi": "मोंटेवीडियो, उरुग्वे",
+      "en": "Montevideo, Uruguay"
+     },
+     {
+      "hi": "दक्षिण अमेरिकी व्यापार समूह",
+      "en": "South American trade bloc"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "बिना स्थायी मुख्यालय वाले समूह",
+   "heading_en": "Groups with no permanent headquarters",
+   "columns": [
+    {
+     "hi": "समूह",
+     "en": "Group"
+    },
+    {
+     "hi": "शुरुआत",
+     "en": "Began"
+    },
+    {
+     "hi": "मुख्य बात",
+     "en": "Key point"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "ब्रिक्स (BRICS)",
+      "en": "BRICS"
+     },
+     {
+      "hi": "2009 (पहला शिखर सम्मेलन)",
+      "en": "2009 (first summit)"
+     },
+     {
+      "hi": "2026 का शिखर सम्मेलन नई दिल्ली में",
+      "en": "2026 summit held in New Delhi"
+     }
+    ],
+    [
+     {
+      "hi": "जी-20 (G20)",
+      "en": "G20"
+     },
+     "1999",
+     {
+      "hi": "19 देश, यूरोपीय संघ और अफ्रीकी संघ",
+      "en": "19 countries, the EU and the African Union"
+     }
+    ],
+    [
+     {
+      "hi": "जी-7 (G7)",
+      "en": "G7"
+     },
+     "1975",
+     {
+      "hi": "7 विकसित देश; 1975 में 6 थे",
+      "en": "7 advanced economies; six in 1975"
+     }
+    ],
+    [
+     {
+      "hi": "गुटनिरपेक्ष आंदोलन (NAM)",
+      "en": "Non-Aligned Movement (NAM)"
+     },
+     "1961",
+     {
+      "hi": "पहला सम्मेलन बेलग्रेड में",
+      "en": "First summit at Belgrade"
+     }
+    ],
+    [
+     {
+      "hi": "क्वाड",
+      "en": "Quad"
+     },
+     "2007",
+     {
+      "hi": "भारत, अमेरिका, जापान, ऑस्ट्रेलिया",
+      "en": "India, USA, Japan, Australia"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "पर्यावरण और ऊर्जा",
+   "heading_en": "Environment and energy",
+   "columns": [
+    {
+     "hi": "संगठन",
+     "en": "Organisation"
+    },
+    {
+     "hi": "स्थापना",
+     "en": "Founded"
+    },
+    {
+     "hi": "मुख्यालय",
+     "en": "Headquarters"
+    },
+    {
+     "hi": "सदस्य / उद्देश्य",
+     "en": "Members / purpose"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "जलवायु परिवर्तन पर अंतर-सरकारी पैनल (IPCC)",
+      "en": "Intergovernmental Panel on Climate Change (IPCC)"
+     },
+     "1988",
+     {
+      "hi": "जिनेवा",
+      "en": "Geneva"
+     },
+     {
+      "hi": "जलवायु विज्ञान का आकलन; नोबेल 2007",
+      "en": "Assesses climate science; Nobel 2007"
+     }
+    ],
+    [
+     {
+      "hi": "जलवायु परिवर्तन अभिसमय (UNFCCC) सचिवालय",
+      "en": "UN Climate Change Convention (UNFCCC) Secretariat"
+     },
+     {
+      "hi": "1992 (अभिसमय)",
+      "en": "1992 (convention)"
+     },
+     {
+      "hi": "बॉन, जर्मनी",
+      "en": "Bonn, Germany"
+     },
+     {
+      "hi": "क्योटो और पेरिस समझौते इसी के अधीन",
+      "en": "Parent of Kyoto and Paris agreements"
+     }
+    ],
+    [
+     {
+      "hi": "जैव विविधता अभिसमय (CBD) सचिवालय",
+      "en": "Convention on Biological Diversity (CBD) Secretariat"
+     },
+     {
+      "hi": "1992 (अभिसमय)",
+      "en": "1992 (convention)"
+     },
+     {
+      "hi": "मॉन्ट्रियल, कनाडा",
+      "en": "Montreal, Canada"
+     },
+     {
+      "hi": "जैव विविधता संरक्षण",
+      "en": "Conserving biological diversity"
+     }
+    ],
+    [
+     {
+      "hi": "अंतरराष्ट्रीय प्रकृति संरक्षण संघ (IUCN)",
+      "en": "International Union for Conservation of Nature (IUCN)"
+     },
+     "1948",
+     {
+      "hi": "ग्लैंड, स्विट्ज़रलैंड",
+      "en": "Gland, Switzerland"
+     },
+     {
+      "hi": "रेड लिस्ट जारी करता है",
+      "en": "Publishes the Red List"
+     }
+    ],
+    [
+     {
+      "hi": "विश्व वन्यजीव कोष (WWF)",
+      "en": "World Wide Fund for Nature (WWF)"
+     },
+     "1961",
+     {
+      "hi": "ग्लैंड, स्विट्ज़रलैंड",
+      "en": "Gland, Switzerland"
+     },
+     {
+      "hi": "प्रतीक: विशाल पांडा",
+      "en": "Symbol: giant panda"
+     }
+    ],
+    [
+     {
+      "hi": "हरित जलवायु कोष (GCF)",
+      "en": "Green Climate Fund (GCF)"
+     },
+     "2010",
+     {
+      "hi": "इंचियोन, दक्षिण कोरिया",
+      "en": "Incheon, South Korea"
+     },
+     {
+      "hi": "विकासशील देशों को जलवायु वित्त",
+      "en": "Climate finance for developing countries"
+     }
+    ],
+    [
+     {
+      "hi": "अंतरराष्ट्रीय ऊर्जा एजेंसी (IEA)",
+      "en": "International Energy Agency (IEA)"
+     },
+     "1974",
+     {
+      "hi": "पेरिस",
+      "en": "Paris"
+     },
+     {
+      "hi": "ऊर्जा सुरक्षा",
+      "en": "Energy security"
+     }
+    ],
+    [
+     {
+      "hi": "अंतरराष्ट्रीय नवीकरणीय ऊर्जा एजेंसी (IRENA)",
+      "en": "International Renewable Energy Agency (IRENA)"
+     },
+     "2009",
+     {
+      "hi": "अबू धाबी, यूएई",
+      "en": "Abu Dhabi, UAE"
+     },
+     {
+      "hi": "नवीकरणीय ऊर्जा",
+      "en": "Renewable energy"
+     }
+    ],
+    [
+     {
+      "hi": "अंतरराष्ट्रीय सौर गठबंधन (ISA)",
+      "en": "International Solar Alliance (ISA)"
+     },
+     "2015",
+     {
+      "hi": "गुरुग्राम, भारत",
+      "en": "Gurugram, India"
+     },
+     {
+      "hi": "भारत-फ़्रांस की पहल",
+      "en": "India-France initiative"
+     }
+    ],
+    [
+     {
+      "hi": "आपदा-रोधी अवसंरचना गठबंधन (CDRI)",
+      "en": "Coalition for Disaster Resilient Infrastructure (CDRI)"
+     },
+     "2019",
+     {
+      "hi": "नई दिल्ली",
+      "en": "New Delhi"
+     },
+     {
+      "hi": "भारत की पहल",
+      "en": "Indian initiative"
+     }
+    ],
+    [
+     {
+      "hi": "इंटरनेशनल बिग कैट एलायंस (IBCA)",
+      "en": "International Big Cat Alliance (IBCA)"
+     },
+     "2023",
+     {
+      "hi": "नई दिल्ली",
+      "en": "New Delhi"
+     },
+     {
+      "hi": "7 बड़ी बिल्लियों का संरक्षण",
+      "en": "Conserves 7 big cats"
+     }
+    ],
+    [
+     {
+      "hi": "वैश्विक जैव-ईंधन गठबंधन (GBA)",
+      "en": "Global Biofuels Alliance (GBA)"
+     },
+     "2023",
+     {
+      "hi": "नई दिल्ली",
+      "en": "New Delhi"
+     },
+     {
+      "hi": "नई दिल्ली जी-20 शिखर पर शुरू",
+      "en": "Launched at the New Delhi G20 summit"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "सुरक्षा, न्याय, मानवाधिकार और खेल",
+   "heading_en": "Security, justice, human rights and sport",
+   "columns": [
+    {
+     "hi": "संगठन",
+     "en": "Organisation"
+    },
+    {
+     "hi": "स्थापना",
+     "en": "Founded"
+    },
+    {
+     "hi": "मुख्यालय",
+     "en": "Headquarters"
+    },
+    {
+     "hi": "सदस्य / उद्देश्य",
+     "en": "Members / purpose"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "अंतरराष्ट्रीय आपराधिक न्यायालय (ICC)",
+      "en": "International Criminal Court (ICC)"
+     },
+     "2002",
+     {
+      "hi": "द हेग",
+      "en": "The Hague"
+     },
+     {
+      "hi": "रोम संविधि; भारत सदस्य नहीं",
+      "en": "Rome Statute; India not a member"
+     }
+    ],
+    [
+     {
+      "hi": "रासायनिक हथियार निषेध संगठन (OPCW)",
+      "en": "Organisation for the Prohibition of Chemical Weapons (OPCW)"
+     },
+     "1997",
+     {
+      "hi": "द हेग",
+      "en": "The Hague"
+     },
+     {
+      "hi": "193 सदस्य; नोबेल 2013",
+      "en": "193 members; Nobel 2013"
+     }
+    ],
+    [
+     {
+      "hi": "इंटरपोल",
+      "en": "INTERPOL"
+     },
+     "1923",
+     {
+      "hi": "ल्योन, फ़्रांस",
+      "en": "Lyon, France"
+     },
+     {
+      "hi": "196 सदस्य",
+      "en": "196 members"
+     }
+    ],
+    [
+     {
+      "hi": "अंतरराष्ट्रीय समुद्री कानून अधिकरण (ITLOS)",
+      "en": "Intl Tribunal for the Law of the Sea (ITLOS)"
+     },
+     "1996",
+     {
+      "hi": "हैम्बर्ग, जर्मनी",
+      "en": "Hamburg, Germany"
+     },
+     {
+      "hi": "समुद्री कानून के विवाद",
+      "en": "Disputes under the law of the sea"
+     }
+    ],
+    [
+     {
+      "hi": "अंतरराष्ट्रीय समुद्रतल प्राधिकरण",
+      "en": "International Seabed Authority"
+     },
+     "1994",
+     {
+      "hi": "किंग्स्टन, जमैका",
+      "en": "Kingston, Jamaica"
+     },
+     {
+      "hi": "गहरे समुद्र में खनन",
+      "en": "Deep-sea mining"
+     }
+    ],
+    [
+     {
+      "hi": "वासेनार व्यवस्था",
+      "en": "Wassenaar Arrangement"
+     },
+     "1996",
+     {
+      "hi": "वियना",
+      "en": "Vienna"
+     },
+     {
+      "hi": "भारत 2017 में शामिल",
+      "en": "India joined in 2017"
+     }
+    ],
+    [
+     {
+      "hi": "रेड क्रॉस अंतरराष्ट्रीय समिति (ICRC)",
+      "en": "Intl Committee of the Red Cross (ICRC)"
+     },
+     "1863",
+     {
+      "hi": "जिनेवा",
+      "en": "Geneva"
+     },
+     {
+      "hi": "हेनरी डुनां; युद्ध-पीड़ितों की सहायता",
+      "en": "Henry Dunant; aid to war victims"
+     }
+    ],
+    [
+     {
+      "hi": "एमनेस्टी इंटरनेशनल",
+      "en": "Amnesty International"
+     },
+     "1961",
+     {
+      "hi": "लंदन",
+      "en": "London"
+     },
+     {
+      "hi": "मानवाधिकार; नोबेल 1977",
+      "en": "Human rights; Nobel 1977"
+     }
+    ],
+    [
+     {
+      "hi": "ट्रांसपेरेंसी इंटरनेशनल",
+      "en": "Transparency International"
+     },
+     "1993",
+     {
+      "hi": "बर्लिन",
+      "en": "Berlin"
+     },
+     {
+      "hi": "भ्रष्टाचार बोध सूचकांक",
+      "en": "Corruption Perceptions Index"
+     }
+    ],
+    [
+     {
+      "hi": "अंतरराष्ट्रीय मानकीकरण संगठन (ISO)",
+      "en": "Intl Organization for Standardization (ISO)"
+     },
+     "1947",
+     {
+      "hi": "जिनेवा",
+      "en": "Geneva"
+     },
+     {
+      "hi": "अंतरराष्ट्रीय मानक",
+      "en": "International standards"
+     }
+    ],
+    [
+     {
+      "hi": "अंतरराष्ट्रीय ओलंपिक समिति (IOC)",
+      "en": "International Olympic Committee (IOC)"
+     },
+     "1894",
+     {
+      "hi": "लॉज़ेन, स्विट्ज़रलैंड",
+      "en": "Lausanne, Switzerland"
+     },
+     {
+      "hi": "ओलंपिक खेल",
+      "en": "Olympic Games"
+     }
+    ],
+    [
+     {
+      "hi": "फ़ीफ़ा (FIFA)",
+      "en": "FIFA"
+     },
+     "1904",
+     {
+      "hi": "ज़्यूरिख, स्विट्ज़रलैंड",
+      "en": "Zurich, Switzerland"
+     },
+     {
+      "hi": "विश्व फ़ुटबॉल",
+      "en": "World football"
+     }
+    ],
+    [
+     {
+      "hi": "अंतरराष्ट्रीय क्रिकेट परिषद",
+      "en": "International Cricket Council"
+     },
+     "1909",
+     {
+      "hi": "दुबई, यूएई",
+      "en": "Dubai, UAE"
+     },
+     {
+      "hi": "विश्व क्रिकेट",
+      "en": "World cricket"
+     }
+    ]
+   ]
+  }
+ ],
+ "tips": [
+  {
+   "hi": "नैरोबी में संयुक्त राष्ट्र के दो प्रमुख निकाय हैं: पर्यावरण कार्यक्रम (UNEP) और यूएन-हैबिटैट।",
+   "en": "Nairobi hosts two major UN bodies: UNEP and UN-Habitat."
+  },
+  {
+   "hi": "रोम में तीन खाद्य संस्थाएँ हैं: FAO, WFP और IFAD।",
+   "en": "Rome hosts three food agencies: FAO, WFP and IFAD."
+  },
+  {
+   "hi": "भारत में मुख्यालय: सौर गठबंधन (गुरुग्राम); CDRI, IBCA और GBA (नई दिल्ली)।",
+   "en": "Headquartered in India: the International Solar Alliance (Gurugram); CDRI, IBCA and GBA (New Delhi)."
+  },
+  {
+   "hi": "अंतरराष्ट्रीय न्यायालय (देशों के विवाद) संयुक्त राष्ट्र का अंग है; अंतरराष्ट्रीय आपराधिक न्यायालय (व्यक्तियों पर मुकदमे) नहीं है। दोनों द हेग में हैं।",
+   "en": "The ICJ (disputes between states) is a UN organ; the International Criminal Court (trials of individuals) is not. Both sit at The Hague."
+  },
+  {
+   "hi": "अमेरिका (जनवरी 2026) और अर्जेंटीना (मार्च 2026) ने WHO छोड़ने की घोषणा की, पर WHO की सूची में अभी 194 सदस्य हैं। अमेरिका का यूनेस्को से हटना 31 दिसंबर 2026 से प्रभावी होना है।",
+   "en": "The USA (January 2026) and Argentina (March 2026) declared their exit from WHO, but WHO still lists 194 members. The US exit from UNESCO is due to take effect on 31 December 2026."
+  },
+  {
+   "hi": "ब्रिक्स: भारत सरकार 11 सदस्य गिनती है, पर सऊदी अरब ने सदस्यता की स्पष्ट पुष्टि नहीं की; इसलिए कुछ स्रोत 10 लिखते हैं।",
+   "en": "BRICS: the Indian government counts 11 members, but Saudi Arabia has not clearly confirmed joining, so some sources say 10."
+  }
+ ],
+ "sources": [
+  "United Nations",
+  "World Health Organization",
+  "IMF Annual Report 2026",
+  "World Bank",
+  "WTO Annual Report 2026",
+  "INTERPOL",
+  "AIIB",
+  "IORA",
+  "ASEAN",
+  "PMO India (BRICS New Delhi Declaration, 2026)"
+ ]
+}

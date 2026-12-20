@@ -3,7 +3,7 @@ import Link from 'next/link'
 import { useState } from 'react'
 import { useLanguage } from '@/lib/LanguageContext'
 import {
-  Home, ClipboardList, BookOpen, GraduationCap, FileText,
+  Home, ClipboardList, BookOpen, GraduationCap, FileText, Download,
   Search, User, Menu, X, Library, ShoppingCart, Newspaper,
 } from 'lucide-react'
 
@@ -49,6 +49,12 @@ export default function Navbar() {
       iconCls: 'text-indigo-500',
       baseCls: 'text-indigo-700 hover:bg-indigo-50 hover:text-indigo-700',
       mobileCls: 'text-indigo-700 hover:bg-indigo-50',
+    },
+    {
+      href: '/downloads', label: t('डाउनलोड', 'Downloads'), icon: Download,
+      iconCls: 'text-amber-600',
+      baseCls: 'text-amber-800 hover:bg-amber-50 hover:text-amber-800',
+      mobileCls: 'text-amber-800 hover:bg-amber-50',
     },
     // Store hidden until launched — re-add this item when stock is ready.
   ]

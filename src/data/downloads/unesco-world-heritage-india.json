@@ -1,0 +1,1096 @@
+{
+ "id": "unesco-world-heritage-india",
+ "title_hi": "भारत के 45 UNESCO विश्व धरोहर स्थल एवं 17 अमूर्त विरासत तत्व",
+ "title_en": "45 UNESCO World Heritage Sites and 17 Intangible Heritage Elements of India",
+ "subject": "gk",
+ "summary_hi": "सभी 45 विश्व धरोहर स्थल (37 सांस्कृतिक, 7 प्राकृतिक, 1 मिश्रित) तथा 17 अमूर्त सांस्कृतिक विरासत तत्व",
+ "summary_en": "All 45 World Heritage Sites (37 cultural, 7 natural, 1 mixed) and 17 intangible heritage elements",
+ "as_of": "December 2026",
+ "sections": [
+  {
+   "heading_hi": "सांस्कृतिक स्थल: 1983–1999",
+   "heading_en": "Cultural sites: 1983–1999",
+   "columns": [
+    {
+     "hi": "स्थल",
+     "en": "Site"
+    },
+    {
+     "hi": "राज्य",
+     "en": "State"
+    },
+    {
+     "hi": "वर्ष",
+     "en": "Year"
+    },
+    {
+     "hi": "मुख्य तथ्य",
+     "en": "Key fact"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "अजंता गुफाएँ",
+      "en": "Ajanta Caves"
+     },
+     {
+      "hi": "महाराष्ट्र",
+      "en": "Maharashtra"
+     },
+     "1983",
+     {
+      "hi": "बौद्ध चित्रकला; पहले चार स्थलों में",
+      "en": "Buddhist paintings; among the first four"
+     }
+    ],
+    [
+     {
+      "hi": "एलोरा गुफाएँ",
+      "en": "Ellora Caves"
+     },
+     {
+      "hi": "महाराष्ट्र",
+      "en": "Maharashtra"
+     },
+     "1983",
+     {
+      "hi": "बौद्ध, हिंदू, जैन; कैलाश मंदिर",
+      "en": "Buddhist, Hindu, Jain; Kailasa temple"
+     }
+    ],
+    [
+     {
+      "hi": "आगरा किला",
+      "en": "Agra Fort"
+     },
+     {
+      "hi": "उत्तर प्रदेश",
+      "en": "Uttar Pradesh"
+     },
+     "1983",
+     {
+      "hi": "अकबर द्वारा निर्मित मुगल किला",
+      "en": "Mughal fort built by Akbar"
+     }
+    ],
+    [
+     {
+      "hi": "ताजमहल",
+      "en": "Taj Mahal"
+     },
+     {
+      "hi": "उत्तर प्रदेश",
+      "en": "Uttar Pradesh"
+     },
+     "1983",
+     {
+      "hi": "शाहजहाँ; मुमताज महल का मकबरा",
+      "en": "Shah Jahan; tomb of Mumtaz Mahal"
+     }
+    ],
+    [
+     {
+      "hi": "सूर्य मंदिर, कोणार्क",
+      "en": "Sun Temple, Konark"
+     },
+     {
+      "hi": "ओडिशा",
+      "en": "Odisha"
+     },
+     "1984",
+     {
+      "hi": "नरसिंहदेव प्रथम; रथ के आकार में",
+      "en": "Narasimhadeva I; shaped as a chariot"
+     }
+    ],
+    [
+     {
+      "hi": "महाबलिपुरम के स्मारक",
+      "en": "Monuments at Mahabalipuram"
+     },
+     {
+      "hi": "तमिलनाडु",
+      "en": "Tamil Nadu"
+     },
+     "1984",
+     {
+      "hi": "पल्लव काल; रथ मंदिर",
+      "en": "Pallava period; ratha temples"
+     }
+    ],
+    [
+     {
+      "hi": "गोवा के चर्च एवं कॉन्वेंट",
+      "en": "Churches and Convents of Goa"
+     },
+     {
+      "hi": "गोवा",
+      "en": "Goa"
+     },
+     "1986",
+     {
+      "hi": "बॉम जीसस बेसिलिका",
+      "en": "Basilica of Bom Jesus"
+     }
+    ],
+    [
+     {
+      "hi": "खजुराहो स्मारक समूह",
+      "en": "Khajuraho Group of Monuments"
+     },
+     {
+      "hi": "मध्य प्रदेश",
+      "en": "Madhya Pradesh"
+     },
+     "1986",
+     {
+      "hi": "चंदेल वंश; नागर शैली",
+      "en": "Chandela dynasty; Nagara style"
+     }
+    ],
+    [
+     {
+      "hi": "हम्पी स्मारक समूह",
+      "en": "Group of Monuments at Hampi"
+     },
+     {
+      "hi": "कर्नाटक",
+      "en": "Karnataka"
+     },
+     "1986",
+     {
+      "hi": "विजयनगर साम्राज्य की राजधानी",
+      "en": "Capital of the Vijayanagara empire"
+     }
+    ],
+    [
+     {
+      "hi": "फतेहपुर सीकरी",
+      "en": "Fatehpur Sikri"
+     },
+     {
+      "hi": "उत्तर प्रदेश",
+      "en": "Uttar Pradesh"
+     },
+     "1986",
+     {
+      "hi": "अकबर की राजधानी; बुलंद दरवाजा",
+      "en": "Akbar's capital; Buland Darwaza"
+     }
+    ],
+    [
+     {
+      "hi": "पट्टदकल स्मारक समूह",
+      "en": "Group of Monuments at Pattadakal"
+     },
+     {
+      "hi": "कर्नाटक",
+      "en": "Karnataka"
+     },
+     "1987",
+     {
+      "hi": "चालुक्य; नागर-द्रविड़ मेल",
+      "en": "Chalukya; blend of Nagara and Dravida"
+     }
+    ],
+    [
+     {
+      "hi": "एलिफेंटा गुफाएँ",
+      "en": "Elephanta Caves"
+     },
+     {
+      "hi": "महाराष्ट्र",
+      "en": "Maharashtra"
+     },
+     "1987",
+     {
+      "hi": "त्रिमूर्ति (सदाशिव) प्रतिमा",
+      "en": "Trimurti (Sadashiva) sculpture"
+     }
+    ],
+    [
+     {
+      "hi": "महान जीवंत चोल मंदिर",
+      "en": "Great Living Chola Temples"
+     },
+     {
+      "hi": "तमिलनाडु",
+      "en": "Tamil Nadu"
+     },
+     "1987",
+     {
+      "hi": "तंजावुर; 2004 में विस्तार",
+      "en": "Thanjavur; extended in 2004"
+     }
+    ],
+    [
+     {
+      "hi": "सांची के बौद्ध स्मारक",
+      "en": "Buddhist Monuments at Sanchi"
+     },
+     {
+      "hi": "मध्य प्रदेश",
+      "en": "Madhya Pradesh"
+     },
+     "1989",
+     {
+      "hi": "अशोक कालीन महास्तूप",
+      "en": "Great Stupa begun under Ashoka"
+     }
+    ],
+    [
+     {
+      "hi": "हुमायूँ का मकबरा",
+      "en": "Humayun's Tomb"
+     },
+     {
+      "hi": "दिल्ली",
+      "en": "Delhi"
+     },
+     "1993",
+     {
+      "hi": "उपमहाद्वीप का पहला उद्यान-मकबरा",
+      "en": "First garden-tomb of the subcontinent"
+     }
+    ],
+    [
+     {
+      "hi": "कुतुब मीनार एवं स्मारक",
+      "en": "Qutb Minar and its Monuments"
+     },
+     {
+      "hi": "दिल्ली",
+      "en": "Delhi"
+     },
+     "1993",
+     {
+      "hi": "72.5 मीटर ऊँची मीनार",
+      "en": "Tower 72.5 metres high"
+     }
+    ],
+    [
+     {
+      "hi": "भारत की पर्वतीय रेलवे",
+      "en": "Mountain Railways of India"
+     },
+     {
+      "hi": "पश्चिम बंगाल, तमिलनाडु, हिमाचल प्रदेश",
+      "en": "West Bengal, Tamil Nadu, Himachal Pradesh"
+     },
+     "1999",
+     {
+      "hi": "दार्जिलिंग 1999, नीलगिरि 2005, कालका-शिमला 2008",
+      "en": "Darjeeling 1999, Nilgiri 2005, Kalka-Shimla 2008"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "सांस्कृतिक स्थल: 2002–2026",
+   "heading_en": "Cultural sites: 2002–2026",
+   "columns": [
+    {
+     "hi": "स्थल",
+     "en": "Site"
+    },
+    {
+     "hi": "राज्य",
+     "en": "State"
+    },
+    {
+     "hi": "वर्ष",
+     "en": "Year"
+    },
+    {
+     "hi": "मुख्य तथ्य",
+     "en": "Key fact"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "महाबोधि मंदिर परिसर, बोधगया",
+      "en": "Mahabodhi Temple Complex, Bodh Gaya"
+     },
+     {
+      "hi": "बिहार",
+      "en": "Bihar"
+     },
+     "2002",
+     {
+      "hi": "बुद्ध का ज्ञान प्राप्ति स्थल",
+      "en": "Place of the Buddha's enlightenment"
+     }
+    ],
+    [
+     {
+      "hi": "भीमबेटका शैलाश्रय",
+      "en": "Rock Shelters of Bhimbetka"
+     },
+     {
+      "hi": "मध्य प्रदेश",
+      "en": "Madhya Pradesh"
+     },
+     "2003",
+     {
+      "hi": "मध्यपाषाण से शैलचित्र",
+      "en": "Rock paintings from the Mesolithic onwards"
+     }
+    ],
+    [
+     {
+      "hi": "चंपानेर-पावागढ़ पुरातात्विक उद्यान",
+      "en": "Champaner-Pavagadh Archaeological Park"
+     },
+     {
+      "hi": "गुजरात",
+      "en": "Gujarat"
+     },
+     "2004",
+     {
+      "hi": "सुल्तान महमूद बेगड़ा की राजधानी",
+      "en": "Capital of Sultan Mahmud Begada"
+     }
+    ],
+    [
+     {
+      "hi": "छत्रपति शिवाजी टर्मिनस",
+      "en": "Chhatrapati Shivaji Terminus"
+     },
+     {
+      "hi": "महाराष्ट्र",
+      "en": "Maharashtra"
+     },
+     "2004",
+     {
+      "hi": "पूर्व विक्टोरिया टर्मिनस, मुंबई",
+      "en": "Formerly Victoria Terminus, Mumbai"
+     }
+    ],
+    [
+     {
+      "hi": "लाल किला परिसर",
+      "en": "Red Fort Complex"
+     },
+     {
+      "hi": "दिल्ली",
+      "en": "Delhi"
+     },
+     "2007",
+     {
+      "hi": "शाहजहाँ द्वारा निर्मित",
+      "en": "Built by Shah Jahan"
+     }
+    ],
+    [
+     {
+      "hi": "जंतर मंतर, जयपुर",
+      "en": "The Jantar Mantar, Jaipur"
+     },
+     {
+      "hi": "राजस्थान",
+      "en": "Rajasthan"
+     },
+     "2010",
+     {
+      "hi": "सवाई जयसिंह की वेधशाला",
+      "en": "Observatory of Sawai Jai Singh"
+     }
+    ],
+    [
+     {
+      "hi": "राजस्थान के पहाड़ी किले",
+      "en": "Hill Forts of Rajasthan"
+     },
+     {
+      "hi": "राजस्थान",
+      "en": "Rajasthan"
+     },
+     "2013",
+     {
+      "hi": "चित्तौड़, कुंभलगढ़, रणथंभौर, गागरोन, आमेर, जैसलमेर",
+      "en": "Chittor, Kumbhalgarh, Ranthambore, Gagron, Amber, Jaisalmer"
+     }
+    ],
+    [
+     {
+      "hi": "रानी की वाव, पाटन",
+      "en": "Rani-ki-Vav, Patan"
+     },
+     {
+      "hi": "गुजरात",
+      "en": "Gujarat"
+     },
+     "2014",
+     {
+      "hi": "सरस्वती तट की बावड़ी; सोलंकी काल",
+      "en": "Stepwell on the Saraswati; Solanki period"
+     }
+    ],
+    [
+     {
+      "hi": "नालंदा महाविहार",
+      "en": "Nalanda Mahavihara"
+     },
+     {
+      "hi": "बिहार",
+      "en": "Bihar"
+     },
+     "2016",
+     {
+      "hi": "प्राचीन विश्वविद्यालय",
+      "en": "Ancient university"
+     }
+    ],
+    [
+     {
+      "hi": "ली कॉर्बूजिए का वास्तुकार्य",
+      "en": "Architectural Work of Le Corbusier"
+     },
+     {
+      "hi": "चंडीगढ़",
+      "en": "Chandigarh"
+     },
+     "2016",
+     {
+      "hi": "कैपिटल कॉम्प्लेक्स; 7 देशों का साझा स्थल",
+      "en": "Capitol Complex; shared by 7 countries"
+     }
+    ],
+    [
+     {
+      "hi": "ऐतिहासिक शहर अहमदाबाद",
+      "en": "Historic City of Ahmadabad"
+     },
+     {
+      "hi": "गुजरात",
+      "en": "Gujarat"
+     },
+     "2017",
+     {
+      "hi": "भारत का पहला विश्व धरोहर शहर",
+      "en": "India's first World Heritage city"
+     }
+    ],
+    [
+     {
+      "hi": "मुंबई के विक्टोरियन गोथिक एवं आर्ट डेको भवन",
+      "en": "Victorian Gothic and Art Deco Ensembles of Mumbai"
+     },
+     {
+      "hi": "महाराष्ट्र",
+      "en": "Maharashtra"
+     },
+     "2018",
+     {
+      "hi": "ओवल मैदान के आसपास",
+      "en": "Around the Oval Maidan"
+     }
+    ],
+    [
+     {
+      "hi": "जयपुर शहर",
+      "en": "Jaipur City"
+     },
+     {
+      "hi": "राजस्थान",
+      "en": "Rajasthan"
+     },
+     "2019",
+     {
+      "hi": "1727 में सवाई जयसिंह द्वितीय द्वारा स्थापित",
+      "en": "Founded in 1727 by Sawai Jai Singh II"
+     }
+    ],
+    [
+     {
+      "hi": "काकतीय रुद्रेश्वर (रामप्पा) मंदिर",
+      "en": "Kakatiya Rudreshwara (Ramappa) Temple"
+     },
+     {
+      "hi": "तेलंगाना",
+      "en": "Telangana"
+     },
+     "2021",
+     {
+      "hi": "काकतीय वंश; पालमपेट",
+      "en": "Kakatiya dynasty; Palampet"
+     }
+    ],
+    [
+     {
+      "hi": "धोलावीरा: हड़प्पाकालीन नगर",
+      "en": "Dholavira: a Harappan City"
+     },
+     {
+      "hi": "गुजरात",
+      "en": "Gujarat"
+     },
+     "2021",
+     {
+      "hi": "कच्छ; जल प्रबंधन",
+      "en": "Kachchh; water management"
+     }
+    ],
+    [
+     {
+      "hi": "शांतिनिकेतन",
+      "en": "Santiniketan"
+     },
+     {
+      "hi": "पश्चिम बंगाल",
+      "en": "West Bengal"
+     },
+     "2023",
+     {
+      "hi": "रवींद्रनाथ टैगोर; विश्व-भारती",
+      "en": "Rabindranath Tagore; Visva-Bharati"
+     }
+    ],
+    [
+     {
+      "hi": "होयसलों के पवित्र समूह",
+      "en": "Sacred Ensembles of the Hoysalas"
+     },
+     {
+      "hi": "कर्नाटक",
+      "en": "Karnataka"
+     },
+     "2023",
+     {
+      "hi": "बेलूर, हलेबिड, सोमनाथपुर",
+      "en": "Belur, Halebidu, Somanathapura"
+     }
+    ],
+    [
+     {
+      "hi": "मोइदम: अहोम राजवंश की टीला-दफन प्रणाली",
+      "en": "Moidams: Mound-Burial System of the Ahom Dynasty"
+     },
+     {
+      "hi": "असम",
+      "en": "Assam"
+     },
+     "2024",
+     {
+      "hi": "चराइदेव",
+      "en": "Charaideo"
+     }
+    ],
+    [
+     {
+      "hi": "भारत के मराठा सैन्य परिदृश्य",
+      "en": "Maratha Military Landscapes of India"
+     },
+     {
+      "hi": "महाराष्ट्र, तमिलनाडु",
+      "en": "Maharashtra, Tamil Nadu"
+     },
+     "2025",
+     {
+      "hi": "12 किले; 11 महाराष्ट्र में, जिंजी तमिलनाडु में",
+      "en": "12 forts; 11 in Maharashtra, Gingee in Tamil Nadu"
+     }
+    ],
+    [
+     {
+      "hi": "प्राचीन बौद्ध स्थल सारनाथ",
+      "en": "Ancient Buddhist Site of Sarnath"
+     },
+     {
+      "hi": "उत्तर प्रदेश",
+      "en": "Uttar Pradesh"
+     },
+     "2026",
+     {
+      "hi": "बुद्ध का प्रथम उपदेश; 45वाँ स्थल",
+      "en": "First sermon of the Buddha; 45th site"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "प्राकृतिक स्थल",
+   "heading_en": "Natural sites",
+   "columns": [
+    {
+     "hi": "स्थल",
+     "en": "Site"
+    },
+    {
+     "hi": "राज्य",
+     "en": "State"
+    },
+    {
+     "hi": "वर्ष",
+     "en": "Year"
+    },
+    {
+     "hi": "मुख्य तथ्य",
+     "en": "Key fact"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "काजीरंगा राष्ट्रीय उद्यान",
+      "en": "Kaziranga National Park"
+     },
+     {
+      "hi": "असम",
+      "en": "Assam"
+     },
+     "1985",
+     {
+      "hi": "एक सींग वाला गैंडा",
+      "en": "One-horned rhinoceros"
+     }
+    ],
+    [
+     {
+      "hi": "मानस वन्यजीव अभयारण्य",
+      "en": "Manas Wildlife Sanctuary"
+     },
+     {
+      "hi": "असम",
+      "en": "Assam"
+     },
+     "1985",
+     {
+      "hi": "1992–2011 में संकटग्रस्त सूची में",
+      "en": "On the 'in danger' list 1992–2011"
+     }
+    ],
+    [
+     {
+      "hi": "केवलादेव राष्ट्रीय उद्यान",
+      "en": "Keoladeo National Park"
+     },
+     {
+      "hi": "राजस्थान",
+      "en": "Rajasthan"
+     },
+     "1985",
+     {
+      "hi": "भरतपुर का पक्षी आवास",
+      "en": "Bird habitat at Bharatpur"
+     }
+    ],
+    [
+     {
+      "hi": "सुंदरवन राष्ट्रीय उद्यान",
+      "en": "Sundarbans National Park"
+     },
+     {
+      "hi": "पश्चिम बंगाल",
+      "en": "West Bengal"
+     },
+     "1987",
+     {
+      "hi": "मैंग्रोव और बाघ",
+      "en": "Mangroves and tigers"
+     }
+    ],
+    [
+     {
+      "hi": "नंदा देवी एवं फूलों की घाटी",
+      "en": "Nanda Devi and Valley of Flowers"
+     },
+     {
+      "hi": "उत्तराखंड",
+      "en": "Uttarakhand"
+     },
+     "1988",
+     {
+      "hi": "फूलों की घाटी 2005 में जुड़ी",
+      "en": "Valley of Flowers added in 2005"
+     }
+    ],
+    [
+     {
+      "hi": "पश्चिमी घाट",
+      "en": "Western Ghats"
+     },
+     {
+      "hi": "महाराष्ट्र, कर्नाटक, केरलम, तमिलनाडु",
+      "en": "Maharashtra, Karnataka, Keralam, Tamil Nadu"
+     },
+     "2012",
+     {
+      "hi": "39 घटक; जैव विविधता हॉटस्पॉट",
+      "en": "39 components; biodiversity hotspot"
+     }
+    ],
+    [
+     {
+      "hi": "ग्रेट हिमालयन राष्ट्रीय उद्यान",
+      "en": "Great Himalayan National Park"
+     },
+     {
+      "hi": "हिमाचल प्रदेश",
+      "en": "Himachal Pradesh"
+     },
+     "2014",
+     {
+      "hi": "कुल्लू; पश्चिमी ट्रैगोपैन",
+      "en": "Kullu; western tragopan"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "मिश्रित स्थल",
+   "heading_en": "Mixed site",
+   "columns": [
+    {
+     "hi": "स्थल",
+     "en": "Site"
+    },
+    {
+     "hi": "राज्य",
+     "en": "State"
+    },
+    {
+     "hi": "वर्ष",
+     "en": "Year"
+    },
+    {
+     "hi": "मुख्य तथ्य",
+     "en": "Key fact"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "खांगचेंदजोंगा राष्ट्रीय उद्यान",
+      "en": "Khangchendzonga National Park"
+     },
+     {
+      "hi": "सिक्किम",
+      "en": "Sikkim"
+     },
+     "2016",
+     {
+      "hi": "भारत का एकमात्र मिश्रित स्थल",
+      "en": "India's only mixed site"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "अमूर्त सांस्कृतिक विरासत (17)",
+   "heading_en": "Intangible Cultural Heritage (17)",
+   "columns": [
+    {
+     "hi": "तत्व",
+     "en": "Element"
+    },
+    {
+     "hi": "राज्य/क्षेत्र",
+     "en": "State/region"
+    },
+    {
+     "hi": "वर्ष",
+     "en": "Year"
+    },
+    {
+     "hi": "प्रकार",
+     "en": "Type"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "कूडियाट्टम",
+      "en": "Kutiyattam"
+     },
+     {
+      "hi": "केरलम",
+      "en": "Keralam"
+     },
+     "2008",
+     {
+      "hi": "संस्कृत रंगमंच",
+      "en": "Sanskrit theatre"
+     }
+    ],
+    [
+     {
+      "hi": "रामलीला",
+      "en": "Ramlila"
+     },
+     {
+      "hi": "उत्तर भारत",
+      "en": "North India"
+     },
+     "2008",
+     {
+      "hi": "रामायण का पारंपरिक मंचन",
+      "en": "Traditional performance of the Ramayana"
+     }
+    ],
+    [
+     {
+      "hi": "वैदिक मंत्रोच्चार परंपरा",
+      "en": "Tradition of Vedic chanting"
+     },
+     {
+      "hi": "भारत",
+      "en": "India"
+     },
+     "2008",
+     {
+      "hi": "मौखिक परंपरा",
+      "en": "Oral tradition"
+     }
+    ],
+    [
+     {
+      "hi": "रम्माण",
+      "en": "Ramman"
+     },
+     {
+      "hi": "उत्तराखंड (गढ़वाल)",
+      "en": "Uttarakhand (Garhwal)"
+     },
+     "2009",
+     {
+      "hi": "धार्मिक उत्सव एवं अनुष्ठान रंगमंच",
+      "en": "Religious festival and ritual theatre"
+     }
+    ],
+    [
+     {
+      "hi": "छऊ नृत्य",
+      "en": "Chhau dance"
+     },
+     {
+      "hi": "ओडिशा, झारखंड, पश्चिम बंगाल",
+      "en": "Odisha, Jharkhand, West Bengal"
+     },
+     "2010",
+     {
+      "hi": "नृत्य",
+      "en": "Dance"
+     }
+    ],
+    [
+     {
+      "hi": "कालबेलिया",
+      "en": "Kalbelia"
+     },
+     {
+      "hi": "राजस्थान",
+      "en": "Rajasthan"
+     },
+     "2010",
+     {
+      "hi": "लोकगीत एवं नृत्य",
+      "en": "Folk songs and dances"
+     }
+    ],
+    [
+     {
+      "hi": "मुडियेट्टु",
+      "en": "Mudiyettu"
+     },
+     {
+      "hi": "केरलम",
+      "en": "Keralam"
+     },
+     "2010",
+     {
+      "hi": "अनुष्ठान रंगमंच एवं नृत्य-नाटक",
+      "en": "Ritual theatre and dance drama"
+     }
+    ],
+    [
+     {
+      "hi": "लद्दाख का बौद्ध मंत्रोच्चार",
+      "en": "Buddhist chanting of Ladakh"
+     },
+     {
+      "hi": "लद्दाख",
+      "en": "Ladakh"
+     },
+     "2012",
+     {
+      "hi": "पवित्र ग्रंथों का पाठ",
+      "en": "Recitation of sacred texts"
+     }
+    ],
+    [
+     {
+      "hi": "संकीर्तन",
+      "en": "Sankirtana"
+     },
+     {
+      "hi": "मणिपुर",
+      "en": "Manipur"
+     },
+     "2013",
+     {
+      "hi": "गायन, ढोल वादन एवं नृत्य",
+      "en": "Singing, drumming and dancing"
+     }
+    ],
+    [
+     {
+      "hi": "ठठेरों का पीतल-तांबा शिल्प",
+      "en": "Brass and copper craft of the Thatheras"
+     },
+     {
+      "hi": "पंजाब (जंडियाला गुरु)",
+      "en": "Punjab (Jandiala Guru)"
+     },
+     "2014",
+     {
+      "hi": "बर्तन निर्माण शिल्प",
+      "en": "Utensil-making craft"
+     }
+    ],
+    [
+     {
+      "hi": "योग",
+      "en": "Yoga"
+     },
+     {
+      "hi": "भारत",
+      "en": "India"
+     },
+     "2016",
+     {
+      "hi": "शरीर-मन की साधना",
+      "en": "Practice of body and mind"
+     }
+    ],
+    [
+     {
+      "hi": "कुंभ मेला",
+      "en": "Kumbh Mela"
+     },
+     {
+      "hi": "प्रयागराज, हरिद्वार, उज्जैन, नासिक",
+      "en": "Prayagraj, Haridwar, Ujjain, Nashik"
+     },
+     "2017",
+     {
+      "hi": "तीर्थ मेला",
+      "en": "Pilgrimage gathering"
+     }
+    ],
+    [
+     {
+      "hi": "कोलकाता की दुर्गा पूजा",
+      "en": "Durga Puja in Kolkata"
+     },
+     {
+      "hi": "पश्चिम बंगाल",
+      "en": "West Bengal"
+     },
+     "2021",
+     {
+      "hi": "उत्सव",
+      "en": "Festival"
+     }
+    ],
+    [
+     {
+      "hi": "गुजरात का गरबा",
+      "en": "Garba of Gujarat"
+     },
+     {
+      "hi": "गुजरात",
+      "en": "Gujarat"
+     },
+     "2023",
+     {
+      "hi": "नृत्य",
+      "en": "Dance"
+     }
+    ],
+    [
+     {
+      "hi": "नवरोज",
+      "en": "Nowruz"
+     },
+     {
+      "hi": "अनेक देशों की साझा प्रविष्टि",
+      "en": "Shared by many countries"
+     },
+     "2024",
+     {
+      "hi": "नववर्ष उत्सव; विस्तारित प्रविष्टि",
+      "en": "New Year festival; extended entry"
+     }
+    ],
+    [
+     {
+      "hi": "दीपावली",
+      "en": "Deepavali"
+     },
+     {
+      "hi": "भारत",
+      "en": "India"
+     },
+     "2025",
+     {
+      "hi": "उत्सव",
+      "en": "Festival"
+     }
+    ],
+    [
+     {
+      "hi": "मेहंदी (हिना)",
+      "en": "Henna (Mehndi)"
+     },
+     {
+      "hi": "अनेक देशों की साझा प्रविष्टि",
+      "en": "Shared by many countries"
+     },
+     "2026",
+     {
+      "hi": "अनुष्ठान, सौंदर्य एवं सामाजिक प्रथाएँ",
+      "en": "Rituals, aesthetic and social practices"
+     }
+    ]
+   ]
+  }
+ ],
+ "tips": [
+  {
+   "hi": "पहले चार स्थल (1983): अजंता, एलोरा, आगरा किला, ताजमहल। पहले प्राकृतिक स्थल (1985): काजीरंगा, मानस, केवलादेव।",
+   "en": "First four sites (1983): Ajanta, Ellora, Agra Fort, Taj Mahal. First natural sites (1985): Kaziranga, Manas, Keoladeo."
+  },
+  {
+   "hi": "नवीनतम: 43वाँ मोइदम (2024), 44वाँ मराठा सैन्य परिदृश्य (2025), 45वाँ सारनाथ (जुलाई 2026, बुसान सत्र)।",
+   "en": "Latest: 43rd Moidams (2024), 44th Maratha Military Landscapes (2025), 45th Sarnath (July 2026, Busan session)."
+  },
+  {
+   "hi": "राजस्थान के 4 स्थल: केवलादेव, जंतर मंतर, पहाड़ी किले, जयपुर शहर। पहाड़ी किलों में 6 किले हैं; मेहरानगढ़ और बीकानेर का जूनागढ़ इनमें नहीं हैं।",
+   "en": "Rajasthan has 4 sites: Keoladeo, Jantar Mantar, Hill Forts, Jaipur City. The Hill Forts are 6; Mehrangarh and Junagarh (Bikaner) are not among them."
+  },
+  {
+   "hi": "दो विश्व धरोहर शहर: अहमदाबाद (2017, पहला) और जयपुर (2019)।",
+   "en": "Two World Heritage cities: Ahmedabad (2017, the first) and Jaipur (2019)."
+  },
+  {
+   "hi": "अमूर्त विरासत में नवीनतम: दीपावली (16वाँ, दिसंबर 2025, दिल्ली सत्र) और मेहंदी (17वाँ, दिसंबर 2026, शियामेन सत्र)।",
+   "en": "Newest intangible elements: Deepavali (16th, December 2025, Delhi session) and Henna (17th, December 2026, Xiamen session)."
+  },
+  {
+   "hi": "नवरोज मूलतः 2009 में साझा प्रविष्टि बना; UNESCO सूची में अब विस्तारित प्रविष्टि का वर्ष 2024 दिखता है। अन्य पुस्तकों में 2009 या 2016 मिल सकता है।",
+   "en": "Nowruz first entered as a shared element in 2009; the UNESCO list now shows 2024, the year of the extended entry. Other books may print 2009 or 2016."
+  },
+  {
+   "hi": "केरल का आधिकारिक नाम 25 अगस्त 2026 से केरलम है; पुरानी पुस्तकों में \"केरल\" मिलेगा।",
+   "en": "Kerala has officially been Keralam since 25 August 2026; older books say \"Kerala\"."
+  }
+ ],
+ "sources": [
+  "UNESCO World Heritage Centre",
+  "UNESCO Intangible Cultural Heritage – India page (17 elements)",
+  "United Nations in India, July 2026 (Sarnath)"
+ ]
+}

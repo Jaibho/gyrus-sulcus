@@ -1,0 +1,1804 @@
+{
+ "id": "national-parks-india",
+ "title_hi": "भारत के 106 राष्ट्रीय उद्यान (राज्यवार)",
+ "title_en": "106 National Parks of India (State-wise)",
+ "subject": "environment",
+ "summary_hi": "भारतीय वन्यजीव संस्थान की सूची के सभी 106 राष्ट्रीय उद्यान: राज्य, स्थापना वर्ष और मुख्य विशेषता",
+ "summary_en": "All 106 national parks on the Wildlife Institute of India list: state, year and key feature",
+ "as_of": "December 2026",
+ "sections": [
+  {
+   "heading_hi": "उत्तर भारत",
+   "heading_en": "North India",
+   "columns": [
+    {
+     "hi": "राष्ट्रीय उद्यान",
+     "en": "National Park"
+    },
+    {
+     "hi": "राज्य",
+     "en": "State"
+    },
+    {
+     "hi": "स्थापना वर्ष",
+     "en": "Year"
+    },
+    {
+     "hi": "मुख्य विशेषता",
+     "en": "Key feature"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "दाचीगाम",
+      "en": "Dachigam"
+     },
+     {
+      "hi": "जम्मू-कश्मीर",
+      "en": "Jammu & Kashmir"
+     },
+     "1981",
+     {
+      "hi": "हंगुल (कश्मीरी हिरण) का मुख्य आवास",
+      "en": "Main home of the Hangul (Kashmir stag)"
+     }
+    ],
+    [
+     {
+      "hi": "काजीनाग",
+      "en": "Kazinag"
+     },
+     {
+      "hi": "जम्मू-कश्मीर",
+      "en": "Jammu & Kashmir"
+     },
+     "2000",
+     {
+      "hi": "मारखोर; झेलम के उत्तर में",
+      "en": "Markhor; north of the Jhelum"
+     }
+    ],
+    [
+     {
+      "hi": "किश्तवाड़ उच्च तुंगता",
+      "en": "Kishtwar High Altitude"
+     },
+     {
+      "hi": "जम्मू-कश्मीर",
+      "en": "Jammu & Kashmir"
+     },
+     "1981",
+     {
+      "hi": "हिम तेंदुआ, भूरा भालू",
+      "en": "Snow leopard, brown bear"
+     }
+    ],
+    [
+     {
+      "hi": "सिटी फॉरेस्ट (सलीम अली)",
+      "en": "City Forest (Salim Ali)"
+     },
+     {
+      "hi": "जम्मू-कश्मीर",
+      "en": "Jammu & Kashmir"
+     },
+     "1992",
+     {
+      "hi": "श्रीनगर शहर में स्थित",
+      "en": "Located in Srinagar city"
+     }
+    ],
+    [
+     {
+      "hi": "हेमिस",
+      "en": "Hemis"
+     },
+     {
+      "hi": "लद्दाख",
+      "en": "Ladakh"
+     },
+     "1981",
+     {
+      "hi": "भारत का सबसे बड़ा राष्ट्रीय उद्यान; हिम तेंदुआ",
+      "en": "Largest national park of India; snow leopard"
+     }
+    ],
+    [
+     {
+      "hi": "ग्रेट हिमालयन",
+      "en": "Great Himalayan"
+     },
+     {
+      "hi": "हिमाचल प्रदेश",
+      "en": "Himachal Pradesh"
+     },
+     "1984",
+     {
+      "hi": "विश्व धरोहर (2014); पश्चिमी ट्रैगोपैन",
+      "en": "World Heritage (2014); western tragopan"
+     }
+    ],
+    [
+     {
+      "hi": "पिन घाटी",
+      "en": "Pin Valley"
+     },
+     {
+      "hi": "हिमाचल प्रदेश",
+      "en": "Himachal Pradesh"
+     },
+     "1987",
+     {
+      "hi": "शीत मरुस्थल; हिम तेंदुआ, आइबेक्स",
+      "en": "Cold desert; snow leopard, ibex"
+     }
+    ],
+    [
+     {
+      "hi": "इंदरकिला",
+      "en": "Inderkilla"
+     },
+     {
+      "hi": "हिमाचल प्रदेश",
+      "en": "Himachal Pradesh"
+     },
+     "2010",
+     {
+      "hi": "कुल्लू जिला; हिमालयी वन्यजीव",
+      "en": "Kullu district; Himalayan wildlife"
+     }
+    ],
+    [
+     {
+      "hi": "खीरगंगा",
+      "en": "Khirganga"
+     },
+     {
+      "hi": "हिमाचल प्रदेश",
+      "en": "Himachal Pradesh"
+     },
+     "2010",
+     {
+      "hi": "पार्वती घाटी, कुल्लू",
+      "en": "Parvati valley, Kullu"
+     }
+    ],
+    [
+     {
+      "hi": "कर्नल शेरजंग सिंबलबाड़ा",
+      "en": "Col. Sherjung Simbalbara"
+     },
+     {
+      "hi": "हिमाचल प्रदेश",
+      "en": "Himachal Pradesh"
+     },
+     "2010",
+     {
+      "hi": "पांवटा घाटी के साल वन, सिरमौर",
+      "en": "Sal forests of Paonta valley, Sirmaur"
+     }
+    ],
+    [
+     {
+      "hi": "सुल्तानपुर",
+      "en": "Sultanpur"
+     },
+     {
+      "hi": "हरियाणा",
+      "en": "Haryana"
+     },
+     "1989",
+     {
+      "hi": "प्रवासी पक्षी; रामसर स्थल; गुरुग्राम",
+      "en": "Migratory birds; Ramsar site; Gurugram"
+     }
+    ],
+    [
+     {
+      "hi": "कालेसर",
+      "en": "Kalesar"
+     },
+     {
+      "hi": "हरियाणा",
+      "en": "Haryana"
+     },
+     "2003",
+     {
+      "hi": "शिवालिक के साल वन; यमुनानगर",
+      "en": "Shivalik sal forest; Yamunanagar"
+     }
+    ],
+    [
+     {
+      "hi": "जिम कॉर्बेट",
+      "en": "Jim Corbett"
+     },
+     {
+      "hi": "उत्तराखंड",
+      "en": "Uttarakhand"
+     },
+     "1936",
+     {
+      "hi": "भारत का पहला राष्ट्रीय उद्यान; बाघ",
+      "en": "First national park of India; tiger"
+     }
+    ],
+    [
+     {
+      "hi": "नंदा देवी",
+      "en": "Nanda Devi"
+     },
+     {
+      "hi": "उत्तराखंड",
+      "en": "Uttarakhand"
+     },
+     "1982",
+     {
+      "hi": "विश्व धरोहर (1988); जैवमंडल आरक्षित क्षेत्र",
+      "en": "World Heritage (1988); biosphere reserve"
+     }
+    ],
+    [
+     {
+      "hi": "फूलों की घाटी",
+      "en": "Valley of Flowers"
+     },
+     {
+      "hi": "उत्तराखंड",
+      "en": "Uttarakhand"
+     },
+     "1982",
+     {
+      "hi": "अल्पाइन पुष्प; विश्व धरोहर",
+      "en": "Alpine flowers; World Heritage"
+     }
+    ],
+    [
+     {
+      "hi": "राजाजी",
+      "en": "Rajaji"
+     },
+     {
+      "hi": "उत्तराखंड",
+      "en": "Uttarakhand"
+     },
+     "1983",
+     {
+      "hi": "एशियाई हाथी; बाघ आरक्षित क्षेत्र",
+      "en": "Asian elephant; tiger reserve"
+     }
+    ],
+    [
+     {
+      "hi": "गंगोत्री",
+      "en": "Gangotri"
+     },
+     {
+      "hi": "उत्तराखंड",
+      "en": "Uttarakhand"
+     },
+     "1989",
+     {
+      "hi": "गौमुख हिमनद, भागीरथी का उद्गम",
+      "en": "Gaumukh glacier, source of the Bhagirathi"
+     }
+    ],
+    [
+     {
+      "hi": "गोविंद",
+      "en": "Govind"
+     },
+     {
+      "hi": "उत्तराखंड",
+      "en": "Uttarakhand"
+     },
+     "1990",
+     {
+      "hi": "हिम तेंदुआ; हर की दून क्षेत्र",
+      "en": "Snow leopard; Har Ki Dun area"
+     }
+    ],
+    [
+     {
+      "hi": "दुधवा",
+      "en": "Dudhwa"
+     },
+     {
+      "hi": "उत्तर प्रदेश",
+      "en": "Uttar Pradesh"
+     },
+     "1977",
+     {
+      "hi": "बारहसिंगा; गैंडा पुनर्वास (1984)",
+      "en": "Barasingha; rhino reintroduction (1984)"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "पश्चिम भारत",
+   "heading_en": "West India",
+   "columns": [
+    {
+     "hi": "राष्ट्रीय उद्यान",
+     "en": "National Park"
+    },
+    {
+     "hi": "राज्य",
+     "en": "State"
+    },
+    {
+     "hi": "स्थापना वर्ष",
+     "en": "Year"
+    },
+    {
+     "hi": "मुख्य विशेषता",
+     "en": "Key feature"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "केवलादेव घना",
+      "en": "Keoladeo Ghana"
+     },
+     {
+      "hi": "राजस्थान",
+      "en": "Rajasthan"
+     },
+     "1981",
+     {
+      "hi": "भरतपुर; पक्षी; विश्व धरोहर एवं रामसर",
+      "en": "Bharatpur; birds; World Heritage and Ramsar"
+     }
+    ],
+    [
+     {
+      "hi": "रणथंभौर",
+      "en": "Ranthambhore"
+     },
+     {
+      "hi": "राजस्थान",
+      "en": "Rajasthan"
+     },
+     "1980",
+     {
+      "hi": "सवाई माधोपुर; बाघ",
+      "en": "Sawai Madhopur; tiger"
+     }
+    ],
+    [
+     {
+      "hi": "मरुभूमि (डेजर्ट)",
+      "en": "Desert"
+     },
+     {
+      "hi": "राजस्थान",
+      "en": "Rajasthan"
+     },
+     "1992",
+     {
+      "hi": "जैसलमेर-बाड़मेर; गोडावण",
+      "en": "Jaisalmer-Barmer; Great Indian Bustard"
+     }
+    ],
+    [
+     {
+      "hi": "सरिस्का",
+      "en": "Sariska"
+     },
+     {
+      "hi": "राजस्थान",
+      "en": "Rajasthan"
+     },
+     "1992",
+     {
+      "hi": "अलवर; 2008 में बाघ पुनर्स्थापन",
+      "en": "Alwar; tigers relocated here in 2008"
+     }
+    ],
+    [
+     {
+      "hi": "मुकुंदरा हिल्स",
+      "en": "Mukundra Hills"
+     },
+     {
+      "hi": "राजस्थान",
+      "en": "Rajasthan"
+     },
+     "2006",
+     {
+      "hi": "हाड़ौती; चंबल तट; बाघ आरक्षित क्षेत्र",
+      "en": "Hadoti; Chambal bank; tiger reserve"
+     }
+    ],
+    [
+     {
+      "hi": "गिर",
+      "en": "Gir"
+     },
+     {
+      "hi": "गुजरात",
+      "en": "Gujarat"
+     },
+     "1975",
+     {
+      "hi": "एशियाई सिंह का प्राकृतिक आवास",
+      "en": "Natural home of the Asiatic lion"
+     }
+    ],
+    [
+     {
+      "hi": "ब्लैकबक (वेलावदर)",
+      "en": "Blackbuck (Velavadar)"
+     },
+     {
+      "hi": "गुजरात",
+      "en": "Gujarat"
+     },
+     "1976",
+     {
+      "hi": "काला हिरण; घास मैदान; भावनगर",
+      "en": "Blackbuck; grassland; Bhavnagar"
+     }
+    ],
+    [
+     {
+      "hi": "वांसदा",
+      "en": "Vansda"
+     },
+     {
+      "hi": "गुजरात",
+      "en": "Gujarat"
+     },
+     "1979",
+     {
+      "hi": "नवसारी; आर्द्र पर्णपाती वन",
+      "en": "Navsari; moist deciduous forest"
+     }
+    ],
+    [
+     {
+      "hi": "समुद्री (कच्छ की खाड़ी)",
+      "en": "Marine (Gulf of Kachchh)"
+     },
+     {
+      "hi": "गुजरात",
+      "en": "Gujarat"
+     },
+     "1982",
+     {
+      "hi": "भारत का पहला समुद्री राष्ट्रीय उद्यान; प्रवाल",
+      "en": "First marine national park of India; corals"
+     }
+    ],
+    [
+     {
+      "hi": "ताडोबा",
+      "en": "Tadoba"
+     },
+     {
+      "hi": "महाराष्ट्र",
+      "en": "Maharashtra"
+     },
+     "1955",
+     {
+      "hi": "राज्य का सबसे पुराना राष्ट्रीय उद्यान; बाघ",
+      "en": "Oldest national park of the state; tiger"
+     }
+    ],
+    [
+     {
+      "hi": "गुगामल",
+      "en": "Gugamal"
+     },
+     {
+      "hi": "महाराष्ट्र",
+      "en": "Maharashtra"
+     },
+     "1975",
+     {
+      "hi": "मेलघाट बाघ आरक्षित क्षेत्र का भाग",
+      "en": "Part of Melghat Tiger Reserve"
+     }
+    ],
+    [
+     {
+      "hi": "नवेगांव",
+      "en": "Nawegaon"
+     },
+     {
+      "hi": "महाराष्ट्र",
+      "en": "Maharashtra"
+     },
+     "1975",
+     {
+      "hi": "गोंदिया; झील और पक्षी",
+      "en": "Gondia; lake and birds"
+     }
+    ],
+    [
+     {
+      "hi": "पेंच (जवाहरलाल नेहरू)",
+      "en": "Pench (Jawaharlal Nehru)"
+     },
+     {
+      "hi": "महाराष्ट्र",
+      "en": "Maharashtra"
+     },
+     "1975",
+     {
+      "hi": "नागपुर; बाघ आरक्षित क्षेत्र",
+      "en": "Nagpur; tiger reserve"
+     }
+    ],
+    [
+     {
+      "hi": "संजय गांधी (बोरीवली)",
+      "en": "Sanjay Gandhi (Borivali)"
+     },
+     {
+      "hi": "महाराष्ट्र",
+      "en": "Maharashtra"
+     },
+     "1983",
+     {
+      "hi": "मुंबई; तेंदुए; कान्हेरी गुफाएँ",
+      "en": "Mumbai; leopards; Kanheri caves"
+     }
+    ],
+    [
+     {
+      "hi": "चांदोली",
+      "en": "Chandoli"
+     },
+     {
+      "hi": "महाराष्ट्र",
+      "en": "Maharashtra"
+     },
+     "2004",
+     {
+      "hi": "सह्याद्रि बाघ आरक्षित क्षेत्र का भाग",
+      "en": "Part of Sahyadri Tiger Reserve"
+     }
+    ],
+    [
+     {
+      "hi": "मोलेम",
+      "en": "Mollem"
+     },
+     {
+      "hi": "गोवा",
+      "en": "Goa"
+     },
+     "1992",
+     {
+      "hi": "दूधसागर जलप्रपात",
+      "en": "Dudhsagar waterfall"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "मध्य भारत",
+   "heading_en": "Central India",
+   "columns": [
+    {
+     "hi": "राष्ट्रीय उद्यान",
+     "en": "National Park"
+    },
+    {
+     "hi": "राज्य",
+     "en": "State"
+    },
+    {
+     "hi": "स्थापना वर्ष",
+     "en": "Year"
+    },
+    {
+     "hi": "मुख्य विशेषता",
+     "en": "Key feature"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "कान्हा",
+      "en": "Kanha"
+     },
+     {
+      "hi": "मध्य प्रदेश",
+      "en": "Madhya Pradesh"
+     },
+     "1955",
+     {
+      "hi": "कठोर भूमि का बारहसिंगा; बाघ",
+      "en": "Hard-ground barasingha; tiger"
+     }
+    ],
+    [
+     {
+      "hi": "बांधवगढ़",
+      "en": "Bandhavgarh"
+     },
+     {
+      "hi": "मध्य प्रदेश",
+      "en": "Madhya Pradesh"
+     },
+     "1968",
+     {
+      "hi": "उमरिया; बाघों का अधिक घनत्व",
+      "en": "Umaria; high tiger density"
+     }
+    ],
+    [
+     {
+      "hi": "माधव",
+      "en": "Madhav"
+     },
+     {
+      "hi": "मध्य प्रदेश",
+      "en": "Madhya Pradesh"
+     },
+     "1959",
+     {
+      "hi": "शिवपुरी; 58वाँ बाघ आरक्षित क्षेत्र (2025)",
+      "en": "Shivpuri; 58th tiger reserve (2025)"
+     }
+    ],
+    [
+     {
+      "hi": "पेंच",
+      "en": "Pench"
+     },
+     {
+      "hi": "मध्य प्रदेश",
+      "en": "Madhya Pradesh"
+     },
+     "1975",
+     {
+      "hi": "सिवनी-छिंदवाड़ा; 'जंगल बुक' से जुड़ा",
+      "en": "Seoni-Chhindwara; linked with 'The Jungle Book'"
+     }
+    ],
+    [
+     {
+      "hi": "वन विहार",
+      "en": "Van Vihar"
+     },
+     {
+      "hi": "मध्य प्रदेश",
+      "en": "Madhya Pradesh"
+     },
+     "1979",
+     {
+      "hi": "भोपाल शहर; बड़े तालाब के किनारे",
+      "en": "Bhopal city; beside the Upper Lake"
+     }
+    ],
+    [
+     {
+      "hi": "पन्ना",
+      "en": "Panna"
+     },
+     {
+      "hi": "मध्य प्रदेश",
+      "en": "Madhya Pradesh"
+     },
+     "1981",
+     {
+      "hi": "केन नदी; बाघ पुनर्स्थापन",
+      "en": "Ken river; tiger reintroduction"
+     }
+    ],
+    [
+     {
+      "hi": "संजय",
+      "en": "Sanjay"
+     },
+     {
+      "hi": "मध्य प्रदेश",
+      "en": "Madhya Pradesh"
+     },
+     "1981",
+     {
+      "hi": "सीधी; संजय-दुबरी बाघ आरक्षित क्षेत्र",
+      "en": "Sidhi; Sanjay-Dubri Tiger Reserve"
+     }
+    ],
+    [
+     {
+      "hi": "सतपुड़ा",
+      "en": "Satpura"
+     },
+     {
+      "hi": "मध्य प्रदेश",
+      "en": "Madhya Pradesh"
+     },
+     "1981",
+     {
+      "hi": "नर्मदापुरम; पचमढ़ी जैवमंडल क्षेत्र",
+      "en": "Narmadapuram; Pachmarhi biosphere area"
+     }
+    ],
+    [
+     {
+      "hi": "जीवाश्म (घुघुआ)",
+      "en": "Fossil (Ghughua)"
+     },
+     {
+      "hi": "मध्य प्रदेश",
+      "en": "Madhya Pradesh"
+     },
+     "1983",
+     {
+      "hi": "डिंडोरी; पादप जीवाश्म",
+      "en": "Dindori; plant fossils"
+     }
+    ],
+    [
+     {
+      "hi": "डायनासोर जीवाश्म",
+      "en": "Dinosaur Fossils"
+     },
+     {
+      "hi": "मध्य प्रदेश",
+      "en": "Madhya Pradesh"
+     },
+     "2011",
+     {
+      "hi": "धार; डायनासोर के अंडों के जीवाश्म",
+      "en": "Dhar; dinosaur egg fossils"
+     }
+    ],
+    [
+     {
+      "hi": "कूनो",
+      "en": "Kuno"
+     },
+     {
+      "hi": "मध्य प्रदेश",
+      "en": "Madhya Pradesh"
+     },
+     "2018",
+     {
+      "hi": "श्योपुर; चीता पुनर्वास (सितंबर 2022)",
+      "en": "Sheopur; cheetah reintroduction (September 2022)"
+     }
+    ],
+    [
+     {
+      "hi": "गुरु घासीदास (संजय)",
+      "en": "Guru Ghasidas (Sanjay)"
+     },
+     {
+      "hi": "छत्तीसगढ़",
+      "en": "Chhattisgarh"
+     },
+     "1981",
+     {
+      "hi": "राज्य का सबसे बड़ा राष्ट्रीय उद्यान",
+      "en": "Largest national park of the state"
+     }
+    ],
+    [
+     {
+      "hi": "इंद्रावती (कुटरू)",
+      "en": "Indravati (Kutru)"
+     },
+     {
+      "hi": "छत्तीसगढ़",
+      "en": "Chhattisgarh"
+     },
+     "1982",
+     {
+      "hi": "बीजापुर; जंगली भैंसा",
+      "en": "Bijapur; wild buffalo"
+     }
+    ],
+    [
+     {
+      "hi": "कांगेर घाटी",
+      "en": "Kanger Valley"
+     },
+     {
+      "hi": "छत्तीसगढ़",
+      "en": "Chhattisgarh"
+     },
+     "1982",
+     {
+      "hi": "कुटुमसर गुफा; पहाड़ी मैना",
+      "en": "Kutumsar cave; hill myna"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "पूर्वी भारत",
+   "heading_en": "East India",
+   "columns": [
+    {
+     "hi": "राष्ट्रीय उद्यान",
+     "en": "National Park"
+    },
+    {
+     "hi": "राज्य",
+     "en": "State"
+    },
+    {
+     "hi": "स्थापना वर्ष",
+     "en": "Year"
+    },
+    {
+     "hi": "मुख्य विशेषता",
+     "en": "Key feature"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "वाल्मीकि",
+      "en": "Valmiki"
+     },
+     {
+      "hi": "बिहार",
+      "en": "Bihar"
+     },
+     "1989",
+     {
+      "hi": "बिहार का एकमात्र राष्ट्रीय उद्यान; बाघ",
+      "en": "Only national park of Bihar; tiger"
+     }
+    ],
+    [
+     {
+      "hi": "बेतला",
+      "en": "Betla"
+     },
+     {
+      "hi": "झारखंड",
+      "en": "Jharkhand"
+     },
+     "1986",
+     {
+      "hi": "पलामू बाघ आरक्षित क्षेत्र का भाग",
+      "en": "Part of Palamau Tiger Reserve"
+     }
+    ],
+    [
+     {
+      "hi": "सिमलीपाल",
+      "en": "Simlipal"
+     },
+     {
+      "hi": "ओडिशा",
+      "en": "Odisha"
+     },
+     "1980",
+     {
+      "hi": "काले (मेलानिस्टिक) बाघ; अंतिम अधिसूचना अप्रैल 2025",
+      "en": "Melanistic tigers; final notification in April 2025"
+     }
+    ],
+    [
+     {
+      "hi": "भितरकनिका",
+      "en": "Bhitarkanika"
+     },
+     {
+      "hi": "ओडिशा",
+      "en": "Odisha"
+     },
+     "1988",
+     {
+      "hi": "खारे पानी का मगरमच्छ; मैंग्रोव",
+      "en": "Saltwater crocodile; mangroves"
+     }
+    ],
+    [
+     {
+      "hi": "सुंदरवन",
+      "en": "Sunderban"
+     },
+     {
+      "hi": "पश्चिम बंगाल",
+      "en": "West Bengal"
+     },
+     "1984",
+     {
+      "hi": "मैंग्रोव डेल्टा; रॉयल बंगाल टाइगर",
+      "en": "Mangrove delta; Royal Bengal tiger"
+     }
+    ],
+    [
+     {
+      "hi": "नेओरा घाटी",
+      "en": "Neora Valley"
+     },
+     {
+      "hi": "पश्चिम बंगाल",
+      "en": "West Bengal"
+     },
+     "1986",
+     {
+      "hi": "कलिम्पोंग; लाल पांडा",
+      "en": "Kalimpong; red panda"
+     }
+    ],
+    [
+     {
+      "hi": "सिंगलीला",
+      "en": "Singalila"
+     },
+     {
+      "hi": "पश्चिम बंगाल",
+      "en": "West Bengal"
+     },
+     "1986",
+     {
+      "hi": "दार्जिलिंग; लाल पांडा; संदकफू",
+      "en": "Darjeeling; red panda; Sandakphu"
+     }
+    ],
+    [
+     {
+      "hi": "बक्सा",
+      "en": "Buxa"
+     },
+     {
+      "hi": "पश्चिम बंगाल",
+      "en": "West Bengal"
+     },
+     "1992",
+     {
+      "hi": "भूटान सीमा; बाघ आरक्षित क्षेत्र",
+      "en": "Bhutan border; tiger reserve"
+     }
+    ],
+    [
+     {
+      "hi": "गोरुमारा",
+      "en": "Gorumara"
+     },
+     {
+      "hi": "पश्चिम बंगाल",
+      "en": "West Bengal"
+     },
+     "1992",
+     {
+      "hi": "एक सींग वाला गैंडा",
+      "en": "One-horned rhinoceros"
+     }
+    ],
+    [
+     {
+      "hi": "जलदापारा",
+      "en": "Jaldapara"
+     },
+     {
+      "hi": "पश्चिम बंगाल",
+      "en": "West Bengal"
+     },
+     "2014",
+     {
+      "hi": "गैंडा; तोर्सा नदी",
+      "en": "Rhinoceros; Torsa river"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "पूर्वोत्तर भारत",
+   "heading_en": "North-East India",
+   "columns": [
+    {
+     "hi": "राष्ट्रीय उद्यान",
+     "en": "National Park"
+    },
+    {
+     "hi": "राज्य",
+     "en": "State"
+    },
+    {
+     "hi": "स्थापना वर्ष",
+     "en": "Year"
+    },
+    {
+     "hi": "मुख्य विशेषता",
+     "en": "Key feature"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "काजीरंगा",
+      "en": "Kaziranga"
+     },
+     {
+      "hi": "असम",
+      "en": "Assam"
+     },
+     "1974",
+     {
+      "hi": "एक सींग वाले गैंडे की सर्वाधिक संख्या",
+      "en": "Largest population of one-horned rhinoceros"
+     }
+    ],
+    [
+     {
+      "hi": "मानस",
+      "en": "Manas"
+     },
+     {
+      "hi": "असम",
+      "en": "Assam"
+     },
+     "1990",
+     {
+      "hi": "पिग्मी हॉग; विश्व धरोहर; भूटान सीमा",
+      "en": "Pygmy hog; World Heritage; Bhutan border"
+     }
+    ],
+    [
+     {
+      "hi": "नामेरी",
+      "en": "Nameri"
+     },
+     {
+      "hi": "असम",
+      "en": "Assam"
+     },
+     "1998",
+     {
+      "hi": "सफेद पंख वाला वुड डक",
+      "en": "White-winged wood duck"
+     }
+    ],
+    [
+     {
+      "hi": "डिब्रू-सैखोवा",
+      "en": "Dibru-Saikhowa"
+     },
+     {
+      "hi": "असम",
+      "en": "Assam"
+     },
+     "1999",
+     {
+      "hi": "जंगली घोड़े; दलदली वन",
+      "en": "Feral horses; swamp forest"
+     }
+    ],
+    [
+     {
+      "hi": "राजीव गांधी (ओरांग)",
+      "en": "Rajiv Gandhi (Orang)"
+     },
+     {
+      "hi": "असम",
+      "en": "Assam"
+     },
+     "1999",
+     {
+      "hi": "ब्रह्मपुत्र का उत्तरी तट; गैंडा",
+      "en": "North bank of Brahmaputra; rhinoceros"
+     }
+    ],
+    [
+     {
+      "hi": "रायमोना",
+      "en": "Raimona"
+     },
+     {
+      "hi": "असम",
+      "en": "Assam"
+     },
+     "2021",
+     {
+      "hi": "सुनहरा लंगूर; कोकराझार",
+      "en": "Golden langur; Kokrajhar"
+     }
+    ],
+    [
+     {
+      "hi": "दिहिंग पटकाई",
+      "en": "Dihing Patkai"
+     },
+     {
+      "hi": "असम",
+      "en": "Assam"
+     },
+     "2021",
+     {
+      "hi": "निम्नभूमि वर्षावन",
+      "en": "Lowland rainforest"
+     }
+    ],
+    [
+     {
+      "hi": "नामदफा",
+      "en": "Namdapha"
+     },
+     {
+      "hi": "अरुणाचल प्रदेश",
+      "en": "Arunachal Pradesh"
+     },
+     "1983",
+     {
+      "hi": "बाघ, तेंदुआ, हिम तेंदुआ, धूमिल तेंदुआ",
+      "en": "Tiger, leopard, snow leopard, clouded leopard"
+     }
+    ],
+    [
+     {
+      "hi": "मौलिंग",
+      "en": "Mouling"
+     },
+     {
+      "hi": "अरुणाचल प्रदेश",
+      "en": "Arunachal Pradesh"
+     },
+     "1986",
+     {
+      "hi": "दिहांग-दिबांग जैवमंडल क्षेत्र; ताकिन",
+      "en": "Dihang-Dibang biosphere area; takin"
+     }
+    ],
+    [
+     {
+      "hi": "केइबुल लामजाओ",
+      "en": "Keibul Lamjao"
+     },
+     {
+      "hi": "मणिपुर",
+      "en": "Manipur"
+     },
+     "1977",
+     {
+      "hi": "विश्व का एकमात्र तैरता उद्यान; संगाई",
+      "en": "World's only floating park; sangai deer"
+     }
+    ],
+    [
+     {
+      "hi": "शिरोई",
+      "en": "Shiroi"
+     },
+     {
+      "hi": "मणिपुर",
+      "en": "Manipur"
+     },
+     "1982",
+     {
+      "hi": "शिरुई लिली; उखरुल",
+      "en": "Shirui lily; Ukhrul"
+     }
+    ],
+    [
+     {
+      "hi": "बालपक्रम",
+      "en": "Balphakram"
+     },
+     {
+      "hi": "मेघालय",
+      "en": "Meghalaya"
+     },
+     "1986",
+     {
+      "hi": "दक्षिण गारो हिल्स",
+      "en": "South Garo Hills"
+     }
+    ],
+    [
+     {
+      "hi": "नोकरेक रिज",
+      "en": "Nokrek Ridge"
+     },
+     {
+      "hi": "मेघालय",
+      "en": "Meghalaya"
+     },
+     "1997",
+     {
+      "hi": "जंगली संतरे की प्रजाति; जैवमंडल क्षेत्र",
+      "en": "Wild citrus species; biosphere reserve"
+     }
+    ],
+    [
+     {
+      "hi": "फौंगपुई (ब्लू माउंटेन)",
+      "en": "Phawngpui (Blue Mountain)"
+     },
+     {
+      "hi": "मिजोरम",
+      "en": "Mizoram"
+     },
+     "1997",
+     {
+      "hi": "मिजोरम की सर्वोच्च चोटी",
+      "en": "Highest peak of Mizoram"
+     }
+    ],
+    [
+     {
+      "hi": "मुरलेन",
+      "en": "Murlen"
+     },
+     {
+      "hi": "मिजोरम",
+      "en": "Mizoram"
+     },
+     "2003",
+     {
+      "hi": "चंफाई; म्यांमार सीमा के निकट",
+      "en": "Champhai; near Myanmar border"
+     }
+    ],
+    [
+     {
+      "hi": "इंटांकी",
+      "en": "Intanki"
+     },
+     {
+      "hi": "नागालैंड",
+      "en": "Nagaland"
+     },
+     "1993",
+     {
+      "hi": "हूलॉक गिबन; पेरेन",
+      "en": "Hoolock gibbon; Peren"
+     }
+    ],
+    [
+     {
+      "hi": "खांगचेंदजोंगा",
+      "en": "Khangchendzonga"
+     },
+     {
+      "hi": "सिक्किम",
+      "en": "Sikkim"
+     },
+     "1977",
+     {
+      "hi": "भारत का एकमात्र मिश्रित विश्व धरोहर स्थल",
+      "en": "India's only mixed World Heritage site"
+     }
+    ],
+    [
+     {
+      "hi": "धूमिल तेंदुआ (क्लाउडेड लेपर्ड)",
+      "en": "Clouded Leopard"
+     },
+     {
+      "hi": "त्रिपुरा",
+      "en": "Tripura"
+     },
+     "2007",
+     {
+      "hi": "सिपाहीजला",
+      "en": "Sepahijala"
+     }
+    ],
+    [
+     {
+      "hi": "बाइसन (राजबाड़ी)",
+      "en": "Bison (Rajbari)"
+     },
+     {
+      "hi": "त्रिपुरा",
+      "en": "Tripura"
+     },
+     "2007",
+     {
+      "hi": "गौर (भारतीय बाइसन)",
+      "en": "Gaur (Indian bison)"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "दक्षिण भारत",
+   "heading_en": "South India",
+   "columns": [
+    {
+     "hi": "राष्ट्रीय उद्यान",
+     "en": "National Park"
+    },
+    {
+     "hi": "राज्य",
+     "en": "State"
+    },
+    {
+     "hi": "स्थापना वर्ष",
+     "en": "Year"
+    },
+    {
+     "hi": "मुख्य विशेषता",
+     "en": "Key feature"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "श्री वेंकटेश्वर",
+      "en": "Sri Venkateswara"
+     },
+     {
+      "hi": "आंध्र प्रदेश",
+      "en": "Andhra Pradesh"
+     },
+     "1989",
+     {
+      "hi": "शेषाचलम पहाड़ियाँ; तिरुपति",
+      "en": "Seshachalam hills; Tirupati"
+     }
+    ],
+    [
+     {
+      "hi": "राजीव गांधी (रामेश्वरम)",
+      "en": "Rajiv Gandhi (Rameswaram)"
+     },
+     {
+      "hi": "आंध्र प्रदेश",
+      "en": "Andhra Pradesh"
+     },
+     "2005",
+     {
+      "hi": "पेन्नार तट, कडप्पा; बहुत छोटा",
+      "en": "Pennar bank, Kadapa; very small"
+     }
+    ],
+    [
+     {
+      "hi": "पापिकोंडा",
+      "en": "Papikonda"
+     },
+     {
+      "hi": "आंध्र प्रदेश",
+      "en": "Andhra Pradesh"
+     },
+     "2008",
+     {
+      "hi": "गोदावरी गॉर्ज; पूर्वी घाट",
+      "en": "Godavari gorge; Eastern Ghats"
+     }
+    ],
+    [
+     {
+      "hi": "कासु ब्रह्मानंद रेड्डी",
+      "en": "Kasu Brahmananda Reddy"
+     },
+     {
+      "hi": "तेलंगाना",
+      "en": "Telangana"
+     },
+     "1994",
+     {
+      "hi": "हैदराबाद शहर के बीच",
+      "en": "Inside Hyderabad city"
+     }
+    ],
+    [
+     {
+      "hi": "महावीर हरिण वनस्थली",
+      "en": "Mahaveer Harina Vanasthali"
+     },
+     {
+      "hi": "तेलंगाना",
+      "en": "Telangana"
+     },
+     "1994",
+     {
+      "hi": "काला हिरण; हैदराबाद",
+      "en": "Blackbuck; Hyderabad"
+     }
+    ],
+    [
+     {
+      "hi": "मृगवनी",
+      "en": "Mrugavani"
+     },
+     {
+      "hi": "तेलंगाना",
+      "en": "Telangana"
+     },
+     "1994",
+     {
+      "hi": "चीतल, सांभर; हैदराबाद के निकट",
+      "en": "Chital, sambar; near Hyderabad"
+     }
+    ],
+    [
+     {
+      "hi": "बांदीपुर",
+      "en": "Bandipur"
+     },
+     {
+      "hi": "कर्नाटक",
+      "en": "Karnataka"
+     },
+     "1974",
+     {
+      "hi": "नीलगिरि जैवमंडल; बाघ, हाथी",
+      "en": "Nilgiri biosphere; tiger, elephant"
+     }
+    ],
+    [
+     {
+      "hi": "बन्नेरघट्टा",
+      "en": "Bannerghatta"
+     },
+     {
+      "hi": "कर्नाटक",
+      "en": "Karnataka"
+     },
+     "1974",
+     {
+      "hi": "बेंगलुरु; हाथी गलियारा",
+      "en": "Bengaluru; elephant corridor"
+     }
+    ],
+    [
+     {
+      "hi": "अंशी",
+      "en": "Anshi"
+     },
+     {
+      "hi": "कर्नाटक",
+      "en": "Karnataka"
+     },
+     "1987",
+     {
+      "hi": "काली बाघ आरक्षित क्षेत्र का भाग",
+      "en": "Part of Kali Tiger Reserve"
+     }
+    ],
+    [
+     {
+      "hi": "कुद्रेमुख",
+      "en": "Kudremukh"
+     },
+     {
+      "hi": "कर्नाटक",
+      "en": "Karnataka"
+     },
+     "1987",
+     {
+      "hi": "शोला-घास मैदान; सिंह-पुच्छ बंदर",
+      "en": "Shola grassland; lion-tailed macaque"
+     }
+    ],
+    [
+     {
+      "hi": "नागरहोल (राजीव गांधी)",
+      "en": "Nagarahole (Rajiv Gandhi)"
+     },
+     {
+      "hi": "कर्नाटक",
+      "en": "Karnataka"
+     },
+     "1988",
+     {
+      "hi": "कबिनी जलाशय; हाथी, बाघ",
+      "en": "Kabini reservoir; elephant, tiger"
+     }
+    ],
+    [
+     {
+      "hi": "एराविकुलम",
+      "en": "Eravikulam"
+     },
+     {
+      "hi": "केरलम",
+      "en": "Keralam"
+     },
+     "1978",
+     {
+      "hi": "नीलगिरि तहर; नीलकुरिंजी",
+      "en": "Nilgiri tahr; Neelakurinji"
+     }
+    ],
+    [
+     {
+      "hi": "पेरियार",
+      "en": "Periyar"
+     },
+     {
+      "hi": "केरलम",
+      "en": "Keralam"
+     },
+     "1982",
+     {
+      "hi": "हाथी; पेरियार झील; थेक्कडी",
+      "en": "Elephant; Periyar lake; Thekkady"
+     }
+    ],
+    [
+     {
+      "hi": "साइलेंट वैली",
+      "en": "Silent Valley"
+     },
+     {
+      "hi": "केरलम",
+      "en": "Keralam"
+     },
+     "1984",
+     {
+      "hi": "सिंह-पुच्छ बंदर; वर्षावन बचाओ आंदोलन",
+      "en": "Lion-tailed macaque; rainforest-saving movement"
+     }
+    ],
+    [
+     {
+      "hi": "अनामुडी शोला",
+      "en": "Anamudi Shola"
+     },
+     {
+      "hi": "केरलम",
+      "en": "Keralam"
+     },
+     "2003",
+     {
+      "hi": "मुन्नार के शोला वन",
+      "en": "Shola forests of Munnar"
+     }
+    ],
+    [
+     {
+      "hi": "मथिकेट्टन शोला",
+      "en": "Mathikettan Shola"
+     },
+     {
+      "hi": "केरलम",
+      "en": "Keralam"
+     },
+     "2003",
+     {
+      "hi": "इडुक्की; हाथी गलियारा",
+      "en": "Idukki; elephant corridor"
+     }
+    ],
+    [
+     {
+      "hi": "पांबाडुम शोला",
+      "en": "Pambadum Shola"
+     },
+     {
+      "hi": "केरलम",
+      "en": "Keralam"
+     },
+     "2003",
+     {
+      "hi": "केरलम का सबसे छोटा राष्ट्रीय उद्यान",
+      "en": "Smallest national park of Keralam"
+     }
+    ],
+    [
+     {
+      "hi": "गिंडी",
+      "en": "Guindy"
+     },
+     {
+      "hi": "तमिलनाडु",
+      "en": "Tamil Nadu"
+     },
+     "1976",
+     {
+      "hi": "चेन्नई शहर के भीतर; काला हिरण",
+      "en": "Inside Chennai city; blackbuck"
+     }
+    ],
+    [
+     {
+      "hi": "मन्नार की खाड़ी समुद्री",
+      "en": "Gulf of Mannar Marine"
+     },
+     {
+      "hi": "तमिलनाडु",
+      "en": "Tamil Nadu"
+     },
+     "1980",
+     {
+      "hi": "21 द्वीप; डुगोंग, प्रवाल",
+      "en": "21 islands; dugong, corals"
+     }
+    ],
+    [
+     {
+      "hi": "इंदिरा गांधी (अन्नामलाई)",
+      "en": "Indira Gandhi (Annamalai)"
+     },
+     {
+      "hi": "तमिलनाडु",
+      "en": "Tamil Nadu"
+     },
+     "1989",
+     {
+      "hi": "अनामलाई बाघ आरक्षित क्षेत्र",
+      "en": "Anamalai Tiger Reserve"
+     }
+    ],
+    [
+     {
+      "hi": "मुदुमलाई",
+      "en": "Mudumalai"
+     },
+     {
+      "hi": "तमिलनाडु",
+      "en": "Tamil Nadu"
+     },
+     "1990",
+     {
+      "hi": "नीलगिरि; थेप्पाकाडु हाथी शिविर",
+      "en": "Nilgiris; Theppakadu elephant camp"
+     }
+    ],
+    [
+     {
+      "hi": "मुकुर्थी",
+      "en": "Mukurthi"
+     },
+     {
+      "hi": "तमिलनाडु",
+      "en": "Tamil Nadu"
+     },
+     "1990",
+     {
+      "hi": "नीलगिरि तहर",
+      "en": "Nilgiri tahr"
+     }
+    ]
+   ]
+  },
+  {
+   "heading_hi": "द्वीप समूह",
+   "heading_en": "Islands",
+   "columns": [
+    {
+     "hi": "राष्ट्रीय उद्यान",
+     "en": "National Park"
+    },
+    {
+     "hi": "राज्य",
+     "en": "State"
+    },
+    {
+     "hi": "स्थापना वर्ष",
+     "en": "Year"
+    },
+    {
+     "hi": "मुख्य विशेषता",
+     "en": "Key feature"
+    }
+   ],
+   "rows": [
+    [
+     {
+      "hi": "महात्मा गांधी समुद्री (वंडूर)",
+      "en": "Mahatma Gandhi Marine (Wandoor)"
+     },
+     {
+      "hi": "अंडमान-निकोबार",
+      "en": "Andaman & Nicobar"
+     },
+     "1983",
+     {
+      "hi": "प्रवाल भित्तियाँ, मैंग्रोव",
+      "en": "Coral reefs, mangroves"
+     }
+    ],
+    [
+     {
+      "hi": "माउंट हैरियट (माउंट मणिपुर)",
+      "en": "Mount Harriet (Mount Manipur)"
+     },
+     {
+      "hi": "अंडमान-निकोबार",
+      "en": "Andaman & Nicobar"
+     },
+     "1987",
+     {
+      "hi": "तितलियाँ; 2021 में नया नाम",
+      "en": "Butterflies; renamed in 2021"
+     }
+    ],
+    [
+     {
+      "hi": "सैडल पीक",
+      "en": "Saddle Peak"
+     },
+     {
+      "hi": "अंडमान-निकोबार",
+      "en": "Andaman & Nicobar"
+     },
+     "1987",
+     {
+      "hi": "द्वीप समूह की सर्वोच्च चोटी (732 मी)",
+      "en": "Highest peak of the islands (732 m)"
+     }
+    ],
+    [
+     {
+      "hi": "कैंपबेल बे",
+      "en": "Campbell Bay"
+     },
+     {
+      "hi": "अंडमान-निकोबार",
+      "en": "Andaman & Nicobar"
+     },
+     "1992",
+     {
+      "hi": "ग्रेट निकोबार जैवमंडल क्षेत्र",
+      "en": "Great Nicobar biosphere area"
+     }
+    ],
+    [
+     {
+      "hi": "गलाथिया बे",
+      "en": "Galathea Bay"
+     },
+     {
+      "hi": "अंडमान-निकोबार",
+      "en": "Andaman & Nicobar"
+     },
+     "1992",
+     {
+      "hi": "निकोबार मेगापोड; ग्रेट निकोबार",
+      "en": "Nicobar megapode; Great Nicobar"
+     }
+    ],
+    [
+     {
+      "hi": "रानी झांसी समुद्री",
+      "en": "Rani Jhansi Marine"
+     },
+     {
+      "hi": "अंडमान-निकोबार",
+      "en": "Andaman & Nicobar"
+     },
+     "1996",
+     {
+      "hi": "रिची द्वीपसमूह; प्रवाल, मैंग्रोव",
+      "en": "Ritchie's Archipelago; corals, mangroves"
+     }
+    ]
+   ]
+  }
+ ],
+ "tips": [
+  {
+   "hi": "संख्या 106 या 107? भारतीय वन्यजीव संस्थान (WII) की आधिकारिक सूची में 106 हैं और सिमलीपाल इसमें पहले से शामिल है। ओडिशा ने अप्रैल 2025 की अंतिम अधिसूचना के समय इसे 107वाँ बताया, इसलिए कई पुस्तकों में 107 मिलता है।",
+   "en": "106 or 107? The official Wildlife Institute of India (WII) list has 106, with Simlipal already included. Odisha called it the 107th at its final notification in April 2025, so many books print 107."
+  },
+  {
+   "hi": "असम का सिखना ज्वालाओ (कोकराझार-चिरांग) 2025 में राज्य का 8वाँ राष्ट्रीय उद्यान घोषित हुआ, पर यह WII की 106 वाली सूची में नहीं है, इसलिए यहाँ अलग से बताया गया है।",
+   "en": "Assam announced Sikhna Jwhwlao (Kokrajhar-Chirang) as its 8th national park in 2025, but it is not on the WII list of 106, so it is mentioned here separately."
+  },
+  {
+   "hi": "सबसे अधिक राष्ट्रीय उद्यान मध्य प्रदेश में (11), फिर असम में (7)। अंडमान-निकोबार, केरलम, महाराष्ट्र, उत्तराखंड और पश्चिम बंगाल में 6-6 हैं।",
+   "en": "Madhya Pradesh has the most national parks (11), then Assam (7). Andaman & Nicobar, Keralam, Maharashtra, Uttarakhand and West Bengal have 6 each."
+  },
+  {
+   "hi": "पहला: जिम कॉर्बेट (1936, तब हैली राष्ट्रीय उद्यान)। सबसे बड़ा: हेमिस, लद्दाख। इस सूची में सबसे छोटा: जीवाश्म राष्ट्रीय उद्यान, मध्य प्रदेश (0.27 वर्ग किमी); पुरानी पुस्तकों में साउथ बटन द्वीप मिलता है।",
+   "en": "First: Jim Corbett (1936, then Hailey National Park). Largest: Hemis, Ladakh. Smallest on this list: Fossil National Park, Madhya Pradesh (0.27 sq km); older books name South Button Island."
+  },
+  {
+   "hi": "पंजाब में कोई राष्ट्रीय उद्यान नहीं है। सिक्किम, गोवा, बिहार, झारखंड, नागालैंड, उत्तर प्रदेश और लद्दाख में एक-एक है।",
+   "en": "Punjab has no national park. Sikkim, Goa, Bihar, Jharkhand, Nagaland, Uttar Pradesh and Ladakh have one each."
+  },
+  {
+   "hi": "वर्ष WII सूची के \"स्थापना वर्ष\" हैं। अंतिम अधिसूचना का वर्ष अलग हो सकता है (जैसे ग्रेट हिमालयन 1984/1999), इसलिए पुस्तकों में अंतर दिखता है।",
+   "en": "Years are the \"year of creation\" in the WII list. The final notification year can differ (for example Great Himalayan 1984/1999), which is why books vary."
+  },
+  {
+   "hi": "केरल का आधिकारिक नाम 25 अगस्त 2026 से केरलम है; पुरानी पुस्तकों में \"केरल\" मिलेगा।",
+   "en": "Kerala has officially been Keralam since 25 August 2026; older books say \"Kerala\"."
+  }
+ ],
+ "sources": [
+  "Wildlife Institute of India – EIACP Centre, National Parks list (106)",
+  "MoEFCC EIACP Protected Area Database",
+  "Government of Odisha gazette notification, April 2025"
+ ]
+}
