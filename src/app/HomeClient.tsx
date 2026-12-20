@@ -191,7 +191,7 @@ export default function HomePage({
   mcqCount: number | null
 }) {
   const { t } = useLanguage()
-  const [countdown, setCountdown] = useState(getSecondsUntil8AM())
+  const [countdown, setCountdown] = useState<number | null>(null)
 
   // Live "Latest Videos" — pulled from the channel via /api/latest-videos.
   // Falls back to the static `latestVideos` list if the fetch fails.
@@ -205,6 +205,8 @@ export default function HomePage({
   const [liveCounts, setLiveCounts] = useState<{ youtube: number | null; telegram: number | null }>({ youtube: null, telegram: null })
 
   useEffect(() => {
+    // Set after mount only: the clock differs between server and browser.
+    setCountdown(getSecondsUntil8AM())
     const id = setInterval(() => setCountdown(getSecondsUntil8AM()), 1000)
     return () => clearInterval(id)
   }, [])
@@ -250,9 +252,9 @@ export default function HomePage({
   }, [])
 
 
-  const ch = Math.floor(countdown / 3600).toString().padStart(2, '0')
-  const cm = Math.floor((countdown % 3600) / 60).toString().padStart(2, '0')
-  const cs = (countdown % 60).toString().padStart(2, '0')
+  const ch = countdown === null ? '--' : Math.floor(countdown / 3600).toString().padStart(2, '0')
+  const cm = countdown === null ? '--' : Math.floor((countdown % 3600) / 60).toString().padStart(2, '0')
+  const cs = countdown === null ? '--' : (countdown % 60).toString().padStart(2, '0')
 
   return (
     <>

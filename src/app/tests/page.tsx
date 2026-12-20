@@ -3,7 +3,6 @@ import { Suspense, useEffect, useState, useCallback } from 'react'
 import { useSearchParams, useRouter } from 'next/navigation'
 import Link from 'next/link'
 import { useLanguage } from '@/lib/LanguageContext'
-import { supabase } from '@/lib/supabase'
 import AdSlot from '@/components/AdSlot'
 import { AD_SLOTS } from '@/lib/ads'
 import {
@@ -281,61 +280,22 @@ function toDateStr(d: Date) {
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`
 }
 
-// File-based MCQs (public/data/mcqs.json) merged with any admin-added MCQs in
-// Supabase. Supabase errors (e.g. table absent) are ignored, so the JSON always works.
-// MCQs approved on the owner's daily review page are stored in Supabase with
-// `correct_option` (A–D) and an upload time, but no quiz `date`. Each upload run
-// also uploads that day's articles, whose slug ends with the batch date
-// (…-2026-12-03), so the run's articles tell us which quiz day its MCQs belong to.
-const PIPELINE_START = '2026-10-26T00:00:00Z'
+// Questions come from /api/mcqs, which merges public/data/mcqs.json with the
+// approved Supabase MCQs on the server and returns only what this screen needs.
+type DayCounts = Record<string, Record<string, number>>
 
-type DbMcq = Partial<MCQRow> & { correct_option?: string; publish_at?: string | null; created_at?: string; review_status?: string }
-
-function istDate(iso: string): string {
-  const d = new Date(new Date(iso).getTime() + 330 * 60 * 1000)
-  return d.toISOString().slice(0, 10)
-}
-
-async function loadMcqRows(): Promise<MCQRow[]> {
-  let json: MCQRow[] = []
-  try { const r = await fetch('/data/mcqs.json'); if (r.ok) json = await r.json() } catch { /* ignore */ }
-  let db: MCQRow[] = []
-  try {
-    // Supabase returns at most 1000 rows per request, so read in pages.
-    const fetchAllMcqs = async () => {
-      const rows: DbMcq[] = []
-      for (let from = 0; from < 50000; from += 1000) {
-        const { data, error } = await supabase.from('mcqs').select('*')
-          .eq('review_status', 'approved').gte('publish_at', PIPELINE_START)
-          .order('publish_at', { ascending: true }).range(from, from + 999)
-        if (error) return { data: rows.length ? rows : null, error: rows.length ? null : error }
-        rows.push(...((data || []) as DbMcq[]))
-        if (!data || data.length < 1000) break
-      }
-      return { data: rows, error: null }
+async function getJson<T>(url: string): Promise<T> {
+  // One quick retry: students are often on patchy mobile networks.
+  for (let attempt = 0; ; attempt++) {
+    try {
+      const r = await fetch(url)
+      if (!r.ok) throw new Error(String(r.status))
+      return (await r.json()) as T
+    } catch (e) {
+      if (attempt >= 1) throw e
+      await new Promise((res) => setTimeout(res, 800))
     }
-    const [{ data: mcqs, error }, { data: arts }] = await Promise.all([
-      fetchAllMcqs(),
-      supabase.from('articles').select('slug,publish_at').gte('publish_at', PIPELINE_START).range(0, 999),
-    ])
-    if (!error && Array.isArray(mcqs)) {
-      const runDate = new Map<string, string>()
-      for (const a of (arts || []) as { slug: string; publish_at: string | null }[]) {
-        const m = /(\d{4}-\d{2}-\d{2})$/.exec(a.slug || '')
-        if (m && a.publish_at) runDate.set(a.publish_at.slice(0, 19), m[1])
-      }
-      const seen = new Set(json.map((r) => (r.question_en || '').slice(0, 80)))
-      db = (mcqs as DbMcq[])
-        .map((r) => {
-          const when = r.publish_at || r.created_at || ''
-          const date = r.date || runDate.get(when.slice(0, 19)) || (when ? istDate(when) : '')
-          const correct = (r.correct_answer || r.correct_option || '').toLowerCase()
-          return { ...r, date, correct_answer: correct } as MCQRow
-        })
-        .filter((r) => r.date && /^[abcd]$/.test(r.correct_answer) && !seen.has((r.question_en || '').slice(0, 80)))
-    }
-  } catch { /* ignore */ }
-  return [...json, ...db]
+  }
 }
 
 const QUIZ_DURATION = 10 * 60
@@ -421,7 +381,7 @@ function MiniCalendar({
 
 function SubjectList() {
   const { t } = useLanguage()
-  const [allMcqs, setAllMcqs] = useState<MCQRow[]>([])
+  const [days, setDays] = useState<DayCounts>({})
   // Start EMPTY and resolve the date only after the MCQ list loads. Initialising
   // with today's date caused a visible flicker (today -> latest available day)
   // and a server/client hydration mismatch when the two clocks disagreed.
@@ -430,28 +390,21 @@ function SubjectList() {
   const [showCalendar, setShowCalendar] = useState(false)
 
   useEffect(() => {
-    loadMcqRows()
-      .then((data: MCQRow[]) => {
-        setAllMcqs(data)
-        setAvailableDates(new Set(data.map(r => r.date)))
-        // Show the MOST RECENT test: today's if it exists, otherwise the latest
-        // available day that is today-or-earlier (never a future scheduled day).
-        const today = toDateStr(new Date())
-        const hasToday = data.some(r => r.date === today)
-        if (hasToday || data.length === 0) {
-          setSelectedDate(today)
-        } else {
-          const sorted = [...new Set(data.map(r => r.date))].sort()
-          const earlier = sorted.filter(d => d <= today)
-          setSelectedDate(earlier.length ? earlier[earlier.length - 1] : sorted[sorted.length - 1])
-        }
+    const today = toDateStr(new Date())
+    getJson<{ date: string; days: DayCounts }>(`/api/mcqs?today=${today}`)
+      .then((data) => {
+        setDays(data.days)
+        setAvailableDates(new Set(Object.keys(data.days)))
+        // Today's test if it exists, otherwise the latest earlier day (resolved by the API).
+        setSelectedDate(data.date)
       })
-      .catch(() => { setSelectedDate(toDateStr(new Date())) })
+      .catch(() => { setSelectedDate(today) })
   }, [])
 
-  const todaysMcqs = allMcqs.filter(r => r.date === selectedDate)
-  const subjectsForDate = new Set(todaysMcqs.map(r => r.subject))
-  const hasJsonQuestions = todaysMcqs.length > 0
+  const counts = days[selectedDate] || {}
+  const subjectsForDate = new Set(Object.keys(counts))
+  const questionTotal = Object.values(counts).reduce((a, b) => a + b, 0)
+  const hasJsonQuestions = questionTotal > 0
 
   const displayDate = selectedDate
     ? new Date(selectedDate + 'T12:00:00').toLocaleDateString('hi-IN', {
@@ -502,7 +455,7 @@ function SubjectList() {
       {hasJsonQuestions && (
         <div className="flex items-center gap-2 mb-5 px-3 py-2 bg-emerald-50 border border-emerald-200 rounded-xl text-emerald-800 text-sm w-fit">
           <CheckCircle size={14} className="text-emerald-500" />
-          {t(`${todaysMcqs.length} नए प्रश्न उपलब्ध`, `${todaysMcqs.length} new questions available`)}
+          {t(`${questionTotal} नए प्रश्न उपलब्ध`, `${questionTotal} new questions available`)}
         </div>
       )}
 
@@ -564,20 +517,9 @@ function QuizView() {
   const [timeLeft, setTimeLeft] = useState(QUIZ_DURATION)
 
   useEffect(() => {
-    loadMcqRows()
-      .then((data: MCQRow[]) => {
-        const subjRows = data.filter(r => r.subject === subjectKey)
-        let rows = subjRows.filter(r => r.date === dateParam)
-        // If the requested day has no questions for this subject, ALWAYS fall back
-        // to the most recent available day (today-or-earlier) — never the old
-        // built-in demo questions.
-        if (rows.length === 0 && subjRows.length > 0) {
-          const today = toDateStr(new Date())
-          const dates = [...new Set(subjRows.map(r => r.date))].sort()
-          const earlier = dates.filter(d => d <= today)
-          const latest = earlier.length ? earlier[earlier.length - 1] : dates[dates.length - 1]
-          rows = subjRows.filter(r => r.date === latest)
-        }
+    const today = toDateStr(new Date())
+    getJson<{ rows: MCQRow[] }>(`/api/mcqs?today=${today}&date=${dateParam}&subject=${encodeURIComponent(subjectKey)}`)
+      .then(({ rows }) => {
         if (rows.length > 0) {
           const qs = rows.map(mcqRowToQuestion)
           setQuestions(qs)

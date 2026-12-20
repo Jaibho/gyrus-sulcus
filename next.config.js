@@ -1,5 +1,7 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  // /api/mcqs reads this file at runtime, so ship it with the function.
+  outputFileTracingIncludes: { '/api/mcqs': ['./public/data/mcqs.json'] },
   images: {
     domains: ['nwzoruewmarehspjkegs.supabase.co'],
   },
