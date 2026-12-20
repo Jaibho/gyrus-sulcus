@@ -27,6 +27,7 @@ const SUPABASE_KEY = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY || 'sb_publishabl
 // Same cut-off as the daily-review pipeline in content.ts.
 const PIPELINE_START = '2026-10-26T00:00:00Z'
 const PAGE = 300 // keeps each response under Next's 2 MB data-cache limit
+const PARALLEL = 6
 const TTL_MS = 10 * 60 * 1000
 
 function istDate(iso: string): string {
@@ -46,11 +47,11 @@ async function loadDb(seen: Set<string>): Promise<McqRow[]> {
   const since = encodeURIComponent(PIPELINE_START)
   const readMcqs = async () => {
     const rows: DbMcq[] = []
-    for (let from = 0; from < 50000; from += PAGE) {
-      const page = await sb<DbMcq>(
-        `mcqs?select=*&review_status=eq.approved&publish_at=gte.${since}&order=publish_at.asc,id.asc&limit=${PAGE}&offset=${from}`)
-      rows.push(...page)
-      if (page.length < PAGE) break
+    for (let from = 0; from < 50000; from += PAGE * PARALLEL) {
+      const pages = await Promise.all(Array.from({ length: PARALLEL }, (_, i) => sb<DbMcq>(
+        `mcqs?select=*&review_status=eq.approved&publish_at=gte.${since}&order=publish_at.asc,id.asc&limit=${PAGE}&offset=${from + i * PAGE}`)))
+      for (const page of pages) rows.push(...page)
+      if (pages[PARALLEL - 1].length < PAGE) break
     }
     return rows
   }

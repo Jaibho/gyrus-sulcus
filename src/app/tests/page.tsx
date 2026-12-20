@@ -292,10 +292,31 @@ async function getJson<T>(url: string): Promise<T> {
       if (!r.ok) throw new Error(String(r.status))
       return (await r.json()) as T
     } catch (e) {
-      if (attempt >= 1) throw e
+      if (attempt >= 1 || (e as Error).message === '404') throw e
       await new Promise((res) => setTimeout(res, 800))
     }
   }
+}
+
+/** Prebuilt list of quiz days, plus the day to show: today, or the latest earlier one. */
+async function loadDays(today: string): Promise<{ date: string; days: DayCounts }> {
+  try {
+    const { days } = await getJson<{ days: DayCounts }>('/api/quiz-days')
+    const date = days[today] ? today : Object.keys(days).filter((d) => d <= today).sort().pop()
+    if (date) return { date, days }
+  } catch { /* fall through */ }
+  return getJson(`/api/mcqs?today=${today}`)
+}
+
+/** One subject's questions: the prebuilt day first, the live API if it has none. */
+async function loadQuestions(today: string, date: string, subject: string): Promise<MCQRow[]> {
+  try {
+    const day = date || (await loadDays(today)).date
+    const { rows } = await getJson<{ rows: (MCQRow & { subject: string })[] }>(`/api/quiz-day/${day}`)
+    const mine = rows.filter((r) => r.subject === subject)
+    if (mine.length) return mine
+  } catch { /* fall through */ }
+  return (await getJson<{ rows: MCQRow[] }>(`/api/mcqs?today=${today}&date=${date || today}&subject=${encodeURIComponent(subject)}`)).rows
 }
 
 const QUIZ_DURATION = 10 * 60
@@ -391,7 +412,7 @@ function SubjectList() {
 
   useEffect(() => {
     const today = toDateStr(new Date())
-    getJson<{ date: string; days: DayCounts }>(`/api/mcqs?today=${today}`)
+    loadDays(today)
       .then((data) => {
         setDays(data.days)
         setAvailableDates(new Set(Object.keys(data.days)))
@@ -529,8 +550,8 @@ function QuizView() {
 
   useEffect(() => {
     const today = toDateStr(new Date())
-    getJson<{ rows: MCQRow[] }>(`/api/mcqs?today=${today}&date=${dateParam}&subject=${encodeURIComponent(subjectKey)}`)
-      .then(({ rows }) => {
+    loadQuestions(today, explicitDate || '', subjectKey)
+      .then((rows) => {
         if (rows.length > 0) {
           const qs = rows.map(mcqRowToQuestion)
           setQuestions(qs)
@@ -546,7 +567,7 @@ function QuizView() {
         setSelected([])
         setLoaded(true)
       })
-  }, [subjectKey, dateParam])
+  }, [subjectKey, explicitDate])
 
   const handleSubmit = useCallback(() => setSubmitted(true), [])
 
