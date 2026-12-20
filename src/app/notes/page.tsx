@@ -1,18 +1,9 @@
 'use client'
 import { useEffect, useState } from 'react'
+import Link from 'next/link'
 import { useLanguage } from '@/lib/LanguageContext'
 import { supabase, Note } from '@/lib/supabase'
 import { FileText, Download, Loader2, HardDrive, Calendar } from 'lucide-react'
-
-// Fallback demo data if Supabase table doesn't exist yet
-const demoNotes: Note[] = [
-  { id: '1', title: 'Indian Polity Highlights', subject: 'POLITY', file_url: '#', file_size: '2.4 MB', created_at: '2024-10-25' },
-  { id: '2', title: 'Modern History Compilation', subject: 'HISTORY', file_url: '#', file_size: '5.1 MB', created_at: '2024-10-20' },
-  { id: '3', title: 'Economy Budget Survey 2024', subject: 'ECONOMY', file_url: '#', file_size: '3.8 MB', created_at: '2024-10-15' },
-  { id: '4', title: 'Geography Maps Guide', subject: 'GEOGRAPHY', file_url: '#', file_size: '8.2 MB', created_at: '2024-10-10' },
-  { id: '5', title: 'Science & Tech Current Affairs', subject: 'SCIENCE', file_url: '#', file_size: '4.5 MB', created_at: '2024-10-05' },
-  { id: '6', title: 'Nuclear Physics Series (A-M)', subject: 'SCIENCE', file_url: '#', file_size: '6.7 MB', created_at: '2024-09-28' },
-]
 
 const subjectColors: Record<string, string> = {
   POLITY: 'bg-amber-50 text-amber-700',
@@ -24,7 +15,7 @@ const subjectColors: Record<string, string> = {
 
 export default function NotesPage() {
   const { t } = useLanguage()
-  const [notes, setNotes] = useState<Note[]>(demoNotes)
+  const [notes, setNotes] = useState<Note[]>([])
   const [loading, setLoading] = useState(true)
 
   useEffect(() => {
@@ -36,7 +27,6 @@ export default function NotesPage() {
       if (!error && data && data.length > 0) {
         setNotes(data)
       }
-      // If error or empty, keep demo data
       setLoading(false)
     }
     fetchNotes()
@@ -54,6 +44,16 @@ export default function NotesPage() {
       {loading ? (
         <div className="flex items-center justify-center py-20">
           <Loader2 size={32} className="animate-spin text-brand-500" />
+        </div>
+      ) : notes.length === 0 ? (
+        <div className="bg-white rounded-xl border border-gray-100 p-8 text-center">
+          <p className="text-gray-600 mb-5">
+            {t('PDF नोट्स जल्द उपलब्ध होंगे। तब तक लेख पढ़ें और दैनिक टेस्ट दें।', 'PDF notes will be available soon. Until then, read the articles and take the daily test.')}
+          </p>
+          <div className="flex flex-wrap gap-3 justify-center">
+            <Link href="/articles" className="px-5 py-2.5 bg-brand-500 text-white font-semibold rounded-xl">{t('लेख पढ़ें', 'Read Articles')}</Link>
+            <Link href="/tests" className="px-5 py-2.5 border border-brand-500 text-brand-600 font-semibold rounded-xl">{t('टेस्ट दें', 'Take a Test')}</Link>
+          </div>
         </div>
       ) : (
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">

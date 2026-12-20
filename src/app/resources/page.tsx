@@ -311,10 +311,10 @@ export default function ResourcesPage() {
               {t('Telegram से जुड़ें', 'Join Telegram')} <ArrowRight size={16} />
             </a>
             <a
-              href="/notes"
+              href="/articles"
               className="inline-flex items-center justify-center gap-2 px-6 py-3 border-2 border-white/40 text-white font-semibold rounded-xl hover:bg-white/10 transition-colors"
             >
-              {t('नोट्स डाउनलोड करें', 'Download Notes')}
+              {t('लेख पढ़ें', 'Read Articles')}
             </a>
           </div>
         </div>
