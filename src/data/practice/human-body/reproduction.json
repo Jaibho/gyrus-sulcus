@@ -1,0 +1,1502 @@
+[
+ {
+  "id": "ST-70-001",
+  "q": {
+   "hi": "मनुष्य में शुक्राणुजनन (Spermatogenesis) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. शुक्रजनक नलिकाओं की सर्टोली कोशिकाएँ (Sertoli cells) विकसित हो रही शुक्राणु कोशिकाओं को आधार और पोषण देती हैं।\n2. स्पर्मियोजेनेसिस (Spermiogenesis) पूर्ण रूप से बने शुक्राणुओं का शुक्रजनक नलिकाओं से मुक्त होना है।\n3. एक प्राथमिक शुक्राणु कोशिका (Primary spermatocyte) अर्धसूत्री विभाजन पूरा करके चार शुक्राणुप्रसू (Spermatids) बनाती है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about spermatogenesis in humans:\n1. Sertoli cells of the seminiferous tubules support and nourish the developing sperm cells.\n2. Spermiogenesis is the release of fully formed sperms from the seminiferous tubules.\n3. One primary spermatocyte, on completing meiosis, gives rise to four spermatids.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: सर्टोली कोशिकाएँ शुक्रजनक नलिकाओं की 'पोषक कोशिकाएँ' हैं। कथन 2 गलत है: स्पर्मियोजेनेसिस गोल शुक्राणुप्रसू का पूँछ वाले शुक्राणु में रूपांतरण है; शुक्राणुओं का नलिकाओं से मुक्त होना 'स्पर्मिएशन' (Spermiation) कहलाता है। कथन 3 सही है: पहले अर्धसूत्री विभाजन से दो द्वितीयक शुक्राणु कोशिकाएँ और दूसरे से चार अगुणित शुक्राणुप्रसू बनते हैं।",
+   "en": "Statement 1 is correct: Sertoli cells are the 'nurse cells' of the seminiferous tubules. Statement 2 is incorrect: spermiogenesis is the transformation of round spermatids into tailed spermatozoa; the release of sperms from the tubules is called spermiation. Statement 3 is correct: the first meiotic division gives two secondary spermatocytes and the second gives four haploid spermatids."
+  }
+ },
+ {
+  "id": "ST-70-002",
+  "q": {
+   "hi": "मनुष्य में अंडजनन (Oogenesis) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. अंडजनन जन्म से पहले, मादा के भ्रूणीय जीवन में ही आरंभ हो जाता है।\n2. प्राथमिक अंडक (Primary oocytes) वर्षों तक प्रथम अर्धसूत्री विभाजन की पूर्वावस्था (Prophase) में रुके रहते हैं।\n3. द्वितीयक अंडक (Secondary oocyte) अंडाशय से मुक्त होने से पहले ही अपना दूसरा अर्धसूत्री विभाजन पूरा कर लेता है।\n4. एक प्राथमिक अंडक से अंततः चार क्रियाशील अंडाणु बनते हैं।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about oogenesis in humans:\n1. Oogenesis begins before birth, during the foetal life of the female.\n2. Primary oocytes remain arrested in the prophase of the first meiotic division for years.\n3. The secondary oocyte completes its second meiotic division before it is released from the ovary.\n4. One primary oocyte finally produces four functional ova.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 और 2 सही हैं: अंडजननी कोशिकाएँ भ्रूणीय अंडाशय में बनती हैं और प्राथमिक अंडक पूर्वावस्था-I में रुके रहते हैं, जो यौवनारंभ के बाद प्रत्येक चक्र में क्रमशः सक्रिय होते हैं। कथन 3 गलत है: अंडोत्सर्ग के समय मुक्त अंडक दूसरे विभाजन की मध्यावस्था (Metaphase) में रुका होता है और यह विभाजन तभी पूरा होता है जब शुक्राणु प्रवेश करता है। कथन 4 गलत है: विभाजन असमान होते हैं, जिनसे एक बड़ा अंडाणु और छोटे ध्रुवीय पिंड बनते हैं जो नष्ट हो जाते हैं।",
+   "en": "Statements 1 and 2 are correct: oogonia form in the foetal ovary and the primary oocytes then stay arrested in prophase I until they are activated, one cycle at a time, after puberty. Statement 3 is incorrect: the oocyte released at ovulation is arrested in metaphase of the second division and completes it only if a sperm enters. Statement 4 is incorrect: the divisions are unequal, giving one large ovum and small polar bodies that degenerate."
+  }
+ },
+ {
+  "id": "ST-70-003",
+  "q": {
+   "hi": "मानव शुक्राणु और वीर्य (Semen) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. अग्रपिंडक (Acrosome) शुक्राणु के शीर्ष पर टोपी जैसी संरचना है, जिसके एंजाइम शुक्राणु को अंडाणु के आवरणों को भेदने में सहायता करते हैं।\n2. पूँछ की गति के लिए ऊर्जा देने वाले माइटोकॉन्ड्रिया शुक्राणु के मध्य भाग (Middle piece) में स्थित होते हैं।\n3. शुक्राशयों (Seminal vesicles) का स्राव फ्रक्टोज़ से भरपूर होता है और वीर्य के तरल भाग का सबसे बड़ा हिस्सा बनाता है।\n4. वीर्य की प्रकृति प्रबल अम्लीय होती है।\n5. वीर्य के आयतन का अधिकांश भाग शुक्राणुओं से बना होता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about the human sperm and semen:\n1. The acrosome is a cap-like structure on the sperm head containing enzymes that help the sperm to penetrate the coverings of the ovum.\n2. The mitochondria that supply energy for the movement of the tail are packed in the middle piece of the sperm.\n3. The secretion of the seminal vesicles is rich in fructose and forms the largest share of the fluid part of semen.\n4. Semen is strongly acidic in nature.\n5. Sperms make up the greater part of the volume of semen.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 4 और 5",
+    "en": "1, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 2, 3 और 5",
+    "en": "1, 2, 3 and 5 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1, 2 और 3 सही हैं: अग्रपिंडक में अंडाणु के आवरण भेदने वाले एंजाइम होते हैं, मध्य भाग के माइटोकॉन्ड्रिया पूँछ को ऊर्जा देते हैं और शुक्राशयों का फ्रक्टोज़-युक्त द्रव वीर्य के तरल भाग का अधिकांश हिस्सा बनाता है। कथन 4 गलत है: वीर्य हल्का क्षारीय होता है, जो योनि की अम्लता को उदासीन करने में सहायक है। कथन 5 गलत है: शुक्राणु वीर्य का बहुत छोटा अंश होते हैं; अधिकांश भाग सहायक ग्रंथियों का द्रव होता है।",
+   "en": "Statements 1, 2 and 3 are correct: the acrosome carries enzymes for penetrating the egg coverings, the middle piece holds the mitochondria that power the tail, and the fructose-rich fluid of the seminal vesicles forms most of the seminal plasma. Statement 4 is incorrect: semen is slightly alkaline, which helps to neutralise the acidity of the vagina. Statement 5 is incorrect: sperms form only a small fraction of semen; most of it is fluid from the accessory glands."
+  }
+ },
+ {
+  "id": "ST-70-004",
+  "q": {
+   "hi": "मानव नर में पुटक-उद्दीपक हार्मोन (FSH) मुख्य रूप से निम्नलिखित में से किन कोशिकाओं पर कार्य करता है?",
+   "en": "In the human male, follicle-stimulating hormone (FSH) acts mainly on which of the following cells?"
+  },
+  "o": [
+   {
+    "hi": "प्रोस्टेट ग्रंथि की कोशिकाएँ",
+    "en": "Cells of the prostate gland"
+   },
+   {
+    "hi": "लेडिग (अंतराली) कोशिकाएँ",
+    "en": "Leydig (interstitial) cells"
+   },
+   {
+    "hi": "अधिवृषण (Epididymis) की आस्तर कोशिकाएँ",
+    "en": "Cells lining the epididymis"
+   },
+   {
+    "hi": "सर्टोली कोशिकाएँ",
+    "en": "Sertoli cells"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "FSH शुक्रजनक नलिकाओं की सर्टोली कोशिकाओं पर कार्य करके शुक्राणु निर्माण की प्रक्रिया को बढ़ावा देता है, जबकि ल्यूटिनाइज़िंग हार्मोन (LH) लेडिग कोशिकाओं पर कार्य करता है। दोनों हार्मोन हाइपोथैलेमस के गोनैडोट्रॉपिन-मोचक हार्मोन (GnRH) के प्रभाव में अग्र पीयूष ग्रंथि से निकलते हैं। सर्टोली कोशिकाएँ इनहिबिन (Inhibin) भी स्रावित करती हैं, जो FSH के स्राव को कम करता है।",
+   "en": "FSH acts on the Sertoli cells of the seminiferous tubules and so promotes the process of sperm formation, while luteinising hormone (LH) acts on the Leydig cells. Both are released by the anterior pituitary under the influence of gonadotropin-releasing hormone (GnRH) from the hypothalamus. Sertoli cells also secrete inhibin, which suppresses FSH release."
+  }
+ },
+ {
+  "id": "ST-70-005",
+  "q": {
+   "hi": "अंडजनन के असमान विभाजन, जिनमें छोटे ध्रुवीय पिंड (Polar bodies) बनते हैं, मुख्यतः इसलिए महत्त्वपूर्ण हैं क्योंकि इनसे:",
+   "en": "The unequal divisions of oogenesis, in which small polar bodies are formed, are significant mainly because they:"
+  },
+  "o": [
+   {
+    "hi": "वे गतिशील कोशिकाएँ मिलती हैं जो अंडाणु को अंडवाहिनी में आगे ले जाती हैं",
+    "en": "provide the motile cells that carry the ovum along the oviduct"
+   },
+   {
+    "hi": "निषेचन के बाद अपरा का निर्माण होता है",
+    "en": "form the placenta after fertilisation"
+   },
+   {
+    "hi": "प्रत्येक अंडक से चार अंडाणु बनते हैं, जिससे अधिक अंडाणु उपलब्ध होते हैं",
+    "en": "produce four ova from each oocyte so that more eggs are available"
+   },
+   {
+    "hi": "अंडाणु अपना अधिकांश कोशिकाद्रव्य बचाए रखते हुए गुणसूत्र संख्या आधी कर लेता है",
+    "en": "allow the ovum to halve its chromosome number while keeping most of the cytoplasm"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "अंडजनन में गुणसूत्रों के समुच्चय बराबर बँटते हैं, परंतु लगभग सारा कोशिकाद्रव्य एक ही कोशिका में रह जाता है। इस प्रकार अंडाणु अगुणित हो जाता है और प्रारंभिक भ्रूण के लिए आवश्यक संचित भोजन तथा कोशिकांग भी उसके पास बने रहते हैं; छोटे ध्रुवीय पिंड केवल अतिरिक्त गुणसूत्रों को अलग ले जाते हैं और नष्ट हो जाते हैं।",
+   "en": "In oogenesis the chromosome sets are divided equally, but almost all the cytoplasm stays in one cell. The ovum thus becomes haploid while keeping the stored food and organelles needed by the early embryo, and the tiny polar bodies simply carry away the extra chromosomes and degenerate."
+  }
+ },
+ {
+  "id": "ST-70-006",
+  "q": {
+   "hi": "आर्तव चक्र (Menstrual cycle) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. पुटकीय प्रावस्था (Follicular phase) में FSH अंडाशय के पुटकों की वृद्धि को प्रेरित करता है।\n2. बढ़ते हुए पुटकों से स्रावित एस्ट्रोजन गर्भाशय अंतःस्तर (Endometrium) का पुनर्निर्माण करके उसे मोटा बनाता है।\n3. अंडोत्सर्ग के बाद फटे हुए ग्राफी पुटक का शेष भाग पीत पिंड (Corpus luteum) में बदल जाता है।\n4. अंडाशय की पीतपिंड प्रावस्था (Luteal phase) गर्भाशय की प्रचुरोद्भवन प्रावस्था (Proliferative phase) के संगत होती है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about the menstrual cycle:\n1. In the follicular phase, FSH stimulates the growth of follicles in the ovary.\n2. Oestrogen secreted by the growing follicles causes the endometrium to regenerate and thicken.\n3. After ovulation, the remains of the ruptured Graafian follicle change into the corpus luteum.\n4. The luteal phase of the ovary corresponds to the proliferative phase of the uterus.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1, 2 और 3 सही हैं: FSH पुटकों की वृद्धि कराता है, पुटकों का एस्ट्रोजन गर्भाशय अंतःस्तर का पुनर्निर्माण करता है और खाली हुआ पुटक पीत पिंड बन जाता है। कथन 4 गलत है: गर्भाशय की प्रचुरोद्भवन प्रावस्था पुटकीय प्रावस्था के संगत होती है, जबकि पीतपिंड प्रावस्था स्रावी प्रावस्था (Secretory phase) के संगत होती है, जिसमें प्रोजेस्टेरोन अंतःस्तर को ग्रंथिल बनाकर अंतर्रोपण के लिए तैयार करता है।",
+   "en": "Statements 1, 2 and 3 are correct: FSH drives follicle growth, follicular oestrogen rebuilds the endometrium, and the emptied follicle becomes the corpus luteum. Statement 4 is incorrect: the follicular phase corresponds to the proliferative phase of the uterus, whereas the luteal phase corresponds to the secretory phase, when progesterone makes the endometrium glandular and ready for implantation."
+  }
+ },
+ {
+  "id": "ST-70-007",
+  "q": {
+   "hi": "पीत पिंड (Corpus luteum) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. निषेचन न होने पर पीत पिंड नष्ट हो जाता है और इससे अंडाशयी हार्मोनों में आई गिरावट के कारण आर्तव स्राव होता है।\n2. नष्ट हुए पीत पिंड का क्षतचिह्न जैसा अवशेष श्वेत पिंड (Corpus albicans) कहलाता है।\n3. पीत पिंड गर्भाशय की भित्ति में बनने वाली एक अस्थायी अंतःस्रावी संरचना है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about the corpus luteum:\n1. If fertilisation does not occur, the corpus luteum degenerates and the resulting fall in ovarian hormones brings on menstruation.\n2. The scar-like remnant of a degenerated corpus luteum is called the corpus albicans.\n3. The corpus luteum is a temporary endocrine structure formed in the wall of the uterus.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 3 सही नहीं है: पीत पिंड अस्थायी अंतःस्रावी संरचना अवश्य है, परंतु यह गर्भाशय में नहीं, बल्कि अंडाशय में फटे हुए पुटक से बनता है। कथन 1 सही है: इसके नष्ट होने से प्रोजेस्टेरोन और एस्ट्रोजन घट जाते हैं और गर्भाशय अंतःस्तर टूटने लगता है। कथन 2 सही है: इसका सफेद रेशेदार अवशेष श्वेत पिंड कहलाता है।",
+   "en": "Statement 3 is the incorrect one: the corpus luteum is indeed a temporary endocrine structure, but it forms in the ovary from the ruptured follicle, not in the uterus. Statement 1 is correct: its degeneration lowers progesterone and oestrogen, so the endometrium breaks down. Statement 2 is correct: the white fibrous remnant is the corpus albicans."
+  }
+ },
+ {
+  "id": "ST-70-008",
+  "q": {
+   "hi": "सामान्य आर्तव चक्र में होने वाले हार्मोनी और शारीरिक परिवर्तनों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. अंडोत्सर्ग के बाद आधारी शारीरिक तापमान (Basal body temperature) थोड़ा बढ़ जाता है।\n2. चक्र के मध्य के निकट एस्ट्रोजन का ऊँचा स्तर पीयूष ग्रंथि पर धनात्मक पुनर्भरण (Positive feedback) डालता है, जिससे LH का उफान आता है।\n3. LH और FSH दोनों का स्तर चक्र के लगभग मध्य में अपने शिखर पर पहुँचता है।\n4. प्रोजेस्टेरोन का स्तर आर्तव (रक्तस्राव) प्रावस्था में सबसे अधिक होता है।\n5. आर्तव स्राव में रक्त के साथ गर्भाशय अंतःस्तर से झड़ा हुआ ऊतक होता है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements about hormonal and bodily changes in a normal menstrual cycle:\n1. The basal body temperature rises slightly after ovulation.\n2. A high level of oestrogen near mid-cycle exerts a positive feedback on the pituitary, which produces the LH surge.\n3. Both LH and FSH reach their peak levels at about the middle of the cycle.\n4. The level of progesterone is highest during the menstrual (bleeding) phase.\n5. Menstrual flow consists of blood together with tissue shed from the endometrium.\nHow many of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "केवल चार",
+    "en": "Only four"
+   },
+   {
+    "hi": "सभी पाँच",
+    "en": "All five"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "चार कथन सही हैं। कथन 1: अंडोत्सर्ग के बाद स्रावित प्रोजेस्टेरोन विश्राम अवस्था के शारीरिक तापमान को थोड़ा, लगभग 0.3 से 0.5 °C, बढ़ा देता है। कथन 2 और 3: बढ़ता हुआ एस्ट्रोजन धनात्मक पुनर्भरण देने लगता है और दोनों गोनैडोट्रॉपिन चक्र के मध्य में शिखर पर होते हैं। कथन 5: स्राव में रक्त के साथ झड़ा हुआ अंतःस्तर ऊतक होता है। कथन 4 गलत है: प्रोजेस्टेरोन पीतपिंड प्रावस्था के मध्य में सबसे अधिक होता है और आर्तव के समय इसका स्तर कम रहता है।",
+   "en": "Four statements are correct. Statement 1: progesterone secreted after ovulation raises the resting body temperature slightly, by roughly 0.3 to 0.5 °C. Statements 2 and 3: rising oestrogen switches to positive feedback and both gonadotropins peak at mid-cycle. Statement 5: the flow is blood mixed with shed endometrial tissue. Statement 4 is incorrect: progesterone is highest in the middle of the luteal phase and is at a low level during menstruation."
+  }
+ },
+ {
+  "id": "ST-70-009",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. आर्तव चक्र प्राइमेट प्राणियों की विशेषता है, जबकि अधिकांश अन्य स्तनधारियों में मद चक्र (Oestrous cycle) पाया जाता है।\n2. अनार्तव (Amenorrhoea) का अर्थ कष्टदायक आर्तव है।\n3. आर्तव के समय गर्भाशय की भित्ति की पूरी मोटाई, पेशी स्तर सहित, झड़ जाती है।\n4. अंडाशय और गर्भाशय में होने वाले चक्रीय परिवर्तन पीयूष ग्रंथि तथा अंडाशय के हार्मोनों द्वारा नियंत्रित होते हैं।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. Menstrual cycles are characteristic of primates, whereas most other mammals show an oestrous cycle.\n2. Amenorrhoea means painful menstruation.\n3. During menstruation, the entire thickness of the uterine wall, including its muscle layer, is shed.\n4. The cyclic changes in the ovary and the uterus are regulated by hormones of the pituitary and the ovary.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 और 4 सही हैं: आर्तव मनुष्य, कपियों और बंदरों में होता है तथा यह चक्र पीयूष के गोनैडोट्रॉपिन और अंडाशयी हार्मोनों से चलता है। कथन 2 गलत है: अनार्तव का अर्थ आर्तव का न होना है; कष्टदायक आर्तव को कष्टार्तव (Dysmenorrhoea) कहते हैं। कथन 3 गलत है: केवल गर्भाशय अंतःस्तर की ऊपरी क्रियात्मक परत झड़ती है; पेशी स्तर (Myometrium) नहीं झड़ता।",
+   "en": "Statements 1 and 4 are correct: menstruation is seen in humans, apes and monkeys, and the cycle is run by pituitary gonadotropins and ovarian hormones. Statement 2 is incorrect: amenorrhoea is the absence of menstruation; painful menstruation is dysmenorrhoea. Statement 3 is incorrect: only the superficial functional layer of the endometrium is shed; the muscle layer (myometrium) is not lost."
+  }
+ },
+ {
+  "id": "ST-70-010",
+  "q": {
+   "hi": "एक महिला का आर्तव चक्र नियमित रूप से 35 दिन का है। चूँकि अंडोत्सर्ग के बाद की प्रावस्था लगभग 14 दिन की होती है, इसलिए उसके चक्र के लगभग किस दिन अंडोत्सर्ग होने की सर्वाधिक संभावना है?",
+   "en": "A woman has regular menstrual cycles of 35 days. Since the phase after ovulation lasts about 14 days, on about which day of her cycle is ovulation most likely to occur?"
+  },
+  "o": [
+   {
+    "hi": "21वें दिन",
+    "en": "Day 21"
+   },
+   {
+    "hi": "28वें दिन",
+    "en": "Day 28"
+   },
+   {
+    "hi": "7वें दिन",
+    "en": "Day 7"
+   },
+   {
+    "hi": "14वें दिन",
+    "en": "Day 14"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "पीतपिंड प्रावस्था, अर्थात् अंडोत्सर्ग से अगले आर्तव तक का समय, लगभग 14 दिन का काफ़ी स्थिर काल है, क्योंकि यह पीत पिंड के जीवनकाल पर निर्भर है। चक्र की लंबाई का अंतर मुख्यतः पुटकीय प्रावस्था के कारण होता है। अतः 35 दिन के चक्र में अंडोत्सर्ग अगले आर्तव से लगभग 14 दिन पहले, यानी लगभग 21वें दिन अपेक्षित है।",
+   "en": "The luteal phase, from ovulation to the next menstruation, is fairly constant at about 14 days because it depends on the lifespan of the corpus luteum. Differences in cycle length come mainly from the follicular phase. In a 35-day cycle, ovulation is therefore expected about 14 days before the next period, that is, around day 21."
+  }
+ },
+ {
+  "id": "ST-70-011",
+  "q": {
+   "hi": "मनुष्य में निषेचन के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. ज़ोना पेलुसिडा (Zona pellucida) अंडाणु को घेरने वाली पुटक कोशिकाओं की सबसे बाहरी परत है।\n2. शुक्राणुओं की अंतिम क्रियात्मक परिपक्वता, जिसे क्षमतायन (Capacitation) कहते हैं, मादा जनन पथ में होती है।\n3. एक शुक्राणु के प्रवेश करते ही अंडाणु के आवरणों में ऐसे परिवर्तन होते हैं जो अन्य शुक्राणुओं का प्रवेश रोक देते हैं।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about fertilisation in humans:\n1. The zona pellucida is the outermost layer of follicle cells that surrounds the ovum.\n2. Capacitation, the final functional maturation of sperms, takes place in the female reproductive tract.\n3. Once one sperm has entered, changes in the coverings of the ovum block the entry of additional sperms.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 गलत है: ज़ोना पेलुसिडा अंडाणु की प्लाज़्मा झिल्ली के ठीक बाहर स्थित ग्लाइकोप्रोटीन की अकोशिकीय परत है; इसके बाहर पुटक कोशिकाओं की परत कोरोना रेडिएटा (Corona radiata) कहलाती है। कथन 2 सही है: शुक्राणु मादा जनन पथ में कुछ समय बिताने के बाद ही निषेचन की क्षमता प्राप्त करते हैं। कथन 3 सही है: ये परिवर्तन बहुशुक्राणुता (Polyspermy) को रोकते हैं, जिससे केवल एक शुक्राणु अंडाणु को निषेचित करता है।",
+   "en": "Statement 1 is incorrect: the zona pellucida is a non-cellular glycoprotein layer lying just outside the plasma membrane of the ovum; the layer of follicle cells outside it is the corona radiata. Statement 2 is correct: sperms gain the ability to fertilise only after spending some time in the female tract. Statement 3 is correct: these changes prevent polyspermy, so that only one sperm fertilises the ovum."
+  }
+ },
+ {
+  "id": "ST-70-012",
+  "q": {
+   "hi": "मानव भ्रूण के प्रारंभिक परिवर्धन के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. युग्मनज के विदलन (Cleavage) विभाजन समसूत्री होते हैं।\n2. विदलन के दौरान प्रत्येक विभाजन के साथ पूरे भ्रूण का आकार बहुत बढ़ता जाता है।\n3. तूतक (Morula) कोशिकाओं का एक ठोस गोला होता है।\n4. कोरकपुटी (Blastocyst) की बाहरी कोशिका परत पोषकोरक (Trophoblast) अपरा के निर्माण में योगदान देती है।\n5. अंतर्रोपण तूतक अवस्था में, निषेचन के लगभग दो दिन बाद होता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about the early development of the human embryo:\n1. The cleavage divisions of the zygote are mitotic.\n2. During cleavage, the embryo as a whole grows greatly in size with each division.\n3. The morula is a solid ball of cells.\n4. The trophoblast, the outer cell layer of the blastocyst, contributes to the formation of the placenta.\n5. Implantation occurs at the morula stage, about two days after fertilisation.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3, 4 और 5",
+    "en": "1, 3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1, 3 और 4 सही हैं: विदलन समसूत्री विभाजनों की शृंखला है, तूतक कोशिकाओं का ठोस पिंड है और पोषकोरक गर्भाशय अंतःस्तर से जुड़कर अपरा बनाने में सहायता करता है। कथन 2 गलत है: विदलन में प्रत्येक विभाजन के साथ कोशिकाएँ छोटी होती जाती हैं और भ्रूण का कुल आकार लगभग नहीं बढ़ता। कथन 5 गलत है: भ्रूण कोरकपुटी अवस्था में अंतर्रोपित होता है और यह प्रक्रिया निषेचन के लगभग छह-सात दिन बाद आरंभ होती है।",
+   "en": "Statements 1, 3 and 4 are correct: cleavage is a series of mitotic divisions, the morula is a solid mass of cells, and the trophoblast attaches to the endometrium and helps to form the placenta. Statement 2 is incorrect: in cleavage the cells become smaller with each division and the embryo hardly increases in overall size. Statement 5 is incorrect: the embryo implants as a blastocyst, beginning about six to seven days after fertilisation."
+  }
+ },
+ {
+  "id": "ST-70-013",
+  "q": {
+   "hi": "अंतर्रोपण और प्रारंभिक गर्भावस्था के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. सामान्य गर्भावस्था में कोरकपुटी गर्भाशय के ऊपरी भाग के अंतःस्तर में अंतर्रोपित होती है।\n2. अस्थानिक गर्भ (Ectopic pregnancy) प्रायः पूर्ण अवधि तक सुरक्षित रूप से चलता रहता है।\n3. अस्थानिक गर्भ का सबसे सामान्य स्थान अंडवाहिनी (Fallopian tube) है।\n4. अंतर्रोपण वह प्रक्रिया है जिसमें कोरकपुटी गर्भाशय के अंतःस्तर (Endometrium) में धँसकर स्थापित हो जाती है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about implantation and early pregnancy:\n1. In a normal pregnancy, the blastocyst implants in the lining of the upper part of the uterus.\n2. An ectopic pregnancy usually continues safely until full term.\n3. The fallopian tube is the most common site of ectopic pregnancy.\n4. Implantation is the process by which the blastocyst becomes embedded in the endometrium of the uterus.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 2 सही नहीं है: गर्भाशय गुहा के बाहर अंतर्रोपित भ्रूण सामान्य रूप से विकसित नहीं हो सकता और अंडवाहिनी का गर्भ नली को फाड़कर खतरनाक आंतरिक रक्तस्राव कर सकता है, इसलिए यह चिकित्सीय आपात स्थिति है। कथन 1 सही है: सामान्य स्थान गर्भाशय काय का ऊपरी भाग है। कथन 3 सही है: दस में से नौ से अधिक अस्थानिक गर्भ अंडवाहिनी में होते हैं। कथन 4 सही है: पोषकोरक गर्भाशय अंतःस्तर से जुड़कर उसमें भीतर तक बढ़ता है, जिससे कोरकपुटी अंतःस्तर में धँसकर स्थापित हो जाती है।",
+   "en": "Statement 2 is the incorrect one: an embryo implanted outside the uterine cavity cannot develop normally, and a tubal pregnancy can rupture the tube and cause dangerous internal bleeding, so it is a medical emergency. Statement 1 is correct: the usual site is the upper part of the body of the uterus. Statement 3 is correct: more than nine out of ten ectopic pregnancies are tubal. Statement 4 is correct: the trophoblast attaches to the endometrium and grows into it until the blastocyst lies embedded in the uterine lining."
+  }
+ },
+ {
+  "id": "ST-70-014",
+  "q": {
+   "hi": "गर्भधारण की संभावना के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. अंडाणु अंडोत्सर्ग के बाद लगभग एक सप्ताह तक निषेचन के योग्य बना रहता है।\n2. शुक्राणु मादा जनन पथ में कई दिनों तक जीवित रह सकते हैं।\n3. एक स्खलन में निकले करोड़ों शुक्राणुओं में से सामान्यतः केवल एक ही अंडाणु को निषेचित करता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about the chances of conception:\n1. An ovum remains capable of being fertilised for about a week after ovulation.\n2. Sperms can remain alive in the female reproductive tract for several days.\n3. Of the millions of sperms released in one ejaculation, normally only one fertilises the ovum.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 गलत है: अंडाणु अंडोत्सर्ग के बाद केवल लगभग एक दिन (करीब 12 से 24 घंटे) तक निषेचन के योग्य रहता है। कथन 2 सही है: शुक्राणु मादा जनन पथ में लगभग पाँच दिन तक जीवित रह सकते हैं, इसीलिए अंडोत्सर्ग से कुछ दिन पहले हुए संभोग से भी गर्भधारण हो सकता है। कथन 3 सही है: सामान्यतः केवल एक शुक्राणु अंडाणु में प्रवेश करके उसे निषेचित करता है।",
+   "en": "Statement 1 is incorrect: the ovum stays fertilisable only for about a day (roughly 12 to 24 hours) after ovulation. Statement 2 is correct: sperms can survive in the female tract for up to about five days, which is why intercourse a few days before ovulation can also lead to conception. Statement 3 is correct: only a single sperm normally enters and fertilises the ovum."
+  }
+ },
+ {
+  "id": "ST-70-015",
+  "q": {
+   "hi": "विदलन के दौरान युग्मनज के बार-बार विभाजन से बनी कोशिकाएँ क्या कहलाती हैं?",
+   "en": "The cells formed by the repeated division of the zygote during cleavage are called:"
+  },
+  "o": [
+   {
+    "hi": "ध्रुवीय पिंड (Polar bodies)",
+    "en": "Polar bodies"
+   },
+   {
+    "hi": "अंडजननी कोशिकाएँ (Oogonia)",
+    "en": "Oogonia"
+   },
+   {
+    "hi": "कोरकखंड (Blastomeres)",
+    "en": "Blastomeres"
+   },
+   {
+    "hi": "शुक्राणुप्रसू (Spermatids)",
+    "en": "Spermatids"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "युग्मनज के विदलन से बनी संतति कोशिकाएँ कोरकखंड कहलाती हैं। ध्रुवीय पिंड अंडजनन में अलग होने वाली छोटी कोशिकाएँ हैं, शुक्राणुप्रसू वे अगुणित कोशिकाएँ हैं जो शुक्राणु में बदलती हैं और अंडजननी कोशिकाएँ भ्रूणीय अंडाशय की जनक कोशिकाएँ हैं।",
+   "en": "The daughter cells produced as the zygote cleaves are called blastomeres. Polar bodies are the small cells cast off during oogenesis, spermatids are the haploid cells that change into sperms, and oogonia are the stem cells of the foetal ovary."
+  }
+ },
+ {
+  "id": "ST-70-016",
+  "q": {
+   "hi": "शरीर की संरचनाएँ जिन जनन स्तरों (Germ layers) से बनती हैं, उनके संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. मस्तिष्क और मेरुरज्जु बाह्य जनन स्तर (Ectoderm) से बनते हैं।\n2. कंकाल पेशियाँ और अस्थियाँ मध्य जनन स्तर (Mesoderm) से बनती हैं।\n3. आहार नाल का भीतरी आस्तर बाह्य जनन स्तर से बनता है।\n4. हृदय और रुधिर अंतः जनन स्तर (Endoderm) से बनते हैं।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about the germ layers from which body structures develop:\n1. The brain and the spinal cord develop from ectoderm.\n2. Skeletal muscles and bones develop from mesoderm.\n3. The inner lining of the alimentary canal develops from ectoderm.\n4. The heart and blood develop from endoderm.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 और 2 सही हैं: तंत्रिका तंत्र बाह्य जनन स्तर से तथा पेशियाँ और कंकाल मध्य जनन स्तर से बनते हैं। कथन 3 गलत है: आहार नाल का भीतरी आस्तर अंतः जनन स्तर से बनता है। कथन 4 गलत है: हृदय, रुधिर वाहिकाएँ और रुधिर मध्य जनन स्तर से बनते हैं।",
+   "en": "Statements 1 and 2 are correct: the nervous system arises from ectoderm, and muscles and the skeleton arise from mesoderm. Statement 3 is incorrect: the inner lining of the gut develops from endoderm. Statement 4 is incorrect: the heart, blood vessels and blood develop from mesoderm."
+  }
+ },
+ {
+  "id": "ST-70-017",
+  "q": {
+   "hi": "भ्रूणीय जनन स्तरों से बनने वाली संरचनाओं के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. त्वचा की अधिचर्म (Epidermis), बाल और नाखून बाह्य जनन स्तर से बनते हैं।\n2. यकृत और अग्न्याशय अंतः जनन स्तर से बनते हैं।\n3. वृक्क और जनद (Gonads) मध्य जनन स्तर से बनते हैं।\n4. नेत्र का लेंस मध्य जनन स्तर से बनता है।\n5. फुफ्फुसों का उपकला आस्तर बाह्य जनन स्तर से बनता है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about the derivatives of the embryonic germ layers:\n1. The epidermis of the skin, hair and nails develop from ectoderm.\n2. The liver and the pancreas develop from endoderm.\n3. The kidneys and the gonads develop from mesoderm.\n4. The lens of the eye develops from mesoderm.\n5. The epithelial lining of the lungs develops from ectoderm.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 4 और 5",
+    "en": "4 and 5 only"
+   },
+   {
+    "hi": "केवल 3 और 5",
+    "en": "3 and 5 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 4 और 5 सही नहीं हैं: नेत्र का लेंस बाह्य जनन स्तर से बनता है और श्वसन पथ तथा फुफ्फुसों का आस्तर अंतः जनन स्तर से बनता है, क्योंकि वह भ्रूणीय आहार नाल की ही एक वृद्धि है। कथन 1, 2 और 3 सही हैं: अधिचर्म और उसकी व्युत्पन्न संरचनाएँ बाह्य जनन स्तर से, यकृत और अग्न्याशय अंतः जनन स्तर से तथा वृक्क और जनद मध्य जनन स्तर से बनते हैं।",
+   "en": "Statements 4 and 5 are the incorrect ones: the lens of the eye develops from ectoderm, and the lining of the respiratory tract and lungs develops from endoderm, as an outgrowth of the embryonic gut. Statements 1, 2 and 3 are correct: the epidermis and its derivatives are ectodermal, the liver and pancreas are endodermal, and the kidneys and gonads are mesodermal."
+  }
+ },
+ {
+  "id": "ST-70-018",
+  "q": {
+   "hi": "भ्रूणीय परिवर्धन के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. विकसित हो रहे मानव को निषेचन के क्षण से ही गर्भ (Foetus) कहा जाता है।\n2. तीनों प्राथमिक जनन स्तर गैस्ट्रुलाभवन (Gastrulation) के दौरान स्थापित होते हैं।\n3. गर्भधारण के आसपास माता द्वारा पर्याप्त फ़ोलिक अम्ल लेने से शिशु में स्पाइना बाइफ़िडा जैसे तंत्रिका नाल दोषों (Neural tube defects) का जोखिम घटता है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements about embryonic development:\n1. The developing human is termed a foetus right from the moment of fertilisation.\n2. The three primary germ layers are established during gastrulation.\n3. Adequate folic acid intake by the mother around the time of conception lowers the risk of neural tube defects such as spina bifida in the baby.\nHow many of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "सभी तीन",
+    "en": "All three"
+   },
+   {
+    "hi": "कोई नहीं",
+    "en": "None"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "दो कथन सही हैं। कथन 2 सही है: गैस्ट्रुलाभवन से भ्रूण बाह्य, मध्य और अंतः जनन स्तरों वाली त्रिस्तरीय संरचना बन जाता है। कथन 3 सही है: तंत्रिका नाल गर्भावस्था में बहुत जल्दी बंद होती है और गर्भधारण से पहले तथा तुरंत बाद लिया गया फ़ोलिक अम्ल इसके बंद होने के दोषों को घटाता है। कथन 1 गलत है: निषेचन के बाद लगभग पहले आठ सप्ताह तक (अंतिम आर्तव से गिनने पर लगभग दस सप्ताह तक) विकसित हो रहे मानव को भ्रूण (Embryo) कहते हैं और उसके बाद ही गर्भ (Foetus)।",
+   "en": "Two statements are correct. Statement 2 is correct: gastrulation converts the embryo into a three-layered structure of ectoderm, mesoderm and endoderm. Statement 3 is correct: the neural tube closes very early in pregnancy, and folic acid taken before and soon after conception reduces defects of its closure. Statement 1 is incorrect: for about the first eight weeks after fertilisation (about ten weeks counted from the last menstrual period) the developing human is called an embryo, and a foetus only after that."
+  }
+ },
+ {
+  "id": "ST-70-019",
+  "q": {
+   "hi": "विकसित हो रहे शिशु पर हानिकारक प्रभावों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. अधिकांश प्रमुख अंगों की नींव पहली तिमाही में पड़ती है, इसलिए औषधियों और संक्रमणों से होने वाले जन्म दोषों का सबसे अधिक जोखिम इसी काल में होता है।\n2. 1950 के दशक के अंत और 1960 के दशक के आरंभ में गर्भवती महिलाओं द्वारा ली गई थैलिडोमाइड (Thalidomide) से उनके शिशुओं के हाथ-पैरों में गंभीर दोष हुए।\n3. प्रारंभिक गर्भावस्था में माता के एक्स-किरणों या अन्य आयनकारी विकिरण की अधिक मात्रा के संपर्क में आने से विकसित हो रहे शिशु को हानि पहुँच सकती है।\n4. एल्कोहॉल अपरा को पार नहीं कर सकता, इसलिए गर्भ पर उसका कोई प्रभाव नहीं पड़ता।\n5. गर्भावस्था में माता के धूम्रपान का संबंध शिशु के कम जन्म-भार से है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about harmful influences on the developing baby:\n1. Most major organs are laid down in the first trimester, which makes this the period of greatest risk for birth defects caused by drugs and infections.\n2. Thalidomide, taken by pregnant women in the late 1950s and early 1960s, caused severe limb defects in their babies.\n3. Exposure of the mother to large doses of X-rays or other ionising radiation in early pregnancy can harm the developing baby.\n4. Alcohol cannot cross the placenta and therefore does not affect the foetus.\n5. Tobacco smoking by the mother during pregnancy is associated with a lower birth weight of the baby.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 3, 4 और 5",
+    "en": "3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2, 3 और 5",
+    "en": "1, 2, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1, 2, 3 और 5 सही हैं: अंग निर्माण मुख्यतः पहली तिमाही में होता है; 1957 में पहली बार बेची गई और 1961-62 में वापस लिए जाने तक सुबह की मितली के लिए दी गई थैलिडोमाइड से शिशु छोटे या अनुपस्थित हाथ-पैरों के साथ जन्मे; आयनकारी विकिरण भ्रूण की तेज़ी से विभाजित हो रही कोशिकाओं को क्षति पहुँचा सकता है, इसी कारण गर्भवती महिलाओं की एक्स-रे जाँच तब तक नहीं की जाती जब तक वह अनिवार्य न हो; और धूम्रपान गर्भ की वृद्धि घटाता है। कथन 4 गलत है: एल्कोहॉल अपरा को आसानी से पार कर लेता है और भ्रूणीय एल्कोहॉल सिंड्रोम (Foetal alcohol syndrome) उत्पन्न कर सकता है।",
+   "en": "Statements 1, 2, 3 and 5 are correct: organ formation is concentrated in the first trimester; thalidomide, first sold in 1957 and prescribed for morning sickness until it was withdrawn in 1961-62, led to babies born with shortened or missing limbs; ionising radiation can damage the rapidly dividing cells of the embryo, which is why X-ray examinations of pregnant women are avoided unless they are essential; and smoking reduces foetal growth. Statement 4 is incorrect: alcohol crosses the placenta freely and can cause foetal alcohol syndrome."
+  }
+ },
+ {
+  "id": "ST-70-020",
+  "q": {
+   "hi": "गर्भ की वे पहली हलचलें जिन्हें माता अनुभव करती है ('क्विकनिंग'), सामान्यतः गर्भावस्था के किस माह में महसूस होती हैं?",
+   "en": "The first movements of the foetus felt by the mother ('quickening') are usually noticed during which month of pregnancy?"
+  },
+  "o": [
+   {
+    "hi": "पहले माह में",
+    "en": "First month"
+   },
+   {
+    "hi": "पाँचवें माह में",
+    "en": "Fifth month"
+   },
+   {
+    "hi": "आठवें माह में",
+    "en": "Eighth month"
+   },
+   {
+    "hi": "दूसरे माह में",
+    "en": "Second month"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "गर्भ इससे पहले ही हिलने लगता है, परंतु उसकी हलचलें इतनी प्रबल कि माता उन्हें महसूस कर सके, सामान्यतः पाँचवें माह में होती हैं: पहली गर्भावस्था में लगभग 18 से 20 सप्ताह पर और बाद की गर्भावस्थाओं में कभी-कभी कुछ पहले, लगभग 16 सप्ताह से। पहले दो माह में भ्रूण इतना छोटा होता है कि उसकी गति महसूस नहीं हो सकती, और आठवें माह तक हलचलें बहुत पहले से स्थापित हो चुकी होती हैं।",
+   "en": "The foetus begins to move earlier, but the movements become strong enough for the mother to feel them usually during the fifth month: at about 18 to 20 weeks in a first pregnancy, and sometimes a little earlier, from about 16 weeks, in later pregnancies. In the first two months the embryo is far too small for its movements to be felt, and by the eighth month movements have long been established."
+  }
+ },
+ {
+  "id": "ST-70-021",
+  "q": {
+   "hi": "मानव अपरा (Placenta) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. यह गर्भ के जरायु अंकुरों (Chorionic villi) और माता के गर्भाशयी ऊतक से मिलकर बनती है।\n2. यह एक अस्थायी, चकती (डिस्क) के आकार का अंग है, जिसका भार पूर्ण अवधि पर लगभग आधा किलोग्राम होता है।\n3. इसे गर्भ से जोड़ने वाली नाभि रज्जु (Umbilical cord) में सामान्यतः दो धमनियाँ और एक शिरा होती है।\n4. शिशु के जन्म के थोड़ी देर बाद यह गर्भाशय से बाहर निकल जाती है।\n5. माता के रक्त में hCG का स्तर गर्भावस्था के अंतिम माह में सबसे अधिक होता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about the human placenta:\n1. It is formed jointly by the chorionic villi of the foetus and the uterine tissue of the mother.\n2. It is a temporary, disc-shaped organ that weighs roughly half a kilogram at full term.\n3. The umbilical cord, which connects it to the foetus, normally contains two arteries and one vein.\n4. It is expelled from the uterus soon after the birth of the baby.\n5. The level of hCG in the mother's blood is highest in the last month of pregnancy.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 5",
+    "en": "1, 2 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 3, 4 और 5",
+    "en": "1, 3, 4 and 5 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 से 4 सही हैं: अपरा में गर्भ का भाग और माता का भाग दोनों होते हैं; यह केवल गर्भावस्था के दौरान बनती है और पूर्ण अवधि पर लगभग 500 ग्राम भार की चपटी चकती जैसी होती है; नाभि रज्जु में सामान्यतः दो नाभि धमनियाँ, जो गर्भ से अपरा की ओर रक्त ले जाती हैं, और एक नाभि शिरा होती है, जो ऑक्सीजन-युक्त रक्त वापस लाती है; और अपरा शिशु के बाद 'आँवल' (Afterbirth) के रूप में बाहर आती है। कथन 5 गलत है: hCG प्रारंभिक गर्भावस्था में तेज़ी से बढ़ता है, लगभग 8 से 11 सप्ताह पर शिखर पर पहुँचता है और फिर शेष गर्भावस्था में कम स्तर पर आ जाता है।",
+   "en": "Statements 1 to 4 are correct: the placenta has a foetal part and a maternal part; it is formed only during pregnancy and, at full term, is a flat disc weighing about 500 g; the umbilical cord normally carries two umbilical arteries, which take blood from the foetus to the placenta, and one umbilical vein, which brings oxygen-rich blood back; and the placenta is delivered after the baby as the 'afterbirth'. Statement 5 is incorrect: hCG rises rapidly in early pregnancy, peaks at roughly 8 to 11 weeks and then falls to a lower level for the rest of pregnancy."
+  }
+ },
+ {
+  "id": "ST-70-022",
+  "q": {
+   "hi": "उल्ब (Amnion) और उल्ब द्रव (Amniotic fluid) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. उल्ब द्रव गर्भ के लिए ऑक्सीजन का मुख्य स्रोत है।\n2. उल्ब सबसे भीतरी झिल्ली है, जो गर्भ को सीधे घेरे रहती है।\n3. उल्ब द्रव गर्भ को यांत्रिक आघातों से बचाता है और उसे स्वतंत्र रूप से हिलने-डुलने देता है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about the amnion and amniotic fluid:\n1. The amniotic fluid is the main source of oxygen for the foetus.\n2. The amnion is the innermost membrane, which directly encloses the foetus.\n3. The amniotic fluid cushions the foetus against mechanical shocks and allows it to move freely.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 सही नहीं है: गर्भ को ऑक्सीजन उल्ब द्रव से नहीं, बल्कि अपरा और नाभि रज्जु के माध्यम से माता के रक्त से मिलती है। कथन 2 सही है: उल्ब गर्भ के ठीक चारों ओर द्रव से भरी थैली बनाती है। कथन 3 सही है: यह द्रव आघात-अवशोषक का कार्य करता है, तापमान स्थिर रखता है और गति के लिए स्थान देता है।",
+   "en": "Statement 1 is the incorrect one: the foetus obtains its oxygen from the mother's blood through the placenta and the umbilical cord, not from the amniotic fluid. Statement 2 is correct: the amnion forms a fluid-filled sac immediately around the foetus. Statement 3 is correct: the fluid acts as a shock absorber, keeps the temperature steady and gives room for movement."
+  }
+ },
+ {
+  "id": "ST-70-023",
+  "q": {
+   "hi": "गर्भावधि और जन्म-भार से संबंधित शब्दावली के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. गर्भावस्था को परंपरागत रूप से लगभग तीन-तीन माह की तीन तिमाहियों में बाँटा जाता है।\n2. गर्भावस्था के 37 सप्ताह पूरे होने से पहले हुआ जन्म समयपूर्व (Preterm) कहलाता है।\n3. जन्म के समय 2,500 ग्राम से कम भार वाला शिशु 'कम जन्म-भार' (Low birth weight) की श्रेणी में आता है।\n4. 42 पूरे सप्ताह या उससे अधिक चलने वाली गर्भावस्था कालातीत (Post-term) कहलाती है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements about terms used for the duration of pregnancy and for birth weight:\n1. Pregnancy is conventionally divided into three trimesters of about three months each.\n2. A birth that takes place before 37 completed weeks of pregnancy is termed preterm.\n3. A baby weighing less than 2,500 g at birth is classified as low birth weight.\n4. A pregnancy that lasts 42 completed weeks or more is termed post-term.\nHow many of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "सभी चार",
+    "en": "All four"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "चारों कथन सही हैं। गर्भावस्था का वर्णन तीन तिमाहियों में किया जाता है। विश्व स्वास्थ्य संगठन की लंबे समय से चली आ रही परिभाषाओं के अनुसार, जो उसके अंतरराष्ट्रीय रोग वर्गीकरण (ICD) में दी गई हैं, 37 सप्ताह पूरे होने से पहले का जन्म समयपूर्व जन्म है, 2,500 ग्राम से कम जन्म-भार, गर्भावधि कुछ भी हो, कम जन्म-भार है, और 42 पूरे सप्ताह (294 दिन) या उससे अधिक चलने वाली गर्भावस्था कालातीत कहलाती है।",
+   "en": "All four statements are correct. Pregnancy is described in three trimesters. By the World Health Organization's long-standing definitions, carried in its International Classification of Diseases, preterm birth is birth before 37 completed weeks, low birth weight is a birth weight below 2,500 g whatever the length of pregnancy, and a pregnancy lasting 42 completed weeks (294 days) or more is post-term."
+  }
+ },
+ {
+  "id": "ST-70-024",
+  "q": {
+   "hi": "गर्भावस्था में माता के शरीर में होने वाले परिवर्तनों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. प्रारंभिक महीनों में मितली और उल्टी ('मॉर्निंग सिकनेस') सामान्य हैं।\n2. गर्भावस्था बढ़ने के साथ माता के रक्त का आयतन काफ़ी घट जाता है।\n3. माता की लौह और फ़ोलिक अम्ल की आवश्यकता बढ़ जाती है।\n4. प्री-एक्लेम्पसिया (Pre-eclampsia) गर्भावस्था के उत्तरार्ध में असामान्य रूप से निम्न रक्तचाप वाली अवस्था है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about changes in the mother's body during pregnancy:\n1. Nausea and vomiting ('morning sickness') are common in the early months.\n2. The mother's blood volume decreases markedly as pregnancy advances.\n3. The mother's requirement of iron and folic acid increases.\n4. Pre-eclampsia is a condition marked by abnormally low blood pressure in the second half of pregnancy.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 2 और 4 सही नहीं हैं: अपरा को रक्त पहुँचाने के लिए माता के रक्त का आयतन काफ़ी, लगभग 30 से 50 प्रतिशत, बढ़ जाता है; और प्री-एक्लेम्पसिया में लगभग 20 सप्ताह के बाद रक्तचाप उच्च हो जाता है, प्रायः मूत्र में प्रोटीन या अंगों की क्षति के अन्य लक्षणों के साथ। कथन 1 और 3 सही हैं: प्रारंभिक गर्भावस्था में मॉर्निंग सिकनेस सामान्य है तथा बढ़े हुए रक्त आयतन और बढ़ते गर्भ के लिए अतिरिक्त लौह और फ़ोलिक अम्ल चाहिए।",
+   "en": "Statements 2 and 4 are the incorrect ones: the mother's blood volume increases substantially, by roughly 30 to 50 per cent, to supply the placenta; and pre-eclampsia is marked by high blood pressure arising after about 20 weeks, usually with protein in the urine or other signs of organ damage. Statements 1 and 3 are correct: morning sickness is common in early pregnancy, and extra iron and folic acid are needed for the expanded blood volume and the growing foetus."
+  }
+ },
+ {
+  "id": "ST-70-025",
+  "q": {
+   "hi": "एक गर्भवती महिला का अंतिम आर्तव 1 जनवरी को आरंभ हुआ था। उस दिन से गिनी जाने वाली 40 सप्ताह की सामान्य अवधि के अनुसार उसके प्रसव की अपेक्षित तिथि किसके सबसे निकट होगी?",
+   "en": "A pregnant woman's last menstrual period began on 1 January. Taking the usual duration of 40 weeks counted from that day, her expected date of delivery falls closest to:"
+  },
+  "o": [
+   {
+    "hi": "1 दिसंबर",
+    "en": "1 December"
+   },
+   {
+    "hi": "1 सितंबर",
+    "en": "1 September"
+   },
+   {
+    "hi": "8 अक्टूबर",
+    "en": "8 October"
+   },
+   {
+    "hi": "15 नवंबर",
+    "en": "15 November"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "चिकित्सकीय रूप से गर्भावधि अंतिम आर्तव के पहले दिन से लगभग 280 दिन (40 सप्ताह) मानी जाती है, जो निषेचन से लगभग 38 सप्ताह के बराबर है। 1 जनवरी से 280 दिन गिनने पर अक्टूबर के दूसरे सप्ताह की तिथि, लगभग 8 अक्टूबर (अधिवर्ष में 7 अक्टूबर), आती है। यही परिणाम सात दिन जोड़कर तीन माह पीछे गिनने (और अगला वर्ष लेने) के प्रचलित नियम से भी मिलता है।",
+   "en": "Clinically, pregnancy is reckoned as about 280 days (40 weeks) from the first day of the last menstrual period, which is roughly 38 weeks from fertilisation. Counting 280 days from 1 January gives a date in the second week of October, about 8 October (7 October in a leap year). The same result is obtained by the usual rule of adding seven days and counting back three months (into the following year)."
+  }
+ },
+ {
+  "id": "ST-70-026",
+  "q": {
+   "hi": "प्रसव (Parturition) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. प्रसव को तीन चरणों में बाँटा जाता है: गर्भाशय ग्रीवा का फैलना, शिशु का जन्म और अपरा का बाहर निकलना।\n2. गर्भाशय ग्रीवा के खिंचाव से ऑक्सीटोसिन का स्राव और बढ़ता है तथा संकुचन और प्रबल होते हैं, जो धनात्मक पुनर्भरण (Positive feedback) का उदाहरण है।\n3. प्रसव के समय गर्भाशय पर कार्य करने वाला ऑक्सीटोसिन पीयूष ग्रंथि की अग्र पालि से निकलता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about parturition (childbirth):\n1. Labour is described in three stages: dilation of the cervix, delivery of the baby and expulsion of the placenta.\n2. Stretching of the cervix leads to more oxytocin release and stronger contractions, which is an example of positive feedback.\n3. The oxytocin that acts on the uterus during labour is released from the anterior lobe of the pituitary gland.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: प्रसव के तीन चरण ग्रीवा का फैलना, शिशु का बाहर आना और अपरा का निकलना हैं। कथन 2 सही है: प्रत्येक संकुचन शिशु को ग्रीवा की ओर धकेलता है, जिससे और अधिक ऑक्सीटोसिन निकलता है और यह क्रम शिशु के जन्म तक चलता है। कथन 3 गलत है: ऑक्सीटोसिन हाइपोथैलेमस में बनता है और पीयूष ग्रंथि की पश्च पालि से निकलता है।",
+   "en": "Statement 1 is correct: the three stages of labour are dilation, expulsion of the baby and delivery of the placenta. Statement 2 is correct: each contraction pushes the baby against the cervix, which triggers still more oxytocin until the baby is born. Statement 3 is incorrect: oxytocin is made in the hypothalamus and released from the posterior lobe of the pituitary."
+  }
+ },
+ {
+  "id": "ST-70-027",
+  "q": {
+   "hi": "दुग्धस्रवण (Lactation) के नियंत्रण के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. गर्भावस्था में एस्ट्रोजन और प्रोजेस्टेरोन के ऊँचे स्तर स्तनों के विकास को बढ़ाते हैं, परंतु दुग्ध के स्राव को रोके रखते हैं।\n2. अपरा के निकल जाने के बाद इन हार्मोनों में आई गिरावट से दुग्ध स्राव आरंभ हो पाता है।\n3. शिशु द्वारा बार-बार स्तनपान करने से माता में दुग्ध का निर्माण घट जाता है।\n4. बार-बार और केवल स्तनपान कराने से प्रसव के बाद अंडोत्सर्ग जल्दी लौट आता है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about the control of lactation:\n1. During pregnancy, high levels of oestrogen and progesterone promote the development of the breasts but hold back the secretion of milk.\n2. The fall of these hormones after the placenta is delivered allows milk secretion to begin.\n3. Frequent suckling by the infant reduces the mother's production of milk.\n4. Frequent, exclusive breastfeeding tends to hasten the return of ovulation after childbirth.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 3 और 4 सही नहीं हैं: स्तनपान ही वह उद्दीपन है जो दुग्ध निर्माण को बनाए रखता और बढ़ाता है, तथा बार-बार और केवल स्तनपान कराने से अंडोत्सर्ग और आर्तव का लौटना जल्दी नहीं, बल्कि देर से होता है (दुग्धस्रवण अनार्तव)। कथन 1 और 2 सही हैं: अपरा के स्टेरॉइड हार्मोन स्तनों को तैयार करते हैं पर दुग्ध स्राव को रोकते हैं, और प्रसव के समय उनके हटने से दुग्धस्रवण आरंभ होता है।",
+   "en": "Statements 3 and 4 are the incorrect ones: suckling is the stimulus that maintains and increases milk production, and frequent exclusive breastfeeding delays, rather than hastens, the return of ovulation and menstruation (lactational amenorrhoea). Statements 1 and 2 are correct: placental steroids prepare the breasts but block milk secretion, and their withdrawal at delivery lets lactation start."
+  }
+ },
+ {
+  "id": "ST-70-028",
+  "q": {
+   "hi": "खीस (Colostrum) और मानव दुग्ध के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. खीस प्रसव के बाद पहले कुछ दिनों में स्रावित होने वाला गाढ़ा, पीलापन लिए दुग्ध है।\n2. खीस का हल्का रेचक प्रभाव होता है, जो नवजात को पहला मल (Meconium) त्यागने में सहायता करता है।\n3. परिपक्व दुग्ध की तुलना में खीस में प्रोटीन अधिक, परंतु वसा और लैक्टोज़ कम होते हैं।\n4. मानव दुग्ध में गाय के दूध से अधिक प्रोटीन होता है।\n5. खीस को फेंक देना चाहिए, क्योंकि वह नवजात के लिए अनुपयुक्त है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about colostrum and human milk:\n1. Colostrum is the thick, yellowish milk secreted during the first few days after childbirth.\n2. Colostrum has a mild laxative effect that helps the newborn to pass its first stool (meconium).\n3. Compared with mature milk, colostrum has more protein but less fat and lactose.\n4. Human milk contains more protein than cow's milk.\n5. Colostrum should be discarded because it is unsuitable for the newborn.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 5",
+    "en": "2, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1, 2 और 3 सही हैं: खीस पहला दुग्ध है, यह मेकोनियम निकालने में सहायक है और इसमें परिपक्व दुग्ध की तुलना में प्रोटीन अधिक तथा वसा और लैक्टोज़ कम होते हैं। कथन 4 गलत है: गाय के दूध में परिपक्व मानव दुग्ध से लगभग तीन गुना प्रोटीन होता है (प्रति 100 मिली लगभग 3.3 ग्राम बनाम लगभग 1 ग्राम), जबकि मानव दुग्ध में लैक्टोज़ अधिक होता है। कथन 5 गलत है: खीस नवजात का आदर्श पहला आहार है और उसे अवश्य पिलाना चाहिए।",
+   "en": "Statements 1, 2 and 3 are correct: colostrum is the first milk, it helps to clear meconium, and it is richer in protein and poorer in fat and lactose than mature milk. Statement 4 is incorrect: cow's milk has roughly three times as much protein as mature human milk (about 3.3 g against about 1 g per 100 ml), while human milk has more lactose. Statement 5 is incorrect: colostrum is the ideal first food and should be given to the baby."
+  }
+ },
+ {
+  "id": "ST-70-029",
+  "q": {
+   "hi": "विश्व स्वास्थ्य संगठन द्वारा अनुशंसित शिशु आहार के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. शिशु को जीवन के पहले छह माह तक केवल स्तनपान कराना चाहिए।\n2. छह माह से कम आयु के केवल स्तनपान करने वाले शिशु को गर्म मौसम में सादा पानी भी देना आवश्यक है।\n3. पूरक आहार के साथ स्तनपान दो वर्ष की आयु तक या उसके बाद भी जारी रखना चाहिए।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about infant feeding as recommended by the World Health Organization:\n1. Infants should be exclusively breastfed for the first six months of life.\n2. An exclusively breastfed infant below six months must also be given plain water in hot weather.\n3. Breastfeeding should continue, along with complementary foods, up to two years of age or beyond.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 और 3 सही हैं: विश्व स्वास्थ्य संगठन की 2001 में अपनाई गई और उसके बाद दोहराई गई अनुशंसा के अनुसार छह माह तक केवल स्तनपान की सलाह दी जाती है, उसके बाद पूरक आहार जोड़ा जाता है और स्तनपान दो वर्ष या उससे आगे तक जारी रहता है। कथन 2 गलत है: माता के दूध का अधिकांश भाग जल होता है और वह गर्म जलवायु में भी शिशु की तरल आवश्यकता पूरी करता है, इसलिए पहले छह माह में अतिरिक्त पानी की आवश्यकता नहीं होती।",
+   "en": "Statements 1 and 3 are correct: under the World Health Organization's recommendation, adopted in 2001 and reaffirmed since, exclusive breastfeeding is advised for six months, after which complementary foods are added while breastfeeding continues to two years or beyond. Statement 2 is incorrect: breast milk is mostly water and meets the infant's fluid needs even in hot climates, so no additional water is required in the first six months."
+  }
+ },
+ {
+  "id": "ST-70-030",
+  "q": {
+   "hi": "खीस (Colostrum) नवजात को संक्रमणों से बचाने में मुख्यतः इसलिए सहायक है क्योंकि इसमें किस वर्ग की प्रतिरक्षियाँ (Antibodies) प्रचुर मात्रा में होती हैं?",
+   "en": "Colostrum helps to protect the newborn against infections chiefly because it is rich in antibodies of which class?"
+  },
+  "o": [
+   {
+    "hi": "IgG",
+    "en": "IgG"
+   },
+   {
+    "hi": "IgA",
+    "en": "IgA"
+   },
+   {
+    "hi": "IgE",
+    "en": "IgE"
+   },
+   {
+    "hi": "IgD",
+    "en": "IgD"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "खीस और माता के दूध की मुख्य प्रतिरक्षी स्रावी IgA है, जो शिशु की आँत के आस्तर पर परत बनाकर उसे रोगाणुओं से बचाती है। IgG वह प्रतिरक्षी है जो जन्म से पहले अपरा को पार करके गर्भ तक पहुँचती है, IgE का संबंध एलर्जी अभिक्रियाओं से है और IgD मुख्यतः B लसीकाणुओं की सतह पर पाई जाती है।",
+   "en": "The main antibody of colostrum and breast milk is secretory IgA, which coats the lining of the infant's gut and guards it against germs. IgG is the antibody that reaches the foetus across the placenta before birth, IgE is concerned with allergic reactions, and IgD is found mainly on the surface of B lymphocytes."
+  }
+ },
+ {
+  "id": "ST-70-031",
+  "q": {
+   "hi": "यौवनारंभ (Puberty) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. लड़कियों में रजोदर्शन (Menarche) प्रायः यौवनारंभ का पहला दिखाई देने वाला लक्षण होता है।\n2. लड़कों में वृषणों का बड़ा होना प्रायः यौवनारंभ का पहला लक्षण होता है।\n3. औसतन लड़कियों में यौवनारंभ लड़कों से पहले होता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about puberty:\n1. In girls, menarche is usually the first visible sign of puberty.\n2. In boys, enlargement of the testes is usually the first sign of puberty.\n3. On average, girls enter puberty earlier than boys.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 गलत है: लड़कियों में पहला दिखाई देने वाला लक्षण प्रायः स्तनों का विकास है और रजोदर्शन सामान्यतः उसके लगभग दो वर्ष बाद होता है (यह अंतराल लगभग डेढ़ से तीन वर्ष तक हो सकता है)। कथन 2 सही है: लड़कों में पहले वृषण बढ़ते हैं, उसके बाद जघन रोम, शिश्न की वृद्धि और फिर आवाज़ का भारी होना आता है। कथन 3 सही है: लड़कियों में यौवनारंभ औसतन लड़कों से एक-दो वर्ष पहले होता है।",
+   "en": "Statement 1 is incorrect: in girls the first visible sign is usually the development of the breasts, and menarche typically follows about two years later (the interval varies from roughly one and a half to three years). Statement 2 is correct: in boys, growth of the testes comes first, followed by pubic hair, growth of the penis and, later, the deepening of the voice. Statement 3 is correct: puberty begins, on average, a year or two earlier in girls than in boys."
+  }
+ },
+ {
+  "id": "ST-70-032",
+  "q": {
+   "hi": "किशोरावस्था के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. रजोदर्शन के बाद लड़कियों की लौह की आवश्यकता बढ़ जाती है, क्योंकि आर्तव में नियमित रूप से रक्त की हानि होती है।\n2. विश्व स्वास्थ्य संगठन किशोरावस्था को 13 से 25 वर्ष का आयु वर्ग मानता है।\n3. लड़कों में यौवनारंभ पर आवाज़ इसलिए भारी हो जाती है क्योंकि स्वरयंत्र (Larynx) बड़ा हो जाता है और स्वर रज्जु लंबे तथा मोटे हो जाते हैं।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about adolescence:\n1. The iron requirement of girls rises after menarche because blood is lost regularly in menstruation.\n2. The World Health Organization defines adolescence as the age group of 13 to 25 years.\n3. In boys, the voice deepens at puberty because the larynx enlarges and the vocal cords become longer and thicker.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 2 सही नहीं है: विश्व स्वास्थ्य संगठन 10 से 19 वर्ष की आयु के व्यक्तियों को किशोर मानता है। कथन 1 सही है: आर्तव के रक्त के साथ होने वाली लौह की हानि और वृद्धि की आवश्यकता मिलकर किशोरियों की लौह की आवश्यकता बढ़ा देती हैं, इसीलिए उनमें रक्ताल्पता की आशंका अधिक रहती है। कथन 3 सही है: टेस्टोस्टेरोन के प्रभाव से स्वरयंत्र बढ़ता है (जिससे 'कंठमणि' उभरती है) और लंबे, मोटे स्वर रज्जु धीमी गति से कंपन करते हैं, जिससे स्वर का तारत्व घट जाता है।",
+   "en": "Statement 2 is the incorrect one: the World Health Organization defines adolescents as persons aged 10 to 19 years. Statement 1 is correct: iron lost with menstrual blood, added to the needs of growth, raises the iron requirement of adolescent girls, which is why they are prone to anaemia. Statement 3 is correct: under the influence of testosterone the larynx grows (forming the 'Adam's apple') and the longer, thicker vocal cords vibrate more slowly, giving a lower pitch."
+  }
+ },
+ {
+  "id": "ST-70-033",
+  "q": {
+   "hi": "रजोनिवृत्ति (Menopause) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. प्राकृतिक रजोनिवृत्ति की पुष्टि लगातार बारह माह तक आर्तव न होने पर की जाती है।\n2. यह अंडाशयों में क्रियाशील पुटकों के समाप्त हो जाने के कारण होती है।\n3. प्राकृतिक रजोनिवृत्ति प्रायः 30 से 35 वर्ष की आयु के बीच होती है।\n4. दोनों अंडाशयों को शल्यक्रिया द्वारा निकाल देने पर रजोनिवृत्ति अचानक आ जाती है।\n5. पुरुषों में लगभग उसी आयु पर शुक्राणु निर्माण अचानक बंद हो जाता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about menopause:\n1. Natural menopause is confirmed after twelve consecutive months without menstruation.\n2. It results from the exhaustion of functional follicles in the ovaries.\n3. Natural menopause most commonly occurs between 30 and 35 years of age.\n4. Surgical removal of both ovaries brings on menopause abruptly.\n5. In men, sperm production stops abruptly at a comparable age.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 5",
+    "en": "2, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 4 और 5",
+    "en": "1, 4 and 5 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1, 2 और 4 सही हैं: प्राकृतिक रजोनिवृत्ति का निदान लगातार बारह माह तक आर्तव न होने के बाद पीछे मुड़कर किया जाता है, यह अंडाशयी पुटकों के समाप्त होने से होती है और दोनों अंडाशय निकाल देने पर अंडाशयी हार्मोनों का बनना तुरंत बंद हो जाता है (शल्यजन्य रजोनिवृत्ति)। कथन 3 गलत है: अधिकांश महिलाओं में प्राकृतिक रजोनिवृत्ति लगभग 45 से 55 वर्ष की आयु के बीच होती है; 40 वर्ष से पहले की रजोनिवृत्ति समयपूर्व मानी जाती है। कथन 5 गलत है: पुरुषों में टेस्टोस्टेरोन केवल धीरे-धीरे घटता है और शुक्राणु निर्माण वृद्धावस्था तक चलता रहता है।",
+   "en": "Statements 1, 2 and 4 are correct: natural menopause is diagnosed in retrospect after twelve consecutive months without periods, it follows the depletion of ovarian follicles, and removing both ovaries ends ovarian hormone production at once (surgical menopause). Statement 3 is incorrect: most women reach natural menopause between about 45 and 55 years of age; menopause before 40 is regarded as premature. Statement 5 is incorrect: in men, testosterone declines only gradually and sperm production continues into old age."
+  }
+ },
+ {
+  "id": "ST-70-034",
+  "q": {
+   "hi": "रजोनिवृत्ति के कष्टदायक लक्षणों, जैसे अचानक गर्मी लगना (Hot flushes), के लिए कभी-कभी दी जाने वाली हार्मोन प्रतिस्थापन चिकित्सा (HRT) में मुख्यतः कौन-सा हार्मोन दिया जाता है?",
+   "en": "Hormone replacement therapy, sometimes prescribed for troublesome symptoms of menopause such as hot flushes, mainly supplies which hormone?"
+  },
+  "o": [
+   {
+    "hi": "थायरॉक्सिन",
+    "en": "Thyroxine"
+   },
+   {
+    "hi": "प्रोलैक्टिन",
+    "en": "Prolactin"
+   },
+   {
+    "hi": "पुटक-उद्दीपक हार्मोन (FSH)",
+    "en": "Follicle-stimulating hormone"
+   },
+   {
+    "hi": "एस्ट्रोजन",
+    "en": "Oestrogen"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "रजोनिवृत्ति के लक्षण मुख्यतः अंडाशयों के निष्क्रिय होने पर एस्ट्रोजन की कमी से होते हैं, इसलिए प्रतिस्थापन चिकित्सा में एस्ट्रोजन दिया जाता है, जिन महिलाओं में गर्भाशय मौजूद है उनमें प्रायः प्रोजेस्टोजन के साथ। FSH देने से लाभ नहीं होगा, क्योंकि अंडाशय अब उस पर अनुक्रिया नहीं करते, और प्रोलैक्टिन तथा थायरॉक्सिन का इन लक्षणों से संबंध नहीं है।",
+   "en": "The symptoms of menopause arise mainly from the fall in oestrogen once the ovaries stop functioning, so replacement therapy supplies oestrogen, usually combined with a progestogen in women who still have a uterus. Giving FSH would not help, because the ovaries no longer respond to it, and prolactin and thyroxine are not involved in these symptoms."
+  }
+ },
+ {
+  "id": "ST-70-035",
+  "q": {
+   "hi": "अंतःगर्भाशयी युक्तियों (IUDs) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. प्रोजेस्टासर्ट और LNG-20 ताँबा मोचक IUD हैं।\n2. कॉपर-टी से निकलने वाले ताँबे के आयन शुक्राणुओं की गतिशीलता और निषेचन क्षमता घटा देते हैं।\n3. लिप्पेस लूप एक औषधिरहित (Non-medicated) IUD है।\n4. IUD प्रशिक्षित स्वास्थ्यकर्मियों द्वारा गर्भाशय के भीतर लगाई जाती हैं।\n5. IUD उपयोगकर्ता को यौन संचारित संक्रमणों से बचाती है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about intra-uterine devices (IUDs):\n1. Progestasert and LNG-20 are copper-releasing IUDs.\n2. The copper ions released by a copper-T reduce the motility and fertilising capacity of sperms.\n3. The Lippes loop is a non-medicated IUD.\n4. IUDs are placed inside the uterus by trained health personnel.\n5. An IUD protects the user against sexually transmitted infections.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 2, 4 और 5",
+    "en": "1, 2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 3, 4 और 5",
+    "en": "3, 4 and 5 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 2, 3 और 4 सही हैं: ताँबे के आयन शुक्राणुओं के विरुद्ध कार्य करते हैं, लिप्पेस लूप में कोई औषधि या धातु नहीं होती और IUD को प्रशिक्षित व्यक्ति द्वारा गर्भाशय में लगाया जाता है। कथन 1 गलत है: प्रोजेस्टासर्ट और LNG-20 हार्मोन मोचक IUD हैं; ताँबा मोचक IUD में CuT, Cu7 और मल्टीलोड 375 आते हैं। कथन 5 गलत है: IUD संक्रमणों से कोई सुरक्षा नहीं देती।",
+   "en": "Statements 2, 3 and 4 are correct: copper ions act against sperms, the Lippes loop carries no drug or metal, and an IUD has to be inserted into the uterus by a trained person. Statement 1 is incorrect: Progestasert and LNG-20 are hormone-releasing IUDs; copper-releasing ones include CuT, Cu7 and Multiload 375. Statement 5 is incorrect: an IUD gives no protection against infections."
+  }
+ },
+ {
+  "id": "ST-70-036",
+  "q": {
+   "hi": "गर्भनिरोधक गोलियों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. प्रचलित पद्धति में संयुक्त गोली प्रत्येक आर्तव चक्र के केवल सात दिन ली जाती है।\n2. केवल-प्रोजेस्टोजन गोलियों ('मिनी-पिल') में एस्ट्रोजन नहीं होता और इन्हें स्तनपान कराने वाली माताओं के लिए उपयुक्त माना जाता है।\n3. संयुक्त गोलियाँ मुख्यतः अंडोत्सर्ग को रोककर गर्भधारण नहीं होने देतीं।\n4. आपातकालीन गर्भनिरोधक गोलियाँ पहले से अंतर्रोपित हो चुके गर्भ को समाप्त करके कार्य करती हैं।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about contraceptive pills:\n1. In the conventional regimen, a combined pill is taken on only seven days of each menstrual cycle.\n2. Progestogen-only pills ('mini-pills') contain no oestrogen and are considered suitable for breastfeeding mothers.\n3. Combined pills prevent pregnancy mainly by inhibiting ovulation.\n4. Emergency contraceptive pills act by terminating a pregnancy that has already implanted.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 और 4 सही नहीं हैं: प्रचलित पद्धति में संयुक्त गोली 21 दिन तक प्रतिदिन ली जाती है, जिसके बाद सात दिन का अंतराल रहता है और उसी में रक्तस्राव होता है; और आपातकालीन गोलियाँ, जिन्हें असुरक्षित संभोग के बाद यथाशीघ्र लेना चाहिए (लेवोनॉरजेस्ट्रेल गोलियाँ 72 घंटे के भीतर लेने के लिए निर्दिष्ट हैं, यद्यपि विश्व स्वास्थ्य संगठन का मार्गदर्शन घटती प्रभाविता के साथ 120 घंटे तक की अनुमति देता है), मुख्यतः अंडोत्सर्ग को टालकर या रोककर कार्य करती हैं तथा स्थापित गर्भ को समाप्त नहीं कर सकतीं। कथन 2 और 3 सही हैं: एस्ट्रोजन माता के दूध की मात्रा घटा सकता है, इसलिए स्तनपान की अवधि में संयुक्त गोलियों के स्थान पर केवल प्रोजेस्टोजन वाली गोलियों को वरीयता दी जाती है; और संयुक्त गोलियों के हार्मोन FSH और LH को दबाते हैं, जिससे अंडाणु मुक्त नहीं होता।",
+   "en": "Statements 1 and 4 are the incorrect ones: in the conventional regimen a combined pill is taken daily for 21 days, followed by a gap of seven days during which bleeding occurs; and emergency pills, which should be taken as early as possible after unprotected intercourse (levonorgestrel pills are labelled for use within 72 hours, though World Health Organization guidance allows up to 120 hours with falling effectiveness), work mainly by delaying or preventing ovulation and cannot end an established pregnancy. Statements 2 and 3 are correct: oestrogen can reduce the supply of breast milk, so pills that contain only a progestogen are preferred to combined pills during breastfeeding; and the hormones of combined pills suppress FSH and LH, so no ovum is released."
+  }
+ },
+ {
+  "id": "ST-70-037",
+  "q": {
+   "hi": "गर्भनिरोध की शल्य विधियों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. पुरुष नसबंदी (Vasectomy) में प्रत्येक शुक्रवाहक (Vas deferens) का एक छोटा भाग निकाल दिया जाता है या बाँध दिया जाता है।\n2. पुरुष नसबंदी के बाद वृषण टेस्टोस्टेरोन नहीं बना पाते।\n3. महिला नसबंदी (Tubectomy) के बाद महिला के आर्तव चक्र स्थायी रूप से बंद हो जाते हैं।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about surgical methods of contraception:\n1. In vasectomy, a small part of each vas deferens is removed or tied.\n2. After vasectomy, the testes can no longer produce testosterone.\n3. After tubectomy, a woman's menstrual cycles stop permanently.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "केवल कथन 1 सही है: पुरुष नसबंदी शुक्रवाहकों को अवरुद्ध कर देती है, जिससे शुक्राणु वीर्य तक नहीं पहुँच पाते। कथन 2 गलत है: वृषणों को छुआ नहीं जाता और वे रक्त में टेस्टोस्टेरोन स्रावित करते रहते हैं। कथन 3 गलत है: महिला नसबंदी केवल अंडवाहिनियों को अवरुद्ध करती है; अंडाशय कार्य करते रहते हैं, इसलिए अंडोत्सर्ग और आर्तव चक्र पहले की तरह चलते रहते हैं।",
+   "en": "Only statement 1 is correct: vasectomy blocks the vas deferens so that sperms cannot reach the semen. Statement 2 is incorrect: the testes are untouched and continue to secrete testosterone into the blood. Statement 3 is incorrect: tubectomy only blocks the fallopian tubes; the ovaries keep working, so ovulation and menstrual cycles continue as before."
+  }
+ },
+ {
+  "id": "ST-70-038",
+  "q": {
+   "hi": "गर्भनिरोधक विधियों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. कंडोम यौन संचारित संक्रमणों के फैलने का जोखिम भी घटाते हैं।\n2. इंजेक्शन द्वारा दिया जाने वाला गर्भनिरोधक DMPA (डिपो मेड्रॉक्सीप्रोजेस्टेरोन एसीटेट) हर तीन माह में एक बार दिया जाता है।\n3. पुरुष नसबंदी शल्यक्रिया के तुरंत बाद प्रभावी हो जाती है।\n4. आवधिक संयम और बाह्य स्खलन (Withdrawal) विधियों की विफलता दर IUD और मुखीय गोलियों से अधिक होती है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements about contraceptive methods:\n1. Condoms also reduce the risk of transmission of sexually transmitted infections.\n2. The injectable contraceptive DMPA (depot medroxyprogesterone acetate) is given once every three months.\n3. A vasectomy becomes effective immediately after the operation.\n4. Periodic abstinence and withdrawal have higher failure rates than IUDs and oral pills.\nHow many of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "सभी चार",
+    "en": "All four"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "तीन कथन सही हैं। कथन 1: कंडोम शुक्राणुओं और संक्रामक कारकों दोनों के विरुद्ध भौतिक अवरोध बनाते हैं। कथन 2: DMPA का एक इंजेक्शन लगभग तीन माह तक सुरक्षा देता है। कथन 4: प्राकृतिक विधियाँ सही समय-निर्धारण और आत्म-संयम पर निर्भर हैं और कहीं अधिक बार विफल होती हैं। कथन 3 गलत है: कटे हुए स्थान के आगे पहले से मौजूद शुक्राणु कुछ समय तक बने रहते हैं, इसलिए लगभग तीन माह तक या वीर्य जाँच में शुक्राणु न मिलने तक कोई अन्य विधि अपनानी होती है।",
+   "en": "Three statements are correct. Statement 1: condoms form a physical barrier against both sperms and infective agents. Statement 2: one DMPA injection gives protection for about three months. Statement 4: the natural methods depend on correct timing and self-control and fail far more often. Statement 3 is incorrect: sperms already present beyond the cut remain for some time, so another method is needed for about three months or until a semen test shows no sperms."
+  }
+ },
+ {
+  "id": "ST-70-039",
+  "q": {
+   "hi": "डायाफ्राम और ग्रीवा टोपी (Cervical cap) गर्भधारण को किस प्रकार रोकते हैं?",
+   "en": "Diaphragms and cervical caps prevent conception by:"
+  },
+  "o": [
+   {
+    "hi": "वृषणों में शुक्राणुओं का निर्माण रोककर",
+    "en": "preventing the formation of sperms in the testes"
+   },
+   {
+    "hi": "अंडाशय से अंडाणु के मुक्त होने को रोककर",
+    "en": "stopping the release of the ovum from the ovary"
+   },
+   {
+    "hi": "अंडवाहिनी में अंडाणु का मार्ग अवरुद्ध करके",
+    "en": "blocking the passage of the ovum through the fallopian tube"
+   },
+   {
+    "hi": "गर्भाशय ग्रीवा को ढककर, जिससे शुक्राणु गर्भाशय में प्रवेश न कर सकें",
+    "en": "covering the cervix so that sperms cannot enter the uterus"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "डायाफ्राम और ग्रीवा टोपी महिलाओं द्वारा प्रयुक्त अवरोधक विधियाँ हैं। इन्हें संभोग से पहले योनि में गर्भाशय ग्रीवा को ढकने के लिए लगाया जाता है और ये शुक्राणुओं को गर्भाशय में जाने से भौतिक रूप से रोकते हैं; इनका उपयोग प्रायः शुक्राणुनाशक जेली या क्रीम के साथ किया जाता है। इनका अंडोत्सर्ग या अंडवाहिनियों पर कोई प्रभाव नहीं होता।",
+   "en": "Diaphragms and cervical caps are barrier methods used by women. They are placed in the vagina to cover the cervix before intercourse and physically stop sperms from entering the uterus; they are often used with a spermicidal jelly or cream. They have no effect on ovulation or on the fallopian tubes."
+  }
+ },
+ {
+  "id": "ST-70-040",
+  "q": {
+   "hi": "सहायक जनन तकनीकों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. अंतःकोशिकाद्रव्यी शुक्राणु निक्षेपण (ICSI) में एक अकेले शुक्राणु को सीधे अंडाणु में प्रविष्ट कराया जाता है।\n2. अंतःगर्भाशयी वीर्यसेचन (IUI) में निषेचन प्रयोगशाला की तश्तरी में होता है।\n3. युग्मक अंतःअंडवाहिनी स्थानांतरण (GIFT) में निषेचन महिला के शरीर के भीतर होता है।\n4. युग्मनज अंतःअंडवाहिनी स्थानांतरण (ZIFT) में युग्मनज या अति प्रारंभिक भ्रूण को अंडवाहिनी में रखा जाता है।\n5. अशुक्राणुता (Azoospermia) का अर्थ वीर्य में शुक्राणुओं की असामान्य रूप से अधिक संख्या है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about assisted reproductive techniques:\n1. In intra-cytoplasmic sperm injection (ICSI), a single sperm is injected directly into the ovum.\n2. In intra-uterine insemination (IUI), fertilisation takes place in a laboratory dish.\n3. In gamete intra-fallopian transfer (GIFT), fertilisation takes place inside the woman's body.\n4. In zygote intra-fallopian transfer (ZIFT), the zygote or very early embryo is placed in the fallopian tube.\n5. Azoospermia means an abnormally high number of sperms in the semen.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 3, 4 और 5",
+    "en": "1, 3, 4 and 5 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1, 3 और 4 सही हैं: ICSI में प्रयोगशाला में एक शुक्राणु को अंडाणु के भीतर पहुँचाया जाता है, GIFT में युग्मकों को अंडवाहिनी में रखा जाता है ताकि निषेचन शरीर में हो, और ZIFT में प्रयोगशाला में बने युग्मनज या प्रारंभिक भ्रूण को अंडवाहिनी में स्थानांतरित किया जाता है। कथन 2 गलत है: IUI में तैयार किया गया वीर्य गर्भाशय में पहुँचाया जाता है और निषेचन शरीर के भीतर होता है। कथन 5 गलत है: अशुक्राणुता का अर्थ वीर्य में शुक्राणुओं का न होना है।",
+   "en": "Statements 1, 3 and 4 are correct: ICSI places one sperm inside the ovum in the laboratory, GIFT places gametes in the fallopian tube so that fertilisation occurs in the body, and ZIFT transfers a laboratory-formed zygote or early embryo into the tube. Statement 2 is incorrect: in IUI prepared semen is introduced into the uterus and fertilisation occurs inside the body. Statement 5 is incorrect: azoospermia is the absence of sperms in the semen."
+  }
+ },
+ {
+  "id": "ST-70-041",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. भारत में सरोगेसी (विनियमन) अधिनियम, 2021 व्यावसायिक सरोगेसी की अनुमति देता है।\n2. गर्भावधि सरोगेसी (Gestational surrogacy) में सरोगेट माता का उस शिशु से कोई आनुवंशिक संबंध नहीं होता जिसे वह गर्भ में धारण करती है।\n3. युग्मकों और भ्रूणों को लगभग −196 °C पर द्रव नाइट्रोजन में हिमपरिरक्षण (Cryopreservation) द्वारा लंबे समय तक सुरक्षित रखा जा सकता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. In India, the Surrogacy (Regulation) Act, 2021 permits commercial surrogacy.\n2. In gestational surrogacy, the surrogate mother has no genetic relationship with the child she carries.\n3. Gametes and embryos can be stored for long periods by cryopreservation in liquid nitrogen at about −196 °C.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 गलत है: 25 जनवरी 2022 से लागू सरोगेसी (विनियमन) अधिनियम, 2021 व्यावसायिक सरोगेसी को प्रतिबंधित करता है और केवल परोपकारी (Altruistic) सरोगेसी की अनुमति देता है। कथन 2 सही है: गर्भावधि सरोगेसी में भ्रूण अन्य व्यक्तियों के युग्मकों से बनता है, इसलिए सरोगेट माता केवल गर्भ धारण करती है। कथन 3 सही है: द्रव नाइट्रोजन लगभग −196 °C पर उबलती है और इस तापमान पर कोशिकाओं की क्रियाएँ थम जाती हैं।",
+   "en": "Statement 1 is incorrect: the Surrogacy (Regulation) Act, 2021, in force from 25 January 2022, prohibits commercial surrogacy and allows only altruistic surrogacy. Statement 2 is correct: in gestational surrogacy the embryo is formed from other persons' gametes, so the surrogate only carries the pregnancy. Statement 3 is correct: liquid nitrogen boils at about −196 °C, a temperature at which cell activity is halted."
+  }
+ },
+ {
+  "id": "ST-70-042",
+  "q": {
+   "hi": "प्रसवपूर्व जाँचों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. उल्बवेधन (Amniocentesis) में गर्भ की कोशिकाओं से युक्त उल्ब द्रव का नमूना, सामान्यतः गर्भावस्था के लगभग 15 से 20 सप्ताह पर, निकाला जाता है।\n2. जरायु अंकुर प्रतिचयन (Chorionic villus sampling) गर्भावस्था में उल्बवेधन से पहले किया जा सकता है।\n3. प्रसूति अल्ट्रासाउंड में गर्भ का चित्र बनाने के लिए X-किरणों का उपयोग होता है।\n4. अनाक्रामक प्रसवपूर्व परीक्षण (Non-invasive prenatal testing) में माता के रक्त में घूम रहे गर्भ के DNA के खंडों की जाँच की जाती है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about prenatal tests:\n1. In amniocentesis, a sample of amniotic fluid containing foetal cells is withdrawn, usually at about 15 to 20 weeks of pregnancy.\n2. Chorionic villus sampling can be carried out earlier in pregnancy than amniocentesis.\n3. Obstetric ultrasound uses X-rays to form an image of the foetus.\n4. Non-invasive prenatal testing examines fragments of foetal DNA circulating in the mother's blood.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1, 2 और 4 सही हैं: उल्बवेधन सामान्यतः 15 से 20 सप्ताह पर किया जाता है; जरायु अंकुर प्रतिचयन में लगभग 10 से 13 सप्ताह पर अपरा का ऊतक लिया जाता है; और अनाक्रामक परीक्षण में माता के रक्त के नमूने में अपरा से आए कोशिका-मुक्त DNA का विश्लेषण होता है। कथन 3 गलत है: अल्ट्रासाउंड में X-किरणें नहीं, बल्कि उच्च आवृत्ति की ध्वनि तरंगें प्रयुक्त होती हैं, इसलिए इसमें आयनकारी विकिरण नहीं होता।",
+   "en": "Statements 1, 2 and 4 are correct: amniocentesis is usually done at 15 to 20 weeks; chorionic villus sampling takes placental tissue at about 10 to 13 weeks; and non-invasive testing analyses cell-free DNA of placental origin in a sample of the mother's blood. Statement 3 is incorrect: ultrasound uses high-frequency sound waves, not X-rays, and so involves no ionising radiation."
+  }
+ },
+ {
+  "id": "ST-70-043",
+  "q": {
+   "hi": "भारत में जनन स्वास्थ्य से संबंधित कानूनों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. सहायक जनन प्रौद्योगिकी (विनियमन) अधिनियम, 2021 के अंतर्गत ART क्लिनिकों और ART बैंकों का पंजीकरण अनिवार्य है।\n2. गर्भ का चिकित्सकीय समापन अधिनियम पहली बार 1971 में बनाया गया।\n3. गर्भ का चिकित्सकीय समापन अधिनियम के 2021 के संशोधन ने सभी महिलाओं के लिए गर्भ समापन की ऊपरी सीमा घटाकर 12 सप्ताह कर दी।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about laws on reproductive health in India:\n1. The Assisted Reproductive Technology (Regulation) Act, 2021 requires ART clinics and ART banks to be registered.\n2. The Medical Termination of Pregnancy Act was first enacted in 1971.\n3. The 2021 amendment to the Medical Termination of Pregnancy Act reduced the upper limit for termination to 12 weeks for all women.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 3 सही नहीं है: सितंबर 2021 से लागू 2021 के संशोधन ने सीमा घटाई नहीं, बल्कि बढ़ाई; इसने नियमों में निर्दिष्ट श्रेणियों की महिलाओं के लिए ऊपरी सीमा 20 से बढ़ाकर 24 सप्ताह कर दी और जहाँ चिकित्सा बोर्ड गर्भ में गंभीर असामान्यता पाए, वहाँ यह सीमा हटा दी। कथन 1 सही है: सहायक जनन से संबंधित 2021 का अधिनियम राष्ट्रीय रजिस्ट्री तथा ART क्लिनिकों और बैंकों के अनिवार्य पंजीकरण का प्रावधान करता है। कथन 2 सही है: निर्धारित शर्तों के अधीन गर्भ के चिकित्सकीय समापन को वैध बनाने वाला अधिनियम 1971 का है।",
+   "en": "Statement 3 is the incorrect one: the 2021 amendment, in force from September 2021, raised rather than reduced the limit; it extended the upper limit from 20 to 24 weeks for categories of women specified in the rules, and removed the limit where a Medical Board finds a substantial foetal abnormality. Statement 1 is correct: the 2021 Act on assisted reproduction provides for a national registry and compulsory registration of ART clinics and banks. Statement 2 is correct: the Act legalising medical termination of pregnancy under stated conditions dates from 1971."
+  }
+ },
+ {
+  "id": "ST-70-044",
+  "q": {
+   "hi": "गर्भवती महिला के रक्त में अल्फा-फीटोप्रोटीन (AFP) का बहुत बढ़ा हुआ स्तर गर्भ में किस स्थिति के बढ़े हुए जोखिम का छानबीन (Screening) संकेतक माना जाता है?",
+   "en": "A markedly raised level of alpha-fetoprotein (AFP) in a pregnant woman's blood is used as a screening indicator of an increased risk of which condition in the foetus?"
+  },
+  "o": [
+   {
+    "hi": "वर्णांधता",
+    "en": "Colour blindness"
+   },
+   {
+    "hi": "हीमोफीलिया",
+    "en": "Haemophilia"
+   },
+   {
+    "hi": "खुले तंत्रिका नाल दोष",
+    "en": "Open neural tube defects"
+   },
+   {
+    "hi": "फ़ेनिलकीटोन्यूरिया",
+    "en": "Phenylketonuria"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "अल्फा-फीटोप्रोटीन गर्भ द्वारा बनाया जाता है। जब तंत्रिका नाल बंद नहीं हो पाती, जैसे खुले स्पाइना बाइफ़िडा या अमस्तिष्कता (Anencephaly) में, तो यह अधिक मात्रा में उल्ब द्रव में रिसकर माता के रक्त तक पहुँचता है, इसलिए माता में इसका ऊँचा स्तर मिलने पर विस्तृत अल्ट्रासाउंड किया जाता है। यह छानबीन का संकेतक है, अंतिम निदान नहीं। शेष तीनों एकल-जीन विकार हैं, जो इस प्रोटीन के स्तर को नहीं बदलते।",
+   "en": "Alpha-fetoprotein is made by the foetus. When the neural tube fails to close, as in open spina bifida or anencephaly, more of it leaks into the amniotic fluid and reaches the mother's blood, so a high maternal level calls for a detailed ultrasound. It is a screening indicator, not a final diagnosis. The other three conditions are single-gene disorders that do not alter this protein."
+  }
+ },
+ {
+  "id": "ST-70-045",
+  "q": {
+   "hi": "विश्व स्वास्थ्य संगठन की नैदानिक परिभाषा के अनुसार किसी दंपती को बंध्य (Infertile) तब माना जाता है जब नियमित असुरक्षित संभोग के बावजूद कम-से-कम कितनी अवधि तक गर्भधारण न हुआ हो?",
+   "en": "By the World Health Organization's clinical definition, a couple is regarded as infertile when pregnancy has not occurred after regular unprotected intercourse for at least:"
+  },
+  "o": [
+   {
+    "hi": "10 वर्ष",
+    "en": "10 years"
+   },
+   {
+    "hi": "5 वर्ष",
+    "en": "5 years"
+   },
+   {
+    "hi": "1 माह",
+    "en": "1 month"
+   },
+   {
+    "hi": "12 माह",
+    "en": "12 months"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "विश्व स्वास्थ्य संगठन द्वारा प्रयुक्त नैदानिक परिभाषा (जो 2009 की अंतरराष्ट्रीय शब्दावली में दी गई और उसके रोग वर्गीकरण में शामिल है) के अनुसार बंध्यता का अर्थ है: 12 माह या उससे अधिक समय तक नियमित असुरक्षित संभोग के बाद भी गर्भधारण न हो पाना। इसका कारण किसी एक साथी में या दोनों में हो सकता है, इसीलिए सहायक जनन जैसे उपचार की सलाह से पहले दोनों की जाँच की जाती है।",
+   "en": "In the clinical definition used by the World Health Organization (set out in the 2009 international glossary and carried in its disease classification), infertility is the failure to achieve a clinical pregnancy after 12 months or more of regular unprotected sexual intercourse. The cause may lie with either partner or with both, which is why both partners are examined before treatment such as assisted reproduction is advised."
+  }
+ },
+ {
+  "id": "ST-70-046",
+  "q": {
+   "hi": "यौन संचारित संक्रमणों के कारक जीवों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. सिफ़लिस (Syphilis) ट्रेपोनीमा पैलिडम नामक जीवाणु से होता है।\n2. सूजाक (Gonorrhoea) एक विषाणु से होता है।\n3. ट्राइकोमोनिएसिस एक प्रोटोज़ोआ से होता है।\n4. जननांग हर्पीज़ (Genital herpes) हर्पीज़ सिम्प्लेक्स विषाणु से होता है।\n5. जननांग मस्से (Genital warts) ह्यूमन पैपिलोमा विषाणु से होते हैं।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about the causative agents of sexually transmitted infections:\n1. Syphilis is caused by the bacterium Treponema pallidum.\n2. Gonorrhoea is caused by a virus.\n3. Trichomoniasis is caused by a protozoan.\n4. Genital herpes is caused by the herpes simplex virus.\n5. Genital warts are caused by the human papillomavirus.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 3, 4 और 5",
+    "en": "1, 3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1, 3, 4 और 5 सही हैं: सिफ़लिस सर्पिल जीवाणु ट्रेपोनीमा पैलिडम से, ट्राइकोमोनिएसिस प्रोटोज़ोआ ट्राइकोमोनास वेजाइनेलिस से, जननांग हर्पीज़ हर्पीज़ सिम्प्लेक्स विषाणु से और जननांग मस्से ह्यूमन पैपिलोमा विषाणु से होते हैं। कथन 2 गलत है: सूजाक नाइसीरिया गोनोरिआई (Neisseria gonorrhoeae) नामक जीवाणु से होता है।",
+   "en": "Statements 1, 3, 4 and 5 are correct: syphilis is caused by the spiral bacterium Treponema pallidum, trichomoniasis by the protozoan Trichomonas vaginalis, genital herpes by the herpes simplex virus and genital warts by the human papillomavirus. Statement 2 is incorrect: gonorrhoea is caused by a bacterium, Neisseria gonorrhoeae."
+  }
+ },
+ {
+  "id": "ST-70-047",
+  "q": {
+   "hi": "यौन संचारित संक्रमणों (STIs) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. किसी भी यौन संचारित संक्रमण के विरुद्ध कोई टीका उपलब्ध नहीं है।\n2. सिफ़लिस और सूजाक को सामान्यतः उपयुक्त प्रतिजैविकों से ठीक किया जा सकता है।\n3. STI से संक्रमित व्यक्ति में सदैव स्पष्ट लक्षण दिखाई देते हैं।\n4. ह्यूमन पैपिलोमा विषाणु के उच्च-जोखिम प्रकारों का दीर्घकालिक संक्रमण गर्भाशय ग्रीवा के कैंसर का मुख्य कारण है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about sexually transmitted infections (STIs):\n1. No vaccine is available against any sexually transmitted infection.\n2. Syphilis and gonorrhoea can generally be cured with appropriate antibiotics.\n3. A person infected with an STI always shows obvious symptoms.\n4. Persistent infection with high-risk types of human papillomavirus is the main cause of cancer of the cervix.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 और 3 सही नहीं हैं: हेपेटाइटिस B और ह्यूमन पैपिलोमा विषाणु, जो दोनों यौन संपर्क से फैल सकते हैं, के विरुद्ध प्रभावी टीके उपलब्ध हैं; और अनेक STI लंबे समय तक कोई लक्षण नहीं दिखाते, इसलिए संक्रमित व्यक्ति अनजाने में इन्हें फैला सकता है। कथन 2 और 4 सही हैं: जीवाणुजनित सिफ़लिस और सूजाक प्रतिजैविकों से ठीक होते हैं, और गर्भाशय ग्रीवा का लगभग सारा कैंसर उच्च-जोखिम पैपिलोमा विषाणु के दीर्घकालिक संक्रमण से जुड़ा है।",
+   "en": "Statements 1 and 3 are the incorrect ones: effective vaccines exist against hepatitis B and human papillomavirus, both of which can spread sexually; and many STIs cause no symptoms for long periods, so an infected person may unknowingly pass them on. Statements 2 and 4 are correct: the bacterial infections syphilis and gonorrhoea respond to antibiotics, and nearly all cervical cancer is linked to persistent high-risk papillomavirus infection."
+  }
+ },
+ {
+  "id": "ST-70-048",
+  "q": {
+   "hi": "पैप स्मीयर (Pap smear) जाँच का उपयोग मुख्यतः किसकी शीघ्र पहचान के लिए किया जाता है?",
+   "en": "The Pap smear test is used mainly for the early detection of:"
+  },
+  "o": [
+   {
+    "hi": "गर्भावस्था में रक्ताल्पता",
+    "en": "Anaemia in pregnancy"
+   },
+   {
+    "hi": "अंडवाहिनियों का अवरोध",
+    "en": "Blockage of the fallopian tubes"
+   },
+   {
+    "hi": "स्तन कैंसर",
+    "en": "Breast cancer"
+   },
+   {
+    "hi": "गर्भाशय ग्रीवा का कैंसर",
+    "en": "Cancer of the cervix"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "पैप स्मीयर में गर्भाशय ग्रीवा से हल्के से खुरचकर ली गई कोशिकाओं की सूक्ष्मदर्शी से जाँच की जाती है ताकि असामान्य, कैंसर-पूर्व परिवर्तन पहचाने जा सकें और कैंसर बनने से पहले ही उनका उपचार हो सके। स्तन कैंसर की छानबीन शारीरिक परीक्षण और मैमोग्राफ़ी से तथा रक्ताल्पता की जाँच हीमोग्लोबिन मापकर की जाती है।",
+   "en": "In a Pap smear, cells gently scraped from the cervix are examined under a microscope for abnormal, pre-cancerous changes, so that they can be treated before cancer develops. Breast cancer is screened by examination and mammography, and anaemia by measuring haemoglobin."
+  }
+ },
+ {
+  "id": "ST-70-049",
+  "q": {
+   "hi": "स्वस्थ शिशु की वृद्धि और विकास के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. जन्म-भार लगभग पाँच माह की आयु तक करीब दुगुना और लगभग एक वर्ष की आयु तक करीब तिगुना हो जाता है।\n2. खोपड़ी का पश्च कलांतराल (Posterior fontanelle) अग्र कलांतराल (Anterior fontanelle) के बाद बंद होता है।\n3. गति नियंत्रण सिर से नीचे की ओर विकसित होता है: शिशु बैठने से पहले सिर सँभालता है और चलने से पहले बैठता है।\n4. नवजात काल (Neonatal period) से आशय जीवन के पहले वर्ष से है।\n5. पहले दूध के दाँत सामान्यतः लगभग छह माह की आयु में निकलते हैं।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about the growth and development of a healthy infant:\n1. The birth weight roughly doubles by about five months and triples by about one year of age.\n2. The posterior fontanelle of the skull closes later than the anterior fontanelle.\n3. Motor control develops from the head downwards: the infant holds up its head before it can sit, and sits before it can walk.\n4. The neonatal period refers to the first year of life.\n5. The first milk teeth usually appear at about six months of age.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 5",
+    "en": "1, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 3, 4 और 5",
+    "en": "1, 3, 4 and 5 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1, 3 और 5 सही हैं: स्वस्थ शिशु का भार लगभग चार से छह माह तक जन्म-भार का दुगुना और पहले जन्मदिन तक तिगुना हो जाता है, गति विकास सिर से पैर की ओर बढ़ता है और सबसे पहले प्रायः नीचे के मध्य कृंतक दाँत लगभग छह माह पर निकलते हैं। कथन 2 गलत है: पश्च कलांतराल पहले दो-तीन माह में बंद हो जाता है, जबकि अग्र कलांतराल बहुत बाद में, सामान्यतः लगभग 9 से 18 माह के बीच बंद होता है। कथन 4 गलत है: नवजात काल जीवन के पहले 28 दिन हैं।",
+   "en": "Statements 1, 3 and 5 are correct: a healthy baby doubles its birth weight by about four to six months and triples it by the first birthday, motor development proceeds from head to foot, and the lower central incisors usually erupt first at around six months. Statement 2 is incorrect: the posterior fontanelle closes within the first two to three months, the anterior one much later, usually between about 9 and 18 months. Statement 4 is incorrect: the neonatal period is the first 28 days of life."
+  }
+ },
+ {
+  "id": "ST-70-050",
+  "q": {
+   "hi": "मातृ एवं शिशु स्वास्थ्य के सूचकों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. पाँच वर्ष से कम आयु की मृत्यु दर (Under-five mortality rate) प्रति 1,000 जीवित जन्मों पर पाँच वर्ष की आयु से पहले होने वाली बच्चों की मृत्यु की संख्या है।\n2. कुल प्रजनन दर (Total fertility rate) एक वर्ष में प्रति 1,000 जनसंख्या पर जीवित जन्मों की संख्या है।\n3. ठिगनापन (Stunting) का अर्थ आयु के अनुपात में कम लंबाई है।\n4. दुबलापन (Wasting) का अर्थ आयु के अनुपात में कम भार है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about indicators of maternal and child health:\n1. The under-five mortality rate is the number of deaths of children before the age of five years per 1,000 live births.\n2. The total fertility rate is the number of live births per 1,000 of the population in a year.\n3. Stunting means low height for age.\n4. Wasting means low weight for age.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 और 3 सही हैं: पाँच वर्ष से कम आयु की मृत्यु दर में प्रति 1,000 जीवित जन्मों पर पाँचवें जन्मदिन से पूर्व हुई मृत्यु गिनी जाती है, और दीर्घकालिक अल्पपोषण का सूचक ठिगनापन आयु के अनुपात में कम लंबाई है। कथन 2 गलत है: एक वर्ष में प्रति 1,000 जनसंख्या पर जीवित जन्मों की संख्या अशोधित जन्म दर (Crude birth rate) है; कुल प्रजनन दर उन बच्चों की औसत संख्या है जिन्हें कोई महिला प्रचलित आयु-विशिष्ट प्रजनन दरों पर अपने पूरे जनन काल में जन्म देगी। कथन 4 गलत है: दुबलापन लंबाई के अनुपात में कम भार है; आयु के अनुपात में कम भार को अल्पभार (Underweight) कहते हैं।",
+   "en": "Statements 1 and 3 are correct: under-five mortality counts deaths before the fifth birthday per 1,000 live births, and stunting, a sign of long-term undernutrition, is low height for age. Statement 2 is incorrect: live births per 1,000 population in a year is the crude birth rate; the total fertility rate is the average number of children a woman would bear over her reproductive years at the prevailing age-specific fertility rates. Statement 4 is incorrect: wasting is low weight for height; low weight for age is called underweight."
+  }
+ }
+]

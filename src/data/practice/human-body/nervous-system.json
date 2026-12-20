@@ -1,0 +1,1502 @@
+[
+ {
+  "id": "ST-66-001",
+  "q": {
+   "hi": "विश्राम अवस्था की तंत्रिका कोशिका तथा तंत्रिका आवेग के आरंभ के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. एक सामान्य तंत्रिका कोशिका का विश्राम कला विभव (Resting membrane potential) लगभग −70 mV होता है, जिसमें झिल्ली का भीतरी भाग बाहरी भाग की तुलना में ऋणात्मक रहता है।\n2. विश्राम अवस्था में पोटैशियम आयनों की सांद्रता तंत्रिकाक्ष के भीतर अधिक तथा सोडियम आयनों की सांद्रता उसके बाहर अधिक होती है।\n3. विश्राम अवस्था की झिल्ली सोडियम आयनों की तुलना में पोटैशियम आयनों के लिए कहीं अधिक पारगम्य होती है।\n4. झिल्ली का विध्रुवण (Depolarisation) तंत्रिकाक्ष से पोटैशियम आयनों के तीव्र बहिर्गमन के कारण होता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about a neuron at rest and the start of a nerve impulse:\n1. The resting membrane potential of a typical neuron is about −70 mV, the inside being negative relative to the outside.\n2. In the resting state, potassium ions are more concentrated inside the axon and sodium ions are more concentrated outside it.\n3. The resting membrane is far more permeable to potassium ions than to sodium ions.\n4. Depolarisation of the membrane is brought about by a rapid outflow of potassium ions from the axon.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 सही है: विश्राम अवस्था की तंत्रिका कोशिका का विभव लगभग −70 mV होता है और भीतरी भाग ऋणात्मक रहता है। कथन 2 सही है: कोशिका के भीतर मुख्य आयन पोटैशियम तथा बाहर मुख्य आयन सोडियम होता है। कथन 3 सही है: विश्राम अवस्था में पोटैशियम के अनेक क्षरण चैनल (Leak channels) खुले रहते हैं, जबकि सोडियम के बहुत कम चैनल खुले होते हैं, इसलिए पोटैशियम आयन जितनी सरलता से बाहर निकलते हैं उतनी सरलता से सोडियम आयन भीतर नहीं आ पाते; भीतरी भाग के ऋणात्मक बने रहने का मुख्य कारण यही है। कथन 4 गलत है: विध्रुवण वोल्टता-नियंत्रित सोडियम चैनलों से सोडियम आयनों के तीव्र अंतर्गमन से होता है; पोटैशियम आयनों का बहिर्गमन तो पुनर्ध्रुवण करता है।",
+   "en": "Statement 1 is correct: a resting neuron has a potential of about −70 mV, negative inside. Statement 2 is correct: potassium is the main ion inside the cell and sodium the main ion outside. Statement 3 is correct: at rest many potassium leak channels are open but very few sodium channels are, so potassium ions leak out more easily than sodium ions leak in, which is the main reason why the inside stays negative. Statement 4 is incorrect: depolarisation is caused by a rapid inflow of sodium ions through voltage-gated sodium channels; the outflow of potassium ions brings about repolarisation."
+  }
+ },
+ {
+  "id": "ST-66-002",
+  "q": {
+   "hi": "क्रिया विभव (Action potential) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. देहली (Threshold) पार हो जाने के बाद अधिक प्रबल उद्दीपन उसी अनुपात में अधिक ऊँचाई का क्रिया विभव उत्पन्न करता है।\n2. पूर्ण दुर्दम्य काल (Absolute refractory period) में उद्दीपन कितना भी प्रबल हो, दूसरा क्रिया विभव उत्पन्न नहीं हो सकता।\n3. पुनर्ध्रुवण (Repolarisation) मुख्यतः वोल्टता-नियंत्रित पोटैशियम चैनलों से पोटैशियम आयनों के बहिर्गमन के कारण होता है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about the action potential:\n1. Once the threshold is crossed, a stronger stimulus produces an action potential of proportionately greater height.\n2. During the absolute refractory period, a second action potential cannot be produced, however strong the stimulus.\n3. Repolarisation is mainly due to the outflow of potassium ions through voltage-gated potassium channels.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 सही नहीं है: क्रिया विभव 'सब या कुछ नहीं' नियम का पालन करता है, इसलिए देहली से ऊपर के हर उद्दीपन पर उसकी ऊँचाई समान रहती है; अधिक प्रबल उद्दीपन केवल प्रति सेकंड आवेगों की संख्या बढ़ाता है। कथन 2 सही है: पूर्ण दुर्दम्य काल में सोडियम चैनल निष्क्रिय रहते हैं और दूसरा आवेग उत्पन्न नहीं हो सकता। कथन 3 सही है: पोटैशियम आयनों के बाहर निकलने से भीतर का ऋणात्मक विभव पुनः स्थापित होता है।",
+   "en": "Statement 1 is the one that is not correct: an action potential obeys the all-or-none principle, so its height stays the same for every stimulus above threshold; a stronger stimulus only increases the number of impulses per second. Statement 2 is correct: in the absolute refractory period the sodium channels are inactivated and no second impulse can arise. Statement 3 is correct: potassium ions leaving the axon restore the negative potential inside."
+  }
+ },
+ {
+  "id": "ST-66-003",
+  "q": {
+   "hi": "निम्नलिखित में से कौन-सा परिवर्तन माइलिन-रहित तंत्रिकाक्ष (Unmyelinated axon) में आवेग संचरण की गति को बढ़ाएगा?",
+   "en": "Which one of the following changes would increase the speed of impulse conduction along an unmyelinated axon?"
+  },
+  "o": [
+   {
+    "hi": "तंत्रिकाक्ष के तापमान में कमी",
+    "en": "A decrease in the temperature of the axon"
+   },
+   {
+    "hi": "उसकी झिल्ली में सोडियम चैनलों की संख्या में कमी",
+    "en": "A decrease in the number of sodium channels in its membrane"
+   },
+   {
+    "hi": "तंत्रिकाक्ष की लंबाई में वृद्धि",
+    "en": "An increase in the length of the axon"
+   },
+   {
+    "hi": "तंत्रिकाक्ष के व्यास में वृद्धि",
+    "en": "An increase in the diameter of the axon"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "अधिक मोटा तंत्रिकाक्ष धारा के प्रवाह में कम आंतरिक प्रतिरोध उत्पन्न करता है, इसलिए आवेग तेज़ी से चलता है; इसी कारण स्क्विड जैसे जंतुओं में तीव्र बचाव अनुक्रिया के लिए विशाल तंत्रिकाक्ष पाए जाते हैं। ठंडा करने से संचरण धीमा होता है, तंत्रिकाक्ष की लंबाई से गति नहीं बदलती और सोडियम चैनल कम होने पर आवेग दुर्बल या धीमा हो जाएगा।",
+   "en": "A thicker axon offers less internal resistance to the flow of current, so the impulse travels faster; this is why animals such as the squid have giant axons for rapid escape responses. Cooling slows conduction, the length of the axon does not change the speed, and fewer sodium channels would weaken or slow the impulse."
+  }
+ },
+ {
+  "id": "ST-66-004",
+  "q": {
+   "hi": "तंत्रिका तंत्र की सहायक (ग्लियल) कोशिकाओं तथा उसके द्रव्य के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. श्वान कोशिकाएँ (Schwann cells) परिधीय तंत्रिका तंत्र में माइलिन आच्छद बनाती हैं।\n2. ओलिगोडेंड्रोसाइट (Oligodendrocytes) केंद्रीय तंत्रिका तंत्र में माइलिन आच्छद बनाती हैं।\n3. एक श्वान कोशिका अनेक तंत्रिकाक्षों के खंडों पर माइलिन चढ़ाती है, जबकि एक ओलिगोडेंड्रोसाइट केवल एक तंत्रिकाक्ष के एक खंड पर।\n4. केंद्रीय तंत्रिका तंत्र के धूसर द्रव्य (Grey matter) को उसका नाम और रंग प्रचुर माइलिन-युक्त तंतुओं के कारण मिला है।\n5. माइक्रोग्लिया (Microglia) केंद्रीय तंत्रिका तंत्र की भक्षकाणु जैसी रक्षक कोशिकाओं का कार्य करती हैं।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements about the supporting (glial) cells and the matter of the nervous system:\n1. Schwann cells form the myelin sheath in the peripheral nervous system.\n2. Oligodendrocytes form the myelin sheath in the central nervous system.\n3. One Schwann cell myelinates segments of many axons, whereas one oligodendrocyte myelinates a segment of only one axon.\n4. The grey matter of the central nervous system gets its name and colour from its abundant myelinated fibres.\n5. Microglia act as the phagocytic defence cells of the central nervous system.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "केवल चार",
+    "en": "Only four"
+   },
+   {
+    "hi": "सभी पाँच",
+    "en": "All five"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "तीन कथन सही हैं। कथन 1 और 2 सही हैं: परिधीय तंत्रिकाओं में माइलिन श्वान कोशिकाएँ तथा मस्तिष्क और मेरुरज्जु में ओलिगोडेंड्रोसाइट बनाती हैं। कथन 3 गलत है क्योंकि इसमें क्रम उलट दिया गया है: एक श्वान कोशिका एक ही तंत्रिकाक्ष के एक खंड को लपेटती है, जबकि एक ओलिगोडेंड्रोसाइट कई तंत्रिकाक्षों के खंडों पर माइलिन चढ़ाती है। कथन 4 गलत है: माइलिन-युक्त तंतु श्वेत द्रव्य बनाते हैं, जबकि धूसर द्रव्य मुख्यतः कोशिका कायों और माइलिन-रहित तंतुओं का बना होता है। कथन 5 सही है: माइक्रोग्लिया मलबे और सूक्ष्मजीवों का भक्षण करती हैं।",
+   "en": "Three statements are correct. Statements 1 and 2 are correct: myelin is made by Schwann cells in peripheral nerves and by oligodendrocytes in the brain and spinal cord. Statement 3 is incorrect because it is reversed: one Schwann cell wraps a single segment of one axon, while one oligodendrocyte myelinates segments of several axons. Statement 4 is incorrect: myelinated fibres make up the white matter, whereas grey matter consists mainly of cell bodies and unmyelinated fibres. Statement 5 is correct: microglia engulf debris and microbes."
+  }
+ },
+ {
+  "id": "ST-66-005",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. लिग्नोकेन (लिडोकेन) जैसे स्थानीय निश्चेतक (Local anaesthetics) तंत्रिका तंतुओं के वोल्टता-नियंत्रित सोडियम चैनलों को अवरुद्ध करके कार्य करते हैं।\n2. क्रिया विभव अपने आयाम (Amplitude) में बिना किसी कमी के तंत्रिकाक्ष पर आगे बढ़ता है।\n3. अतिध्रुवण (Hyperpolarisation) का अर्थ है कि झिल्ली का भीतरी भाग विश्राम अवस्था की तुलना में कम ऋणात्मक हो जाता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Local anaesthetics such as lignocaine (lidocaine) act by blocking the voltage-gated sodium channels of nerve fibres.\n2. An action potential travels along an axon without any loss in its amplitude.\n3. Hyperpolarisation means that the inside of the membrane becomes less negative than it is at rest.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: सोडियम चैनल अवरुद्ध होने पर पीड़ा के तंतु आवेग उत्पन्न नहीं कर पाते, इसलिए वह भाग सुन्न हो जाता है। कथन 2 सही है: आवेग झिल्ली के प्रत्येक बिंदु पर नए सिरे से उत्पन्न होता है, इसलिए दूरी के साथ क्षीण नहीं होता। कथन 3 गलत है: अतिध्रुवण में भीतरी भाग विश्राम विभव से भी अधिक ऋणात्मक हो जाता है, जिससे तंत्रिका कोशिका को उत्तेजित करना कठिन हो जाता है।",
+   "en": "Statement 1 is correct: with sodium channels blocked, pain fibres cannot generate impulses, so the area becomes numb. Statement 2 is correct: the impulse is regenerated at each point of the membrane, so it does not fade with distance. Statement 3 is incorrect: in hyperpolarisation the inside becomes more negative than the resting potential, which makes the neuron harder to excite."
+  }
+ },
+ {
+  "id": "ST-66-006",
+  "q": {
+   "hi": "तंत्रिका-संचारी पदार्थों (Neurotransmitters) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. डोपामीन का संश्लेषण शरीर में ट्रिप्टोफैन नामक अमीनो अम्ल से होता है।\n2. GABA (गामा-एमिनोब्यूटिरिक अम्ल) मस्तिष्क का मुख्य निरोधी (Inhibitory) तंत्रिका-संचारी है।\n3. ग्लूटामेट मस्तिष्क का मुख्य उत्तेजक (Excitatory) तंत्रिका-संचारी है।\n4. ग्लाइसीन मेरुरज्जु में एक महत्त्वपूर्ण निरोधी तंत्रिका-संचारी के रूप में कार्य करता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about neurotransmitters:\n1. Dopamine is synthesised in the body from the amino acid tryptophan.\n2. GABA (gamma-aminobutyric acid) is the main inhibitory neurotransmitter of the brain.\n3. Glutamate is the main excitatory neurotransmitter of the brain.\n4. Glycine acts as an important inhibitory neurotransmitter in the spinal cord.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 गलत है: डोपामीन, नॉरएड्रीनलीन और एड्रीनलीन की तरह, टायरोसीन नामक अमीनो अम्ल से बनता है; ट्रिप्टोफैन से तो सेरोटोनिन बनता है। कथन 2 सही है: GABA मस्तिष्क का प्रमुख निरोधी संचारी है। कथन 3 सही है: ग्लूटामेट प्रमुख उत्तेजक संचारी है। कथन 4 सही है: ग्लाइसीन मेरुरज्जु और मस्तिष्क स्तंभ का प्रमुख निरोधी संचारी है।",
+   "en": "Statement 1 is incorrect: dopamine, like noradrenaline and adrenaline, is made from the amino acid tyrosine; it is serotonin that is made from tryptophan. Statement 2 is correct: GABA is the chief inhibitory transmitter of the brain. Statement 3 is correct: glutamate is the chief excitatory transmitter. Statement 4 is correct: glycine is a major inhibitory transmitter of the spinal cord and brain stem."
+  }
+ },
+ {
+  "id": "ST-66-007",
+  "q": {
+   "hi": "जब क्रिया विभव तंत्रिकाक्ष के अंतिम सिरे पर पहुँचता है, तो किस आयन का सिरे के भीतर प्रवेश सिनैप्टिक पुटिकाओं (Synaptic vesicles) से तंत्रिका-संचारी के मोचन को सीधे प्रेरित करता है?",
+   "en": "When an action potential reaches the axon terminal, the entry of which ion into the terminal directly triggers the release of neurotransmitter from the synaptic vesicles?"
+  },
+  "o": [
+   {
+    "hi": "कैल्सियम",
+    "en": "Calcium"
+   },
+   {
+    "hi": "क्लोराइड",
+    "en": "Chloride"
+   },
+   {
+    "hi": "पोटैशियम",
+    "en": "Potassium"
+   },
+   {
+    "hi": "मैग्नीशियम",
+    "en": "Magnesium"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "आवेग के पहुँचने पर तंत्रिकाक्ष के सिरे में वोल्टता-नियंत्रित कैल्सियम चैनल खुल जाते हैं। कैल्सियम आयनों के भीतर आने से सिनैप्टिक पुटिकाएँ पूर्व-सिनैप्टिक झिल्ली से जुड़ जाती हैं और बहिःकोशिकता (Exocytosis) द्वारा अपना तंत्रिका-संचारी सिनैप्टिक दरार में छोड़ देती हैं।",
+   "en": "The arriving impulse opens voltage-gated calcium channels in the axon terminal. The inflow of calcium ions makes the synaptic vesicles fuse with the presynaptic membrane and empty their neurotransmitter into the synaptic cleft by exocytosis."
+  }
+ },
+ {
+  "id": "ST-66-008",
+  "q": {
+   "hi": "प्रेरक तंत्रिका और कंकाल पेशी की संधि (Neuromuscular junction) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. इस संधि पर मोचित होने वाला तंत्रिका-संचारी ऐसीटिलकोलीन है।\n2. ऐसीटिलकोलिनएस्टरेज़ एंज़ाइम सिनैप्टिक दरार में ऐसीटिलकोलीन को विघटित करके उसकी क्रिया समाप्त कर देता है।\n3. क्यूरारे (Curare), जो दक्षिण अमेरिका के वनवासी समुदायों का बाण-विष है, इस संधि पर क्रिया करके पेशियों को प्रबल और निरंतर संकुचित कराता है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about the junction between a motor nerve and a skeletal muscle:\n1. The neurotransmitter released at this junction is acetylcholine.\n2. The enzyme acetylcholinesterase breaks down acetylcholine in the synaptic cleft and so ends its action.\n3. Curare, the arrow poison of South American forest peoples, acts at this junction by making the muscles contract violently and continuously.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 3 सही नहीं है: क्यूरारे पेशी तंतु पर स्थित ऐसीटिलकोलीन ग्राहियों को अवरुद्ध कर देता है, जिससे तंत्रिका का संकेत पेशी तक नहीं पहुँच पाता; इसलिए पेशियाँ संकुचित होने के बजाय शिथिल होकर निष्क्रिय (पक्षाघातग्रस्त) हो जाती हैं और श्वसन पेशियों के पक्षाघात से मृत्यु होती है। कथन 1 सही है: प्रेरक तंत्रिका के सिरे पेशी तंतु पर ऐसीटिलकोलीन छोड़ते हैं। कथन 2 सही है: ऐसीटिलकोलिनएस्टरेज़ ऐसीटिलकोलीन को शीघ्र विघटित कर देता है, जिससे पेशी शिथिल हो पाती है।",
+   "en": "Statement 3 is the one that is not correct: curare blocks the acetylcholine receptors on the muscle fibre, so the signal from the nerve cannot reach the muscle; the muscles therefore become limp and paralysed instead of contracting, and death results from paralysis of the breathing muscles. Statement 1 is correct: motor nerve endings release acetylcholine on to the muscle fibre. Statement 2 is correct: acetylcholinesterase rapidly splits acetylcholine, allowing the muscle to relax."
+  }
+ },
+ {
+  "id": "ST-66-009",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. सेरोटोनिन रासायनिक रूप से 5-हाइड्रॉक्सीट्रिप्टामीन है।\n2. एंडॉर्फिन शरीर के अपने ओपिऑइड-सदृश पेप्टाइड हैं, जो पीड़ा की अनुभूति को कम करते हैं।\n3. नॉरएड्रीनलीन अधिकांश पश्च-गुच्छिकीय (Postganglionic) अनुकंपी तंत्रिका तंतुओं द्वारा मोचित तंत्रिका-संचारी है।\n4. तंत्रिका-संचारी पश्च-सिनैप्टिक तंत्रिका कोशिका की द्रुमिकाओं में स्थित पुटिकाओं में संचित रहते हैं।\n5. अवसाद में प्रयुक्त चयनात्मक सेरोटोनिन पुनर्ग्रहण अवरोधक (SSRI) सेरोटोनिन के पुनर्ग्रहण को रोककर सिनैप्स में उसका स्तर बढ़ाते हैं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Serotonin is chemically 5-hydroxytryptamine.\n2. Endorphins are the body's own opioid-like peptides that reduce the perception of pain.\n3. Noradrenaline is the neurotransmitter released by most postganglionic sympathetic nerve fibres.\n4. Neurotransmitters are stored in vesicles in the dendrites of the postsynaptic neuron.\n5. Selective serotonin reuptake inhibitors, used in depression, raise the level of serotonin in the synapse by blocking its reuptake.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 5",
+    "en": "1, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 3, 4 और 5",
+    "en": "2, 3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2, 3 और 5",
+    "en": "1, 2, 3 and 5 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1, 2, 3 और 5 सही हैं: सेरोटोनिन 5-हाइड्रॉक्सीट्रिप्टामीन है; एंडॉर्फिन ओपिऑइड ग्राहियों पर कार्य करने वाले प्राकृतिक पीड़ाहारी पेप्टाइड हैं; अधिकांश अनुकंपी पश्च-गुच्छिकीय तंतु नॉरएड्रीनलीन छोड़ते हैं; और SSRI सेरोटोनिन का पुनर्ग्रहण रोकते हैं जिससे वह सिनैप्स में अधिक मात्रा में बना रहता है। कथन 4 गलत है: तंत्रिका-संचारी पूर्व-सिनैप्टिक तंत्रिका कोशिका के तंत्रिकाक्ष सिरों की सिनैप्टिक पुटिकाओं में संचित रहते हैं, जबकि पश्च-सिनैप्टिक झिल्ली पर उनके ग्राही होते हैं।",
+   "en": "Statements 1, 2, 3 and 5 are correct: serotonin is 5-hydroxytryptamine; endorphins are natural pain-relieving peptides acting on opioid receptors; most sympathetic postganglionic fibres release noradrenaline; and SSRIs block the reuptake of serotonin so that more of it stays in the synapse. Statement 4 is incorrect: neurotransmitters are stored in synaptic vesicles in the axon terminals of the presynaptic neuron, while the postsynaptic membrane carries the receptors."
+  }
+ },
+ {
+  "id": "ST-66-010",
+  "q": {
+   "hi": "सिनैप्टिक संचरण के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. विद्युत सिनैप्स पर धारा सीधे अंतराल संधियों (Gap junctions) से होकर गुज़रती है, इसलिए संचरण रासायनिक सिनैप्स की तुलना में तेज़ होता है।\n2. निरोधी पश्च-सिनैप्टिक विभव (IPSP) पश्च-सिनैप्टिक तंत्रिका कोशिका द्वारा आवेग उत्पन्न करने की संभावना को बढ़ा देता है।\n3. नाइट्रिक ऑक्साइड नामक गैस तंत्रिका कोशिकाओं के बीच संकेतक अणु के रूप में कार्य करती है।\n4. मस्तिष्क की एक अकेली तंत्रिका कोशिका अपनी द्रुमिकाओं (Dendrites) और कोशिका काय पर स्थित सिनैप्सों के द्वारा हज़ारों अन्य तंत्रिका कोशिकाओं से संकेत प्राप्त कर सकती है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements about synaptic transmission:\n1. At an electrical synapse, current passes directly through gap junctions, so transmission is faster than at a chemical synapse.\n2. An inhibitory postsynaptic potential makes the postsynaptic neuron more likely to fire an impulse.\n3. Nitric oxide, a gas, acts as a signalling molecule between nerve cells.\n4. A single neuron in the brain may receive signals from thousands of other neurons through synapses on its dendrites and cell body.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "सभी चार",
+    "en": "All four"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "तीन कथन सही हैं। कथन 1 सही है: विद्युत सिनैप्स अंतराल संधियों के माध्यम से लगभग बिना विलंब के कार्य करते हैं। कथन 2 गलत है: निरोधी पश्च-सिनैप्टिक विभव झिल्ली का अतिध्रुवण करता है और आवेग उत्पन्न होने की संभावना घटा देता है। कथन 3 सही है: नाइट्रिक ऑक्साइड एक गैसीय संदेशवाहक है जो पुटिकाओं में संचित होने के बजाय कोशिकाओं के बीच विसरित होता है। कथन 4 सही है: मस्तिष्क की एक सामान्य तंत्रिका कोशिका पर हज़ारों सिनैप्स होते हैं, और वह आवेग उत्पन्न करेगी या नहीं, यह उस तक पहुँचने वाले सभी उत्तेजक और निरोधी संकेतों के योग पर निर्भर करता है।",
+   "en": "Three statements are correct. Statement 1 is correct: electrical synapses work through gap junctions with almost no delay. Statement 2 is incorrect: an inhibitory postsynaptic potential hyperpolarises the membrane and makes firing less likely. Statement 3 is correct: nitric oxide is a gaseous messenger that diffuses between cells instead of being stored in vesicles. Statement 4 is correct: a typical neuron of the brain carries thousands of synapses, and whether it fires an impulse depends on the sum of all the excitatory and inhibitory signals reaching it."
+  }
+ },
+ {
+  "id": "ST-66-011",
+  "q": {
+   "hi": "प्रमस्तिष्क प्रांतस्था (Cerebral cortex) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. प्राथमिक प्रेरक प्रांतस्था (Primary motor cortex) ललाट पालि (Frontal lobe) के पूर्व-केंद्रीय कर्णक में स्थित होती है।\n2. प्राथमिक कायिक-संवेदी प्रांतस्था (Primary somatosensory cortex) पार्श्विका पालि (Parietal lobe) के पश्च-केंद्रीय कर्णक में स्थित होती है।\n3. प्राथमिक श्रवण प्रांतस्था (Primary auditory cortex) पश्चकपाल पालि (Occipital lobe) में स्थित होती है।\n4. केंद्रीय परिखा (Central sulcus) ललाट पालि को पार्श्विका पालि से अलग करती है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about the cerebral cortex:\n1. The primary motor cortex lies in the precentral gyrus of the frontal lobe.\n2. The primary somatosensory cortex lies in the postcentral gyrus of the parietal lobe.\n3. The primary auditory cortex lies in the occipital lobe.\n4. The central sulcus separates the frontal lobe from the parietal lobe.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 सही है: ऐच्छिक गतियों का आरंभ ललाट पालि के पूर्व-केंद्रीय कर्णक से होता है। कथन 2 सही है: शरीर से आने वाली स्पर्श, दाब, पीड़ा और ताप की संवेदनाएँ पार्श्विका पालि के पश्च-केंद्रीय कर्णक में ग्रहण की जाती हैं। कथन 3 गलत है: प्राथमिक श्रवण प्रांतस्था शंख पालि (Temporal lobe) में स्थित होती है। कथन 4 सही है: केंद्रीय परिखा ललाट और पार्श्विका पालियों की सीमा है।",
+   "en": "Statement 1 is correct: voluntary movements are initiated from the precentral gyrus of the frontal lobe. Statement 2 is correct: touch, pressure, pain and temperature from the body are received in the postcentral gyrus of the parietal lobe. Statement 3 is incorrect: the primary auditory cortex lies in the temporal lobe. Statement 4 is correct: the central sulcus is the boundary between the frontal and parietal lobes."
+  }
+ },
+ {
+  "id": "ST-66-012",
+  "q": {
+   "hi": "सिर की चोट के बाद एक व्यक्ति दूसरों की बात तो समझ लेता है, परंतु स्वयं बहुत धीरे, टूटे-फूटे शब्दों में और बड़े प्रयास से बोल पाता है। मस्तिष्क का कौन-सा क्षेत्र क्षतिग्रस्त होने की सर्वाधिक संभावना है?",
+   "en": "After a head injury, a person understands what others say but speaks only slowly, in broken words and with great effort. Which area of the brain is most likely to be damaged?"
+  },
+  "o": [
+   {
+    "hi": "वर्निके क्षेत्र (Wernicke's area)",
+    "en": "Wernicke's area"
+   },
+   {
+    "hi": "ब्रोका क्षेत्र (Broca's area)",
+    "en": "Broca's area"
+   },
+   {
+    "hi": "प्राथमिक दृष्टि प्रांतस्था",
+    "en": "Primary visual cortex"
+   },
+   {
+    "hi": "हिप्पोकैम्पस",
+    "en": "Hippocampus"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "ब्रोका क्षेत्र भाषा-प्रधान गोलार्ध की ललाट पालि में स्थित होता है और बोलने के लिए आवश्यक गतियों की योजना बनाता है। इसकी क्षति से अप्रवाही (अभिव्यक्ति संबंधी) वाचाघात (Aphasia) होता है, जिसमें समझ अधिकांशतः बनी रहती है पर वाणी धीमी और कष्टसाध्य हो जाती है। इसके विपरीत वर्निके क्षेत्र की क्षति में व्यक्ति धाराप्रवाह किंतु अर्थहीन बोलता है और समझ भी कमज़ोर हो जाती है।",
+   "en": "Broca's area, in the frontal lobe of the language-dominant hemisphere, plans the movements needed for speech. Its damage causes non-fluent (expressive) aphasia, in which understanding is largely preserved but speech is slow and effortful. Damage to Wernicke's area instead gives fluent but meaningless speech with poor understanding."
+  }
+ },
+ {
+  "id": "ST-66-013",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. भाषा को समझने से संबंधित वर्निके क्षेत्र ललाट पालि में स्थित होता है।\n2. दाएँ हाथ से काम करने वाले अधिकांश लोगों में भाषा के क्षेत्र बाएँ प्रमस्तिष्क गोलार्ध में होते हैं।\n3. अग्र-ललाट प्रांतस्था (Prefrontal cortex) योजना बनाने, निर्णय लेने तथा सामाजिक व्यवहार के नियंत्रण से संबंधित है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Wernicke's area, concerned with the comprehension of language, is located in the frontal lobe.\n2. In most right-handed people, the language areas lie in the left cerebral hemisphere.\n3. The prefrontal cortex is concerned with planning, decision-making and the control of social behaviour.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 गलत है: वर्निके क्षेत्र ललाट पालि में नहीं, बल्कि शंख पालि (Temporal lobe) के पश्च भाग में स्थित होता है। कथन 2 सही है: दाएँ हाथ से काम करने वाले अधिकांश लोगों में भाषा का केंद्र बाएँ गोलार्ध में होता है। कथन 3 सही है: अग्र-ललाट प्रांतस्था योजना, विवेक और आवेगों पर संयम जैसे तथाकथित कार्यकारी कार्य संपन्न करती है।",
+   "en": "Statement 1 is incorrect: Wernicke's area lies in the posterior part of the temporal lobe, not in the frontal lobe. Statement 2 is correct: language is located in the left hemisphere in the great majority of right-handed people. Statement 3 is correct: the prefrontal cortex carries out the so-called executive functions such as planning, judgement and restraint of impulses."
+  }
+ },
+ {
+  "id": "ST-66-014",
+  "q": {
+   "hi": "प्रमस्तिष्क (Cerebrum) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. प्रमस्तिष्क प्रांतस्था धूसर द्रव्य की वह परत है जो प्रमस्तिष्क की बाहरी सतह बनाती है।\n2. प्रेरक प्रांतस्था में शरीर के प्रत्येक भाग का निरूपण उसके भौतिक आकार के अनुपात में होता है, इसलिए धड़ का क्षेत्र सबसे बड़ा होता है।\n3. इंसुला (Insula) प्रांतस्था का वह भाग है जो पार्श्व परिखा (Lateral sulcus) की गहराई में छिपा रहता है।\n4. आधारी गुच्छिकाएँ (Basal ganglia) प्रमस्तिष्क गोलार्धों की गहराई में स्थित धूसर द्रव्य के पिंड हैं, जो गति के नियंत्रण में सहायता करते हैं।\n5. प्रमस्तिष्क में श्वेत द्रव्य धूसर द्रव्य के बाहर की ओर स्थित होता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about the cerebrum:\n1. The cerebral cortex is a layer of grey matter forming the outer surface of the cerebrum.\n2. In the motor cortex, each part of the body is represented in proportion to its physical size, so the trunk has the largest area.\n3. The insula is a region of the cortex hidden deep within the lateral sulcus.\n4. The basal ganglia are masses of grey matter deep inside the cerebral hemispheres that help to control movement.\n5. In the cerebrum, the white matter lies outside the grey matter.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3 और 5",
+    "en": "1, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 3, 4 और 5",
+    "en": "3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1, 3 और 4 सही हैं: प्रांतस्था बाहरी धूसर परत है, इंसुला पार्श्व परिखा के भीतर गहराई में मुड़ा रहता है और आधारी गुच्छिकाएँ गति से संबंधित गहरे धूसर पिंड हैं। कथन 2 गलत है: निरूपण नियंत्रण की सूक्ष्मता पर निर्भर करता है, इसलिए हाथों, होंठों और जीभ का क्षेत्र धड़ की तुलना में कहीं बड़ा होता है। कथन 5 गलत है: प्रमस्तिष्क में धूसर द्रव्य बाहर और श्वेत द्रव्य भीतर होता है; इसके विपरीत व्यवस्था मेरुरज्जु में पाई जाती है।",
+   "en": "Statements 1, 3 and 4 are correct: the cortex is the outer grey layer, the insula is folded deep inside the lateral sulcus, and the basal ganglia are deep grey masses concerned with movement. Statement 2 is incorrect: representation depends on the precision of control, so the hands, lips and tongue occupy far larger areas than the trunk. Statement 5 is incorrect: in the cerebrum the grey matter is outside and the white matter inside; the reverse arrangement is found in the spinal cord."
+  }
+ },
+ {
+  "id": "ST-66-015",
+  "q": {
+   "hi": "मस्तिष्क स्तंभ (Brain stem) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. प्रमस्तिष्क प्रांतस्था से नीचे उतरने वाले अधिकांश प्रेरक तंतु मेडुला ऑब्लांगेटा में शरीर के विपरीत पार्श्व (दूसरी ओर) की तरफ़ पार हो जाते हैं।\n2. श्वसन की लय के नियमन में सहायक श्वासानुचलन केंद्र (Pneumotaxic centre) अनुमस्तिष्क में स्थित होता है।\n3. मध्यमस्तिष्क में ऊर्ध्व कॉलिकुली (Superior colliculi) श्रवण प्रतिवर्तों से तथा निम्न कॉलिकुली (Inferior colliculi) दृष्टि प्रतिवर्तों से संबंधित होती हैं।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about the brain stem:\n1. Most of the motor fibres descending from the cerebral cortex cross to the opposite side in the medulla oblongata.\n2. The pneumotaxic centre, which helps to regulate the rhythm of breathing, is located in the cerebellum.\n3. In the midbrain, the superior colliculi are concerned with auditory reflexes and the inferior colliculi with visual reflexes.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: मेडुला में प्रेरक तंतुओं का पार होना (पिरामिडों का व्यत्यसन) यह स्पष्ट करता है कि प्रत्येक प्रमस्तिष्क गोलार्ध शरीर के विपरीत आधे भाग को क्यों नियंत्रित करता है। कथन 2 गलत है: श्वासानुचलन केंद्र पोन्स (Pons) में स्थित होता है। कथन 3 गलत है क्योंकि इसमें कार्य आपस में बदल दिए गए हैं: ऊर्ध्व कॉलिकुली दृष्टि प्रतिवर्तों से तथा निम्न कॉलिकुली श्रवण प्रतिवर्तों से संबंधित हैं।",
+   "en": "Statement 1 is correct: the crossing of motor fibres in the medulla (the decussation of the pyramids) explains why each cerebral hemisphere controls the opposite half of the body. Statement 2 is incorrect: the pneumotaxic centre lies in the pons. Statement 3 is incorrect because the roles are interchanged: the superior colliculi serve visual reflexes and the inferior colliculi serve auditory reflexes."
+  }
+ },
+ {
+  "id": "ST-66-016",
+  "q": {
+   "hi": "लिम्बिक तंत्र (Limbic system) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. तथ्यों और घटनाओं की नई दीर्घकालिक स्मृतियाँ बनाने के लिए हिप्पोकैम्पस अनिवार्य है।\n2. एमिग्डाला (Amygdala) भय तथा अन्य भावनात्मक अनुक्रियाओं से घनिष्ठ रूप से जुड़ा है।\n3. लिम्बिक तंत्र की संरचनाएँ पोन्स के नीचे मेडुला ऑब्लांगेटा में स्थित होती हैं।\n4. हाइपोथैलेमस के साथ मिलकर लिम्बिक तंत्र अभिप्रेरणा और भावनात्मक व्यवहार के नियमन में भाग लेता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about the limbic system:\n1. The hippocampus is essential for forming new long-term memories of facts and events.\n2. The amygdala is closely associated with fear and other emotional responses.\n3. The structures of the limbic system lie in the medulla oblongata, below the pons.\n4. Together with the hypothalamus, the limbic system takes part in regulating motivation and emotional behaviour.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1, 2 और 4 सही हैं: नई दीर्घकालिक स्मृतियाँ बनाने के लिए हिप्पोकैम्पस आवश्यक है, एमिग्डाला भय और भावनाओं का प्रसंस्करण करता है तथा लिम्बिक तंत्र हाइपोथैलेमस के साथ अभिप्रेरणा, भावनाओं की अभिव्यक्ति और अंतःप्रेरणाओं को नियंत्रित करता है। कथन 3 गलत है: हिप्पोकैम्पस और एमिग्डाला जैसी लिम्बिक संरचनाएँ मेडुला में नहीं, बल्कि प्रमस्तिष्क गोलार्धों के भीतरी भागों में, मस्तिष्क स्तंभ के ऊपरी सिरे के चारों ओर स्थित होती हैं।",
+   "en": "Statements 1, 2 and 4 are correct: the hippocampus is needed to lay down new long-term memories, the amygdala processes fear and emotion, and the limbic system with the hypothalamus governs motivation, emotional expression and drives. Statement 3 is incorrect: limbic structures such as the hippocampus and amygdala lie in the inner parts of the cerebral hemispheres, around the upper end of the brain stem, not in the medulla."
+  }
+ },
+ {
+  "id": "ST-66-017",
+  "q": {
+   "hi": "दोनों ओर के हिप्पोकैम्पस की क्षति के बाद एक रोगी को अपना बचपन तो भली-भाँति याद है, परंतु चोट के बाद घटने वाली किसी भी बात की स्थायी स्मृति वह नहीं बना पाता। इस अवस्था को क्या कहते हैं?",
+   "en": "After damage to the hippocampus on both sides, a patient remembers his childhood well but cannot form lasting memories of anything that happens after the injury. This condition is called:"
+  },
+  "o": [
+   {
+    "hi": "वाचाघात (Aphasia)",
+    "en": "Aphasia"
+   },
+   {
+    "hi": "पश्चगामी स्मृतिलोप (Retrograde amnesia)",
+    "en": "Retrograde amnesia"
+   },
+   {
+    "hi": "अग्रगामी स्मृतिलोप (Anterograde amnesia)",
+    "en": "Anterograde amnesia"
+   },
+   {
+    "hi": "गतिविभ्रम (Ataxia)",
+    "en": "Ataxia"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "अग्रगामी स्मृतिलोप में चोट के बाद नई दीर्घकालिक स्मृतियाँ नहीं बन पातीं, जबकि पुरानी स्मृतियाँ बनी रहती हैं; यह हिप्पोकैम्पस की क्षति का विशिष्ट लक्षण है। पश्चगामी स्मृतिलोप में चोट से पहले बनी स्मृतियाँ नष्ट होती हैं, वाचाघात भाषा का विकार है और गतिविभ्रम गति के समन्वय की हानि है।",
+   "en": "Anterograde amnesia is the inability to form new long-term memories after an injury, while older memories remain; it is typical of damage to the hippocampus. Retrograde amnesia is loss of memories formed before the injury, aphasia is a disorder of language, and ataxia is loss of coordination of movement."
+  }
+ },
+ {
+  "id": "ST-66-018",
+  "q": {
+   "hi": "स्मृति के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. कार्यकारी (अल्पकालिक) स्मृति की क्षमता सीमित होती है और यह थोड़े समय तक ही बनी रहती है।\n2. साइकिल चलाने जैसे कौशलों की प्रक्रियात्मक स्मृति (Procedural memory) मुख्यतः हिप्पोकैम्पस पर निर्भर करती है और उसकी क्षति होने पर सबसे पहले नष्ट होती है।\n3. अल्पकालिक स्मृति के दीर्घकालिक स्मृति में बदलने की प्रक्रिया को समेकन (Consolidation) कहते हैं।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about memory:\n1. Working (short-term) memory has a limited capacity and lasts only for a short time.\n2. Procedural memory for skills such as cycling depends chiefly on the hippocampus and is the first to be lost when it is damaged.\n3. The conversion of short-term memory into long-term memory is called consolidation.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 2 सही नहीं है: कौशल और आदतें मुख्यतः अनुमस्तिष्क और आधारी गुच्छिकाओं पर निर्भर करती हैं, इसलिए हिप्पोकैम्पस की क्षति होने पर भी प्रायः सुरक्षित रहती हैं। कथन 1 सही है: कार्यकारी स्मृति थोड़ी-सी सूचनाओं को थोड़ी देर के लिए ही धारण करती है। कथन 3 सही है: समेकन वह प्रक्रिया है जिससे स्मृति स्थिर और दीर्घस्थायी बनती है।",
+   "en": "Statement 2 is the one that is not correct: skills and habits depend mainly on the cerebellum and the basal ganglia, so they are usually preserved even when the hippocampus is damaged. Statement 1 is correct: working memory holds only a few items for a short while. Statement 3 is correct: consolidation is the process by which a memory becomes stable and long-lasting."
+  }
+ },
+ {
+  "id": "ST-66-019",
+  "q": {
+   "hi": "अधिगम (Learning) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. प्राचीन अनुबंधन (Classical conditioning) को इवान पावलोव ने कुत्तों में लार-स्रवण पर किए गए प्रयोगों द्वारा प्रदर्शित किया।\n2. ऐसे प्रयोग में भोजन स्वयं अनुबंधित उद्दीपन (Conditioned stimulus) होता है तथा उसके साथ जोड़ी गई ध्वनि अननुबंधित उद्दीपन (Unconditioned stimulus) होती है।\n3. दीर्घकालिक विभवन (Long-term potentiation) बार-बार उद्दीपन के बाद सिनैप्स की प्रबलता में होने वाली स्थायी वृद्धि है।\n4. अभ्यस्तता (Habituation) बार-बार प्रस्तुत किए गए किसी हानिरहित उद्दीपन के प्रति अनुक्रिया में होने वाली कमी है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements about learning:\n1. Classical conditioning was demonstrated by Ivan Pavlov through his experiments on salivation in dogs.\n2. In such an experiment, the food itself is the conditioned stimulus and the sound paired with it is the unconditioned stimulus.\n3. Long-term potentiation is a lasting increase in the strength of a synapse after repeated stimulation.\n4. Habituation is a decrease in response to a harmless stimulus that is presented repeatedly.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "सभी चार",
+    "en": "All four"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "तीन कथन सही हैं। कथन 1 सही है: पावलोव ने दिखाया कि कुत्ते भोजन के साथ जोड़े गए संकेत पर लार स्रवित करना सीख लेते हैं। कथन 2 गलत है क्योंकि इसमें पद आपस में बदल दिए गए हैं: भोजन, जो स्वाभाविक रूप से लार-स्रवण कराता है, अननुबंधित उद्दीपन है और उसके साथ जोड़ी गई ध्वनि अनुबंधित उद्दीपन बन जाती है। कथन 3 सही है: दीर्घकालिक विभवन को अधिगम और स्मृति का कोशिकीय आधार माना जाता है। कथन 4 सही है: अभ्यस्तता अधिगम का सबसे सरल रूप है, जिसमें जीव बार-बार मिलने वाले हानिरहित उद्दीपन पर अनुक्रिया करना बंद कर देता है।",
+   "en": "Three statements are correct. Statement 1 is correct: Pavlov showed that dogs learn to salivate to a signal paired with food. Statement 2 is incorrect because the terms are interchanged: food, which causes salivation naturally, is the unconditioned stimulus, and the sound paired with it becomes the conditioned stimulus. Statement 3 is correct: long-term potentiation is regarded as a cellular basis of learning and memory. Statement 4 is correct: habituation is the simplest form of learning, in which an animal stops responding to a repeated harmless stimulus."
+  }
+ },
+ {
+  "id": "ST-66-020",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. तंत्रिका-सुनम्यता (Neuroplasticity) अनुभव या चोट के प्रत्युत्तर में अपने संयोजनों को पुनर्गठित करने की मस्तिष्क की क्षमता है।\n2. निद्रा स्मृति के समेकन में सहायता करती है।\n3. क्रियाप्रसूत अनुबंधन (Operant conditioning), जिसमें व्यवहार पुरस्कार और दंड द्वारा ढलता है, बी. एफ. स्किनर के नाम से जुड़ा है।\n4. घ्राण संवेदना के पथ का लिम्बिक तंत्र से सीधा संबंध होता है।\n5. बाल्यावस्था समाप्त होने के बाद मानव मस्तिष्क कोई नया सिनैप्स नहीं बना सकता।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Neuroplasticity is the ability of the brain to reorganise its connections in response to experience or injury.\n2. Sleep helps in the consolidation of memory.\n3. Operant conditioning, in which behaviour is shaped by reward and punishment, is associated with B. F. Skinner.\n4. The pathway for the sense of smell has direct connections with the limbic system.\n5. The human brain cannot form any new synapses once childhood is over.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3, 4 और 5",
+    "en": "1, 3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 5",
+    "en": "1, 2 and 5 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1, 2, 3 और 4 सही हैं: मस्तिष्क जीवन भर अपने संयोजनों को बदल सकता है, निद्रा सीखी हुई बातों को स्थिर करने में सहायक है, क्रियाप्रसूत अनुबंधन स्किनर से संबद्ध है और घ्राण पथ एमिग्डाला जैसी लिम्बिक संरचनाओं से सीधे जुड़ा है। कथन 5 गलत है: नए सिनैप्स जीवन भर बनते रहते हैं और पुराने बदलते रहते हैं, जो वयस्क अवस्था में सीखने का आधार ही है।",
+   "en": "Statements 1, 2, 3 and 4 are correct: the brain can rewire itself throughout life, sleep helps to stabilise what has been learnt, operant conditioning is linked with Skinner, and the olfactory pathway connects directly with limbic structures such as the amygdala. Statement 5 is incorrect: new synapses are formed and old ones are modified throughout life, which is the very basis of adult learning."
+  }
+ },
+ {
+  "id": "ST-66-021",
+  "q": {
+   "hi": "मस्तिष्क के आवरणों और गुहाओं के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. पायामेटर (Pia mater) कपाल से सटी हुई सबसे बाहरी मज़बूत मस्तिष्कावरण झिल्ली है।\n2. प्रमस्तिष्क-मेरु द्रव (CSF) अवजालतानिका अवकाश (Subarachnoid space) में, अर्थात् अरैक्नॉइड मेटर और पायामेटर के बीच, परिसंचरित होता है।\n3. प्रमस्तिष्क-मेरु द्रव का स्रवण मुख्यतः निलयों के रक्तक जालकों (Choroid plexuses) द्वारा होता है।\n4. मानव मस्तिष्क में चार निलय (Ventricles) होते हैं: दो पार्श्व निलय, तृतीय निलय और चतुर्थ निलय।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about the coverings and cavities of the brain:\n1. The pia mater is the tough outermost meninx lying next to the skull.\n2. Cerebrospinal fluid circulates in the subarachnoid space, between the arachnoid mater and the pia mater.\n3. Cerebrospinal fluid is secreted mainly by the choroid plexuses of the ventricles.\n4. The human brain has four ventricles: two lateral ventricles, the third ventricle and the fourth ventricle.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 गलत है: सबसे बाहरी मज़बूत परत ड्यूरामेटर (Dura mater) है; पायामेटर तो सबसे भीतरी कोमल परत है जो मस्तिष्क की सतह से चिपकी रहती है। कथन 2 सही है: यह द्रव अरैक्नॉइड और पायामेटर के बीच के अवजालतानिका अवकाश में भरा रहता है। कथन 3 सही है: निलयों के रक्तक जालक इस द्रव का अधिकांश भाग बनाते हैं। कथन 4 सही है: दो पार्श्व निलय, एक तृतीय तथा एक चतुर्थ निलय होता है।",
+   "en": "Statement 1 is incorrect: the tough outermost layer is the dura mater; the pia mater is the delicate innermost layer that clings to the surface of the brain. Statement 2 is correct: the fluid fills the subarachnoid space between the arachnoid and the pia. Statement 3 is correct: the choroid plexuses in the ventricles produce most of the fluid. Statement 4 is correct: there are two lateral ventricles, a third and a fourth ventricle."
+  }
+ },
+ {
+  "id": "ST-66-022",
+  "q": {
+   "hi": "वयस्क व्यक्ति में कटि-वेधन (Lumbar puncture) की सुई तीसरी और चौथी (अथवा चौथी और पाँचवीं) कटि कशेरुकाओं के बीच डाली जाती है। यह स्तर चुनने का मुख्य कारण क्या है?",
+   "en": "In an adult, the needle for a lumbar puncture is inserted between the third and fourth (or fourth and fifth) lumbar vertebrae. The main reason for choosing this level is that:"
+  },
+  "o": [
+   {
+    "hi": "वक्षीय क्षेत्र के नीचे मस्तिष्कावरण नहीं होते",
+    "en": "there are no meninges below the thoracic region"
+   },
+   {
+    "hi": "मेरुरज्जु इससे ऊपर, लगभग पहली या दूसरी कटि कशेरुका के स्तर पर, समाप्त हो जाती है",
+    "en": "the spinal cord ends higher up, at about the level of the first or second lumbar vertebra"
+   },
+   {
+    "hi": "प्रमस्तिष्क-मेरु द्रव केवल कटि क्षेत्र में बनता है",
+    "en": "cerebrospinal fluid is produced only in the lumbar region"
+   },
+   {
+    "hi": "कटि क्षेत्र में कशेरुक नाल में कोई तंत्रिका नहीं होती",
+    "en": "the vertebral canal contains no nerves in the lumbar region"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "वयस्कों में मेरुरज्जु लगभग पहली या दूसरी कटि कशेरुका के स्तर पर समाप्त हो जाती है, इसलिए इससे नीचे डाली गई सुई मेरुरज्जु को भेदने के जोखिम के बिना द्रव से भरे अवजालतानिका अवकाश में पहुँच जाती है। इस स्तर के नीचे कशेरुक नाल में केवल तंत्रिका मूलों का गुच्छा होता है, जो द्रव में एक ओर हट जाता है। प्रमस्तिष्क-मेरु द्रव मस्तिष्क के निलयों में बनता है और मस्तिष्कावरण मेरुरज्जु के अंत से काफ़ी नीचे तक फैले रहते हैं।",
+   "en": "In adults the spinal cord ends at about the level of the first or second lumbar vertebra, so a needle introduced lower down enters the fluid-filled subarachnoid space without risk of piercing the cord. Below this level the canal contains only a bundle of nerve roots, which float aside in the fluid. Cerebrospinal fluid is produced in the ventricles of the brain, and the meninges continue well below the end of the cord."
+  }
+ },
+ {
+  "id": "ST-66-023",
+  "q": {
+   "hi": "रक्त-मस्तिष्क अवरोध (Blood–brain barrier) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. यह मुख्यतः मस्तिष्क की केशिकाओं की अंतःकला कोशिकाओं के बीच की दृढ़ संधियों (Tight junctions) से बनता है, जिन्हें ऐस्ट्रोसाइट कोशिकाएँ सहारा देती हैं।\n2. ऑक्सीजन, कार्बन डाइऑक्साइड और ऐल्कोहॉल जैसे वसा-विलेय पदार्थ इसे सरलता से पार कर लेते हैं।\n3. ग्लूकोस इसे पार नहीं कर सकता, इसलिए मस्तिष्क सामान्यतः ऊर्जा के लिए वसा अम्लों पर निर्भर रहता है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about the blood–brain barrier:\n1. It is formed mainly by tight junctions between the endothelial cells of brain capillaries, supported by astrocytes.\n2. Lipid-soluble substances such as oxygen, carbon dioxide and alcohol cross it readily.\n3. Glucose cannot cross it, so the brain normally depends on fatty acids for its energy.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 3 सही नहीं है: ग्लूकोस विशेष वाहक प्रोटीनों की सहायता से इस अवरोध को पार करता है और सामान्य परिस्थितियों में मस्तिष्क का मुख्य ईंधन है। कथन 1 सही है: परस्पर कसकर जुड़ी अंतःकला कोशिकाएँ और उनके चारों ओर के ऐस्ट्रोसाइट प्रवर्ध मिलकर यह अवरोध बनाते हैं। कथन 2 सही है: छोटे वसा-विलेय अणु अवरोध की कोशिका झिल्लियों से होकर स्वतंत्र रूप से विसरित हो जाते हैं।",
+   "en": "Statement 3 is the one that is not correct: glucose is carried across the barrier by special transporter proteins and is the main fuel of the brain under normal conditions. Statement 1 is correct: tightly joined endothelial cells, with astrocyte processes around them, form the barrier. Statement 2 is correct: small lipid-soluble molecules diffuse freely through the cell membranes of the barrier."
+  }
+ },
+ {
+  "id": "ST-66-024",
+  "q": {
+   "hi": "प्रमस्तिष्क-मेरु द्रव (CSF) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. सामान्य CSF एक स्वच्छ, रंगहीन द्रव होता है।\n2. मेरुरज्जु की केंद्रीय नाल (Central canal) में CSF भरा रहता है।\n3. जलशीर्ष (Hydrocephalus) मस्तिष्क के निलयों में CSF का असामान्य संचय है।\n4. सामान्य CSF में प्रोटीन की सांद्रता रुधिर प्लाज़्मा की तुलना में बहुत अधिक होती है।\n5. एपिड्यूरल अवकाश (Epidural space), जिसमें कुछ निश्चेतक इंजेक्ट किए जाते हैं, ड्यूरामेटर के बाहर स्थित होता है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements about cerebrospinal fluid (CSF):\n1. Normal CSF is a clear, colourless fluid.\n2. The central canal of the spinal cord contains CSF.\n3. Hydrocephalus is an abnormal accumulation of CSF in the ventricles of the brain.\n4. Normal CSF contains a much higher concentration of protein than blood plasma.\n5. The epidural space, into which some anaesthetics are injected, lies outside the dura mater.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "सभी पाँच",
+    "en": "All five"
+   },
+   {
+    "hi": "केवल चार",
+    "en": "Only four"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "चार कथन सही हैं। कथन 1 सही है: स्वस्थ CSF स्वच्छ और रंगहीन होता है तथा उसका धुँधलापन संक्रमण का संकेत देता है। कथन 2 सही है: केंद्रीय नाल निलयों से जुड़ी होती है और उसमें CSF रहता है। कथन 3 सही है: जलशीर्ष में अतिरिक्त CSF के कारण निलय फैल जाते हैं। कथन 4 गलत है: CSF में प्रोटीन की मात्रा बहुत कम होती है, प्लाज़्मा से कहीं कम। कथन 5 सही है: एपिड्यूरल अवकाश ड्यूरामेटर और कशेरुक नाल की भित्ति के बीच स्थित होता है।",
+   "en": "Four statements are correct. Statement 1 is correct: healthy CSF is clear and colourless, and turbidity suggests infection. Statement 2 is correct: the central canal is continuous with the ventricles and holds CSF. Statement 3 is correct: in hydrocephalus excess CSF enlarges the ventricles. Statement 4 is incorrect: CSF contains only a very small amount of protein, far less than plasma. Statement 5 is correct: the epidural space lies between the dura mater and the wall of the vertebral canal."
+  }
+ },
+ {
+  "id": "ST-66-025",
+  "q": {
+   "hi": "बेल पक्षाघात (Bell's palsy) में चेहरे के एक ओर की पेशियाँ अचानक दुर्बल हो जाती हैं, जिससे आँख बंद नहीं हो पाती और मुँह का कोना लटक जाता है। इसमें कौन-सी कपाल तंत्रिका प्रभावित होती है?",
+   "en": "Bell's palsy, in which the muscles of one side of the face suddenly become weak so that the eye cannot be closed and the mouth droops, involves which cranial nerve?"
+  },
+  "o": [
+   {
+    "hi": "त्रिधारा तंत्रिका (Trigeminal, V)",
+    "en": "Trigeminal nerve (V)"
+   },
+   {
+    "hi": "अधोजिह्वा तंत्रिका (Hypoglossal, XII)",
+    "en": "Hypoglossal nerve (XII)"
+   },
+   {
+    "hi": "आनन तंत्रिका (Facial, VII)",
+    "en": "Facial nerve (VII)"
+   },
+   {
+    "hi": "जिह्वा-ग्रसनी तंत्रिका (Glossopharyngeal, IX)",
+    "en": "Glossopharyngeal nerve (IX)"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "आनन तंत्रिका, अर्थात् सातवीं कपाल तंत्रिका, चेहरे के हाव-भाव की पेशियों को तंत्रिका आपूर्ति करती है, इसलिए इसके पक्षाघात से चेहरे का एक भाग लटक जाता है। त्रिधारा तंत्रिका चेहरे की संवेदनाएँ ले जाती है और चबाने की पेशियों को आपूर्ति करती है, अधोजिह्वा तंत्रिका जीभ को गति देती है तथा जिह्वा-ग्रसनी तंत्रिका ग्रसनी और जीभ के पिछले भाग से संबंधित है।",
+   "en": "The facial nerve, the seventh cranial nerve, supplies the muscles of facial expression, so its paralysis produces drooping of one side of the face. The trigeminal nerve carries sensation from the face and supplies the chewing muscles, the hypoglossal nerve moves the tongue, and the glossopharyngeal nerve serves the pharynx and the back of the tongue."
+  }
+ },
+ {
+  "id": "ST-66-026",
+  "q": {
+   "hi": "मानव की मेरु तंत्रिकाओं (Spinal nerves) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. ग्रीवा मेरु तंत्रिकाओं के 8 जोड़े होते हैं, यद्यपि ग्रीवा कशेरुकाएँ केवल 7 होती हैं।\n2. वक्षीय मेरु तंत्रिकाओं के 12 जोड़े तथा कटि मेरु तंत्रिकाओं के 7 जोड़े होते हैं।\n3. त्रिक (Sacral) मेरु तंत्रिकाओं के 5 जोड़े तथा अनुत्रिक (Coccygeal) मेरु तंत्रिकाओं का 1 जोड़ा होता है।\n4. प्रत्येक मेरु तंत्रिका एक मिश्रित तंत्रिका है, जो पृष्ठ मूल (Dorsal root) और अधर मूल (Ventral root) के मिलने से बनती है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about the spinal nerves of humans:\n1. There are 8 pairs of cervical spinal nerves, although there are only 7 cervical vertebrae.\n2. There are 12 pairs of thoracic and 7 pairs of lumbar spinal nerves.\n3. There are 5 pairs of sacral spinal nerves and 1 pair of coccygeal spinal nerves.\n4. Each spinal nerve is a mixed nerve formed by the union of a dorsal root and a ventral root.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 सही है: पहली ग्रीवा तंत्रिका पहली कशेरुका के ऊपर से निकलती है, इसलिए 7 कशेरुकाओं के लिए 8 ग्रीवा जोड़े होते हैं। कथन 2 गलत है: वक्षीय जोड़े 12 होते हैं, परंतु कटि जोड़े केवल 5 होते हैं। कथन 3 सही है: त्रिक जोड़े 5 और अनुत्रिक जोड़ा 1 होता है। कथन 4 सही है: संवेदी पृष्ठ मूल और प्रेरक अधर मूल मिलकर मिश्रित मेरु तंत्रिका बनाते हैं।",
+   "en": "Statement 1 is correct: the first cervical nerve emerges above the first vertebra, giving 8 cervical pairs for 7 vertebrae. Statement 2 is incorrect: there are 12 thoracic pairs but only 5 lumbar pairs. Statement 3 is correct: there are 5 sacral pairs and 1 coccygeal pair. Statement 4 is correct: the sensory dorsal root and the motor ventral root join to form a mixed spinal nerve."
+  }
+ },
+ {
+  "id": "ST-66-027",
+  "q": {
+   "hi": "कपाल तंत्रिकाओं (Cranial nerves) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. घ्राण (Olfactory, I) और दृक् (Optic, II) तंत्रिकाएँ शुद्ध प्रेरक तंत्रिकाएँ हैं।\n2. त्रिधारा तंत्रिका (Trigeminal, V) चेहरे की मुख्य संवेदी तंत्रिका है और चबाने की पेशियों को भी तंत्रिका आपूर्ति करती है।\n3. नेत्रप्रेरक (Oculomotor, III), चक्रक (Trochlear, IV) और अपचालक (Abducens, VI) तंत्रिकाएँ नेत्रगोलक को गति देती हैं।\n4. अधोजिह्वा तंत्रिका (Hypoglossal, XII) जीभ से स्वाद की संवेदना ले जाती है।\n5. वेगस तंत्रिका (Vagus, X) सिर और गर्दन से आगे बढ़कर वक्ष और उदर के अंगों तक जाती है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about the cranial nerves:\n1. The olfactory (I) and optic (II) nerves are purely motor nerves.\n2. The trigeminal nerve (V) is the main sensory nerve of the face and also supplies the muscles of chewing.\n3. The oculomotor (III), trochlear (IV) and abducens (VI) nerves move the eyeball.\n4. The hypoglossal nerve (XII) carries the sensation of taste from the tongue.\n5. The vagus nerve (X) extends beyond the head and neck to supply organs of the thorax and abdomen.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 3, 4 और 5",
+    "en": "3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 5",
+    "en": "2, 3 and 5 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 2, 3 और 5 सही हैं: त्रिधारा तंत्रिका चेहरे की संवेदनाएँ ले जाती है और चबाने की पेशियों को आपूर्ति करती है; तीसरी, चौथी और छठी तंत्रिकाएँ नेत्रगोलक को घुमाने वाली पेशियों को आपूर्ति करती हैं; तथा वेगस तंत्रिका हृदय, फुफ्फुसों और पाचन अंगों तक जाती है। कथन 1 गलत है: घ्राण और दृक् तंत्रिकाएँ शुद्ध संवेदी हैं, जो गंध और दृष्टि की संवेदना ले जाती हैं। कथन 4 गलत है: अधोजिह्वा तंत्रिका जीभ को गति देने वाली प्रेरक तंत्रिका है; स्वाद की संवेदना आनन, जिह्वा-ग्रसनी और वेगस तंत्रिकाएँ ले जाती हैं।",
+   "en": "Statements 2, 3 and 5 are correct: the trigeminal nerve carries sensation from the face and supplies the chewing muscles; the third, fourth and sixth nerves supply the muscles that move the eyeball; and the vagus runs down to the heart, lungs and digestive organs. Statement 1 is incorrect: the olfactory and optic nerves are purely sensory, carrying smell and vision. Statement 4 is incorrect: the hypoglossal nerve is a motor nerve that moves the tongue; taste is carried by the facial, glossopharyngeal and vagus nerves."
+  }
+ },
+ {
+  "id": "ST-66-028",
+  "q": {
+   "hi": "मेरुरज्जु (Spinal cord) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. मेरुरज्जु की अनुप्रस्थ काट में धूसर द्रव्य केंद्र में अंग्रेज़ी के अक्षर H की आकृति में होता है और श्वेत द्रव्य से घिरा रहता है।\n2. मेरु तंत्रिका का पृष्ठ मूल प्रेरक तंतु ले जाता है, जबकि अधर मूल संवेदी तंतु ले जाता है।\n3. पृष्ठ मूल गुच्छिका (Dorsal root ganglion) में संवेदी तंत्रिका कोशिकाओं की कोशिका काय स्थित होती हैं।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about the spinal cord:\n1. In a cross-section of the spinal cord, the grey matter lies in the centre in the shape of the letter H and is surrounded by white matter.\n2. The dorsal root of a spinal nerve carries motor fibres, whereas the ventral root carries sensory fibres.\n3. The dorsal root ganglion contains the cell bodies of sensory neurons.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 2 सही नहीं है, क्योंकि इसमें कार्य उलट दिए गए हैं: पृष्ठ मूल संवेदी होता है और आवेगों को मेरुरज्जु में लाता है, जबकि अधर मूल प्रेरक होता है और आवेगों को पेशियों तथा ग्रंथियों तक ले जाता है। कथन 1 सही है: मेरुरज्जु में केंद्र में H-आकार का धूसर द्रव्य और उसके चारों ओर श्वेत द्रव्य होता है। कथन 3 सही है: पृष्ठ मूल पर स्थित उभार में संवेदी तंत्रिका कोशिकाओं की कोशिका काय रहती हैं।",
+   "en": "Statement 2 is the one that is not correct, because the roles are reversed: the dorsal root is sensory and brings impulses into the cord, while the ventral root is motor and carries impulses out to muscles and glands. Statement 1 is correct: the spinal cord has H-shaped central grey matter with white matter around it. Statement 3 is correct: the swelling on the dorsal root houses the cell bodies of the sensory neurons."
+  }
+ },
+ {
+  "id": "ST-66-029",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. मध्यपट (Diaphragm) को तंत्रिका आपूर्ति करने वाली फ्रेनिक तंत्रिका (Phrenic nerve) ग्रीवा क्षेत्र की मेरु तंत्रिकाओं से निकलती है।\n2. साइटिक तंत्रिका (Sciatic nerve) मानव शरीर की सबसे मोटी तंत्रिका है।\n3. गर्दन के ऊपरी भाग में मेरुरज्जु की पूर्ण क्षति से चारों हाथ-पैर पक्षाघातग्रस्त हो सकते हैं।\n4. पैराप्लेजिया (Paraplegia) का अर्थ शरीर के एक ही ओर के हाथ और पैर का पक्षाघात है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The phrenic nerve, which supplies the diaphragm, arises from spinal nerves of the neck region.\n2. The sciatic nerve is the thickest nerve of the human body.\n3. A complete injury of the spinal cord high in the neck can paralyse all four limbs.\n4. Paraplegia means paralysis of the arm and the leg of one side of the body.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: फ्रेनिक तंत्रिका तीसरी से पाँचवीं ग्रीवा तंत्रिकाओं से निकलती है, इसीलिए गर्दन के ऊपरी भाग की चोट से श्वसन रुक सकता है। कथन 2 सही है: कमर के निचले भाग से जाँघ के पिछले भाग में नीचे जाने वाली साइटिक तंत्रिका शरीर की सबसे मोटी तंत्रिका है, जो अपने उद्गम पर लगभग 2 सेमी चौड़ी होती है; इसे प्रायः सबसे लंबी एकल तंत्रिका भी कहा जाता है। कथन 3 सही है: ग्रीवा मेरुरज्जु की चोट के बाद चारों हाथ-पैरों के पक्षाघात को क्वाड्रिप्लेजिया कहते हैं। कथन 4 गलत है: पैराप्लेजिया दोनों निचले अंगों (पैरों) का पक्षाघात है; शरीर के एक ओर के पक्षाघात को हेमिप्लेजिया कहते हैं।",
+   "en": "Statement 1 is correct: the phrenic nerve arises from the third to fifth cervical nerves, which is why a high neck injury can stop breathing. Statement 2 is correct: the sciatic nerve, running from the lower back down the back of the thigh, is the thickest nerve of the body, about 2 cm wide at its origin; it is also commonly described as the longest single nerve. Statement 3 is correct: paralysis of all four limbs after a cervical cord injury is called quadriplegia. Statement 4 is incorrect: paraplegia is paralysis of both lower limbs; paralysis of one side of the body is hemiplegia."
+  }
+ },
+ {
+  "id": "ST-66-030",
+  "q": {
+   "hi": "अनुकंपी तंत्रिका तंत्र (Sympathetic nervous system) के उद्दीपन के प्रभावों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. आँख की पुतली फैल जाती है।\n2. फुफ्फुसों की श्वसनिकाएँ (Bronchioles) संकुचित हो जाती हैं।\n3. क्रमाकुंचन (Peristalsis) तथा पाचक रसों का स्रवण बढ़ जाता है।\n4. यकृत में ग्लाइकोजन का विघटन होता है, जिससे रुधिर में ग्लूकोस का स्तर बढ़ जाता है।\nउपर्युक्त में से कौन-से कथन सही नहीं हैं?",
+   "en": "Consider the following statements about the effects of stimulation of the sympathetic nervous system:\n1. The pupil of the eye dilates.\n2. The bronchioles of the lungs constrict.\n3. Peristalsis and the secretion of digestive juices increase.\n4. Glycogen in the liver is broken down, raising the blood glucose level.\nWhich of the statements given above are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 2 और 3 सही नहीं हैं। अनुकंपी उद्दीपन श्वसनिकाओं को फैलाता है ताकि फुफ्फुसों में अधिक वायु पहुँचे, और यह क्रमाकुंचन तथा पाचक स्रवण को धीमा कर देता है क्योंकि आपात स्थिति में पाचन को टाला जा सकता है। कथन 1 सही है: पुतली फैल जाती है। कथन 4 सही है: पेशियों को अतिरिक्त ग्लूकोस देने के लिए यकृत के ग्लाइकोजन का विघटन होता है।",
+   "en": "Statements 2 and 3 are the ones that are not correct. Sympathetic stimulation dilates the bronchioles so that more air reaches the lungs, and it slows down peristalsis and digestive secretion because digestion can wait during an emergency. Statement 1 is correct: the pupil dilates. Statement 4 is correct: liver glycogen is broken down to supply extra glucose to the muscles."
+  }
+ },
+ {
+  "id": "ST-66-031",
+  "q": {
+   "hi": "स्वायत्त तंत्रिका तंत्र के अनुकंपी भाग के तंत्रिका तंतु केंद्रीय तंत्रिका तंत्र के किन क्षेत्रों से निकलते हैं?",
+   "en": "The nerve fibres of the sympathetic division of the autonomic nervous system leave the central nervous system from which regions?"
+  },
+  "o": [
+   {
+    "hi": "अनुमस्तिष्क तथा मेरुरज्जु का ग्रीवा क्षेत्र",
+    "en": "The cerebellum and the cervical region of the spinal cord"
+   },
+   {
+    "hi": "मस्तिष्क स्तंभ तथा मेरुरज्जु का त्रिक क्षेत्र",
+    "en": "The brain stem and the sacral region of the spinal cord"
+   },
+   {
+    "hi": "केवल मेरुरज्जु का ग्रीवा क्षेत्र",
+    "en": "The cervical region of the spinal cord only"
+   },
+   {
+    "hi": "मेरुरज्जु के वक्षीय और कटि क्षेत्र",
+    "en": "The thoracic and lumbar regions of the spinal cord"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "अनुकंपी भाग का निर्गम वक्ष-कटि (Thoracolumbar) होता है: इसके तंतु मेरुरज्जु के वक्षीय तथा ऊपरी कटि खंडों से निकलते हैं। परानुकंपी भाग का निर्गम कपाल-त्रिक (Craniosacral) होता है, अर्थात् इसके तंतु मस्तिष्क स्तंभ से कुछ कपाल तंत्रिकाओं के माध्यम से तथा मेरुरज्जु के त्रिक खंडों से निकलते हैं।",
+   "en": "The sympathetic division has a thoracolumbar outflow: its fibres leave from the thoracic and upper lumbar segments of the spinal cord. The parasympathetic division has a craniosacral outflow, leaving through certain cranial nerves from the brain stem and from the sacral segments of the cord."
+  }
+ },
+ {
+  "id": "ST-66-032",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. परानुकंपी उद्दीपन से जलीय लार का स्रवण बढ़ जाता है।\n2. परानुकंपी उद्दीपन से मूत्राशय की भित्ति संकुचित होती है, जिससे मूत्र-त्याग को बढ़ावा मिलता है।\n3. स्वेद ग्रंथियों से पसीने का स्रवण परानुकंपी तंत्रिकाओं द्वारा कराया जाता है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements:\n1. Parasympathetic stimulation increases the secretion of watery saliva.\n2. Parasympathetic stimulation makes the wall of the urinary bladder contract, promoting urination.\n3. The secretion of sweat from the sweat glands is brought about by parasympathetic nerves.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 3 सही नहीं है: स्वेद ग्रंथियों को अनुकंपी तंत्रिकाएँ आपूर्ति करती हैं और पसीना आना एक अनुकंपी अनुक्रिया है, यद्यपि ये विशेष अनुकंपी तंतु नॉरएड्रीनलीन के स्थान पर ऐसीटिलकोलीन छोड़ते हैं, जो एक अपवाद है। कथन 1 सही है: परानुकंपी तंत्रिकाएँ जलीय लार का प्रचुर स्रवण कराती हैं। कथन 2 सही है: परानुकंपी तंत्रिकाएँ मूत्राशय की पेशीय भित्ति को संकुचित करके उसे खाली कराती हैं।",
+   "en": "Statement 3 is the one that is not correct: sweat glands are supplied by sympathetic nerves, and sweating is a sympathetic response, although these particular sympathetic fibres are unusual in releasing acetylcholine instead of noradrenaline. Statement 1 is correct: parasympathetic nerves cause a copious flow of watery saliva. Statement 2 is correct: parasympathetic nerves contract the muscular wall of the bladder to empty it."
+  }
+ },
+ {
+  "id": "ST-66-033",
+  "q": {
+   "hi": "स्वायत्त तंत्रिका तंत्र (Autonomic nervous system) के संगठन के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. केंद्रीय तंत्रिका तंत्र और आपूर्ति पाने वाले अंग के बीच दो तंत्रिका कोशिकाओं की शृंखला होती है: एक पूर्व-गुच्छिकीय (Preganglionic) और एक पश्च-गुच्छिकीय (Postganglionic)।\n2. अनुकंपी गुच्छिकाएँ अधिकांशतः आपूर्ति पाने वाले अंग में या उसके समीप होती हैं, जबकि परानुकंपी गुच्छिकाएँ कशेरुक दंड के पास एक शृंखला बनाती हैं।\n3. अधिवृक्क मध्यांश (Adrenal medulla) को पूर्व-गुच्छिकीय अनुकंपी तंतु सीधे आपूर्ति करते हैं।\n4. अनुकंपी और परानुकंपी, दोनों भागों के पूर्व-गुच्छिकीय तंतुओं द्वारा मोचित तंत्रिका-संचारी ऐसीटिलकोलीन है।\n5. आंत्र तंत्रिका तंत्र (Enteric nervous system) पाचन नाल की भित्ति में स्थित तंत्रिका कोशिकाओं का जाल है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about the organisation of the autonomic nervous system:\n1. Between the central nervous system and the organ supplied there is a chain of two neurons, one preganglionic and one postganglionic.\n2. Sympathetic ganglia lie mostly in or close to the organ supplied, whereas parasympathetic ganglia form a chain beside the vertebral column.\n3. The adrenal medulla is supplied directly by preganglionic sympathetic fibres.\n4. Acetylcholine is the neurotransmitter released by the preganglionic fibres of both the sympathetic and the parasympathetic divisions.\n5. The enteric nervous system is a network of neurons located in the wall of the digestive tract.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 3, 4 और 5",
+    "en": "1, 3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1, 3, 4 और 5 सही हैं: स्वायत्त पथों में दो तंत्रिका कोशिकाएँ क्रम से जुड़ी होती हैं; अधिवृक्क मध्यांश को पूर्व-गुच्छिकीय अनुकंपी तंतु मिलते हैं और वह रूपांतरित अनुकंपी गुच्छिका की तरह कार्य करता है; सभी पूर्व-गुच्छिकीय तंतु ऐसीटिलकोलीन छोड़ते हैं; और आंत्र तंत्रिका तंत्र आहार नाल की भित्ति में स्थित होता है। कथन 2 गलत है क्योंकि इसमें स्थिति उलट दी गई है: अनुकंपी गुच्छिकाएँ अधिकांशतः कशेरुक दंड के पास शृंखला बनाती हैं, जबकि परानुकंपी गुच्छिकाएँ अपने अंगों में या उनके समीप होती हैं।",
+   "en": "Statements 1, 3, 4 and 5 are correct: autonomic pathways have two neurons in series; the adrenal medulla receives preganglionic sympathetic fibres and acts like a modified sympathetic ganglion; all preganglionic fibres release acetylcholine; and the enteric nervous system lies within the gut wall. Statement 2 is incorrect because it is reversed: sympathetic ganglia mostly form a chain beside the vertebral column, while parasympathetic ganglia lie in or near the organs they supply."
+  }
+ },
+ {
+  "id": "ST-66-034",
+  "q": {
+   "hi": "निद्रा के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. REM निद्रा को विरोधाभासी निद्रा (Paradoxical sleep) भी कहते हैं, क्योंकि इसमें मस्तिष्क की विद्युत सक्रियता जाग्रत अवस्था जैसी होती है।\n2. REM निद्रा के दौरान अधिकांश कंकाल पेशियों की तान (Tone) लगभग पूरी तरह समाप्त हो जाती है।\n3. गहरी मंद-तरंग निद्रा (Slow-wave sleep) की पहचान विद्युत-मस्तिष्कलेख में डेल्टा तरंगों से होती है।\n4. स्वस्थ वयस्क में REM निद्रा कुल निद्रा काल का लगभग तीन-चौथाई भाग होती है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about sleep:\n1. REM sleep is also called paradoxical sleep, because the electrical activity of the brain during it resembles that of the waking state.\n2. During REM sleep, the tone of most skeletal muscles is almost completely lost.\n3. Deep slow-wave sleep is marked by delta waves in the electroencephalogram.\n4. In a healthy adult, REM sleep makes up about three-fourths of the total sleep time.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1, 2 और 3 सही हैं: REM निद्रा में विद्युत-मस्तिष्कलेख जागते व्यक्ति जैसी तीव्र, निम्न-वोल्टता तरंगें दिखाता है, यद्यपि सोए व्यक्ति को जगाना कठिन होता है, इसीलिए इसे विरोधाभासी निद्रा कहते हैं; REM निद्रा में आँखें तेज़ी से घूमती हैं, पर शरीर की पेशियाँ लगभग निष्क्रिय रहती हैं; और गैर-REM निद्रा की सबसे गहरी अवस्था में बड़ी, धीमी डेल्टा तरंगें दिखाई देती हैं। कथन 4 गलत है: स्वस्थ वयस्क में REM निद्रा कुल निद्रा का केवल लगभग पाँचवाँ से चौथाई भाग होती है और शेष गैर-REM निद्रा होती है।",
+   "en": "Statements 1, 2 and 3 are correct: in REM sleep the electroencephalogram shows fast, low-voltage waves like those of an awake person although the sleeper is hard to rouse, hence the name paradoxical sleep; in REM sleep the eyes move rapidly but the body muscles are almost paralysed; and the deepest stage of non-REM sleep shows large, slow delta waves. Statement 4 is incorrect: in a healthy adult REM sleep forms only about one-fifth to one-fourth of total sleep, the rest being non-REM sleep."
+  }
+ },
+ {
+  "id": "ST-66-035",
+  "q": {
+   "hi": "कौन-सी संरचना मानव शरीर की प्रधान घड़ी के रूप में कार्य करती है और दृष्टिपटल से प्राप्त प्रकाश संकेतों की सहायता से दैनिक (सर्कैडियन) लय निर्धारित करती है?",
+   "en": "Which structure acts as the master clock of the human body, setting the daily (circadian) rhythm by using light signals received from the retina?"
+  },
+  "o": [
+   {
+    "hi": "अनुमस्तिष्क",
+    "en": "Cerebellum"
+   },
+   {
+    "hi": "हाइपोथैलेमस का सुप्राकायज़्मैटिक केंद्रक (Suprachiasmatic nucleus)",
+    "en": "Suprachiasmatic nucleus of the hypothalamus"
+   },
+   {
+    "hi": "ब्रोका क्षेत्र",
+    "en": "Broca's area"
+   },
+   {
+    "hi": "एमिग्डाला",
+    "en": "Amygdala"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "हाइपोथैलेमस का सुप्राकायज़्मैटिक केंद्रक, जो दृक् तंत्रिकाओं के व्यत्यसन के ठीक ऊपर स्थित होता है, शरीर की प्रधान सर्कैडियन घड़ी है। यह दृष्टिपटल से प्रकाश और अंधकार की सूचना प्राप्त करता है तथा निद्रा, शरीर के तापमान और हॉर्मोन-स्रवण (पीनियल ग्रंथि के स्रवण सहित) की दैनिक लयों में तालमेल बैठाता है।",
+   "en": "The suprachiasmatic nucleus of the hypothalamus, lying just above the crossing of the optic nerves, is the master circadian clock. It receives information about light and darkness from the retina and synchronises the daily rhythms of sleep, body temperature and hormone release, including the output of the pineal gland."
+  }
+ },
+ {
+  "id": "ST-66-036",
+  "q": {
+   "hi": "रात भर की निद्रा के स्वरूप के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. वयस्क में निद्रा लगभग 90 मिनट के बार-बार दोहराए जाने वाले चक्रों से गुज़रती है, जिनमें गैर-REM और REM निद्रा बारी-बारी से आती हैं।\n2. जैसे-जैसे रात बीतती है, REM अवधियाँ छोटी होती जाती हैं और बाद के चक्रों का अधिकांश भाग गहरी मंद-तरंग निद्रा ले लेती है।\n3. नवजात शिशु अपनी निद्रा का वयस्कों की तुलना में अधिक भाग REM निद्रा में बिताते हैं।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about the pattern of a night's sleep:\n1. In an adult, sleep passes through repeated cycles of about 90 minutes in which non-REM and REM sleep alternate.\n2. As the night advances, the REM periods become shorter and deep slow-wave sleep takes up most of the later cycles.\n3. Newborn babies spend a larger share of their sleep in REM sleep than adults do.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 2 सही नहीं है, क्योंकि इसमें स्थिति उलट दी गई है: गहरी मंद-तरंग निद्रा रात के पहले भाग में अधिक होती है, जबकि सुबह की ओर REM अवधियाँ लंबी होती जाती हैं। कथन 1 सही है: प्रत्येक निद्रा चक्र लगभग 90 मिनट का होता है। कथन 3 सही है: नवजात शिशु की लगभग आधी निद्रा REM होती है, जबकि वयस्कों में यह लगभग पाँचवाँ से चौथाई भाग होती है।",
+   "en": "Statement 2 is the one that is not correct, because it is reversed: deep slow-wave sleep is concentrated in the first part of the night, while REM periods grow longer towards the morning. Statement 1 is correct: each sleep cycle lasts roughly 90 minutes. Statement 3 is correct: about half of a newborn's sleep is REM sleep, against roughly a fifth to a fourth in adults."
+  }
+ },
+ {
+  "id": "ST-66-037",
+  "q": {
+   "hi": "निद्रा विकारों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. नार्कोलेप्सी (Narcolepsy) में दिन में अत्यधिक नींद आती है और अचानक नींद के दौरे पड़ते हैं।\n2. निद्रा अश्वसन (Sleep apnoea) में सोते समय श्वास बार-बार थोड़ी-थोड़ी देर के लिए रुक जाती है।\n3. ब्रक्सिज़्म (Bruxism) नींद में बोलने के लिए प्रयुक्त चिकित्सीय शब्द है।\n4. अनिद्रा (Insomnia) नींद आने या नींद बनी रहने में लगातार होने वाली कठिनाई है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements about sleep disorders:\n1. Narcolepsy is marked by excessive daytime sleepiness and sudden attacks of sleep.\n2. In sleep apnoea, breathing stops repeatedly for short periods during sleep.\n3. Bruxism is the medical term for talking in one's sleep.\n4. Insomnia is persistent difficulty in falling asleep or staying asleep.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "सभी चार",
+    "en": "All four"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "तीन कथन सही हैं। कथन 1 सही है: नार्कोलेप्सी में दिन में नींद के अदम्य दौरे पड़ते हैं। कथन 2 सही है: निद्रा अश्वसन में श्वास बार-बार रुकती है और प्रायः तेज़ खर्राटे आते हैं। कथन 3 गलत है: ब्रक्सिज़्म का अर्थ है दाँत पीसना या भींचना, जो प्रायः नींद में होता है; नींद में बोलने को सोम्निलोक्वी (Somniloquy) कहते हैं। कथन 4 सही है: अनिद्रा में नींद आने या बनी रहने में कठिनाई होती है।",
+   "en": "Three statements are correct. Statement 1 is correct: narcolepsy causes irresistible daytime sleep attacks. Statement 2 is correct: in sleep apnoea breathing pauses again and again, often with loud snoring. Statement 3 is incorrect: bruxism is the grinding or clenching of the teeth, often during sleep; talking in one's sleep is called somniloquy. Statement 4 is correct: insomnia is trouble in falling or remaining asleep."
+  }
+ },
+ {
+  "id": "ST-66-038",
+  "q": {
+   "hi": "मस्तिष्क के अध्ययन में प्रयुक्त तकनीकों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. विद्युत-मस्तिष्कलेख (EEG) खोपड़ी की त्वचा पर लगाए गए इलेक्ट्रोडों द्वारा मस्तिष्क की विद्युत सक्रियता को अंकित करता है।\n2. क्रियात्मक MRI (fMRI) मस्तिष्क के सक्रिय क्षेत्रों का मानचित्रण उनमें बहने वाले रुधिर के ऑक्सीजन स्तर में होने वाले परिवर्तनों को पहचानकर करता है।\n3. मस्तिष्क की पॉज़िट्रॉन उत्सर्जन टोमोग्राफी (PET) में रेडियोधर्मी चिह्नित अनुरेखक (Tracer), जैसे ग्लूकोस का एक रूप, प्रयुक्त होता है।\n4. EEG मस्तिष्क के गहरे भागों की सूक्ष्म संरचना को MRI स्कैन की तुलना में अधिक विस्तार से दिखाता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about techniques used to study the brain:\n1. An electroencephalogram (EEG) records the electrical activity of the brain through electrodes placed on the scalp.\n2. Functional MRI (fMRI) maps active regions of the brain by detecting changes in the oxygen level of the blood flowing through them.\n3. Positron emission tomography (PET) of the brain uses a radioactively labelled tracer, such as a form of glucose.\n4. An EEG shows the fine structure of deep parts of the brain in greater detail than an MRI scan.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: EEG खोपड़ी की सतह से प्रांतस्था की तंत्रिका कोशिकाओं की सम्मिलित विद्युत सक्रियता को ग्रहण करता है। कथन 2 सही है: fMRI रुधिर-ऑक्सीजन-स्तर पर निर्भर संकेत का उपयोग करता है, क्योंकि सक्रिय क्षेत्रों में अधिक ऑक्सीजन-युक्त रुधिर पहुँचता है। कथन 3 सही है: PET चिह्नित ग्लूकोस जैसे रेडियोधर्मी अनुरेखक का अनुसरण करके दिखाता है कि विभिन्न क्षेत्र कितनी सक्रियता से कार्य कर रहे हैं। कथन 4 गलत है: EEG समय के साथ सक्रियता को अंकित करता है और कोई संरचनात्मक चित्र नहीं देता, जबकि MRI मस्तिष्क की संरचना को सूक्ष्म विस्तार से दिखाता है।",
+   "en": "Statement 1 is correct: an EEG picks up the summed electrical activity of cortical neurons from the scalp. Statement 2 is correct: fMRI relies on the blood-oxygen-level-dependent signal, because active regions receive more oxygenated blood. Statement 3 is correct: PET follows a radioactive tracer such as labelled glucose to show how actively different regions are working. Statement 4 is incorrect: an EEG records activity over time and gives no anatomical picture, whereas MRI shows the structure of the brain in fine detail."
+  }
+ },
+ {
+  "id": "ST-66-039",
+  "q": {
+   "hi": "स्वस्थ वयस्क के विद्युत-मस्तिष्कलेख (EEG) में ऐल्फ़ा तरंगें (लगभग 8–13 चक्र प्रति सेकंड) किस अवस्था में सबसे स्पष्ट होती हैं?",
+   "en": "In which state are alpha waves (about 8–13 cycles per second) most prominent in the electroencephalogram of a healthy adult?"
+  },
+  "o": [
+   {
+    "hi": "आँखें बंद रखकर शांत, जाग्रत अवस्था",
+    "en": "Relaxed wakefulness with the eyes closed"
+   },
+   {
+    "hi": "खुली आँखों से गहन मानसिक गणना",
+    "en": "Intense mental calculation with the eyes open"
+   },
+   {
+    "hi": "गहरी निद्रा",
+    "en": "Deep sleep"
+   },
+   {
+    "hi": "सामान्य निश्चेतना की अवस्था",
+    "en": "General anaesthesia"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "ऐल्फ़ा तरंगें उस व्यक्ति की विशेषता हैं जो जागा हुआ है, पर आँखें बंद करके शांत बैठा है। आँखें खोलने या मन को एकाग्र करने पर इनका स्थान तेज़ और छोटी बीटा तरंगें ले लेती हैं, जबकि गहरी निद्रा और गहरी निश्चेतना में धीमी, बड़ी डेल्टा तरंगें दिखाई देती हैं।",
+   "en": "Alpha waves are characteristic of a person who is awake but relaxed with the eyes closed. They are replaced by faster, smaller beta waves when the eyes open or the mind concentrates, while deep sleep and deep anaesthesia show slow, large delta waves."
+  }
+ },
+ {
+  "id": "ST-66-040",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. मानव मस्तिष्क का पहला विद्युत-मस्तिष्कलेख (EEG) जर्मन मनोचिकित्सक हैंस बर्गर ने 1920 के दशक में अंकित किया था।\n2. EEG मिर्गी के निदान और वर्गीकरण में प्रयुक्त एक प्रमुख जाँच है।\n3. मल्टीपल स्क्लेरोसिस में दिखने वाले माइलिन-क्षय के धब्बों का पता लगाने के लिए MRI वरीय प्रतिबिंबन विधि है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The first electroencephalogram of the human brain was recorded by the German psychiatrist Hans Berger in the 1920s.\n2. The EEG is a principal test used in the diagnosis and classification of epilepsy.\n3. MRI is the preferred imaging method for detecting the patches of demyelination seen in multiple sclerosis.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "तीनों कथन सही हैं। कथन 1: हैंस बर्गर ने 1924 में मानव मस्तिष्क तरंगों का पहला अभिलेखन किया और इस तकनीक को उसका नाम दिया। कथन 2: EEG में दिखने वाले असामान्य विद्युत विसर्जन मिर्गी की पुष्टि करने और दौरे का प्रकार पहचानने में सहायक होते हैं। कथन 3: MRI मस्तिष्क और मेरुरज्जु के कोमल ऊतकों को बहुत विस्तार से दिखाता है, इसलिए मल्टीपल स्क्लेरोसिस के माइलिन-क्षय वाले धब्बे इसी से सबसे अच्छी तरह दिखाई देते हैं।",
+   "en": "All three statements are correct. Statement 1: Hans Berger made the first recording of human brain waves in 1924 and gave the technique its name. Statement 2: abnormal electrical discharges seen in the EEG help to confirm epilepsy and to identify the type of seizure. Statement 3: MRI shows the soft tissue of the brain and spinal cord in great detail, so the demyelinated patches of multiple sclerosis are seen best with it."
+  }
+ },
+ {
+  "id": "ST-66-041",
+  "q": {
+   "hi": "अल्ज़ाइमर रोग (Alzheimer's disease) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. यह मनोभ्रंश (Dementia) का सबसे सामान्य कारण है।\n2. इस रोग में मस्तिष्क में बीटा-एमिलॉइड की पट्टिकाएँ (Plaques) और टाउ प्रोटीन के गुच्छे (Tangles) पाए जाते हैं।\n3. इसका विशिष्ट आरंभिक लक्षण विश्राम के समय हाथों का कंपन है, जबकि स्मृति अंतिम अवस्था तक सामान्य बनी रहती है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about Alzheimer's disease:\n1. It is the most common cause of dementia.\n2. The brain in this disease shows plaques of beta-amyloid and tangles of tau protein.\n3. Its typical earliest symptom is a tremor of the hands at rest, while memory remains normal until the last stage.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: मनोभ्रंश के अधिकांश मामलों का कारण अल्ज़ाइमर रोग है। कथन 2 सही है: तंत्रिका कोशिकाओं के बाहर बीटा-एमिलॉइड का जमाव और उनके भीतर टाउ प्रोटीन के गुच्छे इस रोग के विशिष्ट परिवर्तन हैं। कथन 3 गलत है: इसका विशिष्ट आरंभिक लक्षण हाल की घटनाओं की स्मृति का ह्रास है; विश्राम के समय कंपन तो पार्किंसन रोग का लक्षण है।",
+   "en": "Statement 1 is correct: Alzheimer's disease accounts for the majority of cases of dementia. Statement 2 is correct: deposits of beta-amyloid outside neurons and tangles of tau protein inside them are the characteristic changes. Statement 3 is incorrect: the typical early symptom is loss of memory for recent events; tremor at rest is a feature of Parkinson's disease."
+  }
+ },
+ {
+  "id": "ST-66-042",
+  "q": {
+   "hi": "पार्किंसन रोग (Parkinson's disease) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. यह मध्यमस्तिष्क के सब्स्टैंशिया नाइग्रा (Substantia nigra) में डोपामीन बनाने वाली तंत्रिका कोशिकाओं के अपक्षय के कारण होता है।\n2. विश्राम के समय कंपन, पेशियों की जकड़न और गतियों का धीमापन इसके मुख्य लक्षण हैं।\n3. डोपामीन के स्थान पर लीवोडोपा (Levodopa) दिया जाता है, क्योंकि डोपामीन स्वयं रक्त-मस्तिष्क अवरोध को पार नहीं कर सकता।\n4. यह एक संक्रामक रोग है, जो बिंदुकों (Droplets) द्वारा एक व्यक्ति से दूसरे में फैलता है।\n5. गहन मस्तिष्क उद्दीपन (Deep brain stimulation) कुछ रोगियों में प्रयुक्त एक शल्य उपचार है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about Parkinson's disease:\n1. It results from the degeneration of dopamine-producing neurons in the substantia nigra of the midbrain.\n2. Tremor at rest, stiffness of muscles and slowness of movement are its main features.\n3. Levodopa is given instead of dopamine because dopamine itself cannot cross the blood–brain barrier.\n4. It is an infectious disease that spreads from person to person through droplets.\n5. Deep brain stimulation is a surgical treatment used in some patients.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3, 4 और 5",
+    "en": "1, 3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2, 3 और 5",
+    "en": "1, 2, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 5",
+    "en": "2, 3 and 5 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1, 2, 3 और 5 सही हैं: सब्स्टैंशिया नाइग्रा की डोपामीन बनाने वाली कोशिकाओं के नष्ट होने से यह रोग होता है; विश्राम के समय कंपन, जकड़न और गति का धीमापन इसकी पहचान हैं; लीवोडोपा रक्त-मस्तिष्क अवरोध को पार करके मस्तिष्क में डोपामीन में बदल जाता है; और गहन मस्तिष्क उद्दीपन के लिए लगाए गए इलेक्ट्रोड चुने हुए रोगियों में लक्षणों से राहत देते हैं। कथन 4 गलत है: पार्किंसन रोग एक अपक्षयी विकार है, संक्रमण नहीं, और यह एक व्यक्ति से दूसरे में नहीं फैलता।",
+   "en": "Statements 1, 2, 3 and 5 are correct: loss of dopamine-producing cells of the substantia nigra causes the disease; resting tremor, rigidity and slowness of movement are its hallmarks; levodopa crosses the blood–brain barrier and is converted into dopamine in the brain; and electrodes implanted for deep brain stimulation relieve symptoms in selected patients. Statement 4 is incorrect: Parkinson's disease is a degenerative disorder, not an infection, and it does not spread from person to person."
+  }
+ },
+ {
+  "id": "ST-66-043",
+  "q": {
+   "hi": "लोगों को स्ट्रोक (मस्तिष्क आघात) के चेतावनी संकेत सिखाने के लिए FAST शब्द का प्रयोग किया जाता है। इसके चार अक्षर किनके लिए हैं?",
+   "en": "The word FAST is used to teach people the warning signs of a stroke. What do its four letters stand for?"
+  },
+  "o": [
+   {
+    "hi": "Feet (पैर), Abdomen (उदर), Spine (मेरुदंड), Throat (गला)",
+    "en": "Feet, Abdomen, Spine, Throat"
+   },
+   {
+    "hi": "Fever (ज्वर), Anxiety (घबराहट), Sweating (पसीना), Tremor (कंपन)",
+    "en": "Fever, Anxiety, Sweating, Tremor"
+   },
+   {
+    "hi": "Fainting (मूर्च्छा), Appetite (भूख), Sleep (निद्रा), Thirst (प्यास)",
+    "en": "Fainting, Appetite, Sleep, Thirst"
+   },
+   {
+    "hi": "Face (चेहरा), Arms (बाँहें), Speech (वाणी), Time (समय)",
+    "en": "Face, Arms, Speech, Time"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "FAST का अर्थ है Face (चेहरे के एक भाग का लटकना), Arms (एक बाँह में दुर्बलता), Speech (अस्पष्ट या उलझी हुई वाणी) और Time (तुरंत आपात सहायता बुलाने का समय)। शीघ्र उपचार इसलिए आवश्यक है क्योंकि रुधिर न मिलने पर मस्तिष्क की कोशिकाएँ कुछ ही मिनटों में मरने लगती हैं।",
+   "en": "FAST stands for Face (drooping of one side of the face), Arms (weakness of one arm), Speech (slurred or confused speech) and Time (time to call for emergency help at once). Rapid treatment matters because brain cells deprived of blood begin to die within minutes."
+  }
+ },
+ {
+  "id": "ST-66-044",
+  "q": {
+   "hi": "मिर्गी (Epilepsy) और स्ट्रोक (Stroke) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. मिर्गी बार-बार दौरे पड़ने की वह प्रवृत्ति है, जो मस्तिष्क की तंत्रिका कोशिकाओं के असामान्य और अत्यधिक विद्युत विसर्जन के कारण होती है।\n2. जिस बच्चे को तेज़ ज्वर के दौरान एक बार दौरा पड़ा हो, वह परिभाषा के अनुसार मिर्गी से पीड़ित है।\n3. इस्कीमिक स्ट्रोक (Ischaemic stroke) मस्तिष्क की किसी धमनी के अवरुद्ध होने से होता है, जबकि रक्तस्रावी स्ट्रोक (Haemorrhagic stroke) किसी रुधिर वाहिका के फटने से होता है।\n4. जब किसी व्यक्ति को ऐंठन वाला दौरा पड़ रहा हो, तो जीभ को निगलने से बचाने के लिए उसके दाँतों के बीच चम्मच या कोई अन्य कठोर वस्तु ठूँस देनी चाहिए।\nउपर्युक्त में से कौन-से कथन सही नहीं हैं?",
+   "en": "Consider the following statements about epilepsy and stroke:\n1. Epilepsy is a tendency to have recurrent seizures caused by abnormal, excessive electrical discharges of brain neurons.\n2. A child who has had a single seizure during a high fever is, by definition, suffering from epilepsy.\n3. An ischaemic stroke is caused by blockage of an artery of the brain, whereas a haemorrhagic stroke is caused by rupture of a blood vessel.\n4. When a person is having a convulsive seizure, a spoon or other hard object should be pushed between the teeth to prevent the tongue from being swallowed.\nWhich of the statements given above are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 2 और 4 सही नहीं हैं। छोटे बच्चे में ज्वर के कारण पड़ा एक दौरा ज्वरजन्य दौरा (Febrile seizure) कहलाता है और वह मिर्गी नहीं है, क्योंकि मिर्गी का अर्थ है बिना किसी तात्कालिक कारण के बार-बार दौरे पड़ने की स्थायी प्रवृत्ति। दौरे के समय मुँह में कुछ भी ज़बरदस्ती नहीं डालना चाहिए: जीभ निगली नहीं जा सकती, और कठोर वस्तु से दाँत टूट सकते हैं या श्वास मार्ग अवरुद्ध हो सकता है; इसके बजाय व्यक्ति को चोट से बचाकर करवट से लिटा देना चाहिए। कथन 1 मिर्गी की परिभाषा के रूप में सही है और कथन 3 स्ट्रोक के दोनों प्रकारों का सही अंतर बताता है।",
+   "en": "Statements 2 and 4 are the ones that are not correct. A single seizure provoked by fever in a young child is a febrile seizure and does not amount to epilepsy, which means a lasting tendency to unprovoked, recurrent seizures. Nothing should be forced into the mouth during a seizure: the tongue cannot be swallowed, and a hard object can break the teeth or block the airway; the person should instead be protected from injury and turned on to one side. Statement 1 is correct as the definition of epilepsy, and statement 3 correctly distinguishes the two types of stroke."
+  }
+ },
+ {
+  "id": "ST-66-045",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. मल्टीपल स्क्लेरोसिस (Multiple sclerosis) एक स्वप्रतिरक्षी रोग है, जिसमें मस्तिष्क और मेरुरज्जु की तंत्रिका कोशिकाओं का माइलिन आच्छद क्षतिग्रस्त हो जाता है।\n2. गिलियन–बैरे संलक्षण (Guillain–Barré syndrome) में प्रतिरक्षा तंत्र परिधीय तंत्रिकाओं पर आक्रमण करता है।\n3. मल्टीपल स्क्लेरोसिस सामान्यतः युवा वयस्कों में आरंभ होता है और पुरुषों की अपेक्षा महिलाओं में अधिक पाया जाता है।\n4. माइलिन के नष्ट होने से तंत्रिका आवेगों का संचरण धीमा पड़ जाता है या रुक जाता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Multiple sclerosis is an autoimmune disease in which the myelin sheath of neurons of the brain and spinal cord is damaged.\n2. In Guillain–Barré syndrome, the immune system attacks the peripheral nerves.\n3. Multiple sclerosis commonly begins in young adults and is more frequent in women than in men.\n4. Loss of myelin slows down or blocks the conduction of nerve impulses.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "चारों कथन सही हैं। कथन 1: मल्टीपल स्क्लेरोसिस में शरीर की अपनी प्रतिरक्षा कोशिकाएँ केंद्रीय तंत्रिका तंत्र के माइलिन को क्षति पहुँचाती हैं। कथन 2: गिलियन–बैरे संलक्षण परिधीय तंत्रिकाओं पर होने वाला प्रतिरक्षी आक्रमण है, जो प्रायः किसी संक्रमण के बाद होता है और जिसमें दुर्बलता नीचे से ऊपर की ओर फैलती है। कथन 3: मल्टीपल स्क्लेरोसिस प्रायः लगभग 20 से 40 वर्ष की आयु में प्रकट होता है और महिलाओं को अधिक प्रभावित करता है। कथन 4: कुचालक माइलिन के बिना तंतु आवेगों को धीरे-धीरे ले जाता है या बिल्कुल नहीं ले जा पाता, जिससे दुर्बलता, सुन्नता और दृष्टि संबंधी समस्याएँ होती हैं।",
+   "en": "All four statements are correct. Statement 1: in multiple sclerosis the body's own immune cells damage myelin in the central nervous system. Statement 2: Guillain–Barré syndrome is an immune attack on peripheral nerves, often following an infection, causing weakness that spreads upwards. Statement 3: multiple sclerosis usually appears between about 20 and 40 years of age and affects women more often. Statement 4: without its insulating myelin, a fibre conducts impulses slowly or not at all, which explains the weakness, numbness and visual problems."
+  }
+ },
+ {
+  "id": "ST-66-046",
+  "q": {
+   "hi": "पोलियो (Poliomyelitis) में होने वाला पक्षाघात पोलियो विषाणु द्वारा किन कोशिकाओं के नष्ट होने के कारण होता है?",
+   "en": "The paralysis seen in poliomyelitis is caused by destruction of which cells by the poliovirus?"
+  },
+  "o": [
+   {
+    "hi": "मेरुरज्जु के अग्र शृंग (Anterior horn) की प्रेरक तंत्रिका कोशिकाएँ",
+    "en": "Motor neurons in the anterior horn of the spinal cord"
+   },
+   {
+    "hi": "हाथ-पैरों के पेशी तंतु",
+    "en": "Muscle fibres of the limbs"
+   },
+   {
+    "hi": "परिधीय तंत्रिकाओं की श्वान कोशिकाएँ",
+    "en": "Schwann cells of the peripheral nerves"
+   },
+   {
+    "hi": "पृष्ठ मूल गुच्छिकाओं की संवेदी तंत्रिका कोशिकाएँ",
+    "en": "Sensory neurons of the dorsal root ganglia"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "पोलियो विषाणु मेरुरज्जु के धूसर द्रव्य के अग्र शृंग में स्थित प्रेरक तंत्रिका कोशिकाओं को नष्ट कर देता है। इन कोशिकाओं से आपूर्ति पाने वाली पेशियों को आवेग नहीं मिलते, इसलिए वे ढीली पड़कर क्षीण हो जाती हैं और शिथिल पक्षाघात होता है, जो प्रायः पैर में होता है। प्रभावित अंग में संवेदना बनी रहती है, क्योंकि संवेदी तंत्रिका कोशिकाएँ सुरक्षित रहती हैं।",
+   "en": "The poliovirus destroys the motor neurons in the anterior horn of the grey matter of the spinal cord. The muscles supplied by these neurons receive no impulses, so they become limp and waste away, giving a flaccid paralysis, most often of a leg. Sensation in the affected limb remains intact because the sensory neurons are spared."
+  }
+ },
+ {
+  "id": "ST-66-047",
+  "q": {
+   "hi": "मेनिन्जाइटिस (Meningitis) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. यह मस्तिष्क और मेरुरज्जु को ढकने वाली झिल्लियों का शोथ (सूजन) है।\n2. इसके कुछ जीवाणु-जनित कारणों, जैसे मेनिंगोकोकस, न्यूमोकोकस और हीमोफिलस इन्फ्लुएंज़ी टाइप बी, के विरुद्ध टीके उपलब्ध हैं।\n3. ज्वर, तीव्र सिरदर्द और गर्दन की अकड़न इसके प्रमुख लक्षण हैं।\n4. इसके निदान की पुष्टि कटि-वेधन द्वारा प्राप्त प्रमस्तिष्क-मेरु द्रव की जाँच से की जाती है।\n5. जीवाणु-जनित मेनिन्जाइटिस सामान्यतः विषाणु-जनित मेनिन्जाइटिस से हल्का होता है और इसमें प्रायः उपचार की आवश्यकता नहीं होती।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about meningitis:\n1. It is an inflammation of the membranes covering the brain and spinal cord.\n2. Vaccines are available against some of its bacterial causes, such as meningococcus, pneumococcus and Haemophilus influenzae type b.\n3. Fever, severe headache and stiffness of the neck are its classic features.\n4. The diagnosis is confirmed by examining cerebrospinal fluid obtained by lumbar puncture.\n5. Bacterial meningitis is generally milder than viral meningitis and usually needs no treatment.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 5",
+    "en": "1, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1, 2, 3 और 4 सही हैं: मेनिन्जाइटिस मस्तिष्कावरणों का शोथ है; टीके इसके कई जीवाणु-जनित रूपों से बचाते हैं; ज्वर, सिरदर्द और गर्दन की अकड़न इसके प्रमुख लक्षण हैं; और प्रमस्तिष्क-मेरु द्रव की जाँच से निदान की पुष्टि होती है तथा रोगाणु की पहचान होती है। कथन 5 गलत है: जीवाणु-जनित मेनिन्जाइटिस अधिक घातक रूप है और यह एक चिकित्सीय आपात स्थिति है, जिसमें तुरंत प्रतिजैविक देने पड़ते हैं, जबकि विषाणु-जनित मेनिन्जाइटिस प्रायः हल्का होता है।",
+   "en": "Statements 1, 2, 3 and 4 are correct: meningitis is inflammation of the meninges; vaccines protect against several bacterial forms; fever, headache and neck stiffness are the classic signs; and examination of the cerebrospinal fluid confirms the diagnosis and identifies the organism. Statement 5 is incorrect: bacterial meningitis is the more dangerous form and is a medical emergency needing immediate antibiotics, whereas viral meningitis is usually milder."
+  }
+ },
+ {
+  "id": "ST-66-048",
+  "q": {
+   "hi": "तंत्रिका तंत्र पर मद्य (एथेनॉल) के प्रभावों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. ऐल्कोहॉल केंद्रीय तंत्रिका तंत्र का अवसादक (Depressant) है।\n2. यह निरोधी तंत्रिका-संचारी GABA की क्रिया को बढ़ाता है।\n3. दीर्घकालिक मद्यपान करने वालों में दिखने वाला वर्निके–कोर्साकॉफ संलक्षण विटामिन B12 की कमी से जुड़ा है।\n4. गर्भावस्था में मद्यपान से भ्रूण मद्य संलक्षण (Foetal alcohol syndrome) हो सकता है, जिसमें शिशु के मस्तिष्क को स्थायी क्षति पहुँचती है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about the effects of alcohol (ethanol) on the nervous system:\n1. Alcohol is a depressant of the central nervous system.\n2. It enhances the action of the inhibitory neurotransmitter GABA.\n3. The Wernicke–Korsakoff syndrome seen in chronic alcoholics is linked with a deficiency of vitamin B12.\n4. Drinking alcohol during pregnancy can cause foetal alcohol syndrome, with lasting damage to the child's brain.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 सही है: ऐल्कोहॉल मस्तिष्क की सक्रियता को धीमा कर देता है, जिससे विवेक, समन्वय और प्रतिक्रिया-काल प्रभावित होते हैं। कथन 2 सही है: यह GABA की निरोधी क्रिया को प्रबल करता है। कथन 3 गलत है: भ्रम और गंभीर स्मृति-ह्रास वाला वर्निके–कोर्साकॉफ संलक्षण थायमिन (विटामिन B1) की कमी से होता है। कथन 4 सही है: ऐल्कोहॉल अपरा को पार करके विकसित हो रहे मस्तिष्क को स्थायी हानि पहुँचा सकता है।",
+   "en": "Statement 1 is correct: alcohol slows down the activity of the brain, impairing judgement, coordination and reaction time. Statement 2 is correct: it strengthens the inhibitory action of GABA. Statement 3 is incorrect: the Wernicke–Korsakoff syndrome, with confusion and severe memory loss, is due to deficiency of thiamine (vitamin B1). Statement 4 is correct: alcohol crosses the placenta and can permanently harm the developing brain."
+  }
+ },
+ {
+  "id": "ST-66-049",
+  "q": {
+   "hi": "अत्यधिक मद्यपान कर चुके व्यक्ति की अस्थिर, लड़खड़ाती चाल मुख्यतः मस्तिष्क के किस भाग पर ऐल्कोहॉल के प्रभाव के कारण होती है?",
+   "en": "The unsteady, staggering walk of a person who has drunk too much alcohol is mainly due to the action of alcohol on which part of the brain?"
+  },
+  "o": [
+   {
+    "hi": "घ्राण कंद (Olfactory bulb)",
+    "en": "Olfactory bulb"
+   },
+   {
+    "hi": "पश्चकपाल पालि (Occipital lobe)",
+    "en": "Occipital lobe"
+   },
+   {
+    "hi": "पीयूष ग्रंथि",
+    "en": "Pituitary gland"
+   },
+   {
+    "hi": "अनुमस्तिष्क (Cerebellum)",
+    "en": "Cerebellum"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "अनुमस्तिष्क पेशीय गतियों में समन्वय स्थापित करता है तथा शरीर की मुद्रा और संतुलन बनाए रखता है, और यह ऐल्कोहॉल के प्रति बहुत संवेदनशील होता है। ऐल्कोहॉल से इसका कार्य बाधित होने पर व्यक्ति डगमगाता है, उसकी चाल अस्थिर हो जाती है और वाणी अस्पष्ट हो जाती है। पीयूष ग्रंथि हॉर्मोन स्रवित करती है, पश्चकपाल पालि दृष्टि से तथा घ्राण कंद गंध की संवेदना से संबंधित है।",
+   "en": "The cerebellum coordinates muscular movements and maintains posture and balance, and it is very sensitive to alcohol. When alcohol disturbs its working, the person sways, walks with an unsteady gait and speaks in a slurred manner. The pituitary gland secretes hormones, the occipital lobe is concerned with vision and the olfactory bulb with the sense of smell."
+  }
+ },
+ {
+  "id": "ST-66-050",
+  "q": {
+   "hi": "तंत्रिका तंत्र पर कार्य करने वाले मादक पदार्थों और औषधियों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. मॉर्फीन और हेरोइन जैसे ओपिऑइड ओपिऑइड ग्राहियों पर कार्य करते हैं और इनकी अधिक मात्रा श्वसन को मंद करके मृत्यु का कारण बन सकती है।\n2. कोकीन केंद्रीय तंत्रिका तंत्र का अवसादक है, जो सिनैप्स पर डोपामीन का स्तर घटाता है।\n3. निकोटीन ऐसीटिलकोलीन ग्राहियों के एक वर्ग से जुड़कर कार्य करता है।\n4. बार्बिट्यूरेट और बेंज़ोडायज़ेपीन केंद्रीय तंत्रिका तंत्र के उद्दीपक (Stimulants) हैं।\n5. LSD (लाइसर्जिक एसिड डाइएथिलएमाइड) एक विभ्रमजनक (Hallucinogen) पदार्थ है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about drugs acting on the nervous system:\n1. Opioids such as morphine and heroin act on opioid receptors, and an overdose can kill by depressing breathing.\n2. Cocaine is a depressant of the central nervous system that lowers the level of dopamine at synapses.\n3. Nicotine acts by binding to a class of acetylcholine receptors.\n4. Barbiturates and benzodiazepines are stimulants of the central nervous system.\n5. LSD (lysergic acid diethylamide) is a hallucinogen.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 4 और 5",
+    "en": "1, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 5",
+    "en": "1, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 3, 4 और 5",
+    "en": "3, 4 and 5 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1, 3 और 5 सही हैं: ओपिऑइड ओपिऑइड ग्राहियों से जुड़ते हैं और अधिक मात्रा में श्वसन केंद्रों को मंद कर देते हैं; निकोटीन निकोटिनिक प्रकार के ऐसीटिलकोलीन ग्राहियों से जुड़ता है; और LSD प्रत्यक्ष-बोध को विकृत करके विभ्रम उत्पन्न करता है। कथन 2 गलत है: कोकीन एक उद्दीपक है, जो डोपामीन का पुनर्ग्रहण रोककर सिनैप्स पर उसका स्तर बढ़ाता है। कथन 4 गलत है: बार्बिट्यूरेट और बेंज़ोडायज़ेपीन अवसादक (शामक) हैं, जो GABA की निरोधी क्रिया को प्रबल करते हैं।",
+   "en": "Statements 1, 3 and 5 are correct: opioids bind to opioid receptors and in overdose suppress the breathing centres; nicotine binds to the nicotinic type of acetylcholine receptor; and LSD distorts perception, producing hallucinations. Statement 2 is incorrect: cocaine is a stimulant that raises dopamine at synapses by blocking its reuptake. Statement 4 is incorrect: barbiturates and benzodiazepines are depressants (sedatives) that strengthen the inhibitory action of GABA."
+  }
+ }
+]

@@ -1,0 +1,1502 @@
+[
+ {
+  "id": "ST-69-001",
+  "q": {
+   "hi": "अस्थि की कोशिकाओं के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. ऑस्टियोब्लास्ट (Osteoblast) अस्थि-निर्माणकारी कोशिकाएँ हैं जो नया अस्थि आधात्री (Matrix) बनाती हैं।\n2. ऑस्टियोक्लास्ट (Osteoclast) बड़ी, बहुकेंद्रकीय कोशिकाएँ हैं जो अस्थि का अपघटन (अवशोषण) करती हैं।\n3. ऑस्टियोसाइट (Osteocyte) अपरिपक्व कोशिकाएँ हैं जो पर्यस्थि (Periosteum) की बाहरी सतह पर स्थित होती हैं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about the cells of bone:\n1. Osteoblasts are bone-forming cells that lay down new bone matrix.\n2. Osteoclasts are large, multinucleate cells that break down (resorb) bone.\n3. Osteocytes are immature cells that lie on the outer surface of the periosteum.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 सही है: ऑस्टियोब्लास्ट वह कार्बनिक आधात्री स्रावित करते हैं जिस पर अस्थि के खनिज जमा होते हैं। कथन 2 सही है: ऑस्टियोक्लास्ट अनेक केंद्रकों वाली विशाल कोशिकाएँ हैं जो अस्थि को घोलकर उसके खनिज मुक्त करती हैं। कथन 3 गलत है: ऑस्टियोसाइट परिपक्व अस्थि कोशिकाएँ हैं, जो आधात्री में घिर गए ऑस्टियोब्लास्ट से बनती हैं और अस्थि के भीतर रिक्तिकाओं (Lacunae) में स्थित रहती हैं।",
+   "en": "Statement 1 is correct: osteoblasts secrete the organic matrix on which bone mineral is deposited. Statement 2 is correct: osteoclasts are giant cells with many nuclei that dissolve bone and release its minerals. Statement 3 is incorrect: osteocytes are mature bone cells, formed when osteoblasts become trapped in the matrix, and they lie in small spaces called lacunae inside the bone."
+  }
+ },
+ {
+  "id": "ST-69-002",
+  "q": {
+   "hi": "लंबी अस्थि की संरचना के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. लंबी अस्थि के दंड (Shaft) को डायफिसिस (Diaphysis) तथा उसके दोनों सिरों को एपिफिसिस (Epiphysis) कहते हैं।\n2. पर्यस्थि (Periosteum) एक मज़बूत झिल्ली है जो अस्थि की बाहरी सतह को ढकती है।\n3. संहत अस्थि (Compact bone) हैवर्सियन तंत्र (Osteon) नामक इकाइयों में संगठित होती है।\n4. वयस्क में लंबी अस्थि के दंड की मज्जा गुहा (Medullary cavity) मुख्यतः लाल मज्जा से भरी होती है।\nउपर्युक्त में से कौन-सा/कौन-से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about the structure of a long bone:\n1. The shaft of a long bone is called the diaphysis and its two ends are called epiphyses.\n2. The periosteum is a tough membrane that covers the outer surface of the bone.\n3. Compact bone is organised into units called Haversian systems (osteons).\n4. In an adult, the medullary cavity in the shaft of a long bone is filled mainly with red marrow.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 4",
+    "en": "4 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1, 2 और 3 सही हैं: डायफिसिस अस्थि का दंड है और एपिफिसिस उसके सिरे हैं, पर्यस्थि रेशेदार बाहरी आवरण है, तथा संहत अस्थि केंद्रीय नलिकाओं के चारों ओर व्यवस्थित हैवर्सियन तंत्रों से बनी होती है। कथन 4 गलत है: वयस्कों में दंड की मज्जा गुहा में मुख्यतः वसायुक्त पीली मज्जा होती है, लाल मज्जा नहीं।",
+   "en": "Statements 1, 2 and 3 are correct: the diaphysis is the shaft and the epiphyses are the ends, the periosteum is the fibrous outer covering, and compact bone is built of Haversian systems arranged around central canals. Statement 4 is incorrect: in adults the medullary cavity of the shaft contains mainly fatty yellow marrow, not red marrow."
+  }
+ },
+ {
+  "id": "ST-69-003",
+  "q": {
+   "hi": "बढ़ते हुए बच्चे में टिबिया जैसी लंबी अस्थि की लंबाई में वृद्धि मुख्यतः कहाँ होती है?",
+   "en": "In a growing child, the increase in the length of a long bone such as the tibia takes place mainly at:"
+  },
+  "o": [
+   {
+    "hi": "हैवर्सियन नलिकाओं में",
+    "en": "The Haversian canals"
+   },
+   {
+    "hi": "एपिफिसियल (वृद्धि) पट्टिका पर",
+    "en": "The epiphyseal (growth) plate"
+   },
+   {
+    "hi": "पर्यस्थि (Periosteum) पर",
+    "en": "The periosteum"
+   },
+   {
+    "hi": "मज्जा गुहा में",
+    "en": "The medullary cavity"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "लंबी अस्थि की लंबाई एपिफिसियल पट्टिका पर बढ़ती है, जो दंड और प्रत्येक सिरे के बीच उपास्थि की परत होती है; यहाँ उपास्थि कोशिकाएँ विभाजित होती हैं और क्रमशः अस्थि में बदलती जाती हैं। किशोरावस्था के अंत तक यह पट्टिका अस्थि में बदल जाती है और लंबाई बढ़ना रुक जाता है। पर्यस्थि बाहर की ओर अस्थि जोड़कर मोटाई बढ़ाती है, लंबाई नहीं।",
+   "en": "A long bone grows in length at the epiphyseal plate, a layer of cartilage between the shaft and each end, where cartilage cells multiply and are steadily replaced by bone. By the end of adolescence this plate turns into bone and growth in height stops. The periosteum adds bone to the outside and so increases thickness, not length."
+  }
+ },
+ {
+  "id": "ST-69-004",
+  "q": {
+   "hi": "ऊतक के रूप में अस्थि के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. अस्थि एक जीवित ऊतक है जिसकी अपनी रुधिर आपूर्ति होती है।\n2. अस्थि आधात्री का प्रमुख कार्बनिक घटक कोलेजन (Collagen) प्रोटीन है।\n3. यदि किसी अस्थि को तनु अम्ल में रखकर उसके खनिज लवण निकाल दिए जाएँ, तो अस्थि नरम और लचीली हो जाती है।\n4. एक बार बन जाने के बाद वयस्क जीवन में अस्थि का न कभी अपघटन होता है और न पुनर्निर्माण।\n5. पर्यस्थि के नीचे नई अस्थि जुड़ने से अस्थियों की मोटाई बढ़ती है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about bone as a tissue:\n1. Bone is a living tissue with its own blood supply.\n2. The chief organic component of the bone matrix is the protein collagen.\n3. If the mineral salts of a bone are removed by keeping it in dilute acid, the bone becomes soft and flexible.\n4. Once formed, bone is never broken down or rebuilt during adult life.\n5. Bones grow in thickness by the addition of new bone beneath the periosteum.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2, 3 और 5",
+    "en": "1, 2, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 3, 4 और 5",
+    "en": "2, 3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 5",
+    "en": "1, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 और 2 सही हैं: अस्थि में रुधिर वाहिकाएँ और जीवित कोशिकाएँ होती हैं, तथा कोलेजन तंतु उसे मज़बूती और लचक देते हैं। कथन 3 सही है: कठोरता खनिजों के कारण होती है, इसलिए खनिज-रहित अस्थि को मोड़ा जा सकता है। कथन 4 गलत है: अस्थि का जीवन भर पुनर्गठन (Remodelling) होता रहता है, जिसमें ऑस्टियोक्लास्ट पुरानी अस्थि हटाते हैं और ऑस्टियोब्लास्ट नई अस्थि बनाते हैं। कथन 5 सही है: पर्यस्थि के नीचे की अस्थि-निर्माणकारी कोशिकाएँ नई परतें जोड़कर अस्थि की मोटाई बढ़ाती हैं।",
+   "en": "Statements 1 and 2 are correct: bone has blood vessels and living cells, and collagen fibres give it toughness. Statement 3 is correct: the minerals give hardness, so a demineralised bone can be bent. Statement 4 is incorrect: bone is remodelled throughout life, old bone being removed by osteoclasts and replaced by osteoblasts. Statement 5 is correct: bone-forming cells under the periosteum add layers that increase the girth of a bone."
+  }
+ },
+ {
+  "id": "ST-69-005",
+  "q": {
+   "hi": "आकृति के आधार पर अस्थियों के वर्गीकरण के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. कलाई की कार्पल (Carpal) अस्थियाँ छोटी अस्थियाँ (Short bones) हैं।\n2. कशेरुकाएँ (Vertebrae) अनियमित अस्थियों (Irregular bones) में वर्गीकृत की जाती हैं।\n3. उरोस्थि (Sternum) और अंसफलक (Scapula) लंबी अस्थियाँ (Long bones) हैं।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements about the classification of bones by shape:\n1. The carpals of the wrist are short bones.\n2. The vertebrae are classified as irregular bones.\n3. The sternum and the scapula are long bones.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "तीनों",
+    "en": "All three"
+   },
+   {
+    "hi": "कोई नहीं",
+    "en": "None"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: कार्पल अस्थियाँ छोटी, लगभग घनाकार छोटी अस्थियाँ हैं। कथन 2 सही है: कशेरुकाओं की आकृति जटिल होती है, इसलिए वे अनियमित अस्थियों में रखी जाती हैं। कथन 3 गलत है: उरोस्थि और अंसफलक चपटी अस्थियाँ (Flat bones) हैं; लंबी अस्थियाँ फीमर और ह्यूमरस जैसी होती हैं। इस प्रकार दो कथन सही हैं।",
+   "en": "Statement 1 is correct: the carpals are small, roughly cube-shaped short bones. Statement 2 is correct: vertebrae have a complex shape and are placed among the irregular bones. Statement 3 is incorrect: the sternum and the scapula are flat bones; long bones are those such as the femur and the humerus. Thus two statements are correct."
+  }
+ },
+ {
+  "id": "ST-69-006",
+  "q": {
+   "hi": "मानव खोपड़ी के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. मस्तिष्क को घेरने वाला कपाल (Cranium) 8 अस्थियों से बना होता है।\n2. खोपड़ी के आनन (चेहरे के) भाग में 14 अस्थियाँ होती हैं।\n3. मैक्सिला (Maxilla) खोपड़ी की एकमात्र गतिशील अस्थि है।\n4. महारंध्र (Foramen magnum) खोपड़ी के आधार का बड़ा छिद्र है जिससे होकर मस्तिष्क मेरुरज्जु से जुड़ा रहता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about the human skull:\n1. The cranium, which encloses the brain, is made up of 8 bones.\n2. The facial region of the skull has 14 bones.\n3. The maxilla is the only movable bone of the skull.\n4. The foramen magnum is the large opening at the base of the skull through which the brain is continuous with the spinal cord.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 और 2 सही हैं: खोपड़ी में 22 अस्थियाँ होती हैं, 8 कपाल की और 14 चेहरे की। कथन 3 गलत है: खोपड़ी की एकमात्र गतिशील अस्थि मैंडिबल (निचला जबड़ा) है; मैक्सिला स्थिर ऊपरी जबड़ा है। कथन 4 सही है: अनुकपाल अस्थि (Occipital bone) में स्थित महारंध्र वह मार्ग है जहाँ मस्तिष्क स्तंभ मेरुरज्जु के रूप में आगे बढ़ता है।",
+   "en": "Statements 1 and 2 are correct: the skull has 22 bones, 8 cranial and 14 facial. Statement 3 is incorrect: the only movable bone of the skull is the mandible (lower jaw); the maxilla is the fixed upper jaw. Statement 4 is correct: the foramen magnum in the occipital bone is the passage where the brain stem continues as the spinal cord."
+  }
+ },
+ {
+  "id": "ST-69-007",
+  "q": {
+   "hi": "गर्दन में जीभ के आधार पर स्थित U-आकार की कौन-सी अस्थि किसी अन्य अस्थि के साथ संधि नहीं बनाती?",
+   "en": "Which U-shaped bone, lying in the neck at the base of the tongue, does not form a joint with any other bone?"
+  },
+  "o": [
+   {
+    "hi": "जत्रुक (Clavicle)",
+    "en": "Clavicle"
+   },
+   {
+    "hi": "मैंडिबल (Mandible)",
+    "en": "Mandible"
+   },
+   {
+    "hi": "हाइऑइड (Hyoid)",
+    "en": "Hyoid"
+   },
+   {
+    "hi": "वोमर (Vomer)",
+    "en": "Vomer"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "हाइऑइड गर्दन के सामने स्थित एक अकेली U-आकार की अस्थि है जो जीभ को सहारा देती है और निगलने तथा बोलने में काम आने वाली पेशियों को जुड़ने का स्थान देती है। यह केवल पेशियों और स्नायुओं द्वारा अपनी जगह टिकी रहती है तथा किसी अन्य अस्थि से संधि नहीं बनाती। वोमर, मैंडिबल और जत्रुक तीनों पड़ोसी अस्थियों से संधि बनाती हैं।",
+   "en": "The hyoid is a single U-shaped bone in the front of the neck that supports the tongue and gives attachment to muscles used in swallowing and speech. It is held in place only by muscles and ligaments and does not articulate with any other bone. The vomer, mandible and clavicle all form joints with neighbouring bones."
+  }
+ },
+ {
+  "id": "ST-69-008",
+  "q": {
+   "hi": "खोपड़ी के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. नवजात शिशु की खोपड़ी की अस्थियों के बीच झिल्ली से ढके कोमल रिक्त स्थानों को कलांतराल (Fontanelles) कहते हैं।\n2. ललाट अस्थि (Frontal bone) माथे का निर्माण करती है।\n3. अनुकपाल अस्थि (Occipital bone) निचले जबड़े का निर्माण करती है।\nउपर्युक्त में से कौन-सा/कौन-से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about the skull:\n1. The soft, membrane-covered gaps between the skull bones of a newborn baby are called fontanelles.\n2. The frontal bone forms the forehead.\n3. The occipital bone forms the lower jaw.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: कलांतराल शिशु की खोपड़ी के वे कोमल, अस्थि-रहित स्थान हैं जो अस्थियों के बढ़कर जुड़ने पर बंद हो जाते हैं। कथन 2 सही है: ललाट अस्थि माथे और नेत्र-कोटरों की छत का निर्माण करती है। कथन 3 गलत है: अनुकपाल अस्थि खोपड़ी के पिछले भाग और आधार का निर्माण करती है; निचला जबड़ा मैंडिबल से बनता है।",
+   "en": "Statement 1 is correct: fontanelles are the unossified soft spots of an infant's skull, which close as the bones grow together. Statement 2 is correct: the frontal bone forms the forehead and the roofs of the eye sockets. Statement 3 is incorrect: the occipital bone forms the back and base of the skull; the lower jaw is formed by the mandible."
+  }
+ },
+ {
+  "id": "ST-69-009",
+  "q": {
+   "hi": "खोपड़ी की अस्थियों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. कपाल की पार्श्विका (Parietal) और शंख (Temporal) अस्थियाँ जोड़ों में पाई जाती हैं।\n2. ललाट (Frontal) और अनुकपाल (Occipital) अस्थियाँ एकल (अयुग्मित) अस्थियाँ हैं।\n3. ज़ाइगोमैटिक (Zygomatic) अस्थियाँ गाल की हड्डियाँ बनाती हैं।\n4. मानव खोपड़ी दो अनुकपाल अस्थिकंदों (Occipital condyles) द्वारा कशेरुक दंड से जुड़ती है।\n5. लैक्रिमल (Lacrimal) अस्थियाँ चेहरे की सबसे बड़ी अस्थियाँ हैं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about the bones of the skull:\n1. The parietal and temporal bones of the cranium occur in pairs.\n2. The frontal and occipital bones are single (unpaired) bones.\n3. The zygomatic bones form the cheekbones.\n4. The human skull articulates with the vertebral column through two occipital condyles.\n5. The lacrimal bones are the largest bones of the face.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4 only"
+   },
+   {
+    "hi": "1, 2, 3, 4 और 5",
+    "en": "1, 2, 3, 4 and 5"
+   },
+   {
+    "hi": "केवल 1, 3 और 5",
+    "en": "1, 3 and 5 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 और 2 सही हैं: कपाल में दो पार्श्विका और दो शंख अस्थियाँ होती हैं, जबकि ललाट, अनुकपाल, स्फीनॉइड और एथमॉइड एकल हैं। कथन 3 सही है: ज़ाइगोमैटिक अस्थियाँ गाल की हड्डियाँ हैं। कथन 4 सही है: मानव खोपड़ी द्विकंदी (Dicondylic) है और दो अनुकपाल अस्थिकंदों द्वारा एटलस पर टिकी रहती है। कथन 5 गलत है: लैक्रिमल अस्थियाँ चेहरे की सबसे छोटी अस्थियाँ हैं; सबसे बड़ी अस्थि मैंडिबल है।",
+   "en": "Statements 1 and 2 are correct: the cranium has two parietal and two temporal bones, while the frontal, occipital, sphenoid and ethmoid are single. Statement 3 is correct: the zygomatic bones are the cheekbones. Statement 4 is correct: the human skull is dicondylic, resting on the atlas by two occipital condyles. Statement 5 is incorrect: the lacrimal bones are the smallest bones of the face; the largest is the mandible."
+  }
+ },
+ {
+  "id": "ST-69-010",
+  "q": {
+   "hi": "मानव कशेरुक दंड के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. ग्रीवा (Cervical) क्षेत्र में 7 कशेरुकाएँ होती हैं।\n2. वक्ष (Thoracic) क्षेत्र में 12 कशेरुकाएँ होती हैं।\n3. कटि (Lumbar) क्षेत्र में 7 कशेरुकाएँ होती हैं।\n4. वयस्क का त्रिकास्थि (Sacrum) पाँच त्रिक कशेरुकाओं के संलयन से बनता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about the human vertebral column:\n1. The neck (cervical) region has 7 vertebrae.\n2. The chest (thoracic) region has 12 vertebrae.\n3. The lumbar region has 7 vertebrae.\n4. The sacrum of an adult is formed by the fusion of five sacral vertebrae.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 और 2 सही हैं: ग्रीवा कशेरुकाएँ 7 और वक्ष कशेरुकाएँ 12 होती हैं। कथन 3 गलत है: कटि क्षेत्र में 7 नहीं, 5 कशेरुकाएँ होती हैं। कथन 4 सही है: पाँच त्रिक कशेरुकाएँ जुड़कर वयस्क का एक त्रिकोणाकार त्रिकास्थि बनाती हैं।",
+   "en": "Statements 1 and 2 are correct: there are 7 cervical and 12 thoracic vertebrae. Statement 3 is incorrect: the lumbar region has 5 vertebrae, not 7. Statement 4 is correct: five sacral vertebrae fuse to form the single triangular sacrum of the adult."
+  }
+ },
+ {
+  "id": "ST-69-011",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. पहली ग्रीवा कशेरुका, एटलस (Atlas), खोपड़ी को सहारा देती है।\n2. कटि (Lumbar) कशेरुकाएँ गतिशील कशेरुकाओं में सबसे बड़ी और सबसे मज़बूत होती हैं, क्योंकि शरीर के भार का सबसे बड़ा भाग इन्हीं पर पड़ता है।\n3. पसलियाँ पीछे की ओर कटि (Lumbar) कशेरुकाओं से जुड़ी होती हैं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The first cervical vertebra, the atlas, supports the skull.\n2. The lumbar vertebrae are the largest and strongest of the movable vertebrae, as they bear the greatest share of the body's weight.\n3. The ribs are attached at the back to the lumbar vertebrae.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: एटलस खोपड़ी का भार वहन करती है और अनुकपाल अस्थिकंद इसी पर टिके रहते हैं। कथन 2 सही है: कशेरुकाएँ गर्दन से नीचे की ओर क्रमशः बड़ी होती जाती हैं, और पाँच कटि कशेरुकाओं के काय सबसे स्थूल होते हैं, क्योंकि वे शरीर के पूरे ऊपरी भाग का भार वहन करती हैं। कथन 3 गलत है: पसलियाँ वक्ष कशेरुकाओं से जुड़ती हैं; कटि कशेरुकाओं पर पसलियाँ नहीं होतीं।",
+   "en": "Statement 1 is correct: the atlas bears the skull, the occipital condyles resting on it. Statement 2 is correct: the vertebrae grow larger from the neck downwards, and the five lumbar vertebrae, which carry the weight of the whole upper body, have the most massive bodies. Statement 3 is incorrect: the ribs articulate with the thoracic vertebrae; the lumbar vertebrae carry no ribs."
+  }
+ },
+ {
+  "id": "ST-69-012",
+  "q": {
+   "hi": "मानव पसलियों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. पहले पाँच जोड़े वास्तविक पसलियाँ (True ribs) हैं, जिनमें से प्रत्येक अपनी पर्शुका उपास्थि द्वारा उरोस्थि से जुड़ी होती है।\n2. 8वाँ, 9वाँ और 10वाँ जोड़ा कूट पसलियाँ (False ribs) हैं, जो सीधे उरोस्थि तक न पहुँचकर ऊपर वाली पसली की उपास्थि से जुड़ती हैं।\n3. अंतिम दो जोड़े प्लावी पसलियाँ (Floating ribs) हैं, जो सामने की ओर उरोस्थि से नहीं जुड़तीं।\n4. प्लावी पसलियाँ कशेरुक दंड से भी नहीं जुड़ी होतीं।\nउपर्युक्त में से कौन-सा/कौन-से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about the human ribs:\n1. The first five pairs are the true ribs, each joined to the sternum by its own costal cartilage.\n2. The 8th, 9th and 10th pairs are false ribs, which join the cartilage of the rib above instead of reaching the sternum directly.\n3. The last two pairs are floating ribs, which are not connected to the sternum in front.\n4. The floating ribs are not attached to the vertebral column either.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 गलत है: वास्तविक पसलियाँ पहले सात जोड़े हैं, पाँच नहीं। कथन 2 और 3 सही हैं: 8वें से 10वें जोड़े कूट पसलियाँ हैं, जिनमें से प्रत्येक अपने ऊपर वाली पसली की पर्शुका उपास्थि से जुड़ती है और इस प्रकार सातवीं पर्शुका उपास्थि के माध्यम से उरोस्थि तक केवल अप्रत्यक्ष रूप से पहुँचती है, तथा 11वाँ और 12वाँ जोड़ा प्लावी पसलियाँ हैं जिनके अगले सिरे स्वतंत्र रहते हैं। कथन 4 गलत है: प्लावी पसलियों सहित प्रत्येक पसली पीछे की ओर वक्ष कशेरुका से जुड़ी होती है।",
+   "en": "Statement 1 is incorrect: the true ribs are the first seven pairs, not five. Statements 2 and 3 are correct: pairs 8 to 10 are false ribs, each joined to the costal cartilage of the rib above and so reaching the sternum only indirectly through the seventh costal cartilage, and pairs 11 and 12 are floating ribs with free front ends. Statement 4 is incorrect: every rib, including the floating ribs, is attached at the back to a thoracic vertebra."
+  }
+ },
+ {
+  "id": "ST-69-013",
+  "q": {
+   "hi": "मैन्यूब्रियम (Manubrium), काय (Body) और ज़िफॉइड प्रवर्ध (Xiphoid process) किस अस्थि के तीन भाग हैं?",
+   "en": "The manubrium, the body and the xiphoid process are the three parts of which bone?"
+  },
+  "o": [
+   {
+    "hi": "अंसफलक (Scapula)",
+    "en": "Scapula"
+   },
+   {
+    "hi": "श्रोणि अस्थि (Hip bone)",
+    "en": "Hip bone"
+   },
+   {
+    "hi": "उरोस्थि (Sternum)",
+    "en": "Sternum"
+   },
+   {
+    "hi": "त्रिकास्थि (Sacrum)",
+    "en": "Sacrum"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "उरोस्थि वक्ष के मध्य में स्थित चपटी अस्थि है, जो ऊपरी मैन्यूब्रियम, मध्य काय और नीचे के छोटे ज़िफॉइड प्रवर्ध से बनी होती है। वास्तविक पसलियों की पर्शुका उपास्थियाँ इससे जुड़कर पसली पिंजर का अगला भाग पूरा करती हैं।",
+   "en": "The sternum, or breastbone, is a flat bone in the middle of the chest made of an upper manubrium, a middle body and a small lower xiphoid process. The costal cartilages of the true ribs join it, completing the front of the rib cage."
+  }
+ },
+ {
+  "id": "ST-69-014",
+  "q": {
+   "hi": "कशेरुक दंड के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. बगल से देखने पर वयस्क के कशेरुक दंड में चार वक्रताएँ दिखाई देती हैं।\n2. अंतराकशेरुक चक्रिकाएँ (Intervertebral discs) तंतुमय उपास्थि की गद्दियाँ हैं जो झटके सहने का कार्य करती हैं।\n3. एटलस और एक्सिस के बीच एक अंतराकशेरुक चक्रिका उपस्थित होती है।\n4. मेरुरज्जु कशेरुकाओं द्वारा बनी नाल (Vertebral canal) में से होकर गुज़रती है।\n5. निचले सिरे पर स्थित अनुत्रिक (Coccyx) संलयित कशेरुकाओं से बना होता है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements about the vertebral column:\n1. Seen from the side, the adult vertebral column shows four curvatures.\n2. Intervertebral discs are pads of fibrocartilage that act as shock absorbers.\n3. An intervertebral disc is present between the atlas and the axis.\n4. The spinal cord runs through the canal formed by the vertebrae.\n5. The coccyx (tail bone) at the lower end is formed of fused vertebrae.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "केवल चार",
+    "en": "Only four"
+   },
+   {
+    "hi": "सभी पाँच",
+    "en": "All five"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 सही है: कशेरुक दंड में ग्रीवा, वक्ष, कटि और त्रिक वक्रताएँ होती हैं। कथन 2 सही है: चक्रिकाएँ कशेरुक कायों के बीच तंतुमय उपास्थि की गद्दियाँ हैं। कथन 3 गलत है: एटलस और एक्सिस के बीच कोई चक्रिका नहीं होती। कथन 4 सही है: कशेरुक नाल मेरुरज्जु को घेरकर उसकी रक्षा करती है। कथन 5 सही है: अनुत्रिक आपस में जुड़ी छोटी कशेरुकाओं से बना होता है। इस प्रकार चार कथन सही हैं।",
+   "en": "Statement 1 is correct: the column has cervical, thoracic, lumbar and sacral curves. Statement 2 is correct: the discs are fibrocartilage cushions between vertebral bodies. Statement 3 is incorrect: there is no disc between the atlas and the axis. Statement 4 is correct: the vertebral canal encloses and protects the spinal cord. Statement 5 is correct: the coccyx consists of small vertebrae fused together. Thus four statements are correct."
+  }
+ },
+ {
+  "id": "ST-69-015",
+  "q": {
+   "hi": "मानव के ऊपरी पाद (भुजा) की अस्थियों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. ह्यूमरस (Humerus) ऊपरी बाहु की अस्थि है।\n2. अग्रबाहु में रेडियस (Radius) अँगूठे की ओर स्थित होती है।\n3. कलाई में 8 कार्पल अस्थियाँ होती हैं।\n4. प्रत्येक हाथ में 12 अंगुलास्थियाँ (Phalanges) होती हैं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about the bones of the human upper limb:\n1. The humerus is the bone of the upper arm.\n2. In the forearm, the radius lies on the side of the thumb.\n3. The wrist has 8 carpal bones.\n4. Each hand has 12 phalanges.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: ह्यूमरस कंधे से कोहनी तक फैली होती है। कथन 2 सही है: रेडियस अँगूठे की ओर तथा अल्ना कनिष्ठा उँगली की ओर होती है। कथन 3 सही है: प्रत्येक कलाई में 8 कार्पल अस्थियाँ होती हैं। कथन 4 गलत है: प्रत्येक हाथ में 14 अंगुलास्थियाँ होती हैं, अँगूठे में दो और शेष चारों उँगलियों में तीन-तीन।",
+   "en": "Statement 1 is correct: the humerus extends from the shoulder to the elbow. Statement 2 is correct: the radius is on the thumb side and the ulna on the little-finger side. Statement 3 is correct: there are 8 carpals in each wrist. Statement 4 is incorrect: each hand has 14 phalanges, two in the thumb and three in each of the four fingers."
+  }
+ },
+ {
+  "id": "ST-69-016",
+  "q": {
+   "hi": "मानव के निचले पाद (टाँग) की अस्थियों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. टिबिया (Tibia) निचली टाँग की मोटी, भार वहन करने वाली अस्थि है।\n2. टखने के क्षेत्र में 8 टार्सल (Tarsal) अस्थियाँ होती हैं।\n3. कैल्केनियस (Calcaneus), जो सबसे बड़ी टार्सल अस्थि है, एड़ी बनाती है।\nउपर्युक्त में से कौन-सा/कौन-से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about the bones of the human lower limb:\n1. The tibia (shin bone) is the thicker, weight-bearing bone of the lower leg.\n2. The ankle region has 8 tarsal bones.\n3. The calcaneus, the largest tarsal bone, forms the heel.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 सही है: टिबिया शरीर का भार वहन करती है, जबकि पतली फिबुला उसके बाहरी ओर स्थित होती है। कथन 2 गलत है: प्रत्येक टखने में 7 टार्सल अस्थियाँ होती हैं; 8 कलाई की कार्पल अस्थियों की संख्या है। कथन 3 सही है: कैल्केनियस एड़ी की अस्थि है और टार्सल अस्थियों में सबसे बड़ी है।",
+   "en": "Statement 1 is correct: the tibia carries the body weight, while the thinner fibula lies beside it on the outer side. Statement 2 is incorrect: there are 7 tarsal bones in each ankle; 8 is the number of carpals in the wrist. Statement 3 is correct: the calcaneus is the heel bone and the largest of the tarsals."
+  }
+ },
+ {
+  "id": "ST-69-017",
+  "q": {
+   "hi": "कंधे की संधि में ह्यूमरस का शीर्ष किसमें बैठता है?",
+   "en": "At the shoulder joint, the head of the humerus fits into the:"
+  },
+  "o": [
+   {
+    "hi": "खोपड़ी के महारंध्र (Foramen magnum) में",
+    "en": "Foramen magnum of the skull"
+   },
+   {
+    "hi": "जत्रुक की मज्जा गुहा में",
+    "en": "Medullary cavity of the clavicle"
+   },
+   {
+    "hi": "श्रोणि अस्थि की एसीटैबुलम (Acetabulum) में",
+    "en": "Acetabulum of the hip bone"
+   },
+   {
+    "hi": "अंसफलक की ग्लीनॉइड गुहा (Glenoid cavity) में",
+    "en": "Glenoid cavity of the scapula"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "ह्यूमरस का गोल शीर्ष अंसफलक की उथली ग्लीनॉइड गुहा के साथ जुड़कर कंधे की संधि बनाता है। एसीटैबुलम श्रोणि अस्थि की गहरी गुहा है जिसमें फीमर का शीर्ष बैठता है, और महारंध्र खोपड़ी के आधार का एक छिद्र है।",
+   "en": "The rounded head of the humerus articulates with the shallow glenoid cavity of the scapula to form the shoulder joint. The acetabulum is the deep socket of the hip bone that receives the head of the femur, and the foramen magnum is an opening at the base of the skull."
+  }
+ },
+ {
+  "id": "ST-69-018",
+  "q": {
+   "hi": "मेखलाओं और पादों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. अंस मेखला (Pectoral girdle) का प्रत्येक अर्धभाग एक जत्रुक (Clavicle) और एक उरोस्थि (Sternum) से बना होता है।\n2. प्रत्येक श्रोणि अस्थि तीन अस्थियों — इलियम, इस्चियम और प्यूबिस — के संलयन से बनती है।\n3. दोनों श्रोणि अस्थियाँ सामने की ओर जघन संधानक (Pubic symphysis) पर मिलती हैं।\n4. फीमर का शीर्ष श्रोणि अस्थि की एसीटैबुलम में बैठता है।\n5. प्रत्येक ऊपरी पाद और प्रत्येक निचले पाद में 30 अस्थियाँ होती हैं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about the girdles and limbs:\n1. Each half of the pectoral girdle consists of a clavicle and a sternum.\n2. Each hip bone is formed by the fusion of three bones: ilium, ischium and pubis.\n3. The two hip bones meet in front at the pubic symphysis.\n4. The head of the femur fits into the acetabulum of the hip bone.\n5. Each upper limb and each lower limb has 30 bones.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "1, 2, 3, 4 और 5",
+    "en": "1, 2, 3, 4 and 5"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 2, 3, 4 और 5",
+    "en": "2, 3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 4 और 5",
+    "en": "1, 4 and 5 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 गलत है: अंस मेखला का प्रत्येक अर्धभाग एक जत्रुक और एक अंसफलक (Scapula) से बना होता है; उरोस्थि अक्षीय कंकाल का भाग है। कथन 2 और 3 सही हैं: इलियम, इस्चियम और प्यूबिस जुड़कर एक श्रोणि अस्थि बनाती हैं, और दोनों श्रोणि अस्थियाँ सामने जघन संधानक पर जुड़ती हैं। कथन 4 सही है: एसीटैबुलम फीमर के शीर्ष की गुहा है। कथन 5 सही है: ऊपरी हो या निचला, प्रत्येक पाद में 30 अस्थियाँ होती हैं।",
+   "en": "Statement 1 is incorrect: each half of the pectoral girdle consists of a clavicle and a scapula; the sternum belongs to the axial skeleton. Statements 2 and 3 are correct: the ilium, ischium and pubis fuse into one hip bone, and the two hip bones join in front at the pubic symphysis. Statement 4 is correct: the acetabulum is the socket for the femur. Statement 5 is correct: each limb, upper or lower, contains 30 bones."
+  }
+ },
+ {
+  "id": "ST-69-019",
+  "q": {
+   "hi": "मानव शरीर की संधियों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. जघन संधानक (Pubic symphysis) एक स्वतंत्र रूप से गतिशील साइनोवियल संधि है।\n2. कार्पल अस्थियों के बीच की संधियाँ विसर्पी संधियाँ (Gliding joints) हैं।\n3. अँगूठे की कार्पल और मेटाकार्पल अस्थि के बीच की संधि काठी संधि (Saddle joint) है।\n4. निकटवर्ती कशेरुकाओं के कायों के बीच की संधियाँ उपास्थियुक्त संधियाँ (Cartilaginous joints) हैं जो सीमित गति होने देती हैं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about joints of the human body:\n1. The pubic symphysis is a freely movable synovial joint.\n2. The joints between the carpal bones are gliding joints.\n3. The joint between the carpal and the metacarpal of the thumb is a saddle joint.\n4. The joints between the bodies of adjacent vertebrae are cartilaginous joints that allow limited movement.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 गलत है: जघन संधानक एक उपास्थियुक्त संधि है जिसमें बहुत कम गति होती है; यह स्वतंत्र रूप से गतिशील साइनोवियल संधि नहीं है। कथन 2 सही है: कार्पल अस्थियाँ विसर्पी संधियों पर एक-दूसरे पर सरकती हैं। कथन 3 सही है: अँगूठे के आधार की काठी संधि अँगूठे को हथेली के आर-पार गति करने देती है। कथन 4 सही है: निकटवर्ती कशेरुक काय उपास्थि की चक्रिकाओं से जुड़े होते हैं जो केवल सीमित गति होने देती हैं।",
+   "en": "Statement 1 is incorrect: the pubic symphysis is a cartilaginous joint with very slight movement, not a freely movable synovial joint. Statement 2 is correct: the carpals slide over one another at gliding joints. Statement 3 is correct: the saddle joint at the base of the thumb lets the thumb move across the palm. Statement 4 is correct: adjacent vertebral bodies are united by discs of cartilage that permit only limited movement."
+  }
+ },
+ {
+  "id": "ST-69-020",
+  "q": {
+   "hi": "साइनोवियल संधि के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. उपास्थि में प्रचुर रुधिर आपूर्ति होती है, इसलिए क्षतिग्रस्त उपास्थि टूटी अस्थि की तुलना में जल्दी ठीक होती है।\n2. संधि बनाने वाली अस्थियों के सिरे चिकनी संधि उपास्थि (Articular cartilage) से ढके होते हैं।\n3. साइनोवियल द्रव उस साइनोवियल झिल्ली द्वारा स्रावित होता है जो संधि संपुट (Joint capsule) को भीतर से आस्तरित करती है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about a synovial joint:\n1. Cartilage has a rich blood supply, so a damaged cartilage heals faster than a broken bone.\n2. The ends of the bones forming the joint are covered by smooth articular cartilage.\n3. Synovial fluid is secreted by the synovial membrane that lines the joint capsule.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 गलत है: उपास्थि में अपनी रुधिर वाहिकाएँ नहीं होतीं और उसे पोषक पदार्थ विसरण द्वारा मिलते हैं, इसलिए वह धीरे-धीरे और अपूर्ण रूप से ठीक होती है। कथन 2 सही है: संधि उपास्थि अस्थियों के सिरों को चिकनी, कम घर्षण वाली सतह देती है। कथन 3 सही है: साइनोवियल झिल्ली स्नेहक साइनोवियल द्रव बनाती है।",
+   "en": "Statement 1 is incorrect: cartilage has no blood vessels of its own and receives nutrients by diffusion, so it heals slowly and poorly. Statement 2 is correct: articular cartilage gives the bone ends a smooth, low-friction surface. Statement 3 is correct: the synovial membrane produces the lubricating synovial fluid."
+  }
+ },
+ {
+  "id": "ST-69-021",
+  "q": {
+   "hi": "चाबी या पेचकस घुमाने के लिए अग्रबाहु को इस प्रकार घूमना पड़ता है कि हथेली ऊपर या नीचे की ओर हो जाए। यह घूर्णन रेडियस और अल्ना के बीच की संधि पर होता है, जो है:",
+   "en": "Turning a key or a screwdriver requires the forearm to rotate so that the palm faces up or down. This rotation takes place at the joint between the radius and the ulna, which is a:"
+  },
+  "o": [
+   {
+    "hi": "कब्ज़ा संधि (Hinge joint)",
+    "en": "Hinge joint"
+   },
+   {
+    "hi": "काठी संधि (Saddle joint)",
+    "en": "Saddle joint"
+   },
+   {
+    "hi": "कंदुक-खल्लिका संधि (Ball-and-socket joint)",
+    "en": "Ball-and-socket joint"
+   },
+   {
+    "hi": "धुराग्र संधि (Pivot joint)",
+    "en": "Pivot joint"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "ऊपरी रेडियो-अल्नर संधि पर रेडियस का शीर्ष अल्ना और एक स्नायु से बने छल्ले के भीतर घूमता है; यही धुराग्र संधि की व्यवस्था है। इससे रेडियस अल्ना के चारों ओर घूम पाती है और हथेली ऊपर या नीचे की ओर की जा सकती है। कब्ज़ा संधि केवल एक तल में मोड़ने और सीधा करने की गति होने देती है।",
+   "en": "At the upper radio-ulnar joint the head of the radius rotates within a ring formed by the ulna and a ligament, which is the arrangement of a pivot joint. This lets the radius turn around the ulna, so that the palm can be turned upwards or downwards. A hinge joint allows only bending and straightening in one plane."
+  }
+ },
+ {
+  "id": "ST-69-022",
+  "q": {
+   "hi": "मेनिस्कस (Menisci) नामक उपास्थि की दो C-आकार की गद्दियाँ तथा क्रूसिएट स्नायुओं (Cruciate ligaments) का एक जोड़ा किस संधि की विशिष्ट संरचनाएँ हैं?",
+   "en": "Two C-shaped cartilage pads called menisci and a pair of cruciate ligaments are characteristic structures of which joint?"
+  },
+  "o": [
+   {
+    "hi": "कंधे की संधि",
+    "en": "Shoulder joint"
+   },
+   {
+    "hi": "कोहनी की संधि",
+    "en": "Elbow joint"
+   },
+   {
+    "hi": "कलाई की संधि",
+    "en": "Wrist joint"
+   },
+   {
+    "hi": "घुटने की संधि",
+    "en": "Knee joint"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "घुटने की संधि में दो मेनिस्कस होते हैं जो फीमर और टिबिया के बीच गद्दी का कार्य करते हुए संधि को स्थिरता देते हैं, तथा अग्र और पश्च क्रूसिएट स्नायु होते हैं जो संधि के भीतर एक-दूसरे को काटते हुए टिबिया को आगे या पीछे खिसकने से रोकते हैं। इन संरचनाओं का फटना खेलों में होने वाली सामान्य चोट है।",
+   "en": "The knee joint contains two menisci, which cushion and stabilise the joint between the femur and the tibia, and the anterior and posterior cruciate ligaments, which cross each other inside the joint and prevent the tibia from sliding forwards or backwards. Tears of these structures are common sports injuries."
+  }
+ },
+ {
+  "id": "ST-69-023",
+  "q": {
+   "hi": "अस्थि मज्जा के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. जन्म के समय अस्थियों की लगभग समस्त मज्जा लाल मज्जा होती है।\n2. वयस्कों में पीली मज्जा लाल रुधिर कोशिकाओं के निर्माण का मुख्य स्थल है।\n3. जब शरीर को बहुत अधिक रुधिर कोशिकाओं की आवश्यकता होती है, जैसे अत्यधिक रक्तस्राव के बाद, तब कुछ पीली मज्जा पुनः लाल मज्जा में बदल सकती है।\n4. वयस्क में अस्थि मज्जा की जाँच के लिए नमूना सर्वाधिक टिबिया के दंड से लिया जाता है।\nउपर्युक्त में से कौन-सा/कौन-से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about bone marrow:\n1. At birth, nearly all the marrow in the bones is red marrow.\n2. In adults, yellow marrow is the main site of formation of red blood cells.\n3. When the body needs many more blood cells, as after a severe loss of blood, some yellow marrow can change back into red marrow.\n4. For a bone marrow examination in an adult, the sample is most commonly taken from the shaft of the tibia.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: नवजात में समस्त मज्जा रुधिर बनाने वाली लाल मज्जा होती है, जिसका बड़ा भाग बाद में वसा से प्रतिस्थापित हो जाता है। कथन 2 गलत है: पीली मज्जा मुख्यतः वसा होती है; रुधिर कोशिकाएँ लाल मज्जा में बनती हैं। कथन 3 सही है: पीली मज्जा एक आरक्षित भंडार है, जो रुधिर कोशिकाओं की माँग लंबे समय तक अधिक रहने पर पुनः रुधिर बनाने वाली लाल मज्जा में बदल सकती है। कथन 4 गलत है: वयस्कों में नमूना प्रायः श्रोणि अस्थि (इलियक क्रेस्ट) से लिया जाता है, क्योंकि टिबिया के दंड में पीली मज्जा होती है।",
+   "en": "Statement 1 is correct: in a newborn all marrow is blood-forming red marrow, much of which is later replaced by fat. Statement 2 is incorrect: yellow marrow is mainly fat; blood cells are formed in red marrow. Statement 3 is correct: yellow marrow is a reserve that can be turned back into blood-forming red marrow when the demand for blood cells stays high. Statement 4 is incorrect: in adults the sample is usually taken from the hip bone (iliac crest), since the tibial shaft contains yellow marrow."
+  }
+ },
+ {
+  "id": "ST-69-024",
+  "q": {
+   "hi": "शरीर में कैल्सियम और विटामिन D के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. शरीर का लगभग 99 प्रतिशत कैल्सियम अस्थियों और दाँतों में उपस्थित होता है।\n2. त्वचा या भोजन से प्राप्त विटामिन D पहले यकृत में 25-हाइड्रॉक्सीविटामिन D में बदलता है।\n3. लंबाई बढ़ना रुक जाने के बाद वयस्क को आहार में कैल्सियम की आवश्यकता नहीं रहती।\n4. अस्थि एक जीवित ऊतक है जो जीवन भर टूटती और फिर बनती रहती है, इसलिए उसका कैल्सियम रक्त के साथ निरंतर विनिमय करता रहता है।\n5. पैराथाइरॉइड हॉर्मोन कैल्सिट्रायॉल के निर्माण को उद्दीपित करता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about calcium and vitamin D in the body:\n1. About 99 per cent of the calcium of the body is present in the bones and teeth.\n2. Vitamin D obtained from the skin or from food is first converted in the liver into 25-hydroxyvitamin D.\n3. Once growth in height has stopped, an adult no longer needs calcium in the diet.\n4. Bone is a living tissue that is broken down and rebuilt throughout life, so the calcium in it is continually exchanged with the blood.\n5. Parathyroid hormone stimulates the formation of calcitriol.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 2, 4 और 5",
+    "en": "1, 2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 5",
+    "en": "2, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 3, 4 और 5",
+    "en": "1, 3, 4 and 5 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: शरीर का लगभग 99 प्रतिशत कैल्सियम अस्थियों और दाँतों में रहता है। कथन 2 सही है: यकृत विटामिन D में पहला हाइड्रॉक्सिल समूह जोड़ता है। कथन 3 गलत है: वयस्क के शरीर से प्रतिदिन कुछ कैल्सियम मूत्र, मल और पसीने के साथ निकल जाता है, जिसकी पूर्ति जीवन भर भोजन से करनी पड़ती है; वर्षों तक कैल्सियम कम मिलने से अस्थियाँ कमज़ोर होती हैं। कथन 4 सही है: अस्थि का निरंतर पुनर्निर्माण होता रहता है, पुरानी अस्थि घुलती और नई बनती रहती है, इसलिए कंकाल वह भंडार है जिससे कैल्सियम रक्त में लिया जा सकता है और जिसमें वह वापस जमा होता है। कथन 5 सही है: पैराथाइरॉइड हॉर्मोन वृक्क के उस एंज़ाइम को सक्रिय करता है जो कैल्सिट्रायॉल बनाता है।",
+   "en": "Statement 1 is correct: bones and teeth hold about 99 per cent of body calcium. Statement 2 is correct: the liver adds the first hydroxyl group to vitamin D. Statement 3 is incorrect: an adult loses some calcium every day in the urine, faeces and sweat, and this must be made good from food throughout life; too little calcium over the years contributes to weak bones. Statement 4 is correct: bone is constantly remodelled, old bone being dissolved and new bone laid down, so the skeleton serves as a reserve from which calcium can be drawn into the blood and to which it is returned. Statement 5 is correct: parathyroid hormone activates the kidney enzyme that forms calcitriol."
+  }
+ },
+ {
+  "id": "ST-69-025",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. कैल्सिटोनिन (Calcitonin) ऑस्टियोक्लास्ट की क्रिया को रोककर रुधिर में कैल्सियम का स्तर घटाता है।\n2. रुधिर में कैल्सियम के स्तर के बहुत अधिक गिर जाने से तंत्रिकाएँ और पेशियाँ अति-उत्तेजनशील हो जाती हैं और पेशियों में कष्टदायक ऐंठन होती है, जिसे टेटनी (Tetany) कहते हैं।\n3. ऑस्टियोमलेशिया (Osteomalacia) वयस्कों में विटामिन D की कमी से होने वाला अस्थियों का मृदुकरण है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Calcitonin lowers the level of calcium in the blood by inhibiting the activity of osteoclasts.\n2. A marked fall in the level of calcium in the blood makes the nerves and muscles over-excitable and causes painful muscle spasms called tetany.\n3. Osteomalacia is the softening of bones in adults caused by deficiency of vitamin D.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: कैल्सिटोनिन ऑस्टियोक्लास्ट द्वारा अस्थि के अवशोषण को घटाकर रुधिर कैल्सियम कम करता है। कथन 2 सही है: कैल्सियम आयन तंत्रिका और पेशी कोशिकाओं की झिल्लियों को स्थिर रखते हैं, इसलिए रुधिर कैल्सियम के बहुत घट जाने पर, जैसे पैराथाइरॉइड ग्रंथियों की अल्पसक्रियता में, पेशियों में ऐंठन (टेटनी) होने लगती है। कथन 3 सही है: ऑस्टियोमलेशिया रिकेट्स का वयस्क रूप है, जिसमें विटामिन D की कमी के कारण अस्थि आधात्री में खनिज ठीक से जमा नहीं होते।",
+   "en": "Statement 1 is correct: calcitonin reduces bone resorption by osteoclasts and so lowers blood calcium. Statement 2 is correct: calcium ions steady the membranes of nerve and muscle cells, so when blood calcium falls too low, as when the parathyroid glands are under-active, the muscles go into spasm (tetany). Statement 3 is correct: osteomalacia is the adult counterpart of rickets, in which bone matrix is poorly mineralised because of vitamin D deficiency."
+  }
+ },
+ {
+  "id": "ST-69-026",
+  "q": {
+   "hi": "ऑस्टियोपोरोसिस (Osteoporosis) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. यह वह अवस्था है जिसमें अस्थि का द्रव्यमान और घनत्व घट जाता है, जिससे अस्थियाँ छिद्रयुक्त और भंगुर हो जाती हैं।\n2. यह स्त्रियों की अपेक्षा पुरुषों में अधिक होता है, क्योंकि टेस्टोस्टेरॉन अस्थि क्षय को तेज़ कर देता है।\n3. अस्थि खनिज घनत्व प्रायः DEXA स्कैन द्वारा मापा जाता है, जिसमें कम मात्रा की X-किरणों का उपयोग होता है।\n4. पैदल चलने जैसा नियमित भार-वहन व्यायाम अस्थि घनत्व बनाए रखने में सहायक होता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about osteoporosis:\n1. It is a condition in which bone mass and density decrease, making the bones porous and fragile.\n2. It is more common in men than in women, because testosterone speeds up the loss of bone.\n3. Bone mineral density is commonly measured by a DEXA scan, which uses low-dose X-rays.\n4. Regular weight-bearing exercise such as walking helps to maintain bone density.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: ऑस्टियोपोरोसिस का अर्थ है पतली, छिद्रयुक्त अस्थि जो आसानी से टूट जाती है। कथन 2 गलत है: यह रजोनिवृत्ति के बाद स्त्रियों में अधिक होता है, क्योंकि एस्ट्रोजन घटने से अस्थि क्षय तेज़ हो जाता है। कथन 3 सही है: डुअल-एनर्जी X-रे एब्ज़ॉर्प्शियोमेट्री (DEXA) अस्थि खनिज घनत्व की मानक जाँच है। कथन 4 सही है: यांत्रिक भार अस्थि निर्माण को उद्दीपित करता है, इसलिए भार-वहन व्यायाम अस्थि की रक्षा करता है।",
+   "en": "Statement 1 is correct: osteoporosis means thin, porous bone that fractures easily. Statement 2 is incorrect: it is more common in women after menopause, because the fall in oestrogen accelerates bone loss. Statement 3 is correct: dual-energy X-ray absorptiometry (DEXA) is the standard test of bone mineral density. Statement 4 is correct: mechanical loading stimulates bone formation, so weight-bearing exercise protects bone."
+  }
+ },
+ {
+  "id": "ST-69-027",
+  "q": {
+   "hi": "संधिशोथ (Arthritis) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. रूमेटॉइड आर्थराइटिस में सामान्यतः शरीर के केवल एक ओर की बड़ी भार-वहन करने वाली संधियाँ प्रभावित होती हैं।\n2. ऑस्टियोआर्थराइटिस एक अपक्षयी अवस्था है जिसमें संधि उपास्थि धीरे-धीरे घिस जाती है।\n3. ऑस्टियोआर्थराइटिस प्रायः घुटनों और कूल्हों जैसी भार-वहन करने वाली संधियों को प्रभावित करता है।\nउपर्युक्त में से कौन-सा/कौन-से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about arthritis:\n1. Rheumatoid arthritis typically affects only the large weight-bearing joints of one side of the body.\n2. Osteoarthritis is a degenerative condition in which the articular cartilage gradually wears away.\n3. Osteoarthritis commonly affects weight-bearing joints such as the knees and hips.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 गलत है: रूमेटॉइड आर्थराइटिस में सामान्यतः हाथों और पैरों की छोटी संधियाँ प्रभावित होती हैं, और प्रायः शरीर के दोनों ओर सममित रूप से। कथन 2 सही है: ऑस्टियोआर्थराइटिस अस्थियों के सिरों को ढकने वाली उपास्थि का क्रमिक क्षय है। कथन 3 सही है: यह प्रायः शरीर का भार उठाने वाली संधियों, जैसे घुटने और कूल्हे, को तथा हाथों की संधियों को भी प्रभावित करता है।",
+   "en": "Statement 1 is incorrect: rheumatoid arthritis typically involves the small joints of the hands and feet, usually on both sides of the body in a symmetrical pattern. Statement 2 is correct: osteoarthritis is the gradual breakdown of the cartilage covering the bone ends. Statement 3 is correct: it commonly affects joints that carry body weight, such as the knee and the hip, and also the joints of the hands."
+  }
+ },
+ {
+  "id": "ST-69-028",
+  "q": {
+   "hi": "एक व्यक्ति के पैर के अँगूठे के आधार पर अचानक तेज़ दर्द और सूजन हो जाती है। संधि से निकाले गए द्रव में सुई के आकार के क्रिस्टल मिलते हैं। ये क्रिस्टल सर्वाधिक संभावना से किसके हैं?",
+   "en": "A man develops sudden, severe pain and swelling at the base of his big toe. Needle-shaped crystals are found in the fluid drawn from the joint. These crystals are most likely of:"
+  },
+  "o": [
+   {
+    "hi": "कैल्सियम फॉस्फेट",
+    "en": "Calcium phosphate"
+   },
+   {
+    "hi": "कोलेस्टेरॉल",
+    "en": "Cholesterol"
+   },
+   {
+    "hi": "कैल्सियम ऑक्सलेट",
+    "en": "Calcium oxalate"
+   },
+   {
+    "hi": "मोनोसोडियम यूरेट",
+    "en": "Monosodium urate"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "यह गाउट (Gout) के लक्षण हैं, जिसमें रुधिर में यूरिक अम्ल का स्तर बढ़ने से संधि में सुई के आकार के मोनोसोडियम यूरेट क्रिस्टल जमा हो जाते हैं; यह प्रायः पैर के अँगूठे के आधार की संधि में होता है। ये क्रिस्टल तीव्र शोथ उत्पन्न करते हैं। मनुष्य में यूरिक अम्ल प्यूरीन के अपघटन का अंतिम उत्पाद है।",
+   "en": "The picture is that of gout, in which a raised level of uric acid in the blood leads to the deposition of needle-shaped monosodium urate crystals in a joint, classically the joint at the base of the big toe. The crystals provoke intense inflammation. Uric acid is the end product of the breakdown of purines in humans."
+  }
+ },
+ {
+  "id": "ST-69-029",
+  "q": {
+   "hi": "मेरुदंड के विकारों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. प्रत्येक अंतराकशेरुक चक्रिका में एक बाहरी रेशेदार वलय और न्यूक्लियस पल्पोसस (Nucleus pulposus) नामक कोमल, जेली जैसा केंद्र होता है।\n2. स्लिप्ड डिस्क में न्यूक्लियस पल्पोसस कमज़ोर हुए बाहरी वलय से होकर बाहर उभर आता है।\n3. स्लिप्ड डिस्क सर्वाधिक मेरुदंड के वक्ष क्षेत्र में होती है।\n4. कटि क्षेत्र की स्लिप्ड डिस्क का तंत्रिका मूलों पर दबाव टाँग में नीचे तक फैलने वाला दर्द उत्पन्न कर सकता है, जिसे सायटिका (Sciatica) कहते हैं।\n5. स्कोलियोसिस (Scoliosis) कटि मेरुदंड की आगे की ओर बढ़ी हुई वक्रता है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements about disorders of the spine:\n1. Each intervertebral disc has an outer fibrous ring and a soft, jelly-like centre called the nucleus pulposus.\n2. In a slipped disc, the nucleus pulposus bulges out through a weakened outer ring.\n3. A slipped disc occurs most commonly in the thoracic region of the spine.\n4. Pressure of a slipped lumbar disc on nerve roots can cause pain radiating down the leg, called sciatica.\n5. Scoliosis is an exaggerated forward curvature of the lumbar spine.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "केवल चार",
+    "en": "Only four"
+   },
+   {
+    "hi": "सभी पाँच",
+    "en": "All five"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 और 2 सही हैं: चक्रिका न्यूक्लियस पल्पोसस और उसके चारों ओर के एन्यूलस फाइब्रोसस से बनी होती है, तथा स्लिप्ड (हर्निएटेड) डिस्क में न्यूक्लियस इस वलय से बाहर निकल आता है। कथन 3 गलत है: यह सर्वाधिक कटि क्षेत्र में होती है, जिस पर सबसे अधिक भार पड़ता है। कथन 4 सही है: सायटिक तंत्रिका के मूलों पर दबाव से सायटिका होता है। कथन 5 गलत है: स्कोलियोसिस मेरुदंड की पार्श्व (बगल की ओर) वक्रता है; कटि की बढ़ी हुई वक्रता को लॉर्डोसिस (Lordosis) कहते हैं। इस प्रकार तीन कथन सही हैं।",
+   "en": "Statements 1 and 2 are correct: a disc consists of the annulus fibrosus around the nucleus pulposus, and in a slipped (herniated) disc the nucleus protrudes through the annulus. Statement 3 is incorrect: herniation is commonest in the lumbar region, which bears the greatest load. Statement 4 is correct: compression of the roots of the sciatic nerve gives sciatica. Statement 5 is incorrect: scoliosis is a sideways curvature of the spine; an exaggerated lumbar curve is called lordosis. Thus three statements are correct."
+  }
+ },
+ {
+  "id": "ST-69-030",
+  "q": {
+   "hi": "अस्थि के रोगों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. रिकेट्स में बच्चे की बढ़ती अस्थियों में खनिज ठीक से जमा नहीं होते और वे नरम रहती हैं, जिससे टाँगें धनुषाकार हो सकती हैं।\n2. कंकालीय फ्लुओरोसिस (Skeletal fluorosis) प्रायः पेयजल के माध्यम से लंबे समय तक अधिक फ्लुओराइड लेने से होता है।\n3. ऑस्टियोमाइलाइटिस (Osteomyelitis) अस्थि का संक्रमण है।\n4. ऑस्टियोजेनेसिस इम्परफेक्टा (भंगुर अस्थि रोग) आहार में विटामिन C की कमी से होता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about diseases of bone:\n1. In rickets, the growing bones of a child are poorly mineralised and soft, which can lead to bow legs.\n2. Skeletal fluorosis results from long-term intake of excess fluoride, usually through drinking water.\n3. Osteomyelitis is an infection of bone.\n4. Osteogenesis imperfecta (brittle bone disease) is caused by deficiency of vitamin C in the diet.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: रिकेट्स में नरम, कम खनिजयुक्त अस्थियाँ शरीर के भार से मुड़ जाती हैं। कथन 2 सही है: लंबे समय तक अधिक फ्लुओराइड लेने से अस्थियाँ असामान्य रूप से सघन किंतु भंगुर हो जाती हैं और संधियाँ कड़ी पड़ जाती हैं। कथन 3 सही है: ऑस्टियोमाइलाइटिस अस्थि का संक्रमण है, जो प्रायः जीवाणुओं से होता है। कथन 4 गलत है: ऑस्टियोजेनेसिस इम्परफेक्टा एक वंशागत विकार है जो कोलेजन के जीनों में दोष के कारण होता है, आहार की कमी से नहीं।",
+   "en": "Statement 1 is correct: soft, under-mineralised bones bend under body weight in rickets. Statement 2 is correct: prolonged excess fluoride makes bones abnormally dense yet brittle and stiffens joints. Statement 3 is correct: osteomyelitis is infection of bone, most often by bacteria. Statement 4 is incorrect: osteogenesis imperfecta is an inherited disorder caused by a defect in the genes for collagen, not by a dietary deficiency."
+  }
+ },
+ {
+  "id": "ST-69-031",
+  "q": {
+   "hi": "अस्थिभंग के प्रकारों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. साधारण (बंद) अस्थिभंग में टूटी अस्थि त्वचा को भेदकर बाहर की ओर खुल जाती है।\n2. विवृत (Compound) अस्थिभंग में बंद अस्थिभंग की तुलना में संक्रमण का जोखिम अधिक होता है।\n3. बहुखंडी (Comminuted) अस्थिभंग में अस्थि कई टुकड़ों में टूट जाती है।\n4. ग्रीनस्टिक (Greenstick) अस्थिभंग एक अपूर्ण टूटन है जो मुख्यतः बच्चों में होती है, जिनकी अस्थियाँ अधिक लचीली होती हैं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about types of bone fracture:\n1. In a simple (closed) fracture, the broken bone pierces the skin and is exposed to the outside.\n2. A compound (open) fracture carries a higher risk of infection than a closed fracture.\n3. In a comminuted fracture, the bone is broken into several fragments.\n4. A greenstick fracture is an incomplete break seen mainly in children, whose bones are more flexible.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 गलत है: साधारण या बंद अस्थिभंग में ऊपर की त्वचा अक्षत रहती है; घाव के माध्यम से अस्थि का बाहर से संपर्क विवृत अस्थिभंग में होता है। कथन 2 सही है: खुले घाव से सूक्ष्मजीव अस्थि तक पहुँच सकते हैं। कथन 3 सही है: बहुखंडी का अर्थ है तीन या अधिक टुकड़ों में टूटना। कथन 4 सही है: बच्चे की अस्थि हरी टहनी की तरह एक ओर से चटककर मुड़ सकती है।",
+   "en": "Statement 1 is incorrect: in a simple or closed fracture the overlying skin remains intact; it is the compound fracture in which the bone communicates with the outside through a wound. Statement 2 is correct: the open wound lets microbes reach the bone. Statement 3 is correct: comminuted means broken into three or more pieces. Statement 4 is correct: a child's bone may crack on one side and bend, like a green twig."
+  }
+ },
+ {
+  "id": "ST-69-032",
+  "q": {
+   "hi": "एक फुटबॉल खिलाड़ी का टखना मुड़ जाता है और उसे बताया जाता है कि उसे 'मोच' (Sprain) आई है। मोच किसके अत्यधिक खिंचने या फटने से होने वाली चोट है?",
+   "en": "A footballer twists his ankle and is told that he has a 'sprain'. A sprain is an injury caused by overstretching or tearing of a:"
+  },
+  "o": [
+   {
+    "hi": "तंत्रिका",
+    "en": "Nerve"
+   },
+   {
+    "hi": "अस्थि का दंड",
+    "en": "Bone shaft"
+   },
+   {
+    "hi": "स्नायु (Ligament)",
+    "en": "Ligament"
+   },
+   {
+    "hi": "अस्थि मज्जा",
+    "en": "Bone marrow"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "मोच स्नायु के खिंचने या फटने को कहते हैं; स्नायु ऊतक की वह पट्टी है जो संधि पर अस्थियों को आपस में जोड़े रखती है, और टखना इसका बहुत सामान्य स्थान है। पेशी या उसकी कंडरा की चोट को खिंचाव (Strain) कहते हैं, तथा अस्थि के टूटने को अस्थिभंग।",
+   "en": "A sprain is the stretching or tearing of a ligament, the band of tissue that holds bones together at a joint; the ankle is a very common site. An injury to a muscle or its tendon is called a strain, and a break in a bone is a fracture."
+  }
+ },
+ {
+  "id": "ST-69-033",
+  "q": {
+   "hi": "टूटी अस्थि के जुड़ने के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. बच्चों के अस्थिभंग सामान्यतः वृद्धों की तुलना में धीरे जुड़ते हैं।\n2. चोट के तुरंत बाद अस्थिभंग के स्थान पर रुधिर का थक्का (Haematoma) बन जाता है।\n3. नए ऊतक का कैलस (Callus) टूटे सिरों को जोड़ता है और धीरे-धीरे कठोर अस्थि में बदल जाता है, जिसका बाद में पुनर्गठन होता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about the healing of a fractured bone:\n1. Fractures in children generally heal more slowly than those in elderly people.\n2. Soon after the injury, a blood clot (haematoma) forms at the site of the fracture.\n3. A callus of new tissue bridges the broken ends and is gradually converted into hard bone, which is later remodelled.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 गलत है: बच्चों में अस्थिभंग वृद्धों की तुलना में जल्दी जुड़ते हैं, क्योंकि उनकी अस्थियाँ अभी बढ़ रही होती हैं और पर्यस्थि सक्रिय होती है। कथन 2 सही है: फटी वाहिकाओं से निकला रुधिर टूटे सिरों के चारों ओर थक्का बनाता है। कथन 3 सही है: पहले कोमल कैलस बनता है, फिर उसकी जगह अस्थिल कैलस लेता है, और बाद में ऑस्टियोक्लास्ट तथा ऑस्टियोब्लास्ट उसे नया आकार देते हैं।",
+   "en": "Statement 1 is incorrect: fractures heal faster in children, whose bones are still growing and have an active periosteum, than in the elderly. Statement 2 is correct: bleeding from torn vessels forms a haematoma around the broken ends. Statement 3 is correct: a soft callus forms first, is replaced by a bony callus, and is then reshaped by osteoclasts and osteoblasts."
+  }
+ },
+ {
+  "id": "ST-69-034",
+  "q": {
+   "hi": "कंडराओं, स्नायुओं और संधियों की चोटों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. एकिलीज़ कंडरा (Achilles tendon) पिंडली की पेशियों को एड़ी की अस्थि से जोड़ती है।\n2. अग्र क्रूसिएट स्नायु (ACL) कंधे की संधि का स्नायु है।\n3. टेनिस एल्बो (Tennis elbow) में कोहनी के बाहरी ओर जुड़ी कंडराएँ प्रभावित होती हैं।\n4. रोटेटर कफ़ पेशियों और उनकी कंडराओं का वह समूह है जो कंधे की संधि को घेरे रहता है और उसे स्थिर रखता है।\n5. संधिच्युति (Dislocation) संधि पर अस्थि का अपने सामान्य स्थान से हट जाना है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about injuries of tendons, ligaments and joints:\n1. The Achilles tendon attaches the calf muscles to the heel bone.\n2. The anterior cruciate ligament (ACL) is a ligament of the shoulder joint.\n3. Tennis elbow involves the tendons attached on the outer side of the elbow.\n4. The rotator cuff is a group of muscles and their tendons that surrounds and steadies the shoulder joint.\n5. A dislocation is the displacement of a bone from its normal position at a joint.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 3, 4 और 5",
+    "en": "1, 3, 4 and 5 only"
+   },
+   {
+    "hi": "1, 2, 3, 4 और 5",
+    "en": "1, 2, 3, 4 and 5"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: एकिलीज़ कंडरा गैस्ट्रोक्नीमियस और सोलियस पेशियों को कैल्केनियस से जोड़ती है। कथन 2 गलत है: ACL घुटने की संधि के भीतर स्थित होता है और फीमर को टिबिया से जोड़ता है। कथन 3 सही है: टेनिस एल्बो कोहनी के बाहरी ओर अग्रबाहु की पेशियों की कंडराओं की अति-उपयोग से हुई क्षति है। कथन 4 सही है: अंसफलक से ह्यूमरस के शीर्ष तक जाने वाली चार पेशियाँ रोटेटर कफ़ बनाती हैं, और इसकी कंडराओं का फटना कंधे के दर्द का एक सामान्य कारण है। कथन 5 सही है: संधिच्युति में संधि की सतहों का सामान्य संपर्क टूट जाता है।",
+   "en": "Statement 1 is correct: the Achilles tendon joins the gastrocnemius and soleus muscles to the calcaneus. Statement 2 is incorrect: the ACL lies inside the knee joint and connects the femur to the tibia. Statement 3 is correct: tennis elbow is overuse damage to the tendons of the forearm muscles on the outer side of the elbow. Statement 4 is correct: four muscles running from the shoulder blade to the head of the humerus form the rotator cuff, and tears of its tendons are a common cause of shoulder pain. Statement 5 is correct: in a dislocation the joint surfaces lose their normal contact."
+  }
+ },
+ {
+  "id": "ST-69-035",
+  "q": {
+   "hi": "शरीर की कौन-सी प्रमुख संधि सर्वाधिक बार अपने स्थान से हटती (Dislocate होती) है, क्योंकि उसकी गुहा उथली होती है और गति का परास बहुत अधिक होता है?",
+   "en": "Which major joint of the body is dislocated most often, because its socket is shallow and its range of movement is very large?"
+  },
+  "o": [
+   {
+    "hi": "टखने की संधि",
+    "en": "Ankle joint"
+   },
+   {
+    "hi": "कंधे की संधि",
+    "en": "Shoulder joint"
+   },
+   {
+    "hi": "कूल्हे की संधि",
+    "en": "Hip joint"
+   },
+   {
+    "hi": "घुटने की संधि",
+    "en": "Knee joint"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कंधा सर्वाधिक बार अपने स्थान से हटने वाली प्रमुख संधि है। ह्यूमरस का बड़ा शीर्ष अंसफलक की छोटी, उथली गुहा पर टिका होता है, जिससे गति की बहुत स्वतंत्रता तो मिलती है किंतु अस्थिल स्थिरता कम रहती है। इसके विपरीत कूल्हे की गुहा गहरी होती है और वह कहीं अधिक स्थिर है।",
+   "en": "The shoulder is the most frequently dislocated major joint. The large head of the humerus rests against a small, shallow socket on the scapula, which gives great freedom of movement but little bony stability. The hip, by contrast, has a deep socket and is far more stable."
+  }
+ },
+ {
+  "id": "ST-69-036",
+  "q": {
+   "hi": "कंकाल पेशी तंतु की संरचना के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. सार्कोमियर (Sarcomere), जो दो क्रमिक Z-रेखाओं के बीच का खंड है, संकुचन की क्रियात्मक इकाई है।\n2. मोटे तंतु मुख्यतः मायोसिन के तथा पतले तंतु मुख्यतः एक्टिन के बने होते हैं।\n3. गहरी A-पट्टी में केवल पतले तंतु होते हैं।\n4. हल्की I-पट्टी में केवल पतले तंतु होते हैं।\nउपर्युक्त में से कौन-सा/कौन-से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about the structure of a skeletal muscle fibre:\n1. The sarcomere, the segment between two successive Z-lines, is the functional unit of contraction.\n2. Thick filaments are made mainly of myosin and thin filaments mainly of actin.\n3. The dark A-band contains only thin filaments.\n4. The light I-band contains only thin filaments.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: पेशी तंतुक (Myofibril) सार्कोमियरों की शृंखला है, जिनमें से प्रत्येक Z-रेखाओं से घिरा होता है। कथन 2 सही है: मायोसिन मोटे तंतु तथा एक्टिन पतले तंतु बनाता है। कथन 3 गलत है: A-पट्टी मोटे (मायोसिन) तंतुओं की पूरी लंबाई तक फैली होती है, और पतले तंतु केवल इसके किनारों पर उन पर चढ़े रहते हैं। कथन 4 सही है: I-पट्टी वह क्षेत्र है जहाँ केवल पतले तंतु होते हैं।",
+   "en": "Statement 1 is correct: a myofibril is a chain of sarcomeres, each bounded by Z-lines. Statement 2 is correct: myosin forms the thick filaments and actin the thin ones. Statement 3 is incorrect: the A-band spans the whole length of the thick (myosin) filaments, with thin filaments overlapping them only at its edges. Statement 4 is correct: the I-band is the region where only thin filaments are present."
+  }
+ },
+ {
+  "id": "ST-69-037",
+  "q": {
+   "hi": "पेशी संकुचन की सर्पी तंतु क्रियाविधि (Sliding filament mechanism) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. पतले तंतु मोटे तंतुओं पर सार्कोमियर के केंद्र की ओर सरकते हैं।\n2. संकुचन के दौरान एक्टिन और मायोसिन तंतु स्वयं छोटे हो जाते हैं।\n3. A-पट्टी छोटी हो जाती है जबकि I-पट्टी की लंबाई अपरिवर्तित रहती है।\n4. सार्कोप्लाज़्मिक रेटिकुलम से मुक्त कैल्सियम आयन ट्रोपोनिन (Troponin) से जुड़ते हैं, जिससे एक्टिन पर मायोसिन-बंधन स्थल खुल जाते हैं।\n5. मायोसिन शीर्ष सरकने की गति के लिए ऊर्जा पाने हेतु ATP का विघटन करता है।\nउपर्युक्त में से कौन-सा/कौन-से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about the sliding filament mechanism of muscle contraction:\n1. The thin filaments slide over the thick filaments towards the centre of the sarcomere.\n2. During contraction, the actin and myosin filaments themselves become shorter.\n3. The A-band shortens while the length of the I-band remains unchanged.\n4. Calcium ions released from the sarcoplasmic reticulum bind to troponin, which exposes the myosin-binding sites on actin.\n5. The myosin head splits ATP to obtain the energy for the sliding movement.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 3 और 5",
+    "en": "3 and 5 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: संकुचन पतले तंतुओं का मोटे तंतुओं पर भीतर की ओर सरकना है। कथन 2 गलत है: किसी भी तंतु की लंबाई नहीं बदलती; केवल उनका परस्पर अतिव्यापन बढ़ता है। कथन 3 गलत है: छोटी I-पट्टी होती है, जबकि A-पट्टी की लंबाई वही रहती है। कथन 4 सही है: ट्रोपोनिन से जुड़ा कैल्सियम ट्रोपोमायोसिन को बंधन स्थलों से हटा देता है। कथन 5 सही है: मायोसिन शीर्ष ATPase एंज़ाइम की तरह कार्य करता है।",
+   "en": "Statement 1 is correct: contraction is the sliding of thin filaments inwards over the thick ones. Statement 2 is incorrect: neither filament changes its length; only the overlap between them increases. Statement 3 is incorrect: it is the I-band that shortens, while the A-band keeps its length. Statement 4 is correct: calcium bound to troponin moves tropomyosin away from the binding sites. Statement 5 is correct: the myosin head acts as an ATPase."
+  }
+ },
+ {
+  "id": "ST-69-038",
+  "q": {
+   "hi": "मृत्यु के कुछ घंटे बाद शरीर की पेशियों का अकड़ जाना (Rigor mortis) इसलिए होता है क्योंकि:",
+   "en": "The stiffening of the muscles of a body a few hours after death (rigor mortis) occurs because:"
+  },
+  "o": [
+   {
+    "hi": "ATP उपलब्ध नहीं रहता, इसलिए मायोसिन शीर्ष एक्टिन से अलग नहीं हो पाते",
+    "en": "ATP is no longer available, so the myosin heads cannot detach from actin"
+   },
+   {
+    "hi": "पेशियों में कैल्सियम फॉस्फेट जमा हो जाता है",
+    "en": "Calcium phosphate gets deposited in the muscles"
+   },
+   {
+    "hi": "कंडराएँ सिकुड़कर अस्थियों को पास खींच लेती हैं",
+    "en": "The tendons shrink and pull the bones together"
+   },
+   {
+    "hi": "पेशियों के भीतर रुधिर का थक्का जम जाता है",
+    "en": "The blood clots inside the muscles"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "मायोसिन शीर्ष के एक्टिन को छोड़ने से पहले उस पर ATP का एक नया अणु जुड़ना आवश्यक है। मृत्यु के बाद ATP का निर्माण रुक जाता है, इसलिए एक्टिन और मायोसिन के बीच के सेतु बंद अवस्था में रह जाते हैं और पेशियाँ कठोर हो जाती हैं। बाद में पेशी प्रोटीनों के विघटन के साथ यह अकड़न समाप्त हो जाती है।",
+   "en": "A fresh molecule of ATP must bind to the myosin head before it can let go of actin. After death ATP production stops, so the cross-bridges between actin and myosin remain locked and the muscles become rigid. The stiffness passes off later as the muscle proteins break down."
+  }
+ },
+ {
+  "id": "ST-69-039",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. एक प्रेरक इकाई (Motor unit) एक प्रेरक तंत्रिका कोशिका और उससे जुड़े सभी पेशी तंतुओं से मिलकर बनती है।\n2. पेशी तंतु की कोशिका झिल्ली को सार्कोलेमा (Sarcolemma) कहते हैं।\n3. पेशी तंतु का सार्कोप्लाज़्मिक रेटिकुलम सोडियम आयनों का भंडारण करता है, जिनके मुक्त होने से संकुचन आरंभ होता है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements:\n1. A motor unit consists of one motor neuron together with all the muscle fibres that it supplies.\n2. The cell membrane of a muscle fibre is called the sarcolemma.\n3. The sarcoplasmic reticulum of a muscle fibre stores sodium ions, whose release triggers contraction.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "तीनों",
+    "en": "All three"
+   },
+   {
+    "hi": "कोई नहीं",
+    "en": "None"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: एक प्रेरक तंत्रिका कोशिका और उसके नियंत्रण वाले तंतुओं का समूह एक प्रेरक इकाई के रूप में साथ-साथ संकुचित होता है। कथन 2 सही है: पेशी तंतु की प्लाज़्मा झिल्ली का नाम सार्कोलेमा है। कथन 3 गलत है: सार्कोप्लाज़्मिक रेटिकुलम कैल्सियम आयनों का भंडारण करता है, और उन्हीं के मुक्त होने से संकुचन आरंभ होता है। इस प्रकार दो कथन सही हैं।",
+   "en": "Statement 1 is correct: a motor neuron and the group of fibres it controls contract together as one motor unit. Statement 2 is correct: sarcolemma is the name of the plasma membrane of a muscle fibre. Statement 3 is incorrect: the sarcoplasmic reticulum stores calcium ions, and it is their release that triggers contraction. Thus two statements are correct."
+  }
+ },
+ {
+  "id": "ST-69-040",
+  "q": {
+   "hi": "कंकाल पेशी में ऊर्जा आपूर्ति और तंतुओं के प्रकारों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. पेशी में संचित क्रिएटिन फॉस्फेट अल्पकालिक तीव्र क्रिया के दौरान ATP का तेज़ी से पुनर्निर्माण करता है।\n2. पेशियाँ कार्बोहाइड्रेट को स्टार्च के रूप में संचित करती हैं।\n3. लाल (मंद-संकुचन) तंतुओं में माइटोकॉन्ड्रिया कम होते हैं और वे बहुत जल्दी थक जाते हैं।\n4. श्वेत (तीव्र-संकुचन) तंतु तेज़ी से और शक्तिशाली ढंग से संकुचित होते हैं तथा तेज़ दौड़ (Sprint) के लिए उपयुक्त हैं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about energy supply and fibre types in skeletal muscle:\n1. Creatine phosphate stored in muscle rapidly regenerates ATP during short bursts of activity.\n2. Muscles store carbohydrate in the form of starch.\n3. Red (slow-twitch) fibres have few mitochondria and get fatigued very quickly.\n4. White (fast-twitch) fibres contract quickly and powerfully and are suited to sprinting.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: क्रिएटिन फॉस्फेट अपना फॉस्फेट ADP को देकर कुछ ही सेकंड में ATP को पुनः बना देता है। कथन 2 गलत है: पेशियाँ कार्बोहाइड्रेट को ग्लाइकोजन के रूप में संचित करती हैं; स्टार्च पौधों का संचित रूप है। कथन 3 गलत है: लाल तंतुओं में माइटोकॉन्ड्रिया और रुधिर केशिकाएँ प्रचुर होती हैं तथा वे देर से थकते हैं, इसलिए सहनशक्ति वाले कार्य के लिए उपयुक्त हैं। कथन 4 सही है: श्वेत तंतु तेज़, शक्तिशाली संकुचन करते हैं किंतु जल्दी थक जाते हैं।",
+   "en": "Statement 1 is correct: creatine phosphate donates its phosphate to ADP and restores ATP within seconds. Statement 2 is incorrect: muscles store carbohydrate as glycogen; starch is the storage form in plants. Statement 3 is incorrect: red fibres are rich in mitochondria and blood capillaries and resist fatigue, which suits them to endurance work. Statement 4 is correct: white fibres give fast, powerful contractions but tire sooner."
+  }
+ },
+ {
+  "id": "ST-69-041",
+  "q": {
+   "hi": "कंकाल पेशियों की क्रिया के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. ऊपरी बाहु की बाइसेप्स और ट्राइसेप्स पेशियाँ कोहनी पर कार्य करने वाला विरोधी युग्म (Antagonistic pair) बनाती हैं।\n2. ट्राइसेप्स के संकुचन से कोहनी मुड़ती है।\n3. पेशी संकुचित होकर केवल खींच सकती है; वह धकेल नहीं सकती।\n4. पेशी का वह सिरा जो गति करने वाली अस्थि से जुड़ा होता है, निवेशन (Insertion) कहलाता है।\nउपर्युक्त में से कौन-सा/कौन-से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about the action of skeletal muscles:\n1. The biceps and the triceps of the upper arm form an antagonistic pair acting at the elbow.\n2. Contraction of the triceps bends (flexes) the elbow.\n3. A muscle can only pull by contracting; it cannot push.\n4. The end of a muscle attached to the bone that moves is called its insertion.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: ये दोनों पेशियाँ कोहनी पर विपरीत गतियाँ उत्पन्न करती हैं। कथन 2 गलत है: ट्राइसेप्स कोहनी को सीधा करती है; मोड़ने का कार्य बाइसेप्स करती है। कथन 3 सही है: पेशियाँ केवल खींच सकती हैं, इसीलिए वे विरोधी युग्मों में कार्य करती हैं। कथन 4 सही है: पेशी का स्थिर सिरा उद्गम (Origin) तथा गतिशील अस्थि वाला सिरा निवेशन कहलाता है।",
+   "en": "Statement 1 is correct: the two muscles produce opposite movements at the elbow. Statement 2 is incorrect: the triceps straightens (extends) the elbow; bending is brought about by the biceps. Statement 3 is correct: because muscles can only pull, they work in opposing pairs. Statement 4 is correct: the fixed end of a muscle is its origin and the end on the moving bone is its insertion."
+  }
+ },
+ {
+  "id": "ST-69-042",
+  "q": {
+   "hi": "मानव शरीर की सबसे लंबी पेशी कौन-सी है, जो कूल्हे से घुटने के भीतरी ओर तक जाँघ के अगले भाग पर तिरछी फैली होती है?",
+   "en": "Which is the longest muscle of the human body, running obliquely across the front of the thigh from the hip to the inner side of the knee?"
+  },
+  "o": [
+   {
+    "hi": "गैस्ट्रोक्नीमियस (Gastrocnemius)",
+    "en": "Gastrocnemius"
+   },
+   {
+    "hi": "लैटिसिमस डॉर्साइ (Latissimus dorsi)",
+    "en": "Latissimus dorsi"
+   },
+   {
+    "hi": "सार्टोरियस (Sartorius)",
+    "en": "Sartorius"
+   },
+   {
+    "hi": "डेल्टॉइड (Deltoid)",
+    "en": "Deltoid"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "सार्टोरियस एक लंबी, फीते जैसी पेशी है जो श्रोणि अस्थि से टिबिया के ऊपरी भाग तक जाँघ के अगले भाग को पार करती है; यह शरीर की सबसे लंबी पेशी है। डेल्टॉइड कंधे को ढकती है, गैस्ट्रोक्नीमियस पिंडली बनाती है और लैटिसिमस डॉर्साइ पीठ की चौड़ी पेशी है।",
+   "en": "The sartorius is a long, strap-like muscle that crosses the front of the thigh from the hip bone to the upper part of the tibia, and it is the longest muscle of the body. The deltoid caps the shoulder, the gastrocnemius forms the calf and the latissimus dorsi is the broad muscle of the back."
+  }
+ },
+ {
+  "id": "ST-69-043",
+  "q": {
+   "hi": "मानव शरीर की प्रमुख पेशियों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. डेल्टॉइड वह पेशी है जो कंधे को ढकती है और भुजा को बगल की ओर उठाती है।\n2. गैस्ट्रोक्नीमियस ऊपरी बाहु का मुख्य भाग बनाती है।\n3. जाँघ के अगले भाग की क्वाड्रिसेप्स (Quadriceps) पेशी घुटने को सीधा करती है।\n4. मैसेटर (Masseter) चबाने की पेशी है जो जबड़े को बंद करती है।\n5. पेक्टोरैलिस मेजर (Pectoralis major) वह बड़ी पेशी है जो नितंब बनाती है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about named muscles of the human body:\n1. The deltoid is the muscle that covers the shoulder and raises the arm sideways.\n2. The gastrocnemius forms the bulk of the upper arm.\n3. The quadriceps on the front of the thigh straightens the knee.\n4. The masseter is a chewing muscle that closes the jaw.\n5. The pectoralis major is the large muscle that forms the buttock.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "1, 2, 3, 4 और 5",
+    "en": "1, 2, 3, 4 and 5"
+   },
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: डेल्टॉइड भुजा को शरीर के बगल से दूर उठाती है। कथन 2 गलत है: गैस्ट्रोक्नीमियस निचली टाँग के पीछे स्थित पिंडली की मुख्य पेशी है। कथन 3 सही है: क्वाड्रिसेप्स घुटने को सीधा करती है, जैसे ठोकर मारते या कुर्सी से उठते समय। कथन 4 सही है: मैसेटर चबाते समय निचले जबड़े को ऊपर उठाती है। कथन 5 गलत है: पेक्टोरैलिस मेजर वक्ष के अगले भाग की पंखे के आकार की पेशी है; नितंब मुख्यतः ग्लूटियस मैक्सिमस (Gluteus maximus) से बनता है।",
+   "en": "Statement 1 is correct: the deltoid lifts the arm away from the side of the body. Statement 2 is incorrect: the gastrocnemius is the main muscle of the calf, at the back of the lower leg. Statement 3 is correct: the quadriceps extends the knee, as in kicking or rising from a chair. Statement 4 is correct: the masseter raises the lower jaw during chewing. Statement 5 is incorrect: the pectoralis major is the fan-shaped muscle of the front of the chest; the buttock is formed mainly by the gluteus maximus."
+  }
+ },
+ {
+  "id": "ST-69-044",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. चिकनी पेशी की कोशिकाएँ तर्कु-आकार (Spindle-shaped) की होती हैं और प्रत्येक में एक केंद्रक होता है।\n2. हृद पेशी की कोशिकाएँ शाखित होती हैं और अंतर्विष्ट पट्टिकाओं (Intercalated discs) द्वारा सिरे से सिरे जुड़ी रहती हैं।\n3. डायाफ्राम एक कंकाल पेशी है, यद्यपि सामान्य श्वसन के दौरान यह स्वतः कार्य करता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Smooth muscle cells are spindle-shaped and each has a single nucleus.\n2. Cardiac muscle cells are branched and are joined end to end by intercalated discs.\n3. The diaphragm is a skeletal muscle, although it works automatically during normal breathing.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: चिकनी पेशी के तंतु नुकीले सिरों वाली, एककेंद्रकीय कोशिकाएँ हैं जो आहार नाल और रुधिर वाहिकाओं जैसे अंगों की भित्तियों में पाई जाती हैं। कथन 2 सही है: अंतर्विष्ट पट्टिकाएँ शाखित हृद कोशिकाओं को जोड़ती हैं, जिससे हृद पेशी एक इकाई की तरह संकुचित होती है। कथन 3 सही है: डायाफ्राम रेखित कंकाल पेशी से बना है; श्वसन सामान्यतः मस्तिष्क स्तंभ के लयबद्ध संकेतों से चलता है, किंतु इसे इच्छानुसार भी नियंत्रित किया जा सकता है, जैसे साँस रोकते समय।",
+   "en": "Statement 1 is correct: smooth muscle fibres are tapering, uninucleate cells found in the walls of organs such as the gut and blood vessels. Statement 2 is correct: intercalated discs link branched cardiac cells so that the heart muscle contracts as a unit. Statement 3 is correct: the diaphragm is made of striated skeletal muscle; breathing normally runs on rhythmic signals from the brain stem, but it can also be controlled at will, as in holding the breath."
+  }
+ },
+ {
+  "id": "ST-69-045",
+  "q": {
+   "hi": "पेशी के परिवर्तनों और विकारों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. शक्ति-प्रशिक्षण से पेशियाँ मुख्यतः इसलिए बड़ी होती हैं कि विद्यमान तंतु मोटे हो जाते हैं।\n2. जो पेशी लंबे समय तक उपयोग में नहीं आती, जैसे प्लास्टर में बँधे अंग की, उसका आकार घट जाता है।\n3. डुशेन पेशीय दुष्पोषण (Duchenne muscular dystrophy) विटामिन D की कमी से होता है।\n4. मायस्थीनिया ग्रेविस (Myasthenia gravis) एक स्वप्रतिरक्षी विकार है जो तंत्रिका और पेशी की संधि को प्रभावित करता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about changes and disorders of muscle:\n1. With strength training, muscles enlarge mainly because the existing fibres become thicker.\n2. A muscle that is not used for a long time, as in a limb kept in a plaster cast, decreases in size.\n3. Duchenne muscular dystrophy is caused by deficiency of vitamin D.\n4. Myasthenia gravis is an autoimmune disorder affecting the junction between nerve and muscle.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 सही है: तंतुओं के आकार में इस वृद्धि को अतिवृद्धि (Hypertrophy) कहते हैं। कथन 2 सही है: अनुपयोगी पेशी के क्षीण होने को अनुपयोगजन्य अपक्षय (Disuse atrophy) कहते हैं। कथन 3 गलत है: डुशेन पेशीय दुष्पोषण एक वंशागत विकार है जिसमें पेशी प्रोटीन डिस्ट्रोफिन का अभाव होता है और पेशियाँ उत्तरोत्तर कमज़ोर होती जाती हैं। कथन 4 सही है: मायस्थीनिया ग्रेविस में प्रतिरक्षी (Antibodies) तंत्रिका-पेशी संधि पर एसीटिलकोलीन ग्राहियों को अवरुद्ध कर देते हैं, जिससे पेशियाँ जल्दी थक जाती हैं।",
+   "en": "Statement 1 is correct: this increase in fibre size is called hypertrophy. Statement 2 is correct: wasting of an unused muscle is called disuse atrophy. Statement 3 is incorrect: Duchenne muscular dystrophy is an inherited disorder in which the muscle protein dystrophin is lacking, causing progressive muscle weakness. Statement 4 is correct: in myasthenia gravis antibodies block the acetylcholine receptors at the neuromuscular junction, so muscles tire easily."
+  }
+ },
+ {
+  "id": "ST-69-046",
+  "q": {
+   "hi": "पेशी संकुचन के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. समतानी (Isotonic) संकुचन में पेशी की लंबाई बदलती है और वह भार को गति देती है, जैसे पुस्तक उठाते समय।\n2. सममितीय (Isometric) संकुचन में पेशी बहुत छोटी हो जाती है और भार को तेज़ी से गति देती है।\n3. पेशी तान (Muscle tone) विश्राम अवस्था की पेशियों का हल्का, सतत संकुचन है जो शरीर की मुद्रा बनाए रखने में सहायक होता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about muscle contraction:\n1. In an isotonic contraction, the muscle changes its length and moves a load, as in lifting a book.\n2. In an isometric contraction, the muscle shortens greatly and moves the load quickly.\n3. Muscle tone is the slight, sustained contraction of resting muscles that helps to maintain posture.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: समतानी संकुचन में तनाव लगभग स्थिर रहता है जबकि पेशी की लंबाई बदलती है और भार गति करता है। कथन 2 गलत है: सममितीय संकुचन में पेशी की लंबाई बदले बिना तनाव उत्पन्न होता है, जैसे स्थिर दीवार को धकेलते समय, और कोई भार गति नहीं करता। कथन 3 सही है: कुछ तंतु बारी-बारी से सदा संकुचित रहते हैं, जिससे पेशियाँ कसी रहती हैं और शरीर सीधा रहता है।",
+   "en": "Statement 1 is correct: in isotonic contraction the tension stays nearly constant while the muscle length changes and the load moves. Statement 2 is incorrect: in isometric contraction the muscle develops tension without changing its length, as when pushing against a fixed wall, and no load is moved. Statement 3 is correct: a few fibres are always contracting in turn, keeping muscles firm and the body upright."
+  }
+ },
+ {
+  "id": "ST-69-047",
+  "q": {
+   "hi": "कृत्रिम अंगों और प्रत्यारोपों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. प्रोस्थेसिस (Prosthesis) शरीर के अनुपस्थित अंग का स्थान लेता है, जबकि ऑर्थोसिस (Orthosis) विद्यमान अंग को सहारा देता या उसे ठीक करता है।\n2. भारतीय कृत्रिम अंग निर्माण निगम (ALIMCO), जो दिव्यांगजनों के लिए सहायक यंत्र और उपकरण बनाने वाला सार्वजनिक क्षेत्र का उपक्रम है, का मुख्यालय कानपुर में है।\n3. संपूर्ण कूल्हा प्रत्यारोपण में कूल्हे की संधि की क्षतिग्रस्त गेंद और गुहा के स्थान पर कृत्रिम घटक लगाए जाते हैं।\n4. अनेक संधि प्रत्यारोपों को अपनी जगह स्थिर करने में प्रयुक्त 'बोन सीमेंट' प्लास्टर ऑफ पेरिस होता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about artificial limbs and implants:\n1. A prosthesis replaces a missing body part, whereas an orthosis supports or corrects an existing part.\n2. The Artificial Limbs Manufacturing Corporation of India (ALIMCO), a public-sector undertaking that makes aids and appliances for persons with disabilities, has its headquarters at Kanpur.\n3. In a total hip replacement, the damaged ball and socket of the hip joint are replaced by artificial components.\n4. The 'bone cement' used to fix many joint implants in place is plaster of Paris.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: कृत्रिम टाँग प्रोस्थेसिस है, जबकि ब्रेस या कैलिपर ऑर्थोसिस है। कथन 2 सही है: ALIMCO, जिसकी स्थापना 1972 में हुई और जो सामाजिक न्याय एवं अधिकारिता मंत्रालय के अधीन कार्य करता है, उत्तर प्रदेश के कानपुर में स्थित है। कथन 3 सही है: फीमर के शीर्ष और श्रोणि अस्थि की गुहा, दोनों को बदला जाता है। कथन 4 गलत है: बोन सीमेंट एक एक्रिलिक बहुलक, पॉलिमेथिल मेथैक्रिलेट (PMMA), होता है; प्लास्टर ऑफ पेरिस बाहरी प्लास्टर चढ़ाने में प्रयुक्त होता है।",
+   "en": "Statement 1 is correct: an artificial leg is a prosthesis, while a brace or caliper is an orthosis. Statement 2 is correct: ALIMCO, incorporated in 1972 and working under the Ministry of Social Justice and Empowerment, is based at Kanpur in Uttar Pradesh. Statement 3 is correct: the head of the femur and the socket of the hip bone are both replaced. Statement 4 is incorrect: bone cement is an acrylic polymer, polymethyl methacrylate (PMMA); plaster of Paris is used for external casts."
+  }
+ },
+ {
+  "id": "ST-69-048",
+  "q": {
+   "hi": "जयपुर फुट (Jaipur Foot) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. इसे 1960 के दशक के उत्तरार्ध में जयपुर में अस्थि शल्य चिकित्सक पी. के. सेठी ने शिल्पकार राम चंद्र शर्मा के साथ मिलकर विकसित किया।\n2. यह मुख्यतः रबर और लकड़ी से बना होता है तथा उपयोगकर्ता को नंगे पाँव चलने, उकड़ूँ बैठने और पालथी मारकर बैठने देता है।\n3. यह पेशियों से ग्रहण किए गए विद्युत संकेतों से नियंत्रित होने वाला मोटर-चालित कृत्रिम अंग है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about the Jaipur Foot:\n1. It was developed in the late 1960s at Jaipur by the orthopaedic surgeon P. K. Sethi together with the craftsman Ram Chandra Sharma.\n2. It is made largely of rubber and wood and allows the user to walk barefoot, squat and sit cross-legged.\n3. It is a motorised prosthesis controlled by electrical signals picked up from the muscles.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: जयपुर फुट को 1960 के दशक के उत्तरार्ध में जयपुर के सवाई मानसिंह चिकित्सालय में पी. के. सेठी और राम चंद्र शर्मा ने तैयार किया। कथन 2 सही है: इसकी लचीली रबर संरचना नंगे पाँव चलने, उकड़ूँ बैठने और पालथी मारकर बैठने के अनुकूल है तथा इसे बनाना सस्ता है। कथन 3 गलत है: यह बिना मोटर या इलेक्ट्रॉनिकी वाला सरल, कम लागत का यांत्रिक पैर है; पेशी संकेतों से चलने वाले कृत्रिम अंगों को मायोइलेक्ट्रिक प्रोस्थेसिस कहते हैं।",
+   "en": "Statement 1 is correct: the Jaipur Foot was designed at the Sawai Man Singh hospital in Jaipur by P. K. Sethi and Ram Chandra Sharma in the late 1960s. Statement 2 is correct: its flexible rubber construction suits barefoot walking, squatting and sitting cross-legged, and it is cheap to make. Statement 3 is incorrect: it is a simple, low-cost mechanical foot with no motor or electronics; prostheses driven by muscle signals are called myoelectric prostheses."
+  }
+ },
+ {
+  "id": "ST-69-049",
+  "q": {
+   "hi": "अस्थि चिकित्सा में प्रयुक्त युक्तियों और प्रक्रियाओं के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. मायोइलेक्ट्रिक कृत्रिम हाथ अंग की शेष पेशियों से प्राप्त विद्युत संकेतों द्वारा नियंत्रित होता है।\n2. कार्बन-फाइबर के रनिंग ब्लेड भार पड़ने पर प्रत्यास्थ ऊर्जा संचित करते हैं और प्रत्येक डग के साथ उसे लौटा देते हैं।\n3. ऑटोग्राफ्ट (Autograft) किसी अन्य प्रजाति के जंतु से लिया गया अस्थि निरोप है।\n4. इंट्रामेड्यूलरी नेल (Intramedullary nail) वह छड़ है जो अस्थिभंग को स्थिर रखने के लिए लंबी अस्थि की मज्जा गुहा के भीतर डाली जाती है।\n5. आर्थ्रोस्कोपी (Arthroscopy) छोटे चीरे से डाले गए पतले दूरबीन जैसे उपकरण द्वारा संधि के भीतरी भाग की जाँच है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about devices and procedures used in orthopaedics:\n1. A myoelectric prosthetic hand is controlled by electrical signals from the remaining muscles of the limb.\n2. Carbon-fibre running blades store elastic energy when loaded and return it with each stride.\n3. An autograft is a bone graft taken from an animal of another species.\n4. An intramedullary nail is a rod placed inside the marrow cavity of a long bone to hold a fracture in position.\n5. Arthroscopy is the examination of the inside of a joint with a thin telescope-like instrument passed through a small cut.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3, 4 और 5",
+    "en": "3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 2, 4 और 5",
+    "en": "1, 2, 4 and 5 only"
+   },
+   {
+    "hi": "1, 2, 3, 4 और 5",
+    "en": "1, 2, 3, 4 and 5"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 सही है: त्वचा पर लगे इलेक्ट्रोड पेशी संकेत ग्रहण करते हैं जो हाथ की मोटरों को चलाते हैं। कथन 2 सही है: वक्राकार ब्लेड स्प्रिंग की तरह कार्य करता है। कथन 3 गलत है: ऑटोग्राफ्ट रोगी के अपने शरीर से लिया गया ऊतक है; अन्य प्रजाति से लिया गया निरोप ज़ीनोग्राफ्ट (Xenograft) कहलाता है। कथन 4 सही है: यह छड़ अस्थि के खोखले केंद्र में लंबाई के अनुदिश रहती है। कथन 5 सही है: आर्थ्रोस्कोपी संधि का छोटे छिद्र से किया गया निरीक्षण, और प्रायः उपचार भी, है।",
+   "en": "Statement 1 is correct: electrodes on the skin pick up muscle signals that drive the motors of the hand. Statement 2 is correct: the curved blade acts like a spring. Statement 3 is incorrect: an autograft is tissue taken from the patient's own body; a graft from another species is a xenograft. Statement 4 is correct: the nail runs along the hollow centre of the bone. Statement 5 is correct: arthroscopy is keyhole inspection, and often repair, of a joint."
+  }
+ },
+ {
+  "id": "ST-69-050",
+  "q": {
+   "hi": "जीवित अस्थि का टाइटेनियम प्रत्यारोप की सतह से सीधा संरचनात्मक बंधन, जो दंत प्रत्यारोपों का आधार है, क्या कहलाता है?",
+   "en": "The direct structural bonding of living bone to the surface of a titanium implant, which is the basis of dental implants, is called:"
+  },
+  "o": [
+   {
+    "hi": "ऑस्टियोलाइसिस (Osteolysis)",
+    "en": "Osteolysis"
+   },
+   {
+    "hi": "एंकिलोसिस (Ankylosis)",
+    "en": "Ankylosis"
+   },
+   {
+    "hi": "ऑस्टियोमलेशिया (Osteomalacia)",
+    "en": "Osteomalacia"
+   },
+   {
+    "hi": "ऑसियोइंटीग्रेशन (Osseointegration)",
+    "en": "Osseointegration"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "ऑसियोइंटीग्रेशन में अस्थि प्रत्यारोप (विशेषकर टाइटेनियम) की सतह पर बीच में कोमल ऊतक की परत के बिना सीधे वृद्धि करती है, जिससे प्रत्यारोप दृढ़ता से स्थिर हो जाता है। ऑस्टियोलाइसिस अस्थि का विनाश है, ऑस्टियोमलेशिया अस्थि का मृदुकरण है और एंकिलोसिस संधि का असामान्य रूप से कड़ा हो जाना या जुड़ जाना है।",
+   "en": "Osseointegration is the growth of bone directly onto the surface of an implant, most notably titanium, without an intervening layer of soft tissue, so that the implant becomes firmly anchored. Osteolysis is the destruction of bone, osteomalacia is the softening of bone and ankylosis is the abnormal stiffening or fusion of a joint."
+  }
+ }
+]

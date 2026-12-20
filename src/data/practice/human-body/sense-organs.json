@@ -1,0 +1,1502 @@
+[
+ {
+  "id": "ST-67-001",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. श्वेतपटल (Sclera) नेत्रगोलक का मज़बूत, सफ़ेद बाहरी स्तर है जो उसकी रक्षा करता है और उसका आकार बनाए रखने में सहायता करता है।\n2. रक्तक पटल (Choroid) में रुधिर वाहिकाएँ प्रचुर मात्रा में होती हैं और इसका गहरा वर्णक नेत्र के भीतर प्रकाश के बिखराव को कम करता है।\n3. दृष्टिपटल (Retina) नेत्रगोलक का मध्य स्तर है, जो श्वेतपटल और रक्तक पटल के बीच स्थित होता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The sclera is the tough, white outer coat that protects the eyeball and helps it keep its shape.\n2. The choroid is rich in blood vessels, and its dark pigment reduces the scattering of light inside the eye.\n3. The retina is the middle coat of the eyeball, lying between the sclera and the choroid.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: श्वेतपटल नेत्र का दृढ़, सफ़ेद, रक्षक बाहरी स्तर है। कथन 2 सही है: रक्तक पटल मध्य स्तर है, जिसमें रुधिर वाहिकाएँ और गहरा वर्णक होता है जो इधर-उधर बिखरे प्रकाश को सोख लेता है। कथन 3 गलत है: दृष्टिपटल सबसे भीतरी स्तर है; बाहर से भीतर का क्रम श्वेतपटल, रक्तक पटल, दृष्टिपटल है।",
+   "en": "Statement 1 is correct: the sclera is the firm, white, protective outer coat. Statement 2 is correct: the choroid, the middle coat, carries blood vessels and dark pigment that absorbs stray light. Statement 3 is incorrect: the retina is the innermost coat; the order from outside to inside is sclera, choroid, retina."
+  }
+ },
+ {
+  "id": "ST-67-002",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. आँसू अश्रु ग्रंथियों (Lacrimal glands) द्वारा स्रावित होते हैं।\n2. आँसुओं में लाइसोज़ाइम (Lysozyme) नामक एंज़ाइम होता है, जो जीवाणुओं को नष्ट करने में सहायता करता है।\n3. अतिरिक्त आँसू नासा-अश्रु वाहिनी (Nasolacrimal duct) से होकर नासा गुहा में चले जाते हैं।\n4. नेत्रश्लेष्मला (Conjunctiva) दृष्टिपटल के पीछे स्थित एक मोटी, अपारदर्शी परत है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements:\n1. Tears are secreted by the lacrimal glands.\n2. Tears contain the enzyme lysozyme, which helps to destroy bacteria.\n3. Excess tears drain through the nasolacrimal duct into the nasal cavity.\n4. The conjunctiva is a thick, opaque layer lying behind the retina.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 4",
+    "en": "4 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1, 2 और 3 सही हैं: आँसू अश्रु ग्रंथियों से आते हैं, उनमें जीवाणुरोधी एंज़ाइम लाइसोज़ाइम होता है और वे नासा-अश्रु वाहिनी से नाक में पहुँचते हैं, इसी कारण रोते समय नाक बहने लगती है। कथन 4 सही नहीं है: नेत्रश्लेष्मला एक पतली, पारदर्शी झिल्ली है जो पलकों की भीतरी सतह को ढकती है और आगे की ओर आँख के सफ़ेद भाग को ढकती है।",
+   "en": "Statements 1, 2 and 3 are correct: tears come from the lacrimal glands, contain the antibacterial enzyme lysozyme, and drain into the nose through the nasolacrimal duct, which is why the nose runs during crying. Statement 4 is the incorrect one: the conjunctiva is a thin, transparent membrane that lines the inner surface of the eyelids and covers the white of the eye at the front."
+  }
+ },
+ {
+  "id": "ST-67-003",
+  "q": {
+   "hi": "नेत्र के अगले भाग में उपस्थित जलीय द्रव, नेत्रोद (Aqueous humour), का निर्माण किस संरचना द्वारा होता है?",
+   "en": "The aqueous humour, the watery fluid in the front part of the eye, is produced by which structure?"
+  },
+  "o": [
+   {
+    "hi": "पक्ष्माभ काय (Ciliary body)",
+    "en": "Ciliary body"
+   },
+   {
+    "hi": "अश्रु ग्रंथि",
+    "en": "Lacrimal gland"
+   },
+   {
+    "hi": "काचाभ काय (Vitreous body)",
+    "en": "Vitreous body"
+   },
+   {
+    "hi": "दृष्टिपटल",
+    "en": "Retina"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "नेत्रोद का स्राव पक्ष्माभ काय द्वारा लगातार होता रहता है। यह लेंस और कॉर्निया को पोषण देता है, जिनमें अपनी रुधिर वाहिकाएँ नहीं होतीं, और फिर परितारिका तथा कॉर्निया के बीच के कोण से बाहर निकल जाता है। अश्रु ग्रंथि आँसू बनाती है, जो नेत्र की बाहरी सतह पर रहते हैं।",
+   "en": "The aqueous humour is secreted continuously by the ciliary body. It nourishes the lens and the cornea, which have no blood vessels of their own, and then drains out at the angle between the iris and the cornea. The lacrimal gland makes tears, which stay on the outer surface of the eye."
+  }
+ },
+ {
+  "id": "ST-67-004",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. शलाकाओं (Rods) का दृष्टि वर्णक रोडॉप्सिन, ऑप्सिन नामक प्रोटीन और विटामिन A से बने रेटिनल के जुड़ने से बनता है।\n2. मानव दृष्टिपटल में शलाकाओं की संख्या शंकुओं (Cones) की तुलना में बहुत अधिक होती है।\n3. दृष्टिपटल के केंद्रीय गर्त (Fovea) में केवल शलाकाएँ होती हैं, शंकु नहीं।\n4. शलाकाएँ दृष्टिपटल के बाहरी (परिधीय) भाग में अधिक सघन होती हैं, इसीलिए कोई धुँधला तारा उसके थोड़ा बगल में देखने पर बेहतर दिखाई देता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Rhodopsin, the visual pigment of rods, consists of the protein opsin joined to retinal, a derivative of vitamin A.\n2. Rods greatly outnumber cones in the human retina.\n3. The central fovea of the retina contains only rods and no cones.\n4. Rods are concentrated in the outer (peripheral) part of the retina, which is why a faint star is seen better when one looks slightly to one side of it.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: रोडॉप्सिन (दृष्टि नीललोहित) ऑप्सिन और रेटिनल के संयोग से बनता है; रेटिनल विटामिन A का ऐल्डिहाइड रूप है। कथन 2 सही है: दृष्टिपटल में शलाकाएँ शंकुओं से कई गुना अधिक होती हैं। कथन 3 गलत है: केंद्रीय गर्त में केवल शंकु सघन रूप से होते हैं, शलाकाएँ नहीं, इसीलिए दिन के प्रकाश में सबसे स्पष्ट दृष्टि यहीं बनती है। कथन 4 सही है: शलाकाएँ दृष्टिपटल के केंद्र से हटकर सबसे अधिक होती हैं, इसलिए अँधेरे में धुँधली वस्तु तब सबसे अच्छी दिखती है जब उसका प्रतिबिंब केंद्रीय गर्त से थोड़ा हटकर बने।",
+   "en": "Statement 1 is correct: rhodopsin (visual purple) is opsin combined with retinal, the aldehyde form of vitamin A. Statement 2 is correct: the retina has many times more rods than cones. Statement 3 is incorrect: the fovea is packed with cones and has no rods, which is why it gives the sharpest daylight vision. Statement 4 is correct: rods are most numerous away from the centre of the retina, so in the dark a faint object is seen best when its image falls a little to the side of the fovea."
+  }
+ },
+ {
+  "id": "ST-67-005",
+  "q": {
+   "hi": "तेज़ धूप से अँधेरे सिनेमा हॉल में प्रवेश करने पर व्यक्ति को पहले लगभग कुछ नहीं दिखता, पर कुछ मिनट बाद दिखने लगता है। यह क्रमिक सुधार मुख्यतः इसलिए होता है क्योंकि:",
+   "en": "A person who walks from bright sunlight into a dark cinema hall can see almost nothing at first, but begins to see after some minutes. This gradual improvement is mainly because:"
+  },
+  "o": [
+   {
+    "hi": "अँधेरे में दृष्टिपटल का अंध बिंदु छोटा हो जाता है",
+    "en": "the blind spot of the retina shrinks in the dark"
+   },
+   {
+    "hi": "कुछ ही मिनटों में दृष्टिपटल में नए शंकु बन जाते हैं",
+    "en": "new cones are formed in the retina within a few minutes"
+   },
+   {
+    "hi": "तेज़ प्रकाश में विघटित हुआ शलाकाओं का रोडॉप्सिन धीरे-धीरे फिर से बन जाता है",
+    "en": "the rhodopsin of the rods, broken down by bright light, is slowly formed again"
+   },
+   {
+    "hi": "अँधेरे में नेत्र लेंस धीरे-धीरे अधिक पारदर्शी हो जाता है",
+    "en": "the eye lens slowly becomes more transparent in the dark"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "तेज़ प्रकाश रोडॉप्सिन को विघटित (विरंजित) कर देता है, इसलिए अँधेरे में शलाकाएँ तुरंत काम नहीं कर पातीं। अँधेरे में रोडॉप्सिन धीरे-धीरे फिर बनता है और शलाकाओं की संवेदनशीलता लौट आती है; इसे अंधकार अनुकूलन (Dark adaptation) कहते हैं। पुतली का फैलना भी सहायक है, पर वह कुछ सेकंड में हो जाता है, जबकि पूरा अनुकूलन कई मिनट लेता है। नए शंकु नहीं बनते।",
+   "en": "Bright light bleaches (breaks down) rhodopsin, so the rods cannot work immediately in the dark. In darkness rhodopsin is gradually rebuilt and the rods regain their sensitivity; this is called dark adaptation. Widening of the pupil helps too, but it happens within seconds, whereas full adaptation takes many minutes. No new cones are formed."
+  }
+ },
+ {
+  "id": "ST-67-006",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. मनुष्य की सामान्य वर्ण-दृष्टि तीन प्रकार के शंकुओं पर निर्भर करती है, जो स्पेक्ट्रम के लाल, हरे और नीले भागों के प्रति सर्वाधिक संवेदी होते हैं।\n2. रंगीन बिंदुओं से बनी प्लेटों वाला इशिहारा परीक्षण लाल-हरी वर्णांधता की पहचान के लिए किया जाता है।\n3. वर्णांधता को जॉन डाल्टन के नाम पर डाल्टनिज़्म भी कहते हैं, जो स्वयं वर्णांध थे और जिन्होंने इस अवस्था का वर्णन किया।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Normal human colour vision depends on three types of cones, most sensitive to the red, green and blue parts of the spectrum.\n2. The Ishihara test, which uses plates made of coloured dots, is used to detect red-green colour blindness.\n3. Colour blindness is also called Daltonism after John Dalton, who was himself colour-blind and described the condition.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "तीनों कथन सही हैं। कथन 1: तीन प्रकार के शंकु दीर्घ (लाल), मध्यम (हरी) और लघु (नीली) तरंगदैर्घ्य पर सर्वाधिक अनुक्रिया करते हैं और मस्तिष्क इनके संकेतों की तुलना करके रंग का बोध कराता है। कथन 2: इशिहारा प्लेटों में रंगीन बिंदुओं के बीच अंक छिपे होते हैं, जिन्हें लाल-हरी वर्णांधता वाला व्यक्ति नहीं पढ़ पाता। कथन 3: रसायनज्ञ जॉन डाल्टन ने अपनी ही वर्णांधता का आरंभिक वैज्ञानिक वर्णन किया था, इसलिए इसे डाल्टनिज़्म कहा जाने लगा।",
+   "en": "All three statements are correct. Statement 1: the three cone types respond best to long (red), medium (green) and short (blue) wavelengths, and the brain compares their signals to produce colour. Statement 2: Ishihara plates hide numbers in patterns of coloured dots that people with red-green deficiency cannot read. Statement 3: the chemist John Dalton gave an early scientific account of his own colour blindness, so the condition came to be called Daltonism."
+  }
+ },
+ {
+  "id": "ST-67-007",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. प्रोटेनोपिया (Protanopia) में लाल-संवेदी शंकु अनुपस्थित होते हैं या काम नहीं करते।\n2. ट्राइटेनोपिया (Tritanopia), अर्थात नीले-पीले रंग का दोष, X-सहलग्न है और इसलिए लगभग केवल पुरुषों में पाया जाता है।\n3. ड्यूटेरेनोपिया (Deuteranopia) में हरे-संवेदी शंकु अनुपस्थित होते हैं या काम नहीं करते।\n4. वर्ण-दृष्टि के पूर्ण अभाव को एक्रोमेटॉप्सिया (Achromatopsia) कहते हैं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. In protanopia, the red-sensitive cones are absent or do not function.\n2. Tritanopia, the blue-yellow defect, is X-linked and is therefore found almost only in males.\n3. In deuteranopia, the green-sensitive cones are absent or do not function.\n4. Complete absence of colour vision is called achromatopsia.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 और 3 सही हैं: प्रोटेनोपिया में लाल-संवेदी और ड्यूटेरेनोपिया में हरे-संवेदी शंकु काम नहीं करते; दोनों लाल-हरे दोष हैं जिनके जीन X गुणसूत्र पर होते हैं। कथन 2 गलत है: नीले-संवेदी शंकु के वर्णक का जीन एक अलिंगसूत्र (गुणसूत्र 7) पर होता है, इसलिए दुर्लभ ट्राइटेनोपिया पुरुषों और स्त्रियों को लगभग समान रूप से प्रभावित करता है। कथन 4 सही है: पूर्ण वर्णांधता, जिसमें संसार केवल स्लेटी आभाओं में दिखता है, एक्रोमेटॉप्सिया कहलाती है।",
+   "en": "Statements 1 and 3 are correct: protanopia is loss of the red-sensitive cones and deuteranopia is loss of the green-sensitive cones; both are red-green defects whose genes lie on the X chromosome. Statement 2 is incorrect: the gene for the blue-sensitive cone pigment lies on an autosome (chromosome 7), so the rare tritanopia affects men and women about equally. Statement 4 is correct: total colour blindness, in which the world is seen in shades of grey, is achromatopsia."
+  }
+ },
+ {
+  "id": "ST-67-008",
+  "q": {
+   "hi": "एक स्त्री की वर्ण-दृष्टि सामान्य है, परंतु उसके पिता लाल-हरे वर्णांध थे। वह सामान्य वर्ण-दृष्टि वाले पुरुष से विवाह करती है। उनकी संतानों में क्या अपेक्षित है?",
+   "en": "A woman has normal colour vision, but her father was red-green colour-blind. She marries a man with normal colour vision. What is expected among their children?"
+  },
+  "o": [
+   {
+    "hi": "सभी पुत्र वर्णांध और सभी पुत्रियाँ वाहक",
+    "en": "All sons colour-blind and all daughters carriers"
+   },
+   {
+    "hi": "प्रत्येक पुत्र के वर्णांध होने की संभावना 50% और कोई पुत्री वर्णांध नहीं",
+    "en": "Each son has a 50% chance of being colour-blind, and no daughter will be colour-blind"
+   },
+   {
+    "hi": "सभी संतानें सामान्य दृष्टि वाली और कोई भी वाहक नहीं",
+    "en": "All children with normal vision and none a carrier"
+   },
+   {
+    "hi": "प्रत्येक पुत्री के वर्णांध होने की संभावना 50% और कोई पुत्र वर्णांध नहीं",
+    "en": "Each daughter has a 50% chance of being colour-blind, and no son will be colour-blind"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "वर्णांध पिता अपना एकमात्र X गुणसूत्र, जिस पर दोषपूर्ण जीन है, हर पुत्री को देता है, इसलिए यह स्त्री वाहक है। उसके प्रत्येक पुत्र को उसके दो X गुणसूत्रों में से एक मिलता है, अतः उसके वर्णांध होने की संभावना 50% है। हर पुत्री को पिता से सामान्य X मिलता है, इसलिए उसकी दृष्टि सामान्य रहती है, यद्यपि उसके वाहक होने की संभावना 50% है।",
+   "en": "A colour-blind father gives his only X chromosome, carrying the defective gene, to every daughter, so this woman is a carrier. Each of her sons receives one of her two X chromosomes and therefore has a 50% chance of being colour-blind. Every daughter receives a normal X from the father and so has normal vision, though each has a 50% chance of being a carrier."
+  }
+ },
+ {
+  "id": "ST-67-009",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. जो बच्चे दिन के प्रकाश में घर से बाहर अधिक समय बिताते हैं, उनमें निकट दृष्टि दोष (Myopia) होने की संभावना कम होती है।\n2. जरा दूरदृष्टिता (Presbyopia) में नेत्र का निकट बिंदु नेत्र के और पास आ जाता है।\n3. दीर्घ दृष्टि दोष (Hypermetropia) में नेत्रगोलक सामान्यतः आगे से पीछे की ओर छोटा होता है।\n4. अबिंदुकता (Astigmatism) में कॉर्निया की वक्रता अलग-अलग दिशाओं में असमान होती है, जिससे किसी बिंदु से आने वाला प्रकाश एक ही स्पष्ट फ़ोकस पर नहीं मिलता।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Children who spend more time outdoors in daylight are less likely to develop myopia.\n2. In presbyopia, the near point of the eye moves closer to the eye.\n3. In hypermetropia, the eyeball is usually too short from front to back.\n4. In astigmatism, the cornea is curved unequally in different directions, so that light from a point is not brought to a single sharp focus.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: विद्यालयी बच्चों पर किए गए अध्ययन दर्शाते हैं कि घर से बाहर अधिक समय बिताने से निकट दृष्टि दोष का जोखिम घटता है, जबकि बंद स्थान में लंबे समय तक पास का काम करना अधिक जोखिम से जुड़ा है। कथन 2 गलत है: जरा दूरदृष्टिता में निकट बिंदु नेत्र से दूर खिसक जाता है, इसलिए पढ़ने की सामग्री को हाथ भर दूर रखना पड़ता है। कथन 3 सही है: नेत्रगोलक छोटा होने पर पास की वस्तु का प्रतिबिंब दृष्टिपटल के पीछे बनता है, यही दीर्घ दृष्टि दोष है। कथन 4 सही है: अलग-अलग दिशाओं में कॉर्निया की असमान वक्रता अबिंदुकता का सामान्य कारण है।",
+   "en": "Statement 1 is correct: studies of schoolchildren show that more time spent outdoors lowers the risk of becoming short-sighted, whereas long hours of close work indoors are linked with a higher risk. Statement 2 is incorrect: in presbyopia the near point moves farther away from the eye, so that reading matter has to be held at arm's length. Statement 3 is correct: when the eyeball is too short, the image of a near object would fall behind the retina, which is hypermetropia. Statement 4 is correct: unequal curvature of the cornea in different meridians is the usual cause of astigmatism."
+  }
+ },
+ {
+  "id": "ST-67-010",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. मोतियाबिंद (Cataract) को आँखों में दवा डालकर या अधिक क्षमता का चश्मा पहनकर ठीक किया जा सकता है।\n2. कृत्रिम लेंस प्रत्यारोपण के प्रचलन से पहले, जिस व्यक्ति का लेंस मोतियाबिंद के कारण निकाल दिया जाता था उसे स्पष्ट देखने के लिए मोटे उत्तल लेंस वाला चश्मा पहनना पड़ता था।\n3. बढ़ती आयु, मधुमेह और पराबैंगनी विकिरण के लंबे संपर्क से मोतियाबिंद का जोखिम बढ़ता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. A cataract can be cured by using eye drops or by wearing stronger spectacles.\n2. Before artificial lens implants came into use, a person whose lens had been removed for cataract had to wear thick convex spectacles to see clearly.\n3. Ageing, diabetes and long exposure to ultraviolet radiation increase the risk of cataract.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 गलत है: धुँधले हो चुके लेंस को दवा या चश्मे से फिर पारदर्शी नहीं बनाया जा सकता; शल्यक्रिया ही इसका प्रभावी उपचार है। कथन 2 सही है: लेंस रहित आँख की अभिसारी क्षमता बहुत घट जाती है और वह अत्यधिक दूर-दृष्टि दोष वाली हो जाती है, इसलिए निकाले गए लेंस की पूर्ति के लिए मोटे उत्तल चश्मे की आवश्यकता होती थी। कथन 3 सही है: अधिकांश मोतियाबिंद आयु के साथ होते हैं, और मधुमेह तथा पराबैंगनी विकिरण का लंबा संपर्क इसके सुस्थापित जोखिम कारक हैं।",
+   "en": "Statement 1 is incorrect: a clouded lens cannot be made clear again by medicines or spectacles; surgery is the only effective treatment. Statement 2 is correct: an eye without its lens loses much of its converging power and becomes strongly long-sighted, so thick convex glasses were needed to make up for the missing lens. Statement 3 is correct: most cataracts come with age, and diabetes and prolonged ultraviolet exposure are well-established risk factors."
+  }
+ },
+ {
+  "id": "ST-67-011",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. काला मोतिया (Glaucoma) दृक् तंत्रिका को क्षति पहुँचाता है और प्रायः नेत्र के भीतर बढ़े हुए दाब से जुड़ा होता है।\n2. नेत्रोद की निकासी में रुकावट आने पर नेत्र के भीतर का दाब बढ़ जाता है।\n3. काला मोतिया के सामान्य 'खुले कोण' प्रकार में प्रायः पहले किनारों की (परिधीय) दृष्टि जाती है और अक्सर कोई पीड़ा नहीं होती।\n4. काला मोतिया के कारण खोई हुई दृष्टि उपयुक्त चश्मा पहनने से पूरी तरह वापस आ सकती है।\n5. नेत्र के भीतर का दाब टोनोमीटर (Tonometer) नामक यंत्र से मापा जाता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Glaucoma damages the optic nerve and is commonly associated with raised pressure inside the eye.\n2. The pressure inside the eye rises when the drainage of the aqueous humour is obstructed.\n3. In the common open-angle type of glaucoma, side (peripheral) vision is usually lost first, often without any pain.\n4. Vision lost because of glaucoma can be fully restored by wearing suitable spectacles.\n5. The pressure inside the eye is measured with an instrument called a tonometer.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3, 4 और 5",
+    "en": "3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "1, 2, 3, 4 और 5",
+    "en": "1, 2, 3, 4 and 5"
+   },
+   {
+    "hi": "केवल 1, 2, 3 और 5",
+    "en": "1, 2, 3 and 5 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 और 2 सही हैं: काला मोतिया में दृक् तंत्रिका धीरे-धीरे क्षतिग्रस्त होती है, प्रायः तब जब नेत्रोद की निकासी ठीक न होने से अंतर्नेत्र दाब बढ़ जाता है। कथन 3 सही है: खुले कोण वाला काला मोतिया पीड़ारहित होता है और दृष्टि-क्षेत्र को किनारों से संकुचित करता है, इसलिए अक्सर देर से पता चलता है। कथन 4 गलत है: काला मोतिया से नष्ट हुए तंत्रिका तंतु ठीक नहीं होते, अतः खोई हुई दृष्टि स्थायी रूप से जाती है; उपचार केवल आगे की हानि रोकता है। कथन 5 सही है: टोनोमीटर अंतर्नेत्र दाब मापता है।",
+   "en": "Statements 1 and 2 are correct: in glaucoma the optic nerve is progressively damaged, usually when poor drainage of aqueous humour raises the intraocular pressure. Statement 3 is correct: open-angle glaucoma is painless and narrows the field of vision from the edges, so it is often noticed late. Statement 4 is incorrect: nerve fibres destroyed by glaucoma do not recover, so the lost vision is permanent; treatment only prevents further loss. Statement 5 is correct: a tonometer measures intraocular pressure."
+  }
+ },
+ {
+  "id": "ST-67-012",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. रोहे रोग (Trachoma) एक विषाणु के कारण होता है।\n2. रोहे रोग संक्रमित व्यक्ति की आँख या नाक के स्राव के संपर्क से और मक्खियों द्वारा भी फैलता है।\n3. बार-बार संक्रमण होने पर पलकों के बाल भीतर की ओर मुड़कर कॉर्निया को खुरचने लगते हैं, जिससे अंधता हो सकती है।\n4. अक्टूबर 2024 में विश्व स्वास्थ्य संगठन ने भारत को जन-स्वास्थ्य समस्या के रूप में रोहे रोग का उन्मूलन कर चुके देश के रूप में मान्यता दी।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements:\n1. Trachoma is caused by a virus.\n2. Trachoma spreads through contact with discharge from the eyes or nose of an infected person, and also through flies.\n3. Repeated infections can make the eyelashes turn inward and scratch the cornea, leading to blindness.\n4. In October 2024, the World Health Organization validated India as having eliminated trachoma as a public health problem.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 सही नहीं है: रोहे रोग क्लैमाइडिया ट्रैकोमैटिस नामक जीवाणु से होता है, विषाणु से नहीं। कथन 2 सही है: यह संक्रमित आँख और नाक के स्राव से सने हाथों, कपड़ों और मक्खियों से फैलता है। कथन 3 सही है: वर्षों तक बार-बार संक्रमण से पलक की भीतरी सतह पर क्षतचिह्न बनते हैं, पलकों के बाल भीतर मुड़कर कॉर्निया को रगड़ते हैं और वह अपारदर्शी हो जाता है। कथन 4 सही है: विश्व स्वास्थ्य संगठन द्वारा भारत को दी गई इस मान्यता की घोषणा अक्टूबर 2024 में हुई थी।",
+   "en": "Statement 1 is the incorrect one: trachoma is caused by the bacterium Chlamydia trachomatis, not by a virus. Statement 2 is correct: it spreads by hands, cloths and flies carrying infected eye and nose discharge. Statement 3 is correct: years of repeated infection scar the inner eyelid, the lashes turn inward and rub the cornea until it becomes opaque. Statement 4 is correct: this validation of India by the World Health Organization was announced in October 2024."
+  }
+ },
+ {
+  "id": "ST-67-013",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. कॉर्निया में रुधिर वाहिकाएँ नहीं होतीं और उसे ऑक्सीजन मुख्यतः वायु से, अश्रु परत के माध्यम से, मिलती है।\n2. कॉर्निया में संवेदी तंत्रिका सिरे बहुत अधिक संख्या में होते हैं, इसलिए वह स्पर्श और पीड़ा के प्रति अत्यंत संवेदी होता है।\n3. कॉर्निया के प्रत्यारोपण की शल्यक्रिया को केराटोप्लास्टी (Keratoplasty) कहते हैं।\n4. कॉर्निया का प्रत्यारोपण तभी हो सकता है जब दाता और ग्राही के रक्त समूह मेल खाते हों।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The cornea has no blood vessels and receives oxygen mainly from the air, through the tear film.\n2. The cornea is very richly supplied with sensory nerve endings, which makes it highly sensitive to touch and pain.\n3. The operation of transplanting a cornea is called keratoplasty.\n4. A corneal transplant can be done only if the blood groups of the donor and the recipient match.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: कॉर्निया वाहिकाविहीन होता है; ऑक्सीजन वायु से आँसुओं में घुलकर उस तक पहुँचती है और पोषक पदार्थ नेत्रोद से मिलते हैं। कथन 2 सही है: यह शरीर के उन ऊतकों में है जिनमें तंत्रिका सिरे सबसे सघन होते हैं। कथन 3 सही है: कॉर्निया का प्रत्यारोपण केराटोप्लास्टी कहलाता है। कथन 4 गलत है: कॉर्निया में रुधिर वाहिकाएँ न होने के कारण दाता और ग्राही के रक्त समूह का मिलान आवश्यक नहीं होता।",
+   "en": "Statement 1 is correct: the cornea is avascular; oxygen dissolves into it from the air through the tears, and nutrients reach it from the aqueous humour. Statement 2 is correct: it is among the most densely nerve-supplied tissues of the body. Statement 3 is correct: corneal grafting is keratoplasty. Statement 4 is incorrect: because the cornea has no blood vessels, blood-group matching between donor and recipient is not required."
+  }
+ },
+ {
+  "id": "ST-67-014",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. नेत्रदान केवल दाता की मृत्यु के बाद ही होता है।\n2. दान किए गए नेत्रों को मृत्यु के कुछ ही घंटों के भीतर, सामान्यतः लगभग 6 घंटे के भीतर, निकालना आवश्यक होता है।\n3. जो लोग चश्मा पहनते थे या जिनकी मोतियाबिंद की शल्यक्रिया हुई थी, वे नेत्रदान नहीं कर सकते।\n4. भारत में प्रतिवर्ष 25 अगस्त से 8 सितंबर तक राष्ट्रीय नेत्रदान पखवाड़ा मनाया जाता है।\n5. सामान्य चिकित्सा पद्धति के अनुसार रेबीज़, HIV संक्रमण या हेपेटाइटिस B जैसे संक्रमणों से ग्रस्त रहे दाताओं के नेत्र प्रत्यारोपण के लिए उपयोग नहीं किए जाते।\nउपर्युक्त कथनों में से कितने सही हैं?",
+   "en": "Consider the following statements:\n1. Eyes are donated only after the death of the donor.\n2. Donated eyes need to be removed within a few hours of death, generally within about 6 hours.\n3. People who wore spectacles or had undergone cataract surgery cannot donate their eyes.\n4. In India, the National Eye Donation Fortnight is observed every year from 25 August to 8 September.\n5. As a general medical practice, eyes of donors who had infections such as rabies, HIV infection or hepatitis B are not used for transplantation.\nHow many of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "केवल चार",
+    "en": "Only four"
+   },
+   {
+    "hi": "सभी पाँच",
+    "en": "All five"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "चार कथन सही हैं। कथन 1 और 2: नेत्र केवल मृत दाता से लिए जाते हैं और उन्हें शीघ्र, सामान्य चिकित्सा पद्धति में लगभग 6 घंटे के भीतर, निकाल लेना चाहिए, इससे पहले कि कॉर्निया खराब होने लगे। कथन 3 गलत है: चश्मा पहनना, मोतियाबिंद की शल्यक्रिया, मधुमेह या उच्च रक्तचाप सामान्यतः नेत्रदान में बाधक नहीं हैं, क्योंकि उपयोग कॉर्निया का होता है। कथन 4: भारत में नेत्रदान को बढ़ावा देने के लिए 25 अगस्त से 8 सितंबर तक यह पखवाड़ा मनाया जाता है। कथन 5: सामान्य चिकित्सा पद्धति में ग्राही की सुरक्षा के लिए रेबीज़, HIV और हेपेटाइटिस B जैसे संक्रमण वाले दाताओं के नेत्र प्रत्यारोपित नहीं किए जाते।",
+   "en": "Four statements are correct. Statements 1 and 2: eyes are taken only from a dead donor and should be removed quickly, as a general practice within about 6 hours, before the cornea deteriorates. Statement 3 is incorrect: wearing spectacles, cataract surgery, diabetes or high blood pressure do not generally prevent eye donation, because it is the cornea that is used. Statement 4: the fortnight from 25 August to 8 September is observed in India to promote eye donation. Statement 5: as a general practice, eyes from donors with infections such as rabies, HIV and hepatitis B are not transplanted, to protect the recipient."
+  }
+ },
+ {
+  "id": "ST-67-015",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. कान में रुई की तीली, माचिस की तीली या हेयरपिन डालना हानिकारक है, क्योंकि इससे मैल नलिका में और भीतर धँस सकता है तथा कर्णपटह को चोट पहुँच सकती है।\n2. ध्वनि के कंपन कर्ण अस्थिकाओं से मैलियस, स्टेपीज़, इंकस के क्रम में गुज़रते हैं।\n3. स्टेपीज़ आंतरिक कर्ण की अंडाकार खिड़की (Oval window) से सटी रहती है।\n4. यूस्टेकियन नलिका निगलने या जम्हाई लेने पर खुलती है और कर्णपटह के दोनों ओर वायुदाब को बराबर करती है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Poking the ear with cotton buds, matchsticks or hairpins is harmful, because it can push wax deeper into the canal and may injure the eardrum.\n2. Sound vibrations pass through the ear ossicles in the order malleus, stapes, incus.\n3. The stapes fits against the oval window of the inner ear.\n4. The Eustachian tube opens during swallowing or yawning and equalises the air pressure on the two sides of the eardrum.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 सही है: कर्ण नलिका स्वयं अपनी सफ़ाई करती है और मैल धीरे-धीरे बाहर की ओर खिसकता रहता है, जबकि कान में डाली गई वस्तुएँ मैल को और भीतर ठूँस देती हैं तथा कर्णपटह को फाड़ सकती हैं। कथन 2 गलत है: सही क्रम है मैलियस (जो कर्णपटह से जुड़ी है), फिर इंकस, फिर स्टेपीज़। कथन 3 सही है: स्टेपीज़ का आधार अंडाकार खिड़की पर टिका रहता है और कंपनों को आंतरिक कर्ण के द्रव तक पहुँचाता है। कथन 4 सही है: यूस्टेकियन नलिका के खुलने से मध्य कर्ण में वायु आ-जा पाती है, इसीलिए विमान में कान बंद होने पर निगलने से आराम मिलता है।",
+   "en": "Statement 1 is correct: the ear canal cleans itself, the wax slowly working its way outwards, whereas objects pushed into the ear pack the wax deeper and can tear the eardrum. Statement 2 is incorrect: the order is malleus (attached to the eardrum), then incus, then stapes. Statement 3 is correct: the footplate of the stapes rests on the oval window and passes the vibrations to the fluid of the inner ear. Statement 4 is correct: opening of the Eustachian tube lets air in or out of the middle ear, which is why swallowing relieves blocked ears in an aircraft."
+  }
+ },
+ {
+  "id": "ST-67-016",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. कर्णावर्त (Cochlea) एक कुंडलित, द्रव से भरी नलिका है।\n2. श्रवण का ग्राही अंग, कॉर्टी का अंग (Organ of Corti), आधार कला (Basilar membrane) पर स्थित होता है।\n3. कर्णावर्त के आधार के पास की रोम कोशिकाएँ निम्न तारत्व की ध्वनियों के प्रति और शीर्ष के पास की रोम कोशिकाएँ उच्च तारत्व की ध्वनियों के प्रति सर्वाधिक अनुक्रिया करती हैं।\n4. कर्णावर्त से तंत्रिका आवेग आठवीं (VIII) कपाल तंत्रिका द्वारा मस्तिष्क तक जाते हैं।\n5. टिनिटस (Tinnitus) एक कान के पूर्ण बहरेपन का चिकित्सकीय नाम है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The cochlea is a coiled, fluid-filled tube.\n2. The organ of Corti, the receptor organ of hearing, rests on the basilar membrane.\n3. Hair cells near the base of the cochlea respond best to low-pitched sounds, and those near its apex to high-pitched sounds.\n4. Nerve impulses from the cochlea travel to the brain in the eighth (VIII) cranial nerve.\n5. Tinnitus is the medical term for total deafness in one ear.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2, 4 और 5",
+    "en": "1, 2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 और 2 सही हैं: घोंघे के आकार का कर्णावर्त द्रव से भरा होता है और उसका ग्राही अंग, कॉर्टी का अंग, आधार कला पर स्थित होता है। कथन 3 गलत है: स्थिति इसके उलट है; कर्णावर्त का आधार उच्च तारत्व की और शीर्ष निम्न तारत्व की ध्वनियों के प्रति अनुक्रिया करता है। कथन 4 सही है: श्रवण तंतु आठवीं कपाल तंत्रिका (प्रघाण-कर्णावर्त तंत्रिका) में जाते हैं। कथन 5 गलत है: टिनिटस वह स्थिति है जिसमें बाहर कोई ध्वनि न होने पर भी कानों में घंटी बजने या भनभनाहट जैसी ध्वनि सुनाई देती है; यह बहरापन नहीं है।",
+   "en": "Statements 1 and 2 are correct: the snail-shaped cochlea is filled with fluid, and its receptor organ, the organ of Corti, sits on the basilar membrane. Statement 3 is incorrect: it is the other way round, since the base of the cochlea responds to high-pitched sounds and the apex to low-pitched ones. Statement 4 is correct: the auditory fibres run in the vestibulocochlear nerve, cranial nerve VIII. Statement 5 is incorrect: tinnitus is a ringing or buzzing sound heard in the ears when no outside sound is present; it is not deafness."
+  }
+ },
+ {
+  "id": "ST-67-017",
+  "q": {
+   "hi": "मध्य कर्ण की तीन छोटी अस्थियों (कर्ण अस्थिकाओं) का मुख्य कार्य क्या है?",
+   "en": "What is the main function of the three small bones (ossicles) of the middle ear?"
+  },
+  "o": [
+   {
+    "hi": "कर्णपटह के दोनों ओर वायुदाब को बराबर करना",
+    "en": "To equalise air pressure on the two sides of the eardrum"
+   },
+   {
+    "hi": "ध्वनि कंपनों को तंत्रिका आवेगों में बदलना",
+    "en": "To convert sound vibrations into nerve impulses"
+   },
+   {
+    "hi": "कर्णपटह के कंपनों को बढ़े हुए बल के साथ आंतरिक कर्ण तक पहुँचाना",
+    "en": "To pass on the vibrations of the eardrum to the inner ear with increased force"
+   },
+   {
+    "hi": "सिर की स्थिति का पता लगाना और संतुलन बनाए रखना",
+    "en": "To detect the position of the head and maintain balance"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कर्ण अस्थिकाएँ बड़े कर्णपटह से कहीं छोटी अंडाकार खिड़की तक उत्तोलकों की शृंखला बनाती हैं, जिससे कंपन अधिक दाब के साथ आंतरिक कर्ण के द्रव तक पहुँचते हैं। इसके बिना वायु की ध्वनि ऊर्जा का अधिकांश भाग द्रव की सतह से परावर्तित हो जाता। तंत्रिका आवेगों में रूपांतरण कर्णावर्त की रोम कोशिकाएँ करती हैं, संतुलन का कार्य प्रघाण उपकरण का है और दाब बराबर करना यूस्टेकियन नलिका का।",
+   "en": "The ossicles form a chain of levers from the large eardrum to the much smaller oval window, so the vibrations reach the fluid of the inner ear with greater pressure. Without this, most of the sound energy in air would be reflected at the fluid surface. Conversion into nerve impulses is done by hair cells of the cochlea, balance by the vestibular apparatus, and pressure equalisation by the Eustachian tube."
+  }
+ },
+ {
+  "id": "ST-67-018",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. प्रत्येक कान की तीन अर्धवृत्ताकार नलिकाएँ एक-दूसरे से लगभग समकोण पर स्थित होती हैं।\n2. अर्धवृत्ताकार नलिकाएँ सिर की घूर्णन गतियों का पता लगाती हैं।\n3. यूट्रिकल और सैक्यूल रैखिक त्वरण तथा गुरुत्व के सापेक्ष सिर की स्थिति का पता लगाते हैं।\n4. यूट्रिकल और सैक्यूल के कर्णाश्म (Otoliths) कैल्सियम फ़ॉस्फ़ेट के क्रिस्टल होते हैं।\n5. सिर के घूमने पर अर्धवृत्ताकार नलिकाओं के द्रव की गति संवेदी रोम कोशिकाओं को मोड़ देती है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The three semicircular canals of each ear lie roughly at right angles to one another.\n2. The semicircular canals detect rotational movements of the head.\n3. The utricle and saccule detect linear acceleration and the position of the head relative to gravity.\n4. The otoliths (ear stones) of the utricle and saccule are crystals of calcium phosphate.\n5. When the head turns, movement of the fluid in the semicircular canals bends the sensory hair cells.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2, 3 और 5",
+    "en": "1, 2, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "1, 2, 3, 4 और 5",
+    "en": "1, 2, 3, 4 and 5"
+   },
+   {
+    "hi": "केवल 3, 4 और 5",
+    "en": "3, 4 and 5 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1, 2 और 5 सही हैं: तीनों नलिकाएँ परस्पर समकोण वाले तीन तलों में होती हैं और सिर के घूमने पर भीतर का द्रव पीछे रह जाता है तथा रोम कोशिकाओं को मोड़ देता है, जिससे किसी भी दिशा के घूर्णन का संकेत मिलता है। कथन 3 सही है: यूट्रिकल और सैक्यूल सीधी रेखा में त्वरण तथा गुरुत्व के सापेक्ष सिर के झुकाव का बोध कराते हैं। कथन 4 गलत है: कर्णाश्म कैल्सियम कार्बोनेट के क्रिस्टल होते हैं, कैल्सियम फ़ॉस्फ़ेट के नहीं।",
+   "en": "Statements 1, 2 and 5 are correct: the three canals lie in three planes at right angles, and when the head rotates the fluid inside lags behind and bends the hair cells, signalling rotation in any direction. Statement 3 is correct: the utricle and saccule sense straight-line acceleration and the tilt of the head with respect to gravity. Statement 4 is incorrect: the otoliths are crystals of calcium carbonate, not calcium phosphate."
+  }
+ },
+ {
+  "id": "ST-67-019",
+  "q": {
+   "hi": "तेज़ी से गोल-गोल घूमने के बाद अचानक रुकने पर बच्चे को कुछ देर तक लगता है कि आसपास की वस्तुएँ अब भी घूम रही हैं। ऐसा मुख्यतः इसलिए होता है क्योंकि:",
+   "en": "A child who spins round rapidly and then stops suddenly feels for a while that the surroundings are still turning. This happens mainly because:"
+  },
+  "o": [
+   {
+    "hi": "घूमने से कर्ण अस्थिकाएँ अपने स्थान से हट जाती हैं",
+    "en": "the ear ossicles are displaced from their positions by the spinning"
+   },
+   {
+    "hi": "शरीर के रुकने के बाद भी कर्णपटह कंपन करता रहता है",
+    "en": "the eardrum continues to vibrate after the body stops"
+   },
+   {
+    "hi": "कर्णावर्त मस्तिष्क को आवेग भेजना बंद कर देता है",
+    "en": "the cochlea stops sending impulses to the brain"
+   },
+   {
+    "hi": "अर्धवृत्ताकार नलिकाओं का द्रव जड़त्व के कारण कुछ समय तक गतिमान रहता है",
+    "en": "the fluid in the semicircular canals keeps moving for some time owing to inertia"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "शरीर के अचानक रुकने पर अर्धवृत्ताकार नलिकाओं का द्रव जड़त्व के कारण थोड़ी देर गतिमान रहता है। वह संवेदी रोम कोशिकाओं को मोड़ता रहता है, जिससे मस्तिष्क को संकेत मिलता है कि सिर अब भी घूम रहा है, जबकि आँखें बताती हैं कि ऐसा नहीं है; यही विरोधाभास चक्कर के रूप में अनुभव होता है। कर्णपटह, कर्ण अस्थिकाएँ और कर्णावर्त श्रवण से संबंधित हैं, घूर्णन के बोध से नहीं।",
+   "en": "When the body stops suddenly, the fluid in the semicircular canals keeps moving for a short time because of inertia. It continues to bend the sensory hair cells, so the brain is told that the head is still rotating although the eyes report that it is not; this conflict is felt as giddiness. The eardrum, ossicles and cochlea are concerned with hearing, not with the sense of rotation."
+  }
+ },
+ {
+  "id": "ST-67-020",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. चालन श्रवण-ह्रास (Conductive hearing loss) में बाह्य या मध्य कर्ण की किसी समस्या के कारण ध्वनि ठीक से आंतरिक कर्ण तक नहीं पहुँच पाती।\n2. कान में जमा मैल, कर्णपटह में छेद और मध्य कर्ण में द्रव भर जाना चालन श्रवण-ह्रास के कारण हो सकते हैं।\n3. संवेदी-तंत्रिकीय श्रवण-ह्रास (Sensorineural hearing loss) कर्णावर्त की रोम कोशिकाओं या श्रवण तंत्रिका की क्षति से होता है।\n4. मनुष्य में कर्णावर्त की क्षतिग्रस्त रोम कोशिकाओं के स्थान पर शीघ्र ही नई कोशिकाएँ बन जाती हैं।\n5. ऑडियोमीटर से किए गए श्रवण परीक्षण के परिणाम को दर्शाने वाला आलेख ऑडियोग्राम कहलाता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. In conductive hearing loss, a problem in the outer or middle ear prevents sound from reaching the inner ear properly.\n2. Impacted ear wax, a perforated eardrum and fluid in the middle ear can cause conductive hearing loss.\n3. Sensorineural hearing loss results from damage to the hair cells of the cochlea or to the auditory nerve.\n4. In humans, damaged hair cells of the cochlea are quickly replaced by new ones.\n5. The chart that records the result of a hearing test done with an audiometer is called an audiogram.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3, 4 और 5",
+    "en": "3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2, 3 और 5",
+    "en": "1, 2, 3 and 5 only"
+   },
+   {
+    "hi": "1, 2, 3, 4 और 5",
+    "en": "1, 2, 3, 4 and 5"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 और 2 सही हैं: चालन श्रवण-ह्रास बाह्य या मध्य कर्ण में ध्वनि के मार्ग की यांत्रिक रुकावट है, जैसे मैल, फटा कर्णपटह या कर्णपटह के पीछे भरा द्रव। कथन 3 सही है: संवेदी-तंत्रिकीय ह्रास कर्णावर्त या श्रवण तंत्रिका में उत्पन्न होता है। कथन 4 गलत है: मानव कर्णावर्त की रोम कोशिकाएँ दोबारा नहीं बनतीं, इसलिए इस प्रकार का ह्रास सामान्यतः स्थायी होता है। कथन 5 सही है: ऑडियोमीटर अलग-अलग तारत्व पर श्रवण क्षमता जाँचता है और परिणाम ऑडियोग्राम के रूप में अंकित किया जाता है।",
+   "en": "Statements 1 and 2 are correct: conductive loss is a mechanical block to sound in the outer or middle ear, as with wax, a torn eardrum or fluid behind the eardrum. Statement 3 is correct: sensorineural loss arises in the cochlea or the auditory nerve. Statement 4 is incorrect: the hair cells of the human cochlea do not regenerate, so this kind of loss is generally permanent. Statement 5 is correct: an audiometer tests hearing at different pitches and the result is plotted as an audiogram."
+  }
+ },
+ {
+  "id": "ST-67-021",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. कॉक्लियर इम्प्लांट चालू होते ही व्यक्ति तुरंत ठीक वैसा ही सुनने लगता है जैसा सामान्य श्रवण वाला व्यक्ति सुनता है, और किसी प्रशिक्षण की आवश्यकता नहीं होती।\n2. जन्म से बधिर बच्चे को सामान्यतः सर्वाधिक लाभ तब होता है जब इम्प्लांट जीवन के आरंभिक वर्षों में लगाया जाए, जिनमें वाणी और भाषा सीखी जाती है।\n3. इसका एक बाहरी भाग होता है जिसमें माइक्रोफ़ोन और वाक् संसाधक (Speech processor) होते हैं, और एक आंतरिक भाग होता है जो शल्यक्रिया द्वारा लगाया जाता है।\n4. यह उन लोगों के लिए है जिन्हें गंभीर से अति-गंभीर संवेदी-तंत्रिकीय श्रवण-ह्रास है और जिन्हें श्रवण यंत्र से बहुत कम लाभ होता है।\n5. यह तब भी श्रवण क्षमता लौटा सकता है जब श्रवण तंत्रिका अनुपस्थित हो या काम न कर रही हो।\nउपर्युक्त में से कौन-से कथन सही नहीं हैं?",
+   "en": "Consider the following statements:\n1. Once a cochlear implant is switched on, the person at once hears exactly as a person with normal hearing does, and no training is needed.\n2. A child born deaf generally benefits most when the implant is given early in life, during the years in which speech and language are learnt.\n3. It has an external part with a microphone and a speech processor, and an internal part placed by surgery.\n4. It is meant for people with severe to profound sensorineural hearing loss who get little benefit from hearing aids.\n5. It can restore hearing even when the auditory nerve is absent or not working.\nWhich of the statements given above are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 4 और 5",
+    "en": "4 and 5 only"
+   },
+   {
+    "hi": "केवल 2 और 5",
+    "en": "2 and 5 only"
+   },
+   {
+    "hi": "केवल 1 और 5",
+    "en": "1 and 5 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही नहीं है: इम्प्लांट सामान्य श्रवण नहीं लौटाता; इससे मिलने वाली ध्वनि प्राकृतिक ध्वनि से भिन्न होती है, और उसे समझना सीखने के लिए व्यक्ति को महीनों के प्रशिक्षण और वाक्-चिकित्सा की आवश्यकता होती है। कथन 2 सही है: मस्तिष्क बोली जाने वाली भाषा को जीवन के पहले कुछ वर्षों में सबसे सहजता से सीखता है, इसलिए जल्दी लगाया गया इम्प्लांट बधिर बच्चे को वाणी विकसित करने का सर्वोत्तम अवसर देता है। कथन 3 सही है: बाहरी माइक्रोफ़ोन और वाक् संसाधक संकेतों को त्वचा के नीचे लगे अभिग्राही तक भेजते हैं, जो उन्हें कर्णावर्त में लगे इलेक्ट्रोडों तक पहुँचाता है। कथन 4 सही है: गंभीर से अति-गंभीर संवेदी-तंत्रिकीय ह्रास में जब श्रवण यंत्र से लाभ नहीं होता, तब इसका उपयोग होता है। कथन 5 सही नहीं है: इम्प्लांट के संकेतों को मस्तिष्क तक ले जाने के लिए कार्यशील श्रवण तंत्रिका आवश्यक है।",
+   "en": "Statement 1 is not correct: the implant does not restore normal hearing; the sound it gives is different from natural sound, and the person needs months of training and speech therapy to learn to interpret it. Statement 2 is correct: the brain learns spoken language most readily in the first few years of life, so an early implant gives a deaf child the best chance of developing speech. Statement 3 is correct: the external microphone and speech processor send signals to the receiver implanted under the skin, which passes them on to electrodes placed in the cochlea. Statement 4 is correct: it is used when hearing aids give little help in severe to profound sensorineural loss. Statement 5 is not correct: the implant needs a working auditory nerve to carry its signals to the brain."
+  }
+ },
+ {
+  "id": "ST-67-022",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. पाँच मूल स्वाद माने जाते हैं: मीठा, खट्टा, नमकीन, कड़वा और उमामी।\n2. उमामी ग्लूटामेट का सुस्वादु (Savoury) स्वाद है, जिसकी पहचान जापानी रसायनज्ञ किकुनाए इकेदा ने 1908 में की थी।\n3. प्रत्येक मूल स्वाद का बोध जीभ के केवल एक निश्चित क्षेत्र में होता है; उदाहरण के लिए, मीठे का केवल जीभ की नोक पर।\n4. किसी पदार्थ का स्वाद तभी आता है जब वह लार में घुल जाए।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Five basic tastes are recognised: sweet, sour, salty, bitter and umami.\n2. Umami is the savoury taste of glutamate, identified by the Japanese chemist Kikunae Ikeda in 1908.\n3. Each basic taste can be detected only in one particular zone of the tongue; for example, sweetness only at the tip.\n4. A substance must dissolve in saliva before it can be tasted.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: मान्य मूल स्वाद मीठा, खट्टा, नमकीन, कड़वा और उमामी हैं। कथन 2 सही है: उमामी शोरबे जैसे खाद्य पदार्थों में मिलने वाले ग्लूटामेट का सुस्वादु स्वाद है, जिसकी पहचान किकुनाए इकेदा ने 1908 में की। कथन 3 गलत है: जीभ का पुराना 'स्वाद मानचित्र' सही नहीं है; हर मूल स्वाद का बोध जीभ के उन सभी भागों में होता है जहाँ स्वाद कलिकाएँ हैं। कथन 4 सही है: केवल घुले हुए पदार्थ ही स्वाद कलिकाओं की ग्राही कोशिकाओं तक पहुँच पाते हैं।",
+   "en": "Statement 1 is correct: the accepted basic tastes are sweet, sour, salty, bitter and umami. Statement 2 is correct: umami, the savoury taste of glutamate found in foods such as broths, was identified by Kikunae Ikeda in 1908. Statement 3 is incorrect: the old 'tongue map' is wrong; every basic taste can be detected in all the regions of the tongue that have taste buds. Statement 4 is correct: only dissolved substances can reach the receptor cells of the taste buds."
+  }
+ },
+ {
+  "id": "ST-67-023",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. मिर्च का तीखापन स्वाद कलिकाओं द्वारा पहचाने जाने वाले मूल स्वादों में से एक है।\n2. खट्टा स्वाद अम्लों, अर्थात हाइड्रोजन आयनों, के कारण उत्पन्न होता है।\n3. जीभ के सबसे अधिक संख्या वाले अंकुरक, सूत्राकार अंकुरक (Filiform papillae), में उसकी अधिकांश स्वाद कलिकाएँ होती हैं।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements:\n1. The pungency ('hotness') of chillies is one of the basic tastes detected by the taste buds.\n2. Sour taste is produced by acids, that is, by hydrogen ions.\n3. The filiform papillae, the most numerous papillae of the tongue, contain most of its taste buds.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही नहीं है: तीखापन स्वाद नहीं है; मिर्च का कैप्साइसिन मुँह के पीड़ा और ताप ग्राहियों को उद्दीपित करता है, इसी कारण जलन का अनुभव होता है। कथन 2 सही है: खट्टापन अम्लों का स्वाद है, जो हाइड्रोजन आयन मुक्त करते हैं। कथन 3 सही नहीं है: सूत्राकार अंकुरक संख्या में सबसे अधिक हैं, पर उनमें स्वाद कलिकाएँ नहीं होतीं और वे केवल जीभ को खुरदरा बनाते हैं; स्वाद कलिकाएँ छत्राकार, परिखावृत और पर्णाकार अंकुरकों पर होती हैं।",
+   "en": "Statement 1 is not correct: pungency is not a taste; capsaicin of chillies stimulates the pain and heat receptors of the mouth, which is why it produces a burning feeling. Statement 2 is correct: sourness is the taste of acids, which release hydrogen ions. Statement 3 is not correct: the filiform papillae are the most numerous but carry no taste buds and only make the tongue rough; taste buds lie on the fungiform, circumvallate and foliate papillae."
+  }
+ },
+ {
+  "id": "ST-67-024",
+  "q": {
+   "hi": "तेज़ ज़ुकाम से नाक बंद होने पर व्यक्ति को भोजन लगभग स्वादहीन लगता है। इसकी सबसे उपयुक्त व्याख्या यह है कि:",
+   "en": "Food seems almost tasteless to a person whose nose is blocked by a severe cold. The best explanation is that:"
+  },
+  "o": [
+   {
+    "hi": "जीभ की तंत्रिकाएँ श्लेष्मा से अवरुद्ध हो जाती हैं",
+    "en": "the nerves of the tongue are blocked by mucus"
+   },
+   {
+    "hi": "भोजन के स्वाद का बड़ा भाग गंध पर निर्भर करता है और गंध के अणु घ्राण ग्राहियों तक नहीं पहुँच पाते",
+    "en": "much of the flavour of food depends on smell, and the odour molecules cannot reach the smell receptors"
+   },
+   {
+    "hi": "ज़ुकाम में लार का स्राव नहीं होता",
+    "en": "saliva is not secreted during a cold"
+   },
+   {
+    "hi": "शरीर का ताप बढ़ने पर स्वाद कलिकाएँ काम करना बंद कर देती हैं",
+    "en": "the taste buds stop working when the body temperature rises"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "जिसे हम भोजन का स्वाद (फ़्लेवर) कहते हैं, वह स्वाद और गंध का मेल है। चबाते समय गंध के अणु सामान्यतः मुँह से नाक के ऊपरी भाग के घ्राण ग्राहियों तक पहुँचते हैं। ज़ुकाम में सूजन और श्लेष्मा उन्हें इन ग्राहियों तक नहीं पहुँचने देते, इसलिए केवल मूल स्वाद बचते हैं और भोजन फीका लगता है। स्वाद कलिकाएँ, लार और जीभ की तंत्रिकाएँ काम करती रहती हैं।",
+   "en": "What we call the flavour of food is a combination of taste and smell. During chewing, odour molecules normally pass from the mouth to the olfactory receptors in the upper part of the nose. In a cold, swelling and mucus stop them from reaching these receptors, so only the basic tastes remain and food seems bland. The taste buds, saliva and tongue nerves continue to work."
+  }
+ },
+ {
+  "id": "ST-67-025",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. माइस्नर कणिकाएँ (Meissner's corpuscles) हल्के स्पर्श के प्रति अनुक्रिया करती हैं और उँगलियों के पोरों तथा होंठों में प्रचुर होती हैं।\n2. स्पर्श ग्राही पूरे शरीर पर समान रूप से फैले होते हैं, इसलिए पीठ की त्वचा स्पर्श के प्रति उतनी ही संवेदी है जितने उँगलियों के पोर।\n3. त्वचा की गहराई में स्थित पैसिनी कणिकाएँ (Pacinian corpuscles) गहरे दाब और कंपन के प्रति अनुक्रिया करती हैं।\n4. पीड़ा का बोध मुख्यतः मुक्त तंत्रिका सिरों (Free nerve endings) द्वारा होता है।\n5. प्रमस्तिष्क प्रांतस्था का वह क्षेत्र जो त्वचा से स्पर्श संवेदनाएँ ग्रहण करता है, पार्श्विका पालि (Parietal lobe) में स्थित होता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Meissner's corpuscles respond to light touch and are abundant in the fingertips and lips.\n2. Touch receptors are spread evenly over the body, so the skin of the back is as sensitive to touch as the fingertips.\n3. Pacinian corpuscles, lying deep in the skin, respond to deep pressure and vibration.\n4. Pain is detected chiefly by free nerve endings.\n5. The area of the cerebral cortex that receives touch sensations from the skin lies in the parietal lobe.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   },
+   {
+    "hi": "1, 2, 3, 4 और 5",
+    "en": "1, 2, 3, 4 and 5"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 3, 4 और 5",
+    "en": "1, 3, 4 and 5 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 और 3 सही हैं: चर्म के ऊपरी भाग की माइस्नर कणिकाएँ हल्के स्पर्श का और गहराई में स्थित, प्याज़ जैसी परतदार पैसिनी कणिकाएँ दाब तथा कंपन का बोध कराती हैं। कथन 2 गलत है: स्पर्श ग्राही उँगलियों के पोरों और होंठों में पीठ की तुलना में कहीं अधिक सघन होते हैं, इसलिए पीठ बहुत कम संवेदी होती है। कथन 4 सही है: पीड़ा के ग्राही अनावृत तंत्रिका सिरे हैं। कथन 5 सही है: कायिक संवेदी क्षेत्र पार्श्विका पालि में होता है।",
+   "en": "Statements 1 and 3 are correct: Meissner's corpuscles in the upper dermis sense light touch, while the deeper, onion-like Pacinian corpuscles sense pressure and vibration. Statement 2 is incorrect: touch receptors are packed far more densely in the fingertips and lips than on the back, so the back is much less sensitive. Statement 4 is correct: pain receptors are bare nerve endings. Statement 5 is correct: the somatosensory area lies in the parietal lobe."
+  }
+ },
+ {
+  "id": "ST-67-026",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. नेत्र के लेंस में रुधिर वाहिकाएँ नहीं होतीं।\n2. काचाभ द्रव (Vitreous humour) एक जलीय द्रव है जो लगातार बनता और नेत्र से बाहर निकलता रहता है।\n3. लेंस पक्ष्माभ काय से जुड़े निलंबन स्नायुओं (Suspensory ligaments) द्वारा अपने स्थान पर टिका रहता है।\n4. पास की वस्तु पर फ़ोकस करने के लिए पक्ष्माभी पेशियाँ संकुचित होती हैं और लेंस मोटा हो जाता है।\n5. लेंस को बनाने वाले पारदर्शी प्रोटीन क्रिस्टलिन (Crystallins) कहलाते हैं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The lens of the eye has no blood vessels.\n2. The vitreous humour is a watery fluid that is continuously produced and drained out of the eye.\n3. The lens is held in position by suspensory ligaments attached to the ciliary body.\n4. To focus on a nearby object, the ciliary muscles contract and the lens becomes thicker.\n5. The transparent proteins that make up the lens are called crystallins.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "1, 2, 3, 4 और 5",
+    "en": "1, 2, 3, 4 and 5"
+   },
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 3, 4 और 5",
+    "en": "1, 3, 4 and 5 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: लेंस में रुधिर वाहिकाएँ नहीं होतीं और उसे पोषण नेत्रोद से मिलता है। कथन 2 गलत है: काचाभ द्रव जेली जैसा पदार्थ है जो अपने स्थान पर बना रहता है और नेत्रगोलक का आकार बनाए रखता है; जलीय और लगातार नवीकृत होने वाला द्रव नेत्रोद है। कथन 3 और 4 सही हैं: लेंस निलंबन स्नायुओं द्वारा पक्ष्माभ काय से लटका रहता है और पक्ष्माभी पेशियों के संकुचन पर ये स्नायु ढीले पड़ते हैं, जिससे लचीला लेंस निकट दृष्टि के लिए मोटा हो जाता है। कथन 5 सही है: लेंस के तंतु क्रिस्टलिन प्रोटीन से भरे होते हैं।",
+   "en": "Statement 1 is correct: the lens is avascular and is nourished by the aqueous humour. Statement 2 is incorrect: the vitreous humour is a jelly-like substance that stays in place and keeps the eyeball in shape; it is the aqueous humour that is watery and constantly renewed. Statements 3 and 4 are correct: the lens hangs from the ciliary body by suspensory ligaments, and when the ciliary muscles contract these ligaments slacken and the elastic lens bulges for near vision. Statement 5 is correct: lens fibres are packed with crystallin proteins."
+  }
+ },
+ {
+  "id": "ST-67-027",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. पुतली (Pupil) लेंस के सामने तनी हुई एक पारदर्शी झिल्ली है।\n2. तेज़ प्रकाश में परितारिका (Iris) की वर्तुल पेशियाँ संकुचित होती हैं और पुतली छोटी हो जाती है।\n3. किसी व्यक्ति की आँखों का रंग परितारिका में उपस्थित मेलेनिन वर्णक की मात्रा पर निर्भर करता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The pupil is a transparent membrane stretched in front of the lens.\n2. In bright light, the circular muscles of the iris contract and the pupil becomes smaller.\n3. The colour of a person's eyes depends on the amount of the pigment melanin in the iris.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 गलत है: पुतली कोई झिल्ली नहीं, बल्कि परितारिका के बीच का छिद्र है जिससे होकर प्रकाश भीतर जाता है। कथन 2 सही है: तेज़ प्रकाश में परितारिका की वर्तुल पेशियों के संकुचन से पुतली सिकुड़ती है, जबकि मंद प्रकाश में अरीय पेशियाँ उसे फैलाती हैं। कथन 3 सही है: मेलेनिन अधिक होने पर आँखें भूरी या काली और कम होने पर नीली या स्लेटी दिखती हैं।",
+   "en": "Statement 1 is incorrect: the pupil is not a membrane but an opening at the centre of the iris through which light enters. Statement 2 is correct: contraction of the circular muscles of the iris narrows the pupil in bright light, while the radial muscles widen it in dim light. Statement 3 is correct: much melanin gives brown or black eyes, and little melanin gives blue or grey eyes."
+  }
+ },
+ {
+  "id": "ST-67-028",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. दृक् तंत्रिका (Optic nerve) दृष्टिपटल की गुच्छिका कोशिकाओं (Ganglion cells) के तंत्रिकाक्षों से बनती है।\n2. नेत्र में प्रवेश करने वाला प्रकाश शलाकाओं और शंकुओं तक पहुँचने से पहले गुच्छिका कोशिकाओं और द्विध्रुवीय कोशिकाओं की परतों से होकर गुज़रता है।\n3. दृक् व्यत्यासिका (Optic chiasma) पर प्रत्येक दृष्टिपटल के नासा की ओर वाले आधे भाग के तंत्रिका तंतु दूसरी ओर चले जाते हैं।\n4. दृक् तंत्रिका दूसरी (II) कपाल तंत्रिका है।\n5. शलाकाएँ और शंकु दृष्टिपटल की वह परत बनाते हैं जो काचाभ द्रव के सबसे निकट होती है।\nउपर्युक्त कथनों में से कितने सही हैं?",
+   "en": "Consider the following statements:\n1. The optic nerve is formed by the axons of the ganglion cells of the retina.\n2. Light entering the eye passes through the layers of ganglion cells and bipolar cells before it reaches the rods and cones.\n3. At the optic chiasma, the nerve fibres from the nasal half of each retina cross over to the opposite side.\n4. The optic nerve is the second (II) cranial nerve.\n5. The rods and cones form the layer of the retina that lies closest to the vitreous humour.\nHow many of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "केवल चार",
+    "en": "Only four"
+   },
+   {
+    "hi": "सभी पाँच",
+    "en": "All five"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "चार कथन सही हैं। कथन 1 और 4: दृष्टिपटल की गुच्छिका कोशिकाओं के तंत्रिकाक्ष मिलकर दृक् तंत्रिका बनाते हैं, जो दूसरी कपाल तंत्रिका है। कथन 2: प्रकाशग्राही कोशिकाएँ दृष्टिपटल के पिछले भाग में होती हैं, इसलिए प्रकाश पहले गुच्छिका और द्विध्रुवीय कोशिकाओं की परतों को पार करता है। कथन 3: दृक् व्यत्यासिका पर केवल नासा की ओर वाले आधे भागों के तंतु पार जाते हैं। कथन 5 गलत है: शलाकाएँ और शंकु दृष्टिपटल के बाहरी भाग में, वर्णक परत और रक्तक पटल के पास होते हैं; काचाभ द्रव के सबसे निकट गुच्छिका कोशिकाएँ होती हैं।",
+   "en": "Four statements are correct. Statements 1 and 4: axons of the retinal ganglion cells collect to form the optic nerve, which is cranial nerve II. Statement 2: the photoreceptors lie at the back of the retina, so light first crosses the ganglion-cell and bipolar-cell layers. Statement 3: only the fibres from the nasal halves cross at the optic chiasma. Statement 5 is incorrect: the rods and cones form the outer part of the retina, next to the pigment layer and choroid; the ganglion cells lie nearest the vitreous humour."
+  }
+ },
+ {
+  "id": "ST-67-029",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. बिल्लियों की आँखें अँधेरे में इसलिए चमकती हैं क्योंकि दृष्टिपटल के पीछे स्थित परावर्तक परत, टैपीटम ल्यूसिडम, प्रकाश को वापस दृष्टिपटल से गुज़ार देती है।\n2. मानव नेत्र में भी सुविकसित टैपीटम ल्यूसिडम होता है।\n3. उल्लू जैसे रात्रिचर पक्षियों के दृष्टिपटल में शलाकाओं की अपेक्षा शंकुओं की प्रधानता होती है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements:\n1. The eyes of cats shine in the dark because a reflecting layer behind the retina, the tapetum lucidum, sends light back through it.\n2. The human eye also has a well-developed tapetum lucidum.\n3. The retinas of nocturnal birds such as owls are dominated by cones rather than rods.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: टैपीटम ल्यूसिडम प्रकाश को वापस लौटाता है, जिससे वह प्रकाशग्राही कोशिकाओं से दोबारा गुज़रता है; इससे रात की दृष्टि बेहतर होती है और आँखें चमकती दिखती हैं। कथन 2 सही नहीं है: मनुष्य में टैपीटम ल्यूसिडम नहीं होता; मानव दृष्टिपटल के पीछे की परत गहरे रंग की होती है और प्रकाश सोख लेती है। कथन 3 सही नहीं है: उल्लू जैसे रात में सक्रिय जंतुओं के दृष्टिपटल में शलाकाओं की प्रधानता होती है, जो मंद प्रकाश में काम करती हैं।",
+   "en": "Statement 1 is correct: the tapetum lucidum reflects light back so that it passes the photoreceptors a second time, improving night vision and producing eye-shine. Statement 2 is not correct: humans have no tapetum lucidum; the layer behind the human retina is dark and absorbs light. Statement 3 is not correct: animals active at night, such as owls, have retinas dominated by rods, which work in dim light."
+  }
+ },
+ {
+  "id": "ST-67-030",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. पीत बिंदु (Macula lutea) दृष्टिपटल के केंद्र के पास, नेत्र के दृष्टि-अक्ष की सीध में स्थित होता है।\n2. दिन के प्रकाश में मानव नेत्र लगभग 555 nm तरंगदैर्घ्य के पीले-हरे प्रकाश के प्रति सर्वाधिक संवेदी होता है।\n3. शलाकाओं और शंकुओं, दोनों के दृष्टि वर्णकों में रेटिनल होता है, जो विटामिन A से बनता है।\n4. सभी शंकुओं में वही दृष्टि वर्णक होता है जो शलाकाओं में होता है और वे हर रंग के प्रकाश के प्रति समान अनुक्रिया करते हैं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The macula lutea (yellow spot) lies near the centre of the retina, in line with the visual axis of the eye.\n2. In daylight, the human eye is most sensitive to yellow-green light of wavelength about 555 nm.\n3. The visual pigments of both rods and cones contain retinal, which is derived from vitamin A.\n4. All cones contain the same visual pigment as rods and respond equally to light of every colour.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 सही है: पीत बिंदु दृष्टिपटल का छोटा केंद्रीय भाग है जो सूक्ष्म दृष्टि के काम आता है। कथन 2 सही है: दिन के प्रकाश में नेत्र की संवेदनशीलता लगभग 555 nm पर, पीले-हरे क्षेत्र में, अधिकतम होती है। कथन 3 सही है: विटामिन A से बना रेटिनल शलाकाओं और शंकुओं, दोनों के वर्णकों का प्रकाश-अवशोषी भाग है। कथन 4 गलत है: प्रोटीन वाला भाग भिन्न होता है, इसलिए शंकुओं में उनके अपने वर्णक होते हैं, जो तीन प्रकार के हैं और स्पेक्ट्रम के अलग-अलग भागों को सबसे अधिक अवशोषित करते हैं; यही अंतर वर्ण-दृष्टि का आधार है।",
+   "en": "Statement 1 is correct: the macula lutea is the small central area of the retina used for detailed vision. Statement 2 is correct: the daylight sensitivity of the eye peaks at about 555 nm, in the yellow-green region. Statement 3 is correct: retinal, made from vitamin A, is the light-absorbing part of the pigments of rods as well as cones. Statement 4 is incorrect: the protein part differs, so cones have their own pigments, of three kinds, each absorbing best in a different part of the spectrum; this difference is the basis of colour vision."
+  }
+ },
+ {
+  "id": "ST-67-031",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. कोई स्त्री कभी लाल-हरी वर्णांध नहीं हो सकती।\n2. अधिकांश वर्णांध व्यक्ति संसार को केवल काले, सफ़ेद और स्लेटी रंग में देखते हैं।\n3. वर्ण-दृष्टि का दोष जीवन में बाद में भी उत्पन्न हो सकता है, उदाहरण के लिए दृष्टिपटल या दृक् तंत्रिका के रोग से।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements:\n1. A woman can never be red-green colour-blind.\n2. Most colour-blind people see the world only in black, white and grey.\n3. A colour vision defect can also be acquired later in life, for example through disease of the retina or the optic nerve.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 सही नहीं है: यदि किसी स्त्री के दोनों X गुणसूत्रों पर दोषपूर्ण जीन हो तो वह लाल-हरी वर्णांध होती है; ऐसा कम होता है, पर संभव है। कथन 2 सही नहीं है: अधिकांश वर्णांध व्यक्ति बहुत-से रंग देख लेते हैं और केवल कुछ आभाओं, मुख्यतः लाल और हरे, में भेद नहीं कर पाते; पूर्ण वर्णांधता दुर्लभ है। कथन 3 सही है: वंशागत रूप के अतिरिक्त, दृष्टिपटल या दृक् तंत्रिका के रोगों और कुछ औषधियों से भी वर्ण-दृष्टि प्रभावित हो सकती है।",
+   "en": "Statement 1 is not correct: a woman is red-green colour-blind if both her X chromosomes carry the defective gene, which is uncommon but possible. Statement 2 is not correct: most colour-blind people see many colours and only confuse certain shades, chiefly reds and greens; total colour blindness is rare. Statement 3 is correct: besides the inherited form, colour vision can be impaired by diseases of the retina or optic nerve and by some medicines."
+  }
+ },
+ {
+  "id": "ST-67-032",
+  "q": {
+   "hi": "मानव दृष्टिपटल में विशेष रूप से पीले रंग के प्रति संवेदी कोई शंकु नहीं होता। फिर भी व्यक्ति शुद्ध पीले प्रकाश (लगभग 580 nm) को पीला देखता है, क्योंकि यह प्रकाश:",
+   "en": "The human retina has no cone that is specifically sensitive to yellow. A person still sees pure yellow light (about 580 nm) as yellow because this light:"
+  },
+  "o": [
+   {
+    "hi": "केवल शलाकाओं को उद्दीपित करता है",
+    "en": "stimulates only the rods"
+   },
+   {
+    "hi": "लाल-संवेदी और हरे-संवेदी शंकुओं को एक साथ उद्दीपित करता है और मस्तिष्क इस संयुक्त संकेत को पीला समझता है",
+    "en": "stimulates the red-sensitive and green-sensitive cones together, and the brain interprets the combined signal as yellow"
+   },
+   {
+    "hi": "केवल नीले-संवेदी शंकुओं को उद्दीपित करता है",
+    "en": "stimulates only the blue-sensitive cones"
+   },
+   {
+    "hi": "नेत्र लेंस द्वारा हरे प्रकाश में बदल दिया जाता है",
+    "en": "is changed into green light by the eye lens"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "हर रंग के लिए अलग शंकु नहीं होता। लगभग 580 nm का प्रकाश लाल-संवेदी और हरे-संवेदी, दोनों शंकुओं की अवशोषण-सीमा में आता है और दोनों को एक साथ उत्तेजित करता है, जबकि नीले-संवेदी शंकुओं पर लगभग कोई प्रभाव नहीं डालता। मस्तिष्क इस प्रतिरूप को पीला रंग मानता है। शलाकाएँ रंग का बोध नहीं करातीं और लेंस प्रकाश की तरंगदैर्घ्य नहीं बदलता।",
+   "en": "Colour is not sensed by a separate cone for every colour. Light of about 580 nm falls within the absorption ranges of both the red-sensitive and the green-sensitive cones and excites them together, while hardly affecting the blue-sensitive cones. The brain reads this pattern as yellow. Rods do not give colour, and the lens does not change the wavelength of light."
+  }
+ },
+ {
+  "id": "ST-67-033",
+  "q": {
+   "hi": "स्नेलेन चार्ट परीक्षण में किसी व्यक्ति की दृष्टि-तीक्ष्णता 6/60 दर्ज की जाती है। इसका अर्थ है कि वह व्यक्ति:",
+   "en": "On a Snellen chart test, a person's visual acuity is recorded as 6/60. This means that the person:"
+  },
+  "o": [
+   {
+    "hi": "6 मीटर से केवल वही पढ़ सकता है जिसे सामान्य नेत्र 60 मीटर से पढ़ लेता है",
+    "en": "can read at 6 metres only what a normal eye can read at 60 metres"
+   },
+   {
+    "hi": "के एक नेत्र में 6 डायॉप्टर और दूसरे में 60 डायॉप्टर क्षमता का चश्मा है",
+    "en": "has a spectacle power of 6 dioptres in one eye and 60 dioptres in the other"
+   },
+   {
+    "hi": "60 मीटर से वह पढ़ सकता है जिसे सामान्य नेत्र केवल 6 मीटर से पढ़ पाता है",
+    "en": "can read at 60 metres what a normal eye can read only at 6 metres"
+   },
+   {
+    "hi": "चार्ट के 60 अक्षरों में से 6 पढ़ सकता है",
+    "en": "can read 6 out of the 60 letters on the chart"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "स्नेलेन संकेतन में पहली संख्या परीक्षण की दूरी (6 मीटर) और दूसरी वह दूरी है जहाँ से सामान्य नेत्र वही पंक्ति पढ़ लेता है। अतः 6/60 का अर्थ है कि व्यक्ति 6 मीटर से केवल वही देख पाता है जो सामान्य नेत्र 60 मीटर से देख लेता है, अर्थात उसकी दूर की दृष्टि कमज़ोर है। सामान्य दृष्टि-तीक्ष्णता 6/6 लिखी जाती है।",
+   "en": "In the Snellen notation the first number is the testing distance (6 metres) and the second is the distance at which a normal eye can read the same line. A reading of 6/60 therefore means that the person sees at 6 metres only what a normal eye sees from 60 metres, which is poor distance vision. Normal acuity is written as 6/6."
+  }
+ },
+ {
+  "id": "ST-67-034",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. असंशोधित अपवर्तन दोष विश्व में दृष्टि-क्षीणता के प्रमुख कारणों में से हैं, यद्यपि इनमें से अधिकांश को चश्मे से सरलता से ठीक किया जा सकता है।\n2. छोटे बच्चे में अपवर्तन दोष का सुधार न किया जाए तो मंददृष्टि (Amblyopia / Lazy eye) हो सकती है।\n3. निकट दृष्टि दोष वाला नेत्र दूर की वस्तुओं को स्पष्ट देखता है, परंतु पास की वस्तुओं को स्पष्ट नहीं देख पाता।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements:\n1. Uncorrected refractive errors are among the leading causes of visual impairment in the world, although most of them can be corrected simply with spectacles.\n2. An uncorrected refractive error in a young child can lead to amblyopia (lazy eye).\n3. A myopic eye sees distant objects clearly but cannot see nearby objects clearly.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 सही है: असंशोधित अपवर्तन दोष और मोतियाबिंद विश्व में दृष्टि-क्षीणता के दो प्रमुख कारण हैं, और अधिकांश अपवर्तन दोषों को ठीक करने के लिए उपयुक्त चश्मा ही पर्याप्त होता है। कथन 2 सही है: यदि बच्चे का कोई नेत्र लंबे समय तक मस्तिष्क को धुँधला प्रतिबिंब भेजता रहे तो मस्तिष्क उसकी उपेक्षा करने लगता है और उस नेत्र की दृष्टि पूरी विकसित नहीं होती; यही मंददृष्टि है। कथन 3 सही नहीं है: निकट दृष्टि दोष वाला नेत्र पास की वस्तुओं को स्पष्ट और दूर की वस्तुओं को धुँधला देखता है।",
+   "en": "Statement 1 is correct: uncorrected refractive errors and cataract are the two leading causes of visual impairment worldwide, and a suitable pair of spectacles is enough to correct most refractive errors. Statement 2 is correct: if a child's eye sends a blurred image to the brain for long, the brain learns to ignore it and vision in that eye fails to develop fully; this is amblyopia. Statement 3 is the incorrect one: a myopic (short-sighted) eye sees nearby objects clearly and distant objects blurred."
+  }
+ },
+ {
+  "id": "ST-67-035",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. ज़ीरोफ़्थैल्मिया (Xerophthalmia), जिसमें नेत्रश्लेष्मला और कॉर्निया शुष्क हो जाते हैं, विटामिन A की कमी से होता है।\n2. बिटॉट के धब्बे (Bitot's spots) नेत्रश्लेष्मला पर बनने वाले झागदार, सफ़ेद-से धब्बे हैं जो विटामिन A की कमी में दिखते हैं।\n3. रेटिनाइटिस पिगमेंटोसा कॉर्निया का एक संक्रामक रोग है जो मक्खियों से फैलता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Xerophthalmia, in which the conjunctiva and cornea become dry, results from deficiency of vitamin A.\n2. Bitot's spots are foamy, whitish patches on the conjunctiva seen in vitamin A deficiency.\n3. Retinitis pigmentosa is an infectious disease of the cornea that is spread by flies.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 और 2 सही हैं: विटामिन A की कमी से नेत्र की सतह शुष्क हो जाती है (ज़ीरोफ़्थैल्मिया) और नेत्रश्लेष्मला पर बिटॉट के धब्बे इस कमी का विशिष्ट लक्षण हैं। कथन 3 गलत है: रेटिनाइटिस पिगमेंटोसा एक वंशागत, असंक्रामक विकार है जिसमें दृष्टिपटल की प्रकाशग्राही कोशिकाएँ धीरे-धीरे नष्ट होती जाती हैं; रतौंधी प्रायः इसका सबसे पहला लक्षण होती है।",
+   "en": "Statements 1 and 2 are correct: lack of vitamin A dries the surface of the eye (xerophthalmia), and Bitot's spots on the conjunctiva are a characteristic sign of this deficiency. Statement 3 is incorrect: retinitis pigmentosa is an inherited, non-infectious disorder in which the photoreceptors of the retina slowly degenerate; night blindness is usually its earliest symptom."
+  }
+ },
+ {
+  "id": "ST-67-036",
+  "q": {
+   "hi": "आयु-संबंधी मैक्युलर अपह्रास (Age-related macular degeneration) मुख्यतः दृष्टि के किस पक्ष को प्रभावित करता है?",
+   "en": "Age-related macular degeneration chiefly impairs which aspect of vision?"
+  },
+  "o": [
+   {
+    "hi": "नेत्रगोलकों की गति",
+    "en": "Movement of the eyeballs"
+   },
+   {
+    "hi": "पढ़ने और चेहरे पहचानने के लिए आवश्यक स्पष्ट केंद्रीय दृष्टि",
+    "en": "Sharp central vision needed for reading and recognising faces"
+   },
+   {
+    "hi": "केवल मंद प्रकाश की दृष्टि, जबकि दिन की दृष्टि अप्रभावित रहती है",
+    "en": "Vision in dim light only, while daytime vision is unaffected"
+   },
+   {
+    "hi": "किनारों की (परिधीय) दृष्टि, जबकि केंद्रीय दृष्टि स्पष्ट रहती है",
+    "en": "Side (peripheral) vision, while central vision stays sharp"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "मैक्युला दृष्टिपटल का वह केंद्रीय भाग है जो सामने की सूक्ष्म और स्पष्ट दृष्टि देता है। आयु के साथ इसके क्षीण होने पर दृष्टि-क्षेत्र का मध्य भाग धुँधला या काला पड़ जाता है, जिससे पढ़ना और चेहरे पहचानना कठिन हो जाता है, जबकि किनारों की दृष्टि प्रायः बनी रहती है। किनारों की दृष्टि का पहले जाना काला मोतिया (Glaucoma) का लक्षण है।",
+   "en": "The macula is the central part of the retina that gives detailed, straight-ahead vision. When it degenerates with age, the centre of the visual field becomes blurred or dark, which makes reading and recognising faces difficult, while side vision is usually retained. Early loss of side vision is typical of glaucoma instead."
+  }
+ },
+ {
+  "id": "ST-67-037",
+  "q": {
+   "hi": "निम्नलिखित में से किस स्थिति में दान किए गए नेत्र से कॉर्निया का प्रत्यारोपण दृष्टि लौटा सकता है?",
+   "en": "In which of the following conditions can a corneal transplant from a donated eye restore sight?"
+  },
+  "o": [
+   {
+    "hi": "मस्तिष्क के दृष्टि क्षेत्र में चोट",
+    "en": "Injury to the visual area of the brain"
+   },
+   {
+    "hi": "चोट या संक्रमण के बाद अपारदर्शी हो चुका कॉर्निया",
+    "en": "A cornea that has turned opaque after an injury or infection"
+   },
+   {
+    "hi": "दृष्टिपटल की प्रकाशग्राही कोशिकाओं का अपह्रास",
+    "en": "Degeneration of the photoreceptor cells of the retina"
+   },
+   {
+    "hi": "काला मोतिया (Glaucoma) से दृक् तंत्रिका को हुई क्षति",
+    "en": "Damage to the optic nerve caused by glaucoma"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कॉर्निया के प्रत्यारोपण में केवल रोगग्रस्त कॉर्निया के स्थान पर पारदर्शी कॉर्निया लगाया जाता है, इसलिए यह तभी लाभ देता है जब अंधता का कारण क्षतचिह्न वाला या अपारदर्शी कॉर्निया हो और दृष्टिपटल तथा दृक् तंत्रिका स्वस्थ हों। इससे क्षतिग्रस्त दृक् तंत्रिका, क्षीण हो चुके दृष्टिपटल या मस्तिष्क के घायल दृष्टि क्षेत्र को ठीक नहीं किया जा सकता।",
+   "en": "A corneal transplant replaces only the diseased cornea with a clear one, so it helps when blindness is due to a scarred or opaque cornea while the retina and optic nerve are healthy. It cannot repair a damaged optic nerve, a degenerated retina or an injured visual area of the brain."
+  }
+ },
+ {
+  "id": "ST-67-038",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. कॉर्निया के प्रत्यारोपण में दाता का पूरा नेत्रगोलक ग्राही के नेत्र कोटर में लगा दिया जाता है।\n2. केराटोकोनस (Keratoconus) में कॉर्निया पतला होकर शंकु के आकार में आगे की ओर उभर आता है।\n3. विटामिन A की गंभीर कमी से कॉर्निया नरम होकर नष्ट हो सकता है; इस अवस्था को केराटोमलेशिया (Keratomalacia) कहते हैं।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements:\n1. In a corneal transplant, the whole eyeball of the donor is fixed into the eye socket of the recipient.\n2. In keratoconus, the cornea becomes thin and bulges forward in the shape of a cone.\n3. Severe deficiency of vitamin A can soften and destroy the cornea, a condition called keratomalacia.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही नहीं है: कॉर्निया के प्रत्यारोपण में दाता के नेत्र से केवल कॉर्निया, अर्थात नेत्र की आगे की पारदर्शी खिड़की, लेकर ग्राही के क्षतिग्रस्त कॉर्निया के स्थान पर सिल दिया जाता है; ग्राही का अपना नेत्रगोलक बना रहता है। कथन 2 सही है: केराटोकोनस में कॉर्निया पतला होकर शंकु की तरह उभर आता है, जिससे दृष्टि विकृत होती है। कथन 3 सही है: केराटोमलेशिया विटामिन A की गंभीर कमी में कॉर्निया का गलना है, जिससे बच्चों में अंधता हो सकती है।",
+   "en": "Statement 1 is the incorrect one: in a corneal transplant only the cornea, the clear front window of the eye, is taken from the donor's eye and stitched in place of the recipient's damaged cornea; the recipient's own eyeball remains. Statement 2 is correct: keratoconus is thinning and cone-like bulging of the cornea, which distorts vision. Statement 3 is correct: keratomalacia is the melting of the cornea in severe vitamin A deficiency and can cause blindness in children."
+  }
+ },
+ {
+  "id": "ST-67-039",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. छोटे बच्चों को वयस्कों की तुलना में मध्य कर्ण का संक्रमण अधिक होता है, जिसका एक कारण यह है कि उनकी यूस्टेकियन नलिकाएँ छोटी और अधिक क्षैतिज होती हैं।\n2. स्वस्थ व्यक्ति में मध्य कर्ण की गुहा एंडोलिम्फ़ नामक द्रव से भरी होती है।\n3. स्टेपीज़ से जुड़ी स्टेपीडियस मानव शरीर की सबसे छोटी कंकाल पेशी है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements:\n1. Young children get middle-ear infections more often than adults partly because their Eustachian tubes are shorter and more nearly horizontal.\n2. In a healthy person, the middle ear cavity is filled with a fluid called endolymph.\n3. The stapedius, which is attached to the stapes, is the smallest skeletal muscle of the human body.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: छोटी और लगभग क्षैतिज यूस्टेकियन नलिका से गले के रोगाणु आसानी से मध्य कर्ण तक पहुँच जाते हैं और निकासी भी ठीक से नहीं हो पाती। कथन 2 सही नहीं है: स्वस्थ मध्य कर्ण वायु से भरी गुहा है; एंडोलिम्फ़ आंतरिक कर्ण का द्रव है। कथन 3 सही है: अत्यंत छोटी स्टेपीडियस पेशी स्टेपीज़ को खींचकर बहुत तेज़ ध्वनि के समय उसकी गति को कम करती है।",
+   "en": "Statement 1 is correct: a short, nearly horizontal Eustachian tube lets germs from the throat reach the middle ear easily and drains poorly. Statement 2 is the incorrect one: the healthy middle ear is an air-filled cavity; endolymph is a fluid of the inner ear. Statement 3 is correct: the tiny stapedius muscle pulls on the stapes and damps its movement during very loud sounds."
+  }
+ },
+ {
+  "id": "ST-67-040",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. मस्तिष्क दोनों कानों तक ध्वनि के पहुँचने के समय और प्रबलता के सूक्ष्म अंतर की तुलना करके ध्वनि की दिशा का अनुमान लगाता है।\n2. ध्वनि खोपड़ी की अस्थियों से होकर भी आंतरिक कर्ण तक पहुँच सकती है।\n3. कर्णावर्त के भीतर ध्वनि के कंपन द्रव में से होकर चलते हैं।\n4. कॉर्टी के अंग की रोम कोशिकाओं के ऊपर छादक कला (Tectorial membrane) होती है और इनके रोम-गुच्छों के मुड़ने से तंत्रिका संकेत आरंभ होता है।\nउपर्युक्त कथनों में से कितने सही हैं?",
+   "en": "Consider the following statements:\n1. The brain judges the direction of a sound by comparing the small differences in its time of arrival and loudness at the two ears.\n2. Sound can also reach the inner ear through the bones of the skull.\n3. Inside the cochlea, sound vibrations travel through a liquid.\n4. The hair cells of the organ of Corti are overlain by the tectorial membrane, and bending of their hair bundles starts the nerve signal.\nHow many of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "सभी चार",
+    "en": "All four"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "चारों कथन सही हैं। कथन 1: एक ओर से आने वाली ध्वनि निकट वाले कान तक थोड़ा पहले और अधिक प्रबल पहुँचती है; मस्तिष्क इन्हीं अंतरों से उसका स्थान निर्धारित करता है। कथन 2: खोपड़ी की अस्थियों के कंपन सीधे कर्णावर्त तक पहुँचते हैं; इसे अस्थि चालन कहते हैं। कथन 3: कर्णावर्त द्रव से भरा होता है, जो कंपनों को आधार कला के साथ-साथ ले जाता है। कथन 4: आधार कला की गति से रोम-गुच्छ छादक कला से टकराकर मुड़ते हैं और इससे श्रवण तंत्रिका में आवेग उत्पन्न होते हैं।",
+   "en": "All four statements are correct. Statement 1: a sound from one side reaches the nearer ear slightly earlier and louder, and the brain uses these differences to locate it. Statement 2: vibrations of the skull bones reach the cochlea directly; this is bone conduction. Statement 3: the cochlea is filled with fluid, which carries the vibrations along the basilar membrane. Statement 4: movement of the basilar membrane bends the hair bundles against the tectorial membrane, and this triggers impulses in the auditory nerve."
+  }
+ },
+ {
+  "id": "ST-67-041",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. संतुलन का अंग, प्रघाण उपकरण (Vestibular apparatus), आंतरिक कर्ण में स्थित होता है।\n2. गति-अस्वस्थता (Motion sickness) तब होती है जब आँखों से और आंतरिक कर्ण के संतुलन अंगों से मिलने वाले संकेत आपस में मेल नहीं खाते।\n3. वर्टिगो (Vertigo) वह घंटी जैसी या भिनभिनाहट की ध्वनि है जो बिना किसी बाहरी ध्वनि के कानों में सुनाई देती है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The vestibular apparatus, the organ of balance, is located in the inner ear.\n2. Motion sickness arises when the signals from the eyes and from the balance organs of the inner ear do not agree.\n3. Vertigo is a ringing or buzzing sound heard in the ears when there is no external sound.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: आंतरिक कर्ण की अर्धवृत्ताकार नलिकाएँ, यूट्रिकल और सैक्यूल मिलकर प्रघाण उपकरण बनाते हैं। कथन 2 सही है: चलते वाहन में आंतरिक कर्ण वह गति अनुभव करता है जो आँखों को संभवतः दिखाई नहीं देती, और इसी असंगति से मितली आती है। कथन 3 गलत है: वर्टिगो स्वयं के या आसपास की वस्तुओं के घूमने का मिथ्या आभास है; बिना बाहरी ध्वनि के कानों में घंटी जैसी या भिनभिनाहट की ध्वनि सुनाई देना टिनिटस (Tinnitus) है।",
+   "en": "Statement 1 is correct: the semicircular canals, utricle and saccule of the inner ear together form the vestibular apparatus. Statement 2 is correct: in a moving vehicle the inner ear senses motion that the eyes may not see, and this mismatch causes nausea. Statement 3 is incorrect: vertigo is a false sensation that oneself or the surroundings are spinning; a ringing or buzzing heard without any external sound is tinnitus."
+  }
+ },
+ {
+  "id": "ST-67-042",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. संतुलन केवल आंतरिक कर्ण पर निर्भर करता है; इसमें दृष्टि और पेशियों तथा संधियों के संवेदी अंगों की कोई भूमिका नहीं होती।\n2. प्रत्येक अर्धवृत्ताकार नलिका के फूले हुए सिरे (तुंबिका / Ampulla) में स्थित संवेदी भाग क्रिस्टा (Crista) कहलाता है।\n3. संतुलन अंगों की संवेदी कोशिकाएँ, कर्णावर्त की तरह, रोम कोशिकाएँ होती हैं।\n4. आंतरिक कर्ण के संतुलन अंग अपने आवेग दृक् तंत्रिका द्वारा मस्तिष्क को भेजते हैं।\nउपर्युक्त में से कौन-से कथन सही नहीं हैं?",
+   "en": "Consider the following statements:\n1. Balance depends on the inner ear alone; vision and the sense organs of muscles and joints play no part in it.\n2. The sensory patch in the swollen end (ampulla) of each semicircular canal is called the crista.\n3. The sensory cells of the balance organs are hair cells, as in the cochlea.\n4. The balance organs of the inner ear send their impulses to the brain through the optic nerve.\nWhich of the statements given above are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही नहीं है: संतुलन में आंतरिक कर्ण, आँखों और पेशियों तथा संधियों के स्थिति-संवेदकों से मिली सूचना का उपयोग होता है, इसीलिए आँखें बंद करके स्थिर खड़े रहना अधिक कठिन होता है। कथन 2 और 3 सही हैं: प्रत्येक तुंबिका में क्रिस्टा होता है और इसके ग्राही, कर्णावर्त की भाँति, रोम कोशिकाएँ हैं। कथन 4 सही नहीं है: संतुलन अंगों के आवेग आठवीं कपाल तंत्रिका की प्रघाण शाखा से जाते हैं; दृक् तंत्रिका नेत्र से संबंधित है।",
+   "en": "Statement 1 is not correct: balance uses information from the inner ear, the eyes and the position sensors of muscles and joints, which is why standing steadily is harder with the eyes closed. Statements 2 and 3 are correct: each ampulla contains a crista, and its receptors, like those of the cochlea, are hair cells. Statement 4 is not correct: impulses from the balance organs travel in the vestibular branch of the eighth cranial nerve; the optic nerve serves the eye."
+  }
+ },
+ {
+  "id": "ST-67-043",
+  "q": {
+   "hi": "कानों की सुरक्षा के बिना वर्षों तक अत्यधिक शोर वाले कारखाने में काम करने से स्थायी श्रवण-ह्रास हो सकता है। यह मुख्यतः किसकी क्षति के कारण होता है?",
+   "en": "Working for years in a very noisy factory without ear protection can cause permanent hearing loss. This is mainly due to damage to the:"
+  },
+  "o": [
+   {
+    "hi": "बाह्य कर्ण के कर्णपल्लव की",
+    "en": "pinna of the outer ear"
+   },
+   {
+    "hi": "अर्धवृत्ताकार नलिकाओं की",
+    "en": "semicircular canals"
+   },
+   {
+    "hi": "कर्णावर्त की रोम कोशिकाओं की",
+    "en": "hair cells of the cochlea"
+   },
+   {
+    "hi": "यूस्टेकियन नलिका की",
+    "en": "Eustachian tube"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "लंबे समय तक तेज़ शोर कर्णावर्त की कोमल रोम कोशिकाओं पर अत्यधिक भार डालकर उन्हें नष्ट कर देता है। मनुष्य में ये कोशिकाएँ दोबारा नहीं बनतीं, इसलिए शोर-जनित श्रवण-ह्रास स्थायी और संवेदी-तंत्रिकीय प्रकार का होता है। स्रोत पर शोर घटाकर और कर्ण-प्लग या कर्ण-आवरण पहनकर इससे बचा जा सकता है।",
+   "en": "Prolonged loud noise overworks and destroys the delicate hair cells of the cochlea. As these cells are not replaced in humans, noise-induced hearing loss is a permanent, sensorineural type of loss. It can be prevented by reducing noise at source and by wearing ear plugs or ear muffs."
+  }
+ },
+ {
+  "id": "ST-67-044",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. ओटाइटिस मीडिया (Otitis media) आंतरिक कर्ण के कर्णावर्त का संक्रमण है।\n2. गर्भावस्था के आरंभिक काल में माता को रूबेला संक्रमण होने से शिशु में बधिरता हो सकती है।\n3. स्ट्रेप्टोमाइसिन और जेंटामाइसिन जैसी कुछ प्रतिजैविक औषधियाँ आंतरिक कर्ण को क्षति पहुँचा सकती हैं।\n4. विश्व श्रवण दिवस प्रतिवर्ष 3 मार्च को मनाया जाता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Otitis media is an infection of the cochlea of the inner ear.\n2. Rubella infection of the mother in early pregnancy can cause deafness in the child.\n3. Some antibiotics, such as streptomycin and gentamicin, can damage the inner ear.\n4. World Hearing Day is observed on 3 March every year.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 गलत है: ओटाइटिस मीडिया मध्य कर्ण का, अर्थात कर्णपटह के पीछे के भाग का, संक्रमण या शोथ है। कथन 2 सही है: गर्भावस्था के आरंभ में रूबेला विकसित हो रहे आंतरिक कर्ण को क्षति पहुँचा सकता है और जन्मजात बधिरता का ज्ञात कारण है। कथन 3 सही है: स्ट्रेप्टोमाइसिन और जेंटामाइसिन उस वर्ग की प्रतिजैविक औषधियाँ हैं जो आंतरिक कर्ण की रोम कोशिकाओं को हानि पहुँचा सकती हैं, इसलिए इनकी मात्रा सावधानी से नियंत्रित की जाती है। कथन 4 सही है: 3 मार्च विश्व श्रवण दिवस के रूप में मनाया जाता है।",
+   "en": "Statement 1 is incorrect: otitis media is an infection or inflammation of the middle ear, behind the eardrum. Statement 2 is correct: rubella in early pregnancy can damage the developing inner ear and is a known cause of congenital deafness. Statement 3 is correct: streptomycin and gentamicin belong to a group of antibiotics that can harm the hair cells of the inner ear, so their dose is carefully controlled. Statement 4 is correct: 3 March is observed as World Hearing Day."
+  }
+ },
+ {
+  "id": "ST-67-045",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. घ्राण ग्राही कोशिकाएँ तंत्रिका कोशिकाएँ हैं, जिनके सूक्ष्म पक्ष्माभ नासा की भीतरी परत के श्लेष्मा में निकले रहते हैं।\n2. गंध के अणुओं की पहचान तभी होती है जब वे इस श्लेष्मा में घुल जाएँ।\n3. घ्राण तंत्रिका (Olfactory nerve) पहली (I) कपाल तंत्रिका है।\n4. गंध के बोध के लोप को एज्यूसिया (Ageusia) कहते हैं।\n5. रिचर्ड एक्सल और लिंडा बक को गंध ग्राहियों तथा घ्राण तंत्र के संगठन संबंधी खोजों के लिए 2004 का शरीरक्रिया विज्ञान या चिकित्सा का नोबेल पुरस्कार मिला।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Olfactory receptor cells are nerve cells whose fine cilia project into the mucus of the nasal lining.\n2. Odour molecules must dissolve in this mucus before they can be detected.\n3. The olfactory nerve is the first (I) cranial nerve.\n4. Loss of the sense of smell is called ageusia.\n5. Richard Axel and Linda Buck received the 2004 Nobel Prize in Physiology or Medicine for discoveries on odorant receptors and the organisation of the olfactory system.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3, 4 और 5",
+    "en": "3, 4 and 5 only"
+   },
+   {
+    "hi": "1, 2, 3, 4 और 5",
+    "en": "1, 2, 3, 4 and 5"
+   },
+   {
+    "hi": "केवल 1, 2, 3 और 5",
+    "en": "1, 2, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 और 2 सही हैं: गंध के ग्राही वास्तविक तंत्रिका कोशिकाएँ हैं और उनके पक्ष्माभ नासा के श्लेष्मा में रहते हैं, जिसमें गंध के अणु पहले घुलते हैं। कथन 3 सही है: घ्राण तंत्रिका पहली कपाल तंत्रिका है। कथन 4 गलत है: गंध के बोध का लोप एनोस्मिया (Anosmia) कहलाता है, जबकि एज्यूसिया स्वाद के बोध का लोप है। कथन 5 सही है: एक्सल और बक को इस कार्य के लिए 2004 का शरीरक्रिया विज्ञान या चिकित्सा का नोबेल पुरस्कार संयुक्त रूप से मिला।",
+   "en": "Statements 1 and 2 are correct: the receptors of smell are true neurons, and their cilia lie in the nasal mucus, in which odour molecules first dissolve. Statement 3 is correct: the olfactory nerve is cranial nerve I. Statement 4 is incorrect: loss of smell is anosmia, while ageusia is loss of the sense of taste. Statement 5 is correct: Axel and Buck shared the 2004 Nobel Prize in Physiology or Medicine for this work."
+  }
+ },
+ {
+  "id": "ST-67-046",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. स्वाद कलिकाएँ केवल जीभ पर पाई जाती हैं, मुँह या गले में और कहीं नहीं।\n2. स्वाद के बोध को गस्टेशन (Gustation) और गंध के बोध को ऑल्फ़ैक्शन (Olfaction) कहते हैं।\n3. किसी गंध के लगातार संपर्क में रहने पर व्यक्ति को शीघ्र ही उसका अनुभव होना बंद हो जाता है; इसे अनुकूलन (Adaptation) कहते हैं।\n4. स्वाद कलिकाओं की ग्राही कोशिकाएँ जीवन भर बनी रहती हैं और कभी प्रतिस्थापित नहीं होतीं।\nउपर्युक्त कथनों में से कितने सही हैं?",
+   "en": "Consider the following statements:\n1. Taste buds are found only on the tongue and nowhere else in the mouth or throat.\n2. The sense of taste is called gustation and the sense of smell is called olfaction.\n3. On continuous exposure to an odour, a person soon stops noticing it; this is called adaptation.\n4. The receptor cells of taste buds last for the whole of life and are never replaced.\nHow many of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "सभी चार",
+    "en": "All four"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "केवल दो कथन सही हैं। कथन 1 गलत है: स्वाद कलिकाएँ कोमल तालु, कंठच्छद (Epiglottis) और गले की भित्ति पर भी होती हैं। कथन 2 सही है: गस्टेशन स्वाद का और ऑल्फ़ैक्शन गंध का बोध है। कथन 3 सही है: गंध का बोध शीघ्र अनुकूलित हो जाता है, इसीलिए कुछ देर बाद इत्र या कमरे की गंध का अनुभव होना बंद हो जाता है। कथन 4 गलत है: स्वाद ग्राही कोशिकाएँ अल्पजीवी होती हैं और लगातार, लगभग हर एक से दो सप्ताह में, नई कोशिकाओं से बदलती रहती हैं।",
+   "en": "Only two statements are correct. Statement 1 is incorrect: taste buds also occur on the soft palate, the epiglottis and the wall of the throat. Statement 2 is correct: gustation is taste and olfaction is smell. Statement 3 is correct: the sense of smell adapts quickly, which is why people stop noticing a perfume or a smell in a room after a short while. Statement 4 is incorrect: taste receptor cells are short-lived and are replaced continually, about every one to two weeks."
+  }
+ },
+ {
+  "id": "ST-67-047",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. गॉल्जी कंडरा अंग (Golgi tendon organs) त्वचा में स्थित होते हैं और ताप के परिवर्तन का पता लगाते हैं।\n2. स्वस्थिति-बोध (Proprioception) शरीर के अंगों की स्थिति और गति का बोध है, और इसके ग्राही पेशियों, कंडराओं तथा संधियों में होते हैं।\n3. पेशी तर्कु (Muscle spindles) पेशी के खिंचाव का पता लगाते हैं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Golgi tendon organs are located in the skin and detect changes in temperature.\n2. Proprioception is the sense of the position and movement of the parts of the body, and its receptors lie in muscles, tendons and joints.\n3. Muscle spindles detect the stretching of a muscle.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 गलत है: गॉल्जी कंडरा अंग कंडराओं में होते हैं और पेशी के संकुचन से उत्पन्न तनाव का पता लगाते हैं; ताप का बोध त्वचा के ताप ग्राही कराते हैं। कथन 2 सही है: स्वस्थिति-बोध के कारण ही व्यक्ति आँखें बंद करके अपनी नाक छू पाता है; इसके ग्राही पेशियों, कंडराओं और संधियों में होते हैं। कथन 3 सही है: पेशी तर्कु पेशी की लंबाई में परिवर्तन के प्रति अनुक्रिया करते हैं और इन्हीं के उद्दीपन से घुटने की झटका प्रतिवर्त क्रिया आरंभ होती है।",
+   "en": "Statement 1 is incorrect: Golgi tendon organs lie in the tendons and detect the tension developed when a muscle contracts; temperature is sensed by thermoreceptors of the skin. Statement 2 is correct: proprioception lets a person touch the nose with the eyes closed, using receptors in muscles, tendons and joints. Statement 3 is correct: muscle spindles respond to change in the length of a muscle, and their stimulation starts the knee-jerk reflex."
+  }
+ },
+ {
+  "id": "ST-67-048",
+  "q": {
+   "hi": "हृदयाघात के समय पीड़ा प्रायः बाएँ हाथ या कंधे में अनुभव होती है, जबकि क्षति हृदय में होती है। अपने वास्तविक स्रोत से दूर किसी स्थान पर अनुभव होने वाली पीड़ा को क्या कहते हैं?",
+   "en": "During a heart attack, pain is often felt in the left arm or shoulder although the damage is in the heart. Pain that is felt at a place away from its actual source is called:"
+  },
+  "o": [
+   {
+    "hi": "संदर्भित पीड़ा (Referred pain)",
+    "en": "Referred pain"
+   },
+   {
+    "hi": "स्वस्थिति-बोध (Proprioception)",
+    "en": "Proprioception"
+   },
+   {
+    "hi": "प्रतिवर्ती क्रिया",
+    "en": "Reflex action"
+   },
+   {
+    "hi": "आभासी पीड़ा (Phantom pain)",
+    "en": "Phantom pain"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "हृदय से और बाएँ हाथ तथा कंधे की त्वचा से आने वाली संवेदी तंत्रिकाएँ मेरुरज्जु के एक ही खंडों में प्रवेश करती हैं, इसलिए मस्तिष्क हृदय की पीड़ा को भूल से शरीर की सतह की पीड़ा समझ लेता है। इसे संदर्भित पीड़ा कहते हैं। इसके विपरीत, आभासी पीड़ा वह है जो कटकर अलग हो चुके अंग में अनुभव होती है।",
+   "en": "Sensory nerves from the heart and from the skin of the left arm and shoulder enter the same segments of the spinal cord, so the brain wrongly attributes the pain of the heart to the body surface. This is referred pain. Phantom pain, by contrast, is pain felt in a limb that has been removed."
+  }
+ },
+ {
+  "id": "ST-67-049",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. स्वयं मस्तिष्क के ऊतक में पीड़ा ग्राही नहीं होते।\n2. एंडॉर्फ़िन शरीर में बनने वाले प्राकृतिक पीड़ाहारी पदार्थ हैं।\n3. आभासी अंग पीड़ा (Phantom limb pain) उस अंग में अनुभव होने वाली पीड़ा है जिसे काटकर अलग किया जा चुका है।\n4. तीव्र, चुभने वाली पीड़ा अमाइलिनीकृत C तंतुओं द्वारा और धीमी, मंद पीड़ा माइलिनीकृत A-डेल्टा तंतुओं द्वारा ले जाई जाती है।\n5. कुष्ठ रोग में त्वचा की संवेदना इसलिए समाप्त हो जाती है क्योंकि यह परिधीय तंत्रिकाओं को क्षति पहुँचाता है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements:\n1. The tissue of the brain itself has no pain receptors.\n2. Endorphins are natural pain-relieving substances produced in the body.\n3. Phantom limb pain is pain felt in a limb that has been amputated.\n4. Fast, sharp pain is carried by unmyelinated C fibres, whereas slow, dull pain is carried by myelinated A-delta fibres.\n5. Leprosy leads to loss of sensation in the skin because it damages peripheral nerves.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 4",
+    "en": "4 only"
+   },
+   {
+    "hi": "केवल 2 और 5",
+    "en": "2 and 5 only"
+   },
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: मस्तिष्क के ऊतक में पीड़ा ग्राही नहीं होते, यद्यपि उसके आवरणों और रुधिर वाहिकाओं में होते हैं। कथन 2 सही है: एंडॉर्फ़िन शरीर के अपने, मॉर्फ़ीन जैसे पीड़ाहारी पदार्थ हैं। कथन 3 सही है: अंग कट जाने के बाद भी मस्तिष्क को ऐसा लग सकता है कि पीड़ा उसी अनुपस्थित अंग से आ रही है। कथन 4 सही नहीं है, क्योंकि इसमें क्रम उलटा है: तीव्र, चुभने वाली पीड़ा पतले माइलिनीकृत A-डेल्टा तंतुओं से और धीमी, मंद पीड़ा अमाइलिनीकृत C तंतुओं से जाती है। कथन 5 सही है: कुष्ठ का जीवाणु परिधीय तंत्रिकाओं को क्षति पहुँचाता है, जिससे चोटों का पता नहीं चलता।",
+   "en": "Statement 1 is correct: brain tissue lacks pain receptors, although its coverings and blood vessels have them. Statement 2 is correct: endorphins are the body's own morphine-like pain relievers. Statement 3 is correct: after amputation the brain may still feel pain as if it came from the missing limb. Statement 4 is the incorrect one, because it is reversed: fast, sharp pain travels in thinly myelinated A-delta fibres and slow, dull pain in unmyelinated C fibres. Statement 5 is correct: the leprosy bacterium damages peripheral nerves, so injuries go unnoticed."
+  }
+ },
+ {
+  "id": "ST-67-050",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. 2021 का शरीरक्रिया विज्ञान या चिकित्सा का नोबेल पुरस्कार डेविड जूलियस और आर्डेम पैटापूटियन को ताप और स्पर्श के ग्राहियों की खोज के लिए दिया गया।\n2. मिर्च का तीखा यौगिक कैप्साइसिन संवेदी तंत्रिका सिरों के उस ग्राही को सक्रिय करता है जो पीड़ादायक ताप के प्रति भी अनुक्रिया करता है।\n3. मेन्थॉल त्वचा पर ठंडा इसलिए लगता है क्योंकि वह शीत-संवेदी ग्राही को सक्रिय करता है।\n4. त्वचा में केवल एक ही प्रकार का ताप ग्राही होता है, जो गरमी और ठंड दोनों का संकेत देता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The 2021 Nobel Prize in Physiology or Medicine was awarded to David Julius and Ardem Patapoutian for discovering receptors for temperature and touch.\n2. Capsaicin, the pungent compound of chillies, activates a receptor of sensory nerve endings that also responds to painful heat.\n3. Menthol feels cool on the skin because it activates a cold-sensing receptor.\n4. The skin has only one kind of thermoreceptor, which signals both warmth and cold.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: जूलियस और पैटापूटियन को ताप और स्पर्श के ग्राहियों की खोज के लिए 2021 का पुरस्कार संयुक्त रूप से मिला। कथन 2 सही है: कैप्साइसिन उसी ग्राही चैनल (TRPV1) को खोलता है जो पीड़ादायक ताप के प्रति अनुक्रिया करता है, इसीलिए मिर्च से जलन जैसी गरमी लगती है। कथन 3 सही है: मेन्थॉल ताप में वास्तविक गिरावट के बिना शीत-संवेदी ग्राही (TRPM8) को सक्रिय करता है। कथन 4 गलत है: त्वचा में गरमी के और ठंड के अलग-अलग ग्राही होते हैं।",
+   "en": "Statement 1 is correct: Julius and Patapoutian shared the 2021 prize for discovering the receptors for temperature and touch. Statement 2 is correct: capsaicin opens the same receptor channel (TRPV1) that responds to painful heat, so chillies feel burning hot. Statement 3 is correct: menthol activates the cold-sensing receptor (TRPM8) without any real fall in temperature. Statement 4 is incorrect: the skin has separate warm receptors and cold receptors."
+  }
+ }
+]

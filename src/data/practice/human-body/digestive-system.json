@@ -1,0 +1,1502 @@
+[
+ {
+  "id": "ST-62-001",
+  "q": {
+   "hi": "मानव आहार नाल की भित्ति के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. भीतर से बाहर की ओर इस भित्ति में चार स्तर होते हैं: म्यूकोसा (Mucosa), सबम्यूकोसा (Submucosa), मस्कुलेरिस (Muscularis) और सीरोसा (Serosa)।\n2. सीरोसा सबसे भीतरी स्तर है और आहार नाल की गुहा (Lumen) को सीधे आस्तरित करता है।\n3. मस्कुलेरिस मुख्यतः चिकनी पेशियों का बना होता है, जो सामान्यतः भीतरी वर्तुल और बाहरी अनुदैर्घ्य स्तर में व्यवस्थित रहती हैं।\n4. सबम्यूकोसा शिथिल संयोजी ऊतक का स्तर है, जिसमें रुधिर वाहिकाएँ, लसीका वाहिकाएँ और तंत्रिकाएँ होती हैं।\nउपर्युक्त कथनों में से कौन-सा/कौन-से सही है/हैं?",
+   "en": "Consider the following statements about the wall of the human alimentary canal:\n1. From the inside outwards, the wall has four layers: mucosa, submucosa, muscularis and serosa.\n2. The serosa is the innermost layer and directly lines the cavity (lumen) of the gut.\n3. The muscularis is made mainly of smooth muscle, usually arranged as an inner circular and an outer longitudinal layer.\n4. The submucosa is a layer of loose connective tissue that carries blood vessels, lymph vessels and nerves.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: आहार नाल की भित्ति गुहा से बाहर की ओर इसी क्रम में इन चार स्तरों से बनी होती है। कथन 2 गलत है: सीरोसा सबसे बाहरी स्तर है; गुहा को म्यूकोसा आस्तरित करता है। कथन 3 सही है: मस्कुलेरिस में सामान्यतः चिकनी पेशियों का भीतरी वर्तुल तथा बाहरी अनुदैर्घ्य स्तर होता है। कथन 4 सही है: सबम्यूकोसा शिथिल संयोजी ऊतक है जिसमें रुधिर वाहिकाएँ, लसीका वाहिकाएँ और तंत्रिकाएँ प्रचुर होती हैं।",
+   "en": "Statement 1 is correct: the gut wall is built of these four layers in this order from the lumen outwards. Statement 2 is incorrect: the serosa is the outermost layer; the lumen is lined by the mucosa. Statement 3 is correct: the muscularis normally has an inner circular and an outer longitudinal coat of smooth muscle. Statement 4 is correct: the submucosa is loose connective tissue rich in blood vessels, lymph vessels and nerves."
+  }
+ },
+ {
+  "id": "ST-62-002",
+  "q": {
+   "hi": "मानव आमाशय के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. इसके चार मुख्य भाग होते हैं: कार्डिया (Cardia), फंडस (Fundus), काय (Body) और पाइलोरस (Pylorus)।\n2. इसकी भित्ति में पेशियों का एक अतिरिक्त तिर्यक (Oblique) स्तर होता है, जो भोजन को मथने में सहायता करता है।\n3. इसके भीतरी अस्तर की वे सिलवटें, जो आमाशय के भरने पर सपाट हो जाती हैं, अंकुर (Villi) कहलाती हैं।\nउपर्युक्त कथनों में से कौन-सा/कौन-से सही नहीं है/हैं?",
+   "en": "Consider the following statements about the human stomach:\n1. It has four main regions: cardia, fundus, body and pylorus.\n2. Its wall has an additional oblique layer of muscle, which helps in churning the food.\n3. The folds of its inner lining, which flatten out as the stomach fills, are called villi.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: आमाशय कार्डियक, फंडिक, काय और पाइलोरिक भागों में विभाजित होता है। कथन 2 सही है: वर्तुल और अनुदैर्घ्य स्तरों के अतिरिक्त आमाशय में एक भीतरी तिर्यक पेशी स्तर होता है, जो मंथन में सहायक है। कथन 3 गलत है: इन सिलवटों को रूगी (Rugae) कहते हैं; अंकुर (Villi) छोटी आंत के अंगुली-जैसे प्रवर्ध हैं।",
+   "en": "Statement 1 is correct: the stomach is divided into the cardiac, fundic, body and pyloric regions. Statement 2 is correct: besides the circular and longitudinal coats, the stomach has an inner oblique muscle layer that aids churning. Statement 3 is incorrect: these folds are called rugae; villi are the finger-like projections of the small intestine."
+  }
+ },
+ {
+  "id": "ST-62-003",
+  "q": {
+   "hi": "आंत की विशिष्ट संरचनाओं के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. क्षारीय श्लेष्मा स्रावित करने वाली ब्रूनर ग्रंथियाँ (Brunner's glands) ग्रहणी (Duodenum) के सबम्यूकोसा में पाई जाती हैं।\n2. पेयर के पैच (Peyer's patches) लसीकाभ ऊतक के समूह हैं, जो मुख्यतः क्षुद्रांत्र (Ileum) में पाए जाते हैं।\n3. लीबरकुन की प्रगुहिकाएँ (Crypts of Lieberkühn) ग्रासनली की भित्ति में स्थित ग्रंथियाँ हैं।\n4. छोटी आंत की अवशोषी कोशिकाओं पर उपस्थित सूक्ष्मांकुर (Microvilli) 'ब्रश बॉर्डर' बनाते हैं।\n5. बड़ी आंत में छोटी आंत की अपेक्षा अधिक लंबे अंकुर (Villi) होते हैं।\nउपर्युक्त कथनों में से कौन-सा/कौन-से सही है/हैं?",
+   "en": "Consider the following statements about special structures of the intestine:\n1. Brunner's glands, which secrete alkaline mucus, are found in the submucosa of the duodenum.\n2. Peyer's patches are aggregates of lymphoid tissue found mainly in the ileum.\n3. The crypts of Lieberkühn are glands located in the wall of the oesophagus.\n4. Microvilli on the absorptive cells of the small intestine form the 'brush border'.\n5. The large intestine has villi that are longer than those of the small intestine.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 5",
+    "en": "1, 2 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 5",
+    "en": "1, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 3, 4 और 5",
+    "en": "2, 3, 4 and 5 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: ब्रूनर ग्रंथियाँ ग्रहणी के सबम्यूकोसा में होती हैं और उनका क्षारीय श्लेष्मा ग्रहणी को अम्ल से बचाता है। कथन 2 सही है: पेयर के पैच लसीकाभ पिंड हैं, जो क्षुद्रांत्र में सर्वाधिक होते हैं और आंत के सूक्ष्मजीवों से रक्षा करते हैं। कथन 3 गलत है: लीबरकुन की प्रगुहिकाएँ आंत की ग्रंथियाँ हैं, जो म्यूकोसा में अंकुरों के आधारों के बीच होती हैं, ग्रासनली में नहीं। कथन 4 सही है: अवशोषी कोशिकाओं के सघन सूक्ष्मांकुर ब्रश बॉर्डर बनाते हैं और सतही क्षेत्रफल बहुत बढ़ा देते हैं। कथन 5 गलत है: बड़ी आंत में अंकुर होते ही नहीं।",
+   "en": "Statement 1 is correct: Brunner's glands lie in the duodenal submucosa and their alkaline mucus protects the duodenum from acid. Statement 2 is correct: Peyer's patches are lymphoid nodules, most numerous in the ileum, that guard against gut microbes. Statement 3 is incorrect: the crypts of Lieberkühn are intestinal glands lying in the mucosa between the bases of the villi, not in the oesophagus. Statement 4 is correct: the densely packed microvilli of the absorptive cells form the brush border and greatly enlarge the surface. Statement 5 is incorrect: the large intestine has no villi at all."
+  }
+ },
+ {
+  "id": "ST-62-004",
+  "q": {
+   "hi": "ग्रासनली और बड़ी आंत के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. ग्रासनली स्तरित शल्की उपकला (Stratified squamous epithelium) से आस्तरित होती है, जो निगले गए भोजन के घर्षण को सह लेती है।\n2. ग्रासनली के ऊपरी भाग की पेशी कंकाल (ऐच्छिक) पेशी होती है, जबकि निचले भाग की पेशी चिकनी (अनैच्छिक) होती है।\n3. बृहदांत्र (Colon) आरोही, अनुप्रस्थ, अवरोही और सिग्मॉइड भागों में विभाजित होता है।\n4. क्षुद्रांत्र (Ileum) बड़ी आंत में जिस संधि पर खुलता है, वहाँ इलियो-सीकल कपाट (Ileocaecal valve) होता है, जो पदार्थ के पीछे लौटने को रोकता है।\nउपर्युक्त कथनों में से कितने सही हैं?",
+   "en": "Consider the following statements about the oesophagus and the large intestine:\n1. The oesophagus is lined by stratified squamous epithelium, which withstands the friction of swallowed food.\n2. The muscle of the upper part of the oesophagus is skeletal (voluntary), whereas that of its lower part is smooth (involuntary).\n3. The colon is divided into ascending, transverse, descending and sigmoid parts.\n4. The ileum opens into the large intestine at a junction guarded by the ileocaecal valve, which checks the backflow of material.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "सभी चार",
+    "en": "All four"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: ग्रासनली का बहुस्तरीय शल्की अस्तर घर्षण को सह लेता है। कथन 2 सही है: ग्रासनली के ऊपरी भाग में कंकाल पेशी और निचले भाग में चिकनी पेशी होती है। कथन 3 सही है: बृहदांत्र के यही चार भाग होते हैं। कथन 4 सही है: इलियो-सीकल कपाट बड़ी आंत के पदार्थ को क्षुद्रांत्र में वापस जाने से रोकता है।",
+   "en": "Statement 1 is correct: the many-layered squamous lining of the oesophagus resists abrasion. Statement 2 is correct: the upper oesophagus has skeletal muscle and the lower oesophagus has smooth muscle. Statement 3 is correct: these are the four parts of the colon. Statement 4 is correct: the ileocaecal valve prevents the contents of the large intestine from passing back into the ileum."
+  }
+ },
+ {
+  "id": "ST-62-005",
+  "q": {
+   "hi": "आहार नाल की भित्ति की वर्तुल और अनुदैर्घ्य पेशी-परतों के बीच स्थित तंत्रिका कोशिकाओं का वह जाल, जो मुख्यतः आंत की गतियों को नियंत्रित करता है, कहलाता है:",
+   "en": "The network of nerve cells that lies between the circular and longitudinal muscle layers of the gut wall and mainly controls the movements of the gut is the:"
+  },
+  "o": [
+   {
+    "hi": "मायेंटेरिक (आउरबाख) जालिका",
+    "en": "Myenteric (Auerbach's) plexus"
+   },
+   {
+    "hi": "ब्रेकियल (बाहु) जालिका",
+    "en": "Brachial plexus"
+   },
+   {
+    "hi": "सबम्यूकोसल (माइस्नर) जालिका",
+    "en": "Submucosal (Meissner's) plexus"
+   },
+   {
+    "hi": "कोरॉइड (रक्तक) जालिका",
+    "en": "Choroid plexus"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "मायेंटेरिक (आउरबाख) जालिका दोनों पेशी-परतों के बीच होती है और मुख्यतः आंत की गतिशीलता को नियंत्रित करती है। सबम्यूकोसल (माइस्नर) जालिका सबम्यूकोसा में होती है और मुख्यतः स्रावण तथा स्थानीय रुधिर प्रवाह को नियंत्रित करती है। ब्रेकियल जालिका भुजा को तंत्रिकाएँ देती है और कोरॉइड जालिका मस्तिष्क में प्रमस्तिष्क-मेरु द्रव बनाती है।",
+   "en": "The myenteric (Auerbach's) plexus lies between the two muscle coats and chiefly regulates gut motility. The submucosal (Meissner's) plexus lies in the submucosa and mainly regulates secretion and local blood flow. The brachial plexus supplies the arm, and the choroid plexus forms cerebrospinal fluid in the brain."
+  }
+ },
+ {
+  "id": "ST-62-006",
+  "q": {
+   "hi": "जठर ग्रंथियों की कोशिकाओं के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. मुख्य (पेप्टिक) कोशिकाएँ पेप्सिनोजन स्रावित करती हैं, जो पेप्सिन का निष्क्रिय पूर्वगामी है।\n2. भित्तीय (ऑक्सिन्टिक) कोशिकाएँ हाइड्रोक्लोरिक अम्ल स्रावित करती हैं।\n3. पेप्सिनोजन पित्त की क्रिया से सक्रिय पेप्सिन में बदलता है।\nउपर्युक्त कथनों में से कौन-सा/कौन-से सही है/हैं?",
+   "en": "Consider the following statements about the cells of the gastric glands:\n1. Chief (peptic) cells secrete pepsinogen, the inactive precursor of pepsin.\n2. Parietal (oxyntic) cells secrete hydrochloric acid.\n3. Pepsinogen is converted into active pepsin by the action of bile.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: मुख्य अथवा पेप्टिक कोशिकाएँ प्रोएंजाइम पेप्सिनोजन स्रावित करती हैं। कथन 2 सही है: भित्तीय अथवा ऑक्सिन्टिक कोशिकाएँ आमाशय की अम्ल-स्रावी कोशिकाएँ हैं। कथन 3 गलत है: पेप्सिनोजन हाइड्रोक्लोरिक अम्ल द्वारा (और फिर स्वयं पेप्सिन द्वारा) सक्रिय होता है; पित्त सामान्यतः आमाशय में नहीं आता और इसमें उसकी कोई भूमिका नहीं है।",
+   "en": "Statement 1 is correct: chief or peptic cells secrete the proenzyme pepsinogen. Statement 2 is correct: parietal or oxyntic cells are the acid-secreting cells of the stomach. Statement 3 is incorrect: pepsinogen is activated by hydrochloric acid (and then by pepsin itself); bile does not enter the stomach normally and plays no part."
+  }
+ },
+ {
+  "id": "ST-62-007",
+  "q": {
+   "hi": "आमाशय के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. जठर ग्रंथियों की श्लेष्मा ग्रीवा कोशिकाएँ (Mucous neck cells) श्लेष्मा स्रावित करती हैं।\n2. आमाशय का हाइड्रोक्लोरिक अम्ल भोजन के साथ निगले गए अनेक सूक्ष्मजीवों को नष्ट कर देता है।\n3. आमाशय से निकलने वाला आंशिक रूप से पचे भोजन का अर्ध-तरल, अम्लीय पिंड काइम (Chyme) कहलाता है।\n4. आमाशय स्टार्च के पाचन का मुख्य स्थल है, क्योंकि लार का एमाइलेज प्रबल अम्लीय माध्यम में सबसे अच्छा कार्य करता है।\nउपर्युक्त कथनों में से कौन-सा/कौन-से सही है/हैं?",
+   "en": "Consider the following statements about the stomach:\n1. The mucous neck cells of the gastric glands secrete mucus.\n2. The hydrochloric acid of the stomach kills many of the microbes swallowed with food.\n3. The semi-liquid, acidic mass of partly digested food that leaves the stomach is called chyme.\n4. The stomach is the main site of starch digestion, because salivary amylase works best in a strongly acidic medium.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: श्लेष्मा ग्रीवा कोशिकाएँ जठर ग्रंथियों की श्लेष्मा-स्रावी कोशिकाएँ हैं। कथन 2 सही है: प्रबल अम्ल निगले गए अनेक सूक्ष्मजीवों को नष्ट करता है और इस प्रकार संक्रमण के विरुद्ध अवरोध का कार्य करता है। कथन 3 सही है: जठर रस के साथ भली-भाँति मिला हुआ भोजन काइम कहलाता है। कथन 4 गलत है: लार का एमाइलेज लगभग उदासीन pH (करीब 6.8) पर सबसे अच्छा कार्य करता है और आमाशय के अम्ल से निष्क्रिय हो जाता है; अधिकांश स्टार्च का पाचन छोटी आंत में अग्न्याशयी एमाइलेज द्वारा होता है।",
+   "en": "Statement 1 is correct: mucous neck cells are the mucus-secreting cells of the gastric glands. Statement 2 is correct: the strong acid destroys many swallowed microbes and so acts as a barrier to infection. Statement 3 is correct: food thoroughly mixed with gastric juice is called chyme. Statement 4 is incorrect: salivary amylase works best near neutral pH (about 6.8) and is inactivated by stomach acid; most starch is digested in the small intestine by pancreatic amylase."
+  }
+ },
+ {
+  "id": "ST-62-008",
+  "q": {
+   "hi": "जठर रस और उसके एंजाइमों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. जठर रस का हाइड्रोक्लोरिक अम्ल भोजन के लौह (आयरन) के अवशोषण में सहायक होता है, इसी कारण जिन व्यक्तियों में आमाशयी अम्ल बहुत कम बनता है उनमें लौह की कमी होने की प्रवृत्ति रहती है।\n2. पारंपरिक पनीर (चीज़) निर्माण में प्रयुक्त रेनेट (Rennet) में दूध जमाने वाला एंजाइम रेनिन (Rennin) अथवा काइमोसिन (Chymosin) होता है, जो बछड़ों के आमाशय से प्राप्त किया जाता है।\n3. पेप्सिन प्रोटीनों को प्रोटिओज़ और पेप्टोन जैसे छोटे खंडों में तोड़ता है, सीधे अमीनो अम्लों तक नहीं।\n4. जठर रस में उपस्थित मुख्य एंजाइम कार्बोहाइड्रेट-पाचक एंजाइम होते हैं।\n5. पेप्सिन ग्रहणी के क्षारीय माध्यम में भी दक्षता से कार्य करता रहता है।\nउपर्युक्त कथनों में से कौन-सा/कौन-से सही नहीं है/हैं?",
+   "en": "Consider the following statements about gastric juice and its enzymes:\n1. The hydrochloric acid of gastric juice aids the absorption of iron from food, which is why people who secrete very little stomach acid are prone to iron deficiency.\n2. Rennet, used in traditional cheese-making, contains the milk-curdling enzyme rennin (chymosin) obtained from the stomach of young calves.\n3. Pepsin breaks proteins into smaller fragments such as proteoses and peptones, and not all the way to amino acids.\n4. Carbohydrate-digesting enzymes are the main enzymes present in gastric juice.\n5. Pepsin goes on working efficiently in the alkaline medium of the duodenum.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 4 और 5",
+    "en": "1, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 4 और 5",
+    "en": "4 and 5 only"
+   },
+   {
+    "hi": "केवल 3, 4 और 5",
+    "en": "3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 5",
+    "en": "1, 2 and 5 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: अम्ल भोजन के लौह को घुलनशील रूप में बनाए रखता है जिसे आँत अवशोषित कर सकती है, इसलिए आमाशयी अम्ल की कमी वाले व्यक्तियों में लौह की कमी होने लगती है। कथन 2 सही है: रेनिन (Rennin) अथवा काइमोसिन दूध पीते बछड़ों के आमाशय का दूध जमाने वाला एंजाइम है और रेनेट का सक्रिय घटक है। कथन 3 सही है: पेप्सिन प्रोटीन पाचन का केवल आरंभ करता है और प्रोटिओज़ तथा पेप्टोन बनाता है; इनका आगे का पाचन छोटी आंत में होता है। कथन 4 गलत है: जठर रस में कोई कार्बोहाइड्रेट-पाचक एंजाइम नहीं होता; इसका मुख्य एंजाइम प्रोटीन-पाचक पेप्सिन है, साथ में थोड़ा जठर लाइपेज होता है। कथन 5 गलत है: पेप्सिन को प्रबल अम्लीय माध्यम चाहिए और ग्रहणी में काइम के उदासीन होते ही वह निष्क्रिय हो जाता है।",
+   "en": "Statement 1 is correct: the acid keeps the iron of food in a soluble form that the intestine can absorb, so people with too little stomach acid tend to become iron-deficient. Statement 2 is correct: rennin (chymosin) is the milk-clotting enzyme of the stomach of suckling calves and is the active part of rennet. Statement 3 is correct: pepsin only begins protein digestion, giving proteoses and peptones; these are broken down further in the small intestine. Statement 4 is incorrect: gastric juice has no carbohydrate-digesting enzyme; its main enzyme is the protein-digesting pepsin, with a little gastric lipase. Statement 5 is incorrect: pepsin needs a strongly acidic medium and is inactivated once the chyme is neutralised in the duodenum."
+  }
+ },
+ {
+  "id": "ST-62-009",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. ग्रासनली के आमाशय में खुलने वाले द्वार पर निचला ग्रासनली (कार्डियक) अवरोधिनी (Sphincter) होती है।\n2. आमाशय के अस्तर की सतही कोशिकाएँ कुछ-कुछ दिनों में झड़कर नई कोशिकाओं से प्रतिस्थापित होती रहती हैं।\n3. वमन (उल्टी) की प्रतिवर्ती क्रिया का समन्वय अनुमस्तिष्क (Cerebellum) में स्थित केंद्र करता है।\nउपर्युक्त कथनों में से कौन-सा/कौन-से सही है/हैं?",
+   "en": "Consider the following statements:\n1. The opening of the oesophagus into the stomach is guarded by the lower oesophageal (cardiac) sphincter.\n2. The surface cells of the stomach lining are shed and replaced every few days.\n3. The reflex of vomiting is coordinated by a centre located in the cerebellum.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: निचला ग्रासनली अथवा कार्डियक अवरोधिनी ग्रासनली के आमाशय में प्रवेश-द्वार की रक्षा करती है। कथन 2 सही है: आमाशय की सतही उपकला लगभग 3 से 6 दिनों में नवीकृत हो जाती है, जिससे अस्तर अम्ल के बीच बना रहता है। कथन 3 गलत है: वमन केंद्र मेडुला ऑब्लांगेटा में होता है, अनुमस्तिष्क में नहीं।",
+   "en": "Statement 1 is correct: the lower oesophageal or cardiac sphincter guards the entry of the oesophagus into the stomach. Statement 2 is correct: the surface epithelium of the stomach is renewed about every 3 to 6 days, which helps the lining to survive the acid. Statement 3 is incorrect: the vomiting centre lies in the medulla oblongata, not in the cerebellum."
+  }
+ },
+ {
+  "id": "ST-62-010",
+  "q": {
+   "hi": "जिस व्यक्ति का आमाशय शल्यक्रिया द्वारा पूरी तरह निकाल दिया गया हो, उसे जीवन भर नियमित रूप से विटामिन B12 के इंजेक्शन लेने पड़ते हैं। इसका मुख्य कारण है:",
+   "en": "A person whose stomach has been completely removed by surgery needs regular vitamin B12 injections for life. This is mainly because:"
+  },
+  "o": [
+   {
+    "hi": "विटामिन B12 सामान्यतः आमाशय की भित्ति से रुधिर में अवशोषित होता है",
+    "en": "vitamin B12 is normally absorbed into the blood through the stomach wall"
+   },
+   {
+    "hi": "विटामिन B12 सामान्यतः आमाशय की भित्ति द्वारा संश्लेषित होता है",
+    "en": "vitamin B12 is normally synthesised by the wall of the stomach"
+   },
+   {
+    "hi": "विटामिन B12 के अवशोषण के लिए आवश्यक इंट्रिन्सिक फैक्टर (Intrinsic factor) अब नहीं बनता",
+    "en": "the intrinsic factor needed for absorbing vitamin B12 is no longer produced"
+   },
+   {
+    "hi": "आमाशय का अम्ल न होने पर विटामिन B12 पित्त द्वारा नष्ट हो जाता है",
+    "en": "vitamin B12 is destroyed by bile when there is no stomach acid"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "आमाशय की भित्तीय कोशिकाएँ इंट्रिन्सिक फैक्टर नामक प्रोटीन स्रावित करती हैं, जो विटामिन B12 से जुड़कर क्षुद्रांत्र (Ileum) के अंतिम भाग में उसका अवशोषण संभव बनाता है। आमाशय न होने पर इंट्रिन्सिक फैक्टर नहीं बनता, इसलिए मुख से लिया गया विटामिन B12 ठीक से अवशोषित नहीं होता और उसे इंजेक्शन से देना पड़ता है। यह विटामिन आमाशय की भित्ति में न तो बनता है और न वहाँ से अवशोषित होता है।",
+   "en": "The parietal cells of the stomach secrete intrinsic factor, a protein that binds vitamin B12 and allows it to be absorbed in the last part of the ileum. Without a stomach there is no intrinsic factor, so vitamin B12 taken by mouth is poorly absorbed and must be injected. The vitamin is neither made nor absorbed by the stomach wall."
+  }
+ },
+ {
+  "id": "ST-62-011",
+  "q": {
+   "hi": "गैस्ट्रिन और कोलेसिस्टोकाइनिन (CCK) हार्मोनों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. गैस्ट्रिन आमाशय के पाइलोरिक भाग की G कोशिकाओं द्वारा स्रावित होता है और हाइड्रोक्लोरिक अम्ल के स्रावण को उद्दीपित करता है।\n2. आमाशय में प्रोटीन पाचन के उत्पादों की उपस्थिति तथा उसकी भित्ति का खिंचाव गैस्ट्रिन के स्रावण को उद्दीपित करते हैं।\n3. CCK पित्ताशय को शिथिल करता है, जिससे वह पित्त से भर जाता है।\n4. CCK अग्न्याशय को एंजाइम-समृद्ध रस स्रावित करने के लिए उद्दीपित करता है।\nउपर्युक्त कथनों में से कौन-सा/कौन-से सही है/हैं?",
+   "en": "Consider the following statements about the hormones gastrin and cholecystokinin (CCK):\n1. Gastrin is secreted by the G cells of the pyloric region of the stomach and stimulates the secretion of hydrochloric acid.\n2. The presence of protein-digestion products in the stomach and the stretching of its wall stimulate the release of gastrin.\n3. CCK makes the gall bladder relax so that it fills with bile.\n4. CCK stimulates the pancreas to secrete a juice rich in enzymes.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: पाइलोरिक भाग की G कोशिकाओं से निकला गैस्ट्रिन जठर ग्रंथियों को अम्ल स्रावित करने के लिए उद्दीपित करता है। कथन 2 सही है: आमाशय में पेप्टाइड और अमीनो अम्ल तथा भित्ति का फैलाव गैस्ट्रिन स्रावण के मुख्य उद्दीपक हैं। कथन 3 गलत है: CCK पित्ताशय को संकुचित करता है, जिससे पित्त ग्रहणी में पहुँचता है। कथन 4 सही है: CCK अग्न्याशय की एसिनर कोशिकाओं को एंजाइम-समृद्ध रस छोड़ने के लिए उद्दीपित करता है।",
+   "en": "Statement 1 is correct: gastrin from the G cells of the pyloric antrum stimulates the gastric glands to secrete acid. Statement 2 is correct: peptides and amino acids in the stomach and distension of its wall are the main stimuli for gastrin release. Statement 3 is incorrect: CCK makes the gall bladder contract and release bile into the duodenum. Statement 4 is correct: CCK stimulates the pancreatic acinar cells to release enzyme-rich juice."
+  }
+ },
+ {
+  "id": "ST-62-012",
+  "q": {
+   "hi": "आहार नाल के हार्मोनों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. सीक्रेटिन, जिसकी खोज बेलिस और स्टार्लिंग ने 1902 में की, पहचाना जाने वाला पहला हार्मोन था।\n2. गैस्ट्रिन, सीक्रेटिन और कोलेसिस्टोकाइनिन तीनों पेप्टाइड हार्मोन हैं।\n3. सीक्रेटिन अग्न्याशय द्वारा बनाया जाता है और ग्रहणी पर कार्य करता है।\nउपर्युक्त कथनों में से कितने सही हैं?",
+   "en": "Consider the following statements about the hormones of the gut:\n1. Secretin, discovered by Bayliss and Starling in 1902, was the first hormone to be identified.\n2. Gastrin, secretin and cholecystokinin are all peptide hormones.\n3. Secretin is produced by the pancreas and acts on the duodenum.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "कोई नहीं",
+    "en": "None"
+   },
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "सभी तीन",
+    "en": "All three"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 सही है: सीक्रेटिन की खोज बेलिस और स्टार्लिंग ने 1902 में की और यह हार्मोन के रूप में पहचाना गया पहला पदार्थ था। कथन 2 सही है: ये तीनों अमीनो अम्लों की शृंखलाएँ अर्थात् पेप्टाइड हार्मोन हैं। कथन 3 गलत है: स्थिति इसके विपरीत है - सीक्रेटिन ग्रहणी के अस्तर द्वारा बनाया जाता है और मुख्यतः अग्न्याशय पर कार्य करता है।",
+   "en": "Statement 1 is correct: secretin was discovered by Bayliss and Starling in 1902 and was the first substance recognised as a hormone. Statement 2 is correct: all three are chains of amino acids, that is, peptide hormones. Statement 3 is incorrect: it is the other way round - secretin is produced by the lining of the duodenum and acts mainly on the pancreas."
+  }
+ },
+ {
+  "id": "ST-62-013",
+  "q": {
+   "hi": "भूख और पाचन से संबंधित हार्मोनों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. घ्रेलिन (Ghrelin), जो मुख्यतः आमाशय द्वारा स्रावित होता है, भूख को उद्दीपित करता है।\n2. लेप्टिन (Leptin), जो वसा ऊतक द्वारा स्रावित होता है, मस्तिष्क को तृप्ति का संकेत देता है।\n3. गैस्ट्रिक इनहिबिटरी पेप्टाइड (GIP) जठर अम्ल के स्रावण को बढ़ाता है और आमाशय की गतियों को तेज़ करता है।\n4. GIP को ग्लूकोज़-आश्रित इंसुलिनोट्रॉपिक पेप्टाइड भी कहते हैं, क्योंकि यह भोजन के बाद इंसुलिन के स्रावण को बढ़ाता है।\n5. सोमैटोस्टैटिन गैस्ट्रिन तथा जठर अम्ल के स्रावण को उद्दीपित करता है।\nउपर्युक्त कथनों में से कौन-सा/कौन-से सही है/हैं?",
+   "en": "Consider the following statements about hormones related to appetite and digestion:\n1. Ghrelin, secreted mainly by the stomach, stimulates hunger.\n2. Leptin, secreted by adipose (fat) tissue, signals satiety to the brain.\n3. Gastric inhibitory peptide (GIP) increases the secretion of gastric acid and speeds up the movements of the stomach.\n4. GIP is also called glucose-dependent insulinotropic peptide because it promotes the release of insulin after a meal.\n5. Somatostatin stimulates the release of gastrin and of gastric acid.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3, 4 और 5",
+    "en": "3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 5",
+    "en": "1, 3 and 5 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: आमाशय से निकला घ्रेलिन भोजन से पहले बढ़ता है और भूख जगाता है। कथन 2 सही है: वसा कोशिकाओं से निकला लेप्टिन हाइपोथैलेमस पर कार्य करके भूख घटाता है। कथन 3 गलत है: GIP इन्हें बढ़ाता नहीं है; इसका मूल नाम जठर अम्ल के स्रावण और आमाशय की गतियों को घटाने की क्षमता के कारण पड़ा, यद्यपि मानव में यह प्रभाव दुर्बल है और इसका मुख्य कार्य इंसुलिन स्रावण पर है। कथन 4 सही है: GIP एक इन्क्रेटिन हार्मोन है, जो ग्लूकोज़ के अवशोषण पर इंसुलिन स्रावण बढ़ाता है। कथन 5 गलत है: सोमैटोस्टैटिन एक निरोधी हार्मोन है, जो गैस्ट्रिन और जठर अम्ल के स्रावण को दबाता है।",
+   "en": "Statement 1 is correct: ghrelin from the stomach rises before meals and stimulates appetite. Statement 2 is correct: leptin from fat cells acts on the hypothalamus to reduce appetite. Statement 3 is incorrect: GIP certainly does not increase them; it was originally named for its ability to inhibit gastric acid secretion and stomach movements, although in humans this effect is weak and its main action is on insulin release. Statement 4 is correct: GIP is an incretin hormone that enhances insulin release when glucose is absorbed. Statement 5 is incorrect: somatostatin is an inhibitory hormone that suppresses the release of gastrin and gastric acid."
+  }
+ },
+ {
+  "id": "ST-62-014",
+  "q": {
+   "hi": "पाचन के नियंत्रण के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. भोजन को देखने, सूँघने या उसके बारे में सोचने मात्र से तंत्रिका संकेतों द्वारा लार और जठर रस का स्रावण शुरू हो सकता है।\n2. परानुकंपी (Parasympathetic) उद्दीपन सामान्यतः आहार नाल के स्रावों और गतियों को बढ़ाता है, जबकि अनुकंपी (Sympathetic) उद्दीपन सामान्यतः उन्हें घटाता है।\n3. वसायुक्त भोजन के ग्रहणी में पहुँचने पर आमाशय के खाली होने की गति बढ़ जाती है।\n4. सीक्रेटिन जठर अम्ल के स्रावण को उद्दीपित करता है।\nउपर्युक्त कथनों में से कौन-सा/कौन-से सही नहीं है/हैं?",
+   "en": "Consider the following statements about the control of digestion:\n1. The sight, smell or even the thought of food can start the secretion of saliva and gastric juice through nerve signals.\n2. Parasympathetic stimulation generally increases the secretions and movements of the gut, whereas sympathetic stimulation generally decreases them.\n3. Fatty food reaching the duodenum speeds up the emptying of the stomach.\n4. Secretin stimulates the secretion of gastric acid.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: यह स्रावण की शीर्षीय (Cephalic) प्रावस्था है, जो मुख्यतः वेगस तंत्रिका द्वारा संपन्न होती है। कथन 2 सही है: परानुकंपी तंत्र 'विश्राम और पाचन' की क्रियाओं को बढ़ाता है, जबकि अनुकंपी तंत्र पाचन को धीमा करता है। कथन 3 गलत है: ग्रहणी में वसा आमाशय के खाली होने को धीमा करती है, इसीलिए वसायुक्त भोजन आमाशय में अधिक देर रुकता है। कथन 4 गलत है: सीक्रेटिन जठर अम्ल के स्रावण को घटाता है; उसे उद्दीपित करने वाला हार्मोन गैस्ट्रिन है।",
+   "en": "Statement 1 is correct: this is the cephalic phase of secretion, carried mainly by the vagus nerve. Statement 2 is correct: the parasympathetic system promotes 'rest and digest' activity, while the sympathetic system slows digestion. Statement 3 is incorrect: fat in the duodenum slows gastric emptying, which is why a fatty meal stays longer in the stomach. Statement 4 is incorrect: secretin inhibits gastric acid secretion; the hormone that stimulates it is gastrin."
+  }
+ },
+ {
+  "id": "ST-62-015",
+  "q": {
+   "hi": "ग्रहणी में आने वाले अम्लीय काइम को उदासीन करना आवश्यक है, तभी अग्न्याशयी एंजाइम कार्य कर पाते हैं। कौन-सा हार्मोन अग्न्याशय से जलीय, बाइकार्बोनेट-समृद्ध द्रव स्रावित कराकर मुख्यतः यह कार्य करता है?",
+   "en": "The acidic chyme entering the duodenum must be neutralised before the pancreatic enzymes can act. Which hormone chiefly brings this about by making the pancreas release a watery, bicarbonate-rich fluid?"
+  },
+  "o": [
+   {
+    "hi": "ग्लूकागॉन",
+    "en": "Glucagon"
+   },
+   {
+    "hi": "घ्रेलिन",
+    "en": "Ghrelin"
+   },
+   {
+    "hi": "गैस्ट्रिन",
+    "en": "Gastrin"
+   },
+   {
+    "hi": "सीक्रेटिन",
+    "en": "Secretin"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "ग्रहणी में अम्ल के पहुँचने पर सीक्रेटिन स्रावित होता है, जो अग्न्याशय की वाहिनी कोशिकाओं से बाइकार्बोनेट-समृद्ध जलीय द्रव निकलवाता है और यह द्रव काइम को उदासीन कर देता है। गैस्ट्रिन इसके विपरीत अम्ल स्रावण को बढ़ाता है, घ्रेलिन भूख जगाता है और ग्लूकागॉन रुधिर ग्लूकोज़ बढ़ाता है।",
+   "en": "Acid in the duodenum triggers the release of secretin, which makes the duct cells of the pancreas pour out a watery fluid rich in bicarbonate that neutralises the chyme. Gastrin does the opposite job of stimulating acid secretion, ghrelin stimulates hunger, and glucagon raises blood glucose."
+  }
+ },
+ {
+  "id": "ST-62-016",
+  "q": {
+   "hi": "यकृत के कार्यों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. यह एल्ब्यूमिन तथा प्रोथ्रॉम्बिन जैसे स्कंदन कारकों सहित अधिकांश प्लाज़्मा प्रोटीनों का संश्लेषण करता है।\n2. यह विटामिन A, D और B12 तथा लौह का भी संचय करता है।\n3. भ्रूण में यह लाल रुधिर कोशिकाओं के निर्माण का एक स्थल होता है।\n4. यह एल्कोहॉल और अनेक औषधियों को कम हानिकारक पदार्थों में बदलता है।\n5. इसमें पुनरुद्भवन की कोई क्षमता नहीं होती, इसलिए इसका हटाया गया कोई भी भाग कभी पुनः नहीं बनता।\nउपर्युक्त कथनों में से कौन-सा/कौन-से सही है/हैं?",
+   "en": "Consider the following statements about the functions of the liver:\n1. It synthesises most plasma proteins, including albumin and clotting factors such as prothrombin.\n2. It stores vitamins A, D and B12, and also iron.\n3. In the foetus, it is a site of formation of red blood cells.\n4. It converts alcohol and many drugs into less harmful substances.\n5. It has no capacity to regenerate, so any part that is removed is never replaced.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 5",
+    "en": "1, 2 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 4 और 5",
+    "en": "1, 4 and 5 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: एल्ब्यूमिन, प्रोथ्रॉम्बिन, फाइब्रिनोजन और अधिकांश अन्य प्लाज़्मा प्रोटीन यकृत में बनते हैं। कथन 2 सही है: यकृत विटामिन A, D और B12 का संचय करता है (A और B12 का यह प्रमुख भंडार है) और लौह को फेरिटिन के रूप में संचित करता है। कथन 3 सही है: अस्थि मज्जा के यह कार्य सँभालने से पहले भ्रूण का यकृत एक महत्वपूर्ण रुधिर-निर्माण अंग होता है। कथन 4 सही है: एल्कोहॉल, औषधियों और अन्य बाह्य रसायनों का निर्विषीकरण यकृत का एक प्रमुख कार्य है। कथन 5 गलत है: यकृत में पुनरुद्भवन की असाधारण क्षमता होती है, इसी कारण जीवित दाता से यकृत प्रत्यारोपण संभव है।",
+   "en": "Statement 1 is correct: albumin, prothrombin, fibrinogen and most other plasma proteins are made in the liver. Statement 2 is correct: the liver stores vitamins A, D and B12 (it is the chief store of A and B12) and stores iron as ferritin. Statement 3 is correct: the foetal liver is an important blood-forming organ before the bone marrow takes over. Statement 4 is correct: detoxification of alcohol, drugs and other foreign chemicals is a major liver function. Statement 5 is incorrect: the liver has a remarkable capacity to regenerate, which is what makes living-donor liver transplantation possible."
+  }
+ },
+ {
+  "id": "ST-62-017",
+  "q": {
+   "hi": "पित्त के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. पित्त लवण यकृत में कोलेस्टेरॉल से बनते हैं।\n2. पित्त वर्णक बिलिरुबिन जीर्ण लाल रुधिर कोशिकाओं के हीम के विघटन से बनता है।\n3. मल का भूरा रंग मुख्यतः स्टर्कोबिलिन (Stercobilin) के कारण होता है, जो पित्त वर्णकों से बनता है।\n4. प्रतिदिन स्रावित होने वाले अधिकांश पित्त लवण मल के साथ निकल जाते हैं और उन्हें नए सिरे से बनाना पड़ता है।\nउपर्युक्त कथनों में से कौन-सा/कौन-से सही नहीं है/हैं?",
+   "en": "Consider the following statements about bile:\n1. Bile salts are made in the liver from cholesterol.\n2. The bile pigment bilirubin is formed from the breakdown of the haem of worn-out red blood cells.\n3. The brown colour of faeces is due mainly to stercobilin, which is derived from bile pigments.\n4. Most of the bile salts secreted each day are lost in the faeces and have to be made afresh.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 4",
+    "en": "4 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: यकृत कोशिकाएँ कोलेस्टेरॉल से पित्त अम्ल और उनके लवण बनाती हैं। कथन 2 सही है: बिलिरुबिन हीमोग्लोबिन के हीम भाग का विघटन उत्पाद है। कथन 3 सही है: आंत के जीवाणु बिलिरुबिन को ऐसे उत्पादों में बदलते हैं जो अंततः मल में भूरा स्टर्कोबिलिन बनाते हैं। कथन 4 गलत है: लगभग 95% पित्त लवण क्षुद्रांत्र (Ileum) में पुनः अवशोषित होकर निवाहिका शिरा द्वारा यकृत में लौट आते हैं (आंत्र-यकृत परिसंचरण); केवल थोड़ा-सा भाग ही नष्ट होता है।",
+   "en": "Statement 1 is correct: liver cells make bile acids and their salts from cholesterol. Statement 2 is correct: bilirubin is a breakdown product of the haem part of haemoglobin. Statement 3 is correct: gut bacteria convert bilirubin into products that end up as brown stercobilin in the faeces. Statement 4 is incorrect: about 95% of the bile salts are reabsorbed in the ileum and returned to the liver through the portal vein (enterohepatic circulation); only a small part is lost."
+  }
+ },
+ {
+  "id": "ST-62-018",
+  "q": {
+   "hi": "पित्ताशय के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. पित्ताशय को शल्यक्रिया द्वारा निकाल देने के बाद व्यक्ति वसा का बिल्कुल भी पाचन नहीं कर सकता।\n2. पित्ताशय अपने भीतर संचित पित्त से जल अवशोषित करके उसे सांद्र बनाता है।\n3. पित्ताशय से निकलने वाली सिस्टिक वाहिनी (Cystic duct) सामान्य यकृत वाहिनी से मिलकर सामान्य पित्त वाहिनी (Common bile duct) बनाती है।\nउपर्युक्त कथनों में से कौन-सा/कौन-से सही है/हैं?",
+   "en": "Consider the following statements about the gall bladder:\n1. A person cannot digest any fat after the gall bladder has been surgically removed.\n2. The gall bladder concentrates the bile it stores by absorbing water from it.\n3. The cystic duct from the gall bladder joins the common hepatic duct to form the common bile duct.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 गलत है: पित्ताशय निकाल देने के बाद भी पित्त यकृत से सीधे ग्रहणी में पहुँचता रहता है, इसलिए वसा का पाचन जारी रहता है। कथन 2 सही है: पित्ताशय जल और लवण अवशोषित करके संचित पित्त को कई गुना सांद्र कर देता है। कथन 3 सही है: सिस्टिक वाहिनी और सामान्य यकृत वाहिनी मिलकर सामान्य पित्त वाहिनी बनाती हैं।",
+   "en": "Statement 1 is incorrect: after removal of the gall bladder, bile still flows directly from the liver into the duodenum, so fat digestion continues. Statement 2 is correct: the gall bladder absorbs water and salts and so concentrates the stored bile several times. Statement 3 is correct: the cystic duct and the common hepatic duct unite to form the common bile duct."
+  }
+ },
+ {
+  "id": "ST-62-019",
+  "q": {
+   "hi": "यकृत की संरचना और रुधिर आपूर्ति के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. यकृत की संरचनात्मक एवं क्रियात्मक इकाइयाँ यकृत पालिकाएँ (Hepatic lobules) हैं, जो हेपैटोसाइट नामक यकृत कोशिकाओं से बनी होती हैं।\n2. कुफ़र कोशिकाएँ (Kupffer cells) यकृत के रुधिर शिरानालों (Sinusoids) में उपस्थित भक्षकाणु कोशिकाएँ हैं।\n3. यकृत में रुधिर लाने वाली दो वाहिकाओं में से यकृत धमनी अधिक भाग लाती है।\n4. रुधिर यकृत से यकृत शिराओं द्वारा बाहर निकलता है, जो निम्न महाशिरा (Inferior vena cava) में खुलती हैं।\nउपर्युक्त कथनों में से कौन-सा/कौन-से सही है/हैं?",
+   "en": "Consider the following statements about the structure and blood supply of the liver:\n1. The structural and functional units of the liver are the hepatic lobules, which are made up of liver cells called hepatocytes.\n2. Kupffer cells are phagocytic cells present in the blood sinusoids of the liver.\n3. Of the two vessels that bring blood to the liver, the hepatic artery brings the larger share.\n4. Blood leaves the liver through the hepatic veins, which open into the inferior vena cava.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 सही है: हेपैटोसाइट की रज्जुओं से बनी यकृत पालिकाएँ यकृत की इकाइयाँ हैं। कथन 2 सही है: कुफ़र कोशिकाएँ यकृत शिरानालों की महाभक्षकाणु कोशिकाएँ हैं, जो जीवाणुओं और जीर्ण रुधिर कोशिकाओं का भक्षण करती हैं। कथन 3 गलत है: यकृत में पहुँचने वाले रुधिर का लगभग तीन-चौथाई भाग यकृत निवाहिका शिरा से और केवल लगभग एक-चौथाई भाग यकृत धमनी से आता है। कथन 4 सही है: यकृत शिराएँ यकृत के रुधिर को निम्न महाशिरा में पहुँचाती हैं।",
+   "en": "Statement 1 is correct: hepatic lobules made of cords of hepatocytes are the units of the liver. Statement 2 is correct: Kupffer cells are the macrophages of the liver sinusoids and engulf bacteria and worn-out blood cells. Statement 3 is incorrect: about three-quarters of the blood reaching the liver comes through the hepatic portal vein and only about one-quarter through the hepatic artery. Statement 4 is correct: the hepatic veins drain the liver into the inferior vena cava."
+  }
+ },
+ {
+  "id": "ST-62-020",
+  "q": {
+   "hi": "एक रोगी की आँखें पीली हैं, मूत्र गहरे रंग का है और मल फीका, मिट्टी के रंग का है। यह स्थिति सर्वाधिक किस ओर संकेत करती है?",
+   "en": "A patient has yellow eyes, dark urine and pale, clay-coloured stools. This combination most strongly suggests:"
+  },
+  "o": [
+   {
+    "hi": "आहार में लौह की कमी",
+    "en": "deficiency of iron in the diet"
+   },
+   {
+    "hi": "गाजर जैसे कैरोटीन-समृद्ध खाद्य पदार्थों का अत्यधिक सेवन",
+    "en": "eating too many carotene-rich foods such as carrots"
+   },
+   {
+    "hi": "पित्त वाहिनी में अवरोध, जैसे पित्त पथरी के कारण",
+    "en": "blockage of the bile duct, for example by a gallstone"
+   },
+   {
+    "hi": "लैक्टेज एंजाइम की कमी",
+    "en": "deficiency of the enzyme lactase"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "पित्त वाहिनी अवरुद्ध होने पर पित्त वर्णक आंत तक नहीं पहुँच पाते, इसलिए मल का भूरा रंग समाप्त हो जाता है और वह फीका पड़ जाता है। बिलिरुबिन रुधिर में एकत्र होकर आँखों को पीला कर देता है और मूत्र में निकलकर उसे गहरा बना देता है। इसे अवरोधी पीलिया (Obstructive jaundice) कहते हैं।",
+   "en": "When the bile duct is blocked, bile pigments cannot reach the intestine, so the faeces lose their brown colour and become pale. The bilirubin instead accumulates in the blood, turning the eyes yellow, and is passed in the urine, making it dark. This is called obstructive jaundice."
+  }
+ },
+ {
+  "id": "ST-62-021",
+  "q": {
+   "hi": "अग्न्याशय के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. इसका बहिःस्रावी भाग एसिनाई (Acini) से बना होता है, जिनकी कोशिकाएँ अग्न्याशयी रस के एंजाइम स्रावित करती हैं।\n2. लैंगरहैंस की द्वीपिकाएँ अग्न्याशय के ऊतक का अधिकांश भाग बनाती हैं।\n3. द्वीपिकाओं में अल्फा कोशिकाएँ ग्लूकागॉन और बीटा कोशिकाएँ इंसुलिन स्रावित करती हैं।\n4. द्वीपिकाओं की डेल्टा कोशिकाएँ सोमैटोस्टैटिन स्रावित करती हैं।\nउपर्युक्त कथनों में से कौन-सा/कौन-से सही है/हैं?",
+   "en": "Consider the following statements about the pancreas:\n1. Its exocrine part consists of acini, whose cells secrete the enzymes of pancreatic juice.\n2. The islets of Langerhans make up the bulk of the pancreatic tissue.\n3. In the islets, alpha cells secrete glucagon and beta cells secrete insulin.\n4. The delta cells of the islets secrete somatostatin.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: एसिनर कोशिकाएँ बहिःस्रावी भाग बनाती हैं और पाचक एंजाइम स्रावित करती हैं। कथन 2 गलत है: द्वीपिकाएँ अग्न्याशय का केवल लगभग 1-2% भाग होती हैं; ग्रंथि का अधिकांश भाग बहिःस्रावी ऊतक है। कथन 3 सही है: अल्फा कोशिकाएँ ग्लूकागॉन और बीटा कोशिकाएँ इंसुलिन बनाती हैं। कथन 4 सही है: डेल्टा कोशिकाएँ सोमैटोस्टैटिन बनाती हैं, जो इंसुलिन और ग्लूकागॉन दोनों के स्रावण को नियंत्रित रखता है।",
+   "en": "Statement 1 is correct: the acinar cells form the exocrine part and secrete the digestive enzymes. Statement 2 is incorrect: the islets form only about 1-2% of the pancreas; the great bulk of the gland is exocrine tissue. Statement 3 is correct: alpha cells produce glucagon and beta cells produce insulin. Statement 4 is correct: delta cells produce somatostatin, which restrains the release of both insulin and glucagon."
+  }
+ },
+ {
+  "id": "ST-62-022",
+  "q": {
+   "hi": "अग्न्याशयी रस के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. ट्रिप्सिनोजन को आंत के अस्तर का एंजाइम एंटेरोकाइनेज (एंटेरोपेप्टिडेज) सक्रिय ट्रिप्सिन में बदलता है।\n2. काइमोट्रिप्सिनोजन को ट्रिप्सिन सक्रिय काइमोट्रिप्सिन में बदलता है।\n3. अग्न्याशय के प्रोटीन-पाचक एंजाइम निष्क्रिय रूप में स्रावित होते हैं, जिससे ग्रंथि स्वयं के पाचन से बची रहती है।\n4. अग्न्याशयी रस में न्यूक्लिएज होते हैं, जो न्यूक्लिक अम्लों का पाचन करते हैं।\n5. अग्न्याशयी एमाइलेज प्रोटीनों को पेप्टाइडों में पचाता है।\nउपर्युक्त कथनों में से कितने सही हैं?",
+   "en": "Consider the following statements about pancreatic juice:\n1. Trypsinogen is activated to trypsin by enterokinase (enteropeptidase), an enzyme of the intestinal lining.\n2. Chymotrypsinogen is activated to chymotrypsin by trypsin.\n3. The protein-digesting enzymes of the pancreas are secreted in an inactive form, which protects the gland from digesting itself.\n4. Pancreatic juice contains nucleases, which digest nucleic acids.\n5. Pancreatic amylase digests proteins into peptides.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "केवल चार",
+    "en": "Only four"
+   },
+   {
+    "hi": "सभी पाँच",
+    "en": "All five"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 सही है: आंत के म्यूकोसा का एंटेरोकाइनेज ट्रिप्सिनोजन को ट्रिप्सिन में बदलता है। कथन 2 सही है: ट्रिप्सिन आगे काइमोट्रिप्सिनोजन और अन्य निष्क्रिय अग्न्याशयी एंजाइमों को सक्रिय करता है। कथन 3 सही है: निष्क्रिय ज़ाइमोजन के रूप में स्रावण अग्न्याशय को स्व-पाचन से बचाता है। कथन 4 सही है: अग्न्याशयी न्यूक्लिएज न्यूक्लिक अम्लों को न्यूक्लियोटाइडों में तोड़ते हैं। कथन 5 गलत है: अग्न्याशयी एमाइलेज स्टार्च का पाचन करता है, प्रोटीनों का नहीं।",
+   "en": "Statement 1 is correct: enterokinase of the intestinal mucosa converts trypsinogen into trypsin. Statement 2 is correct: trypsin in turn activates chymotrypsinogen and the other inactive pancreatic enzymes. Statement 3 is correct: secretion as inactive zymogens prevents self-digestion of the pancreas. Statement 4 is correct: pancreatic nucleases break nucleic acids down into nucleotides. Statement 5 is incorrect: pancreatic amylase digests starch, not proteins."
+  }
+ },
+ {
+  "id": "ST-62-023",
+  "q": {
+   "hi": "अग्न्याशय की स्थिति और वाहिनियों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. पित्त वाहिनी और अग्न्याशयी वाहिनी के ग्रहणी में खुलने वाले द्वार पर पाइलोरिक अवरोधिनी (Pyloric sphincter) होती है।\n2. अग्न्याशय आमाशय के पीछे स्थित होता है और इसका शीर्ष भाग ग्रहणी के C-आकार के घुमाव में रहता है।\n3. मुख्य अग्न्याशयी वाहिनी सामान्यतः ग्रहणी में खुलने से पहले सामान्य पित्त वाहिनी से मिल जाती है।\nउपर्युक्त कथनों में से कौन-सा/कौन-से सही नहीं है/हैं?",
+   "en": "Consider the following statements about the position and ducts of the pancreas:\n1. The opening of the bile and pancreatic ducts into the duodenum is guarded by the pyloric sphincter.\n2. The pancreas lies behind the stomach, with its head in the C-shaped curve of the duodenum.\n3. The main pancreatic duct usually joins the common bile duct before opening into the duodenum.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 गलत है: इस द्वार पर ओडी की अवरोधिनी (Sphincter of Oddi) होती है; पाइलोरिक अवरोधिनी आमाशय और ग्रहणी के बीच होती है। कथन 2 सही है: अग्न्याशय आमाशय के पीछे होता है और इसका शीर्ष ग्रहणी के C-आकार के घुमाव में स्थित रहता है। कथन 3 सही है: दोनों वाहिनियाँ सामान्यतः मिलकर एक संयुक्त यकृत-अग्न्याशयी वाहिनी बनाती हैं, जो ग्रहणी में खुलती है।",
+   "en": "Statement 1 is incorrect: this opening is guarded by the sphincter of Oddi; the pyloric sphincter lies between the stomach and the duodenum. Statement 2 is correct: the pancreas lies behind the stomach with its head fitted into the C-shaped loop of the duodenum. Statement 3 is correct: the two ducts normally unite to form a common hepato-pancreatic duct that opens into the duodenum."
+  }
+ },
+ {
+  "id": "ST-62-024",
+  "q": {
+   "hi": "इंसुलिन को निगलने वाली साधारण गोली के रूप में न देकर इंजेक्शन द्वारा दिया जाता है, इसका मुख्य कारण है:",
+   "en": "Insulin is given by injection and not as an ordinary tablet to be swallowed mainly because:"
+  },
+  "o": [
+   {
+    "hi": "यह एक स्टेरॉयड है, जो केवल त्वचा से अवशोषित हो सकता है",
+    "en": "it is a steroid that can be absorbed only through the skin"
+   },
+   {
+    "hi": "यह मुख में लार के एमाइलेज द्वारा नष्ट हो जाता है",
+    "en": "it is destroyed by salivary amylase in the mouth"
+   },
+   {
+    "hi": "यह जल में अविलेय है और इसकी गोली नहीं बनाई जा सकती",
+    "en": "it is insoluble in water and cannot be made into tablets"
+   },
+   {
+    "hi": "यह एक प्रोटीन हार्मोन है और आहार नाल के प्रोटीन-पाचक एंजाइम इसे तोड़ देंगे",
+    "en": "it is a protein hormone and would be broken down by the protein-digesting enzymes of the gut"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "इंसुलिन एक प्रोटीन (पेप्टाइड) हार्मोन है। निगलने पर पेप्सिन और अग्न्याशयी प्रोटिएज इसे आहार के किसी भी प्रोटीन की तरह पचा देंगे और यह अखंड रूप में रुधिर तक नहीं पहुँचेगा, इसलिए इसे इंजेक्शन से दिया जाता है। यह स्टेरॉयड नहीं है और एमाइलेज केवल स्टार्च पर कार्य करता है।",
+   "en": "Insulin is a protein (peptide) hormone. If swallowed, it would be digested by pepsin and the pancreatic proteases like any dietary protein and would not reach the blood intact, so it is injected. It is not a steroid, and amylase acts only on starch."
+  }
+ },
+ {
+  "id": "ST-62-025",
+  "q": {
+   "hi": "तीव्र अग्न्याशयशोथ (Acute pancreatitis) में रुधिर में एंजाइमों के किस युग्म का स्तर सामान्यतः बढ़ा हुआ मिलता है और निदान के लिए मापा जाता है?",
+   "en": "In acute pancreatitis, the blood levels of which pair of enzymes are typically raised and measured for diagnosis?"
+  },
+  "o": [
+   {
+    "hi": "टायलिन और लाइसोज़ाइम",
+    "en": "Ptyalin and lysozyme"
+   },
+   {
+    "hi": "लैक्टेज और सुक्रेज",
+    "en": "Lactase and sucrase"
+   },
+   {
+    "hi": "एमाइलेज और लाइपेज",
+    "en": "Amylase and lipase"
+   },
+   {
+    "hi": "पेप्सिन और रेनिन (Rennin)",
+    "en": "Pepsin and rennin"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "तीव्र अग्न्याशयशोथ में सूजे हुए अग्न्याशय के एंजाइम रुधिर में रिसने लगते हैं, इसलिए सीरम में अग्न्याशयी एमाइलेज और लाइपेज का स्तर तेज़ी से बढ़ जाता है और इन्हीं से निदान की पुष्टि की जाती है। पेप्सिन और रेनिन (Rennin) जठर रस के एंजाइम हैं (रेनिन मुख्यतः दूध पीते स्तनधारी शावकों में), लैक्टेज और सुक्रेज आंत के अस्तर के एंजाइम हैं तथा टायलिन और लाइसोज़ाइम लार में पाए जाते हैं।",
+   "en": "In acute pancreatitis the inflamed pancreas leaks its enzymes into the blood, so the serum levels of pancreatic amylase and lipase rise sharply and are used to confirm the diagnosis. Pepsin and rennin are enzymes of gastric juice (rennin chiefly in young suckling mammals), lactase and sucrase belong to the intestinal lining, and ptyalin and lysozyme are found in saliva."
+  }
+ },
+ {
+  "id": "ST-62-026",
+  "q": {
+   "hi": "छोटी आंत में शर्कराओं और प्रोटीनों के अवशोषण के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. फ्रक्टोज़ का अवशोषण सुसाध्य विसरण (Facilitated diffusion) द्वारा होता है, अर्थात् वाहक प्रोटीन की सहायता से, परंतु ऊर्जा के प्रत्यक्ष व्यय के बिना।\n2. अमीनो अम्लों का अवशोषण मुख्यतः सक्रिय परिवहन द्वारा होता है।\n3. अवशोषित शर्कराएँ और अमीनो अम्ल आक्षीर वाहिनियों (Lacteals) में प्रवेश करते हैं और इस प्रकार यकृत से होकर नहीं गुज़रते।\n4. स्वस्थ वयस्क में आहार के प्रोटीन अधिकांशतः अखंड, बिना पचे प्रोटीन अणुओं के रूप में अवशोषित होते हैं।\nउपर्युक्त कथनों में से कौन-सा/कौन-से सही है/हैं?",
+   "en": "Consider the following statements about the absorption of sugars and proteins in the small intestine:\n1. Fructose is absorbed by facilitated diffusion, that is, with the help of a carrier protein but without the direct use of energy.\n2. Amino acids are absorbed mainly by active transport.\n3. Absorbed sugars and amino acids enter the lacteals and so bypass the liver.\n4. In a healthy adult, dietary proteins are absorbed mostly as intact, undigested protein molecules.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: फ्रक्टोज़ वाहक-प्रोटीन की सहायता से सुसाध्य विसरण द्वारा आंत की कोशिकाओं में प्रवेश करता है। कथन 2 सही है: अधिकांश अमीनो अम्ल ऊर्जा-आश्रित (सक्रिय) परिवहन द्वारा ग्रहण किए जाते हैं। कथन 3 गलत है: शर्कराएँ और अमीनो अम्ल अंकुरों की रुधिर केशिकाओं में प्रवेश करते हैं और निवाहिका शिरा द्वारा पहले यकृत में पहुँचते हैं। कथन 4 गलत है: प्रोटीन पाचन के बाद अमीनो अम्लों और बहुत छोटे पेप्टाइडों के रूप में अवशोषित होते हैं।",
+   "en": "Statement 1 is correct: fructose enters the intestinal cells by carrier-mediated facilitated diffusion. Statement 2 is correct: most amino acids are taken up by energy-dependent (active) transport. Statement 3 is incorrect: sugars and amino acids enter the blood capillaries of the villi and are carried by the portal vein to the liver first. Statement 4 is incorrect: proteins are absorbed after digestion, as amino acids and very small peptides."
+  }
+ },
+ {
+  "id": "ST-62-027",
+  "q": {
+   "hi": "वसा के अवशोषण के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. वसा में घुलनशील विटामिन A, D, E और K का अवशोषण आहार की वसा से बिल्कुल स्वतंत्र रूप से होता है और इसके लिए पित्त की आवश्यकता नहीं होती।\n2. पित्त लवण वसा अम्लों और मोनोग्लिसराइडों के साथ मिलकर मिसेल (Micelles) नामक अति सूक्ष्म बूँदें बनाते हैं, जो इन्हें आंत की कोशिकाओं की सतह तक पहुँचाती हैं।\n3. आंत की कोशिकाओं के भीतर अवशोषित वसा अम्लों और मोनोग्लिसराइडों से पुनः ट्राइग्लिसराइड बना लिए जाते हैं।\n4. इन ट्राइग्लिसराइडों पर प्रोटीन का आवरण चढ़कर काइलोमाइक्रॉन (Chylomicrons) बनते हैं।\n5. काइलोमाइक्रॉन लसीका और वक्ष वाहिनी (Thoracic duct) के मार्ग से रुधिर में पहुँचते हैं और पहले यकृत से होकर नहीं गुज़रते।\nउपर्युक्त कथनों में से कौन-सा/कौन-से सही है/हैं?",
+   "en": "Consider the following statements about the absorption of fats:\n1. The fat-soluble vitamins A, D, E and K are absorbed quite independently of dietary fat and do not need bile.\n2. Bile salts combine with fatty acids and monoglycerides to form tiny droplets called micelles, which carry them to the surface of the intestinal cells.\n3. Inside the intestinal cells, the absorbed fatty acids and monoglycerides are rebuilt into triglycerides.\n4. These triglycerides are coated with protein to form chylomicrons.\n5. Chylomicrons reach the bloodstream by way of the lymph and the thoracic duct, without first passing through the liver.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 3, 4 और 5",
+    "en": "2, 3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 5",
+    "en": "1, 2 and 5 only"
+   },
+   {
+    "hi": "1, 2, 3, 4 और 5",
+    "en": "1, 2, 3, 4 and 5"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 गलत है: वसा में घुलनशील विटामिन वसा के साथ ही अवशोषित होते हैं और इन्हें पित्त लवणों की आवश्यकता होती है; पित्त की कमी में इनका अवशोषण घट जाता है। कथन 2 सही है: पित्त लवणों से बने मिसेल वसा पाचन के उत्पादों को अवशोषी कोशिकाओं तक पहुँचाते हैं। कथन 3 सही है: अवशोषी कोशिकाओं के भीतर ट्राइग्लिसराइड पुनः बन जाते हैं। कथन 4 सही है: पुनः बनी वसा प्रोटीन के साथ काइलोमाइक्रॉन नामक लाइपोप्रोटीन कणों में बँध जाती है। कथन 5 सही है: काइलोमाइक्रॉन लसीका में चलते हैं और वक्ष वाहिनी उन्हें गर्दन के निकट एक शिरा में पहुँचा देती है, अतः वे यकृत के निवाहिका मार्ग से नहीं जाते।",
+   "en": "Statement 1 is incorrect: fat-soluble vitamins are absorbed along with fats and need bile salts, so their absorption falls when bile is lacking. Statement 2 is correct: micelles formed with bile salts ferry the products of fat digestion to the absorptive cells. Statement 3 is correct: triglycerides are re-formed inside the absorptive cells. Statement 4 is correct: the re-formed fat is packaged with protein into lipoprotein particles called chylomicrons. Statement 5 is correct: chylomicrons travel in the lymph and are emptied by the thoracic duct into a vein near the neck, so they bypass the portal route to the liver."
+  }
+ },
+ {
+  "id": "ST-62-028",
+  "q": {
+   "hi": "सूक्ष्म पोषक तत्वों के अवशोषण के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. विटामिन B12 का अवशोषण मुख्यतः आमाशय में होता है।\n2. लौह का अवशोषण मुख्यतः ग्रहणी और अग्रक्षुद्रांत्र (Jejunum) के ऊपरी भाग में होता है।\n3. भोजन के साथ लिया गया विटामिन C वनस्पति खाद्य पदार्थों के लौह का अवशोषण बढ़ाता है।\nउपर्युक्त कथनों में से कौन-सा/कौन-से सही है/हैं?",
+   "en": "Consider the following statements about the absorption of micronutrients:\n1. Vitamin B12 is absorbed mainly in the stomach.\n2. Iron is absorbed mainly in the duodenum and the upper part of the jejunum.\n3. Vitamin C taken with a meal increases the absorption of iron from plant foods.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 गलत है: विटामिन B12 इंट्रिन्सिक फैक्टर से जुड़कर क्षुद्रांत्र (Ileum) के अंतिम भाग में अवशोषित होता है। कथन 2 सही है: ग्रहणी और अग्रक्षुद्रांत्र का ऊपरी भाग लौह अवशोषण के मुख्य स्थल हैं। कथन 3 सही है: विटामिन C वनस्पति (नॉन-हीम) लौह को फेरस रूप में बदलता और बनाए रखता है, जो अधिक सरलता से अवशोषित होता है।",
+   "en": "Statement 1 is incorrect: vitamin B12 is absorbed in the terminal part of the ileum, bound to intrinsic factor. Statement 2 is correct: the duodenum and upper jejunum are the chief sites of iron absorption. Statement 3 is correct: vitamin C reduces plant (non-haem) iron to, and keeps it in, the ferrous form, which is absorbed more easily."
+  }
+ },
+ {
+  "id": "ST-62-029",
+  "q": {
+   "hi": "आहार नाल में अवशोषण के स्थलों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. एल्कोहॉल का अवशोषण आमाशय की भित्ति से हो सकता है।\n2. कुछ औषधियाँ मुख के अस्तर से अवशोषित हो जाती हैं, इसीलिए कुछ गोलियाँ जीभ के नीचे रखी जाती हैं।\n3. प्रतिदिन आहार नाल में आने वाले कुल जल का सबसे बड़ा भाग बड़ी आंत में अवशोषित होता है।\n4. बड़ी आंत जल, सोडियम जैसे लवणों तथा अपने जीवाणुओं द्वारा बनाए गए कुछ विटामिनों का अवशोषण करती है।\nउपर्युक्त कथनों में से कौन-सा/कौन-से सही नहीं है/हैं?",
+   "en": "Consider the following statements about the sites of absorption in the alimentary canal:\n1. Alcohol can be absorbed across the wall of the stomach.\n2. Certain medicines are absorbed through the lining of the mouth, which is why some tablets are placed under the tongue.\n3. Of all the water that enters the gut each day, the largest part is absorbed in the large intestine.\n4. The large intestine absorbs water, salts such as sodium, and some vitamins made by its bacteria.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   },
+   {
+    "hi": "केवल 4",
+    "en": "4 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: कुछ एल्कोहॉल सीधे आमाशय से और शेष छोटी आंत से अवशोषित होता है। कथन 2 सही है: जीभ के नीचे का पतला, रुधिर वाहिकाओं से समृद्ध अस्तर कुछ औषधियों को सीधे रुधिर में पहुँचने देता है। कथन 3 गलत है: जल का सबसे बड़ा भाग (लगभग 80-90%) छोटी आंत में अवशोषित होता है; बड़ी आंत शेष बचे अपेक्षाकृत कम जल का अधिकांश भाग अवशोषित करती है। कथन 4 सही है: बृहदांत्र जल, विद्युत-अपघट्यों और जीवाणुओं द्वारा निर्मित कुछ विटामिनों का अवशोषण करता है।",
+   "en": "Statement 1 is correct: some alcohol is absorbed directly from the stomach, the rest from the small intestine. Statement 2 is correct: the thin, richly supplied lining under the tongue lets certain drugs pass straight into the blood. Statement 3 is incorrect: the small intestine absorbs by far the largest part (roughly 80-90%) of the water; the large intestine absorbs most of the smaller amount that remains. Statement 4 is correct: the colon absorbs water, electrolytes and some bacterial vitamins."
+  }
+ },
+ {
+  "id": "ST-62-030",
+  "q": {
+   "hi": "किसी दुर्बल या थके हुए व्यक्ति को तुरंत ऊर्जा के लिए प्रायः गन्ने की शक्कर या मंडयुक्त भोजन के स्थान पर ग्लूकोज़ दिया जाता है। इसका मुख्य कारण यह है कि ग्लूकोज़:",
+   "en": "A weak or exhausted person is often given glucose for quick energy, in preference to cane sugar or starchy food. The main reason is that glucose:"
+  },
+  "o": [
+   {
+    "hi": "आमाशय में लंबे समय तक रुका रहता है और धीरे-धीरे ऊर्जा देता है",
+    "en": "stays in the stomach for a long time and releases energy slowly"
+   },
+   {
+    "hi": "को पाचन की आवश्यकता नहीं होती और यह आंत से सीधे रक्त में अवशोषित हो जाता है",
+    "en": "needs no digestion and is absorbed directly into the blood from the intestine"
+   },
+   {
+    "hi": "पेशियों के लिए तुरंत प्रोटीन में बदल जाता है",
+    "en": "is converted at once into protein for the muscles"
+   },
+   {
+    "hi": "शरीर को ऊर्जा देने वाला एकमात्र पोषक तत्व है",
+    "en": "is the only nutrient that can supply energy to the body"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "ग्लूकोज़ एक सरल शर्करा (मोनोसैकेराइड) है, इसलिए इसे पाचक एंज़ाइमों द्वारा तोड़ने की आवश्यकता नहीं होती; यह छोटी आंत से ज्यों-का-त्यों रक्त में अवशोषित हो जाता है और कोशिकाएँ लगभग तुरंत इससे ऊर्जा प्राप्त कर सकती हैं। गन्ने की शक्कर (सुक्रोज़) को अवशोषण से पहले ग्लूकोज़ और फ्रक्टोज़ में, तथा मंड को ग्लूकोज़ में तोड़ना पड़ता है। वसा और प्रोटीन भी ऊर्जा देते हैं, और ग्लूकोज़ प्रोटीन में नहीं बदलता।",
+   "en": "Glucose is a simple sugar (a monosaccharide), so it does not have to be broken down by digestive enzymes; it is absorbed as such from the small intestine into the blood and can be used by the cells for energy almost at once. Cane sugar (sucrose) must first be split into glucose and fructose, and starch into glucose, before it can be absorbed. Fats and proteins also supply energy, and glucose is not turned into protein."
+  }
+ },
+ {
+  "id": "ST-62-031",
+  "q": {
+   "hi": "कार्बोहाइड्रेट उपापचय में प्रयुक्त शब्दों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. ग्लाइकोजेनेसिस (Glycogenesis) ग्लूकोज़ से ग्लाइकोजन बनने की क्रिया है।\n2. ग्लाइकोजेनोलाइसिस (Glycogenolysis) ग्लाइकोजन के ग्लूकोज़ में टूटने की क्रिया है।\n3. ग्लूकोनियोजेनेसिस (Gluconeogenesis) अमीनो अम्ल, लैक्टेट और ग्लिसरॉल जैसे गैर-कार्बोहाइड्रेट स्रोतों से ग्लूकोज़ बनने की क्रिया है।\n4. ग्लाइकोलाइसिस (Glycolysis) पेशियों में ग्लाइकोजन के संश्लेषण की क्रिया है।\nउपर्युक्त कथनों में से कौन-सा/कौन-से सही है/हैं?",
+   "en": "Consider the following statements about terms used in carbohydrate metabolism:\n1. Glycogenesis is the formation of glycogen from glucose.\n2. Glycogenolysis is the breakdown of glycogen into glucose.\n3. Gluconeogenesis is the formation of glucose from non-carbohydrate sources such as amino acids, lactate and glycerol.\n4. Glycolysis is the synthesis of glycogen in the muscles.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: ग्लाइकोजेनेसिस का अर्थ है ग्लूकोज़ से ग्लाइकोजन का संश्लेषण। कथन 2 सही है: ग्लाइकोजेनोलाइसिस का अर्थ है ग्लाइकोजन का टूटकर ग्लूकोज़ देना। कथन 3 सही है: ग्लूकोनियोजेनेसिस का अर्थ है गैर-कार्बोहाइड्रेट पदार्थों से नया ग्लूकोज़ बनाना, जो मुख्यतः यकृत में होता है। कथन 4 गलत है: ग्लाइकोलाइसिस ग्लूकोज़ के पाइरुवेट में टूटने और ऊर्जा मुक्त होने की क्रिया है, ग्लाइकोजन का संश्लेषण नहीं।",
+   "en": "Statement 1 is correct: glycogenesis means the synthesis of glycogen from glucose. Statement 2 is correct: glycogenolysis means the splitting of glycogen to release glucose. Statement 3 is correct: gluconeogenesis means making new glucose from non-carbohydrate substances, mainly in the liver. Statement 4 is incorrect: glycolysis is the breakdown of glucose to pyruvate with release of energy, not the synthesis of glycogen."
+  }
+ },
+ {
+  "id": "ST-62-032",
+  "q": {
+   "hi": "आधारी उपापचय दर (BMR) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. यह ऊर्जा व्यय की वह न्यूनतम दर है, जो जागते हुए किंतु पूर्ण विश्राम की अवस्था में शरीर को जीवित रखने के लिए आवश्यक होती है।\n2. इसे तब मापा जाता है जब व्यक्ति लगभग 12 घंटे से उपवास पर हो और सुखद ताप पर विश्राम की अवस्था में लेटा हो।\n3. थायरॉइड हार्मोन BMR को बढ़ाते हैं।\n4. शरीर के प्रति किलोग्राम भार के अनुसार छोटे बच्चे की BMR वृद्ध वयस्क की BMR से कम होती है।\n5. समान शरीर भार पर अधिक पेशी वाले व्यक्ति की BMR अधिक वसा वाले व्यक्ति की BMR से कम होती है।\nउपर्युक्त कथनों में से कौन-सा/कौन-से सही नहीं है/हैं?",
+   "en": "Consider the following statements about the basal metabolic rate (BMR):\n1. It is the minimum rate of energy use needed to keep the body alive when a person is awake but at complete rest.\n2. It is measured when the person has fasted for about 12 hours and is lying at rest in a comfortable temperature.\n3. Thyroid hormones raise the BMR.\n4. Per kilogram of body weight, the BMR of a young child is lower than that of an elderly adult.\n5. For the same body weight, a person with more muscle has a lower BMR than a person with more body fat.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3 और 5",
+    "en": "3 and 5 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 5",
+    "en": "1, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 4 और 5",
+    "en": "4 and 5 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: BMR वह ऊर्जा है जो विश्राम में केवल हृदय स्पंदन, श्वसन और शरीर के ताप जैसी जैविक क्रियाओं को बनाए रखने के लिए चाहिए। कथन 2 सही है: इन मानक दशाओं से पाचन, शारीरिक क्रिया और ताप नियमन के प्रभाव हट जाते हैं। कथन 3 सही है: थायरॉक्सिन अधिकांश ऊतकों की उपापचय दर बढ़ाता है। कथन 4 गलत है: प्रति किलोग्राम भार के अनुसार BMR शैशव और बाल्यावस्था में सर्वाधिक होती है और आयु के साथ घटती जाती है। कथन 5 गलत है: पेशी ऊतक वसा की तुलना में उपापचयी रूप से अधिक सक्रिय होता है, इसलिए अधिक पेशी वाले व्यक्ति की BMR अधिक होती है।",
+   "en": "Statement 1 is correct: BMR is the energy needed just to maintain vital functions such as heartbeat, breathing and body temperature at rest. Statement 2 is correct: these standard conditions remove the effects of digestion, activity and temperature regulation. Statement 3 is correct: thyroxine increases the metabolic rate of most tissues. Statement 4 is incorrect: per kilogram, BMR is highest in infancy and childhood and falls with age. Statement 5 is incorrect: muscle is metabolically more active than fat, so a more muscular person has a higher BMR."
+  }
+ },
+ {
+  "id": "ST-62-033",
+  "q": {
+   "hi": "भोजन के ऊर्जा मान के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. भोजन के ऊर्जा मान के लिए प्रयुक्त 'कैलोरी' वास्तव में किलोकैलोरी है, अर्थात् 1 kg जल का ताप 1 °C बढ़ाने के लिए आवश्यक ऊष्मा।\n2. एक किलोकैलोरी लगभग 4.2 किलोजूल के बराबर होती है।\n3. शरीर में एक ग्राम प्रोटीन से लगभग 9 kcal ऊर्जा मिलती है, जो एक ग्राम कार्बोहाइड्रेट से मिलने वाली ऊर्जा के दुगुने से अधिक है।\nउपर्युक्त कथनों में से कौन-सा/कौन-से सही है/हैं?",
+   "en": "Consider the following statements about the energy value of food:\n1. The 'Calorie' used for the energy value of food is actually a kilocalorie, the heat needed to raise the temperature of 1 kg of water by 1 °C.\n2. One kilocalorie is equal to about 4.2 kilojoules.\n3. In the body, one gram of protein yields about 9 kcal, more than twice the yield of one gram of carbohydrate.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 सही है: आहारीय कैलोरी 1 किलोकैलोरी के बराबर है, जो 1 kg जल को 1 °C गरम करने वाली ऊष्मा है। कथन 2 सही है: 1 kcal = 4.184 kJ, अर्थात् लगभग 4.2 kJ। कथन 3 गलत है: प्रोटीन से प्रति ग्राम लगभग 4 kcal ऊर्जा मिलती है, जो कार्बोहाइड्रेट के लगभग बराबर है; लगभग 9 kcal प्रति ग्राम ऊर्जा वसा से मिलती है।",
+   "en": "Statement 1 is correct: the dietary Calorie equals 1 kilocalorie, the heat that warms 1 kg of water by 1 °C. Statement 2 is correct: 1 kcal = 4.184 kJ, that is, about 4.2 kJ. Statement 3 is incorrect: protein yields about 4 kcal per gram, practically the same as carbohydrate; it is fat that yields about 9 kcal per gram."
+  }
+ },
+ {
+  "id": "ST-62-034",
+  "q": {
+   "hi": "उपापचय के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. उपचय (Anabolism) में ऊर्जा का उपयोग करने वाली निर्माणकारी अभिक्रियाएँ आती हैं, जबकि अपचय (Catabolism) में ऊर्जा मुक्त करने वाली विघटनकारी अभिक्रियाएँ आती हैं।\n2. ग्लाइकोजन यकृत के साथ-साथ कंकाल पेशियों में भी संचित रहता है।\n3. दो भोजनों के बीच रुधिर ग्लूकोज़ का स्तर मुख्यतः पेशी ग्लाइकोजन से मुक्त हुए ग्लूकोज़ द्वारा बनाए रखा जाता है।\n4. एल्कोहॉल (एथेनॉल) से प्रति ग्राम लगभग 7 kcal ऊर्जा मिलती है।\n5. लाइपोजेनेसिस (Lipogenesis) संचित वसा के वसा अम्लों और ग्लिसरॉल में टूटने की क्रिया है।\nउपर्युक्त कथनों में से कौन-सा/कौन-से सही है/हैं?",
+   "en": "Consider the following statements about metabolism:\n1. Anabolism covers the building-up reactions that use energy, whereas catabolism covers the breaking-down reactions that release energy.\n2. Glycogen is stored in skeletal muscle as well as in the liver.\n3. Between meals, the blood glucose level is maintained mainly by glucose released from muscle glycogen.\n4. Alcohol (ethanol) yields about 7 kcal of energy per gram.\n5. Lipogenesis is the breakdown of stored fat into fatty acids and glycerol.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2, 3 और 5",
+    "en": "1, 2, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 4 और 5",
+    "en": "1, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 4 और 5",
+    "en": "4 and 5 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 सही है: उपचय ऊर्जा का उपयोग करने वाला संश्लेषण है और अपचय ऊर्जा मुक्त करने वाला विघटन। कथन 2 सही है: यकृत और कंकाल पेशियों दोनों में ग्लाइकोजन के भंडार होते हैं। कथन 3 गलत है: रुधिर ग्लूकोज़ का स्तर यकृत द्वारा (उसके ग्लाइकोजन से तथा ग्लूकोनियोजेनेसिस द्वारा) बनाए रखा जाता है; पेशी मुक्त ग्लूकोज़ रुधिर में नहीं छोड़ सकती और अपने ग्लाइकोजन का उपयोग स्वयं के संकुचन के लिए करती है। कथन 4 सही है: एथेनॉल से प्रति ग्राम लगभग 7 kcal ऊर्जा मिलती है, जो कार्बोहाइड्रेट और वसा के मानों के बीच है। कथन 5 गलत है: लाइपोजेनेसिस वसा के संश्लेषण की क्रिया है; संचित वसा के टूटने को लाइपोलाइसिस (Lipolysis) कहते हैं।",
+   "en": "Statement 1 is correct: anabolism is energy-using synthesis and catabolism is energy-releasing breakdown. Statement 2 is correct: both the liver and the skeletal muscles hold stores of glycogen. Statement 3 is incorrect: blood glucose is maintained by the liver (from its glycogen and by gluconeogenesis); muscle cannot release free glucose into the blood and uses its glycogen for its own contraction. Statement 4 is correct: ethanol supplies about 7 kcal per gram, between the values for carbohydrate and fat. Statement 5 is incorrect: lipogenesis is the synthesis of fat; the breakdown of stored fat is called lipolysis."
+  }
+ },
+ {
+  "id": "ST-62-035",
+  "q": {
+   "hi": "लंबे उपवास में अथवा अनियंत्रित मधुमेह में यकृत बड़ी मात्रा में कीटोन पिंड (Ketone bodies) बनाता है। ये किसके विघटन से बनते हैं?",
+   "en": "During prolonged fasting or in uncontrolled diabetes, the liver produces large amounts of ketone bodies. They are formed from the breakdown of:"
+  },
+  "o": [
+   {
+    "hi": "आहारीय रेशा",
+    "en": "Dietary fibre"
+   },
+   {
+    "hi": "ग्लाइकोजन",
+    "en": "Glycogen"
+   },
+   {
+    "hi": "न्यूक्लिक अम्ल",
+    "en": "Nucleic acids"
+   },
+   {
+    "hi": "वसा अम्ल",
+    "en": "Fatty acids"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "जब कोशिकाओं को पर्याप्त ग्लूकोज़ नहीं मिलता या वे उसका उपयोग नहीं कर पातीं, तब शरीर संचित वसा का उपयोग करने लगता है। यकृत मुक्त हुए वसा अम्लों को तोड़कर उनके एक भाग को एसीटोएसीटेट, बीटा-हाइड्रॉक्सीब्यूटिरेट और एसीटोन जैसे कीटोन पिंडों में बदल देता है। रुधिर में इनकी अधिकता उसे अम्लीय बना देती है, जिसे कीटोएसिडोसिस कहते हैं।",
+   "en": "When cells cannot get or use enough glucose, the body turns to its fat stores. The liver breaks down the released fatty acids and converts part of them into ketone bodies such as acetoacetate, beta-hydroxybutyrate and acetone. Their excess in the blood makes it acidic, a condition called ketoacidosis."
+  }
+ },
+ {
+  "id": "ST-62-036",
+  "q": {
+   "hi": "पेप्टिक अल्सर (Peptic ulcer) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. अधिकांश पेप्टिक अल्सर हेलिकोबैक्टर पाइलोरी (Helicobacter pylori) जीवाणु के संक्रमण से अथवा एस्पिरिन जैसी दर्द-निवारक औषधियों के लंबे समय तक सेवन से संबंधित होते हैं।\n2. उपचार न होने पर पेप्टिक अल्सर से रक्तस्राव हो सकता है, और वह आमाशय या ग्रहणी की भित्ति में आर-पार छिद्र भी कर सकता है, जिसे वेधन (Perforation) कहते हैं।\n3. हेलिकोबैक्टर पाइलोरी यूरिएज (Urease) एंजाइम बनाकर आमाशय में जीवित रहता है; यह एंजाइम अमोनिया बनाता है, जो जीवाणु के आस-पास के अम्ल को उदासीन कर देती है।\n4. चूँकि अल्सर केवल मसालेदार भोजन और मानसिक तनाव से होते हैं, इसलिए उनके उपचार में प्रतिजैविकों की कोई भूमिका नहीं है।\nउपर्युक्त कथनों में से कौन-सा/कौन-से सही है/हैं?",
+   "en": "Consider the following statements about peptic ulcer:\n1. Most peptic ulcers are associated with infection by the bacterium Helicobacter pylori or with long-term use of painkillers such as aspirin.\n2. An untreated peptic ulcer can bleed, and may even perforate, that is, make a hole right through the wall of the stomach or duodenum.\n3. Helicobacter pylori survives in the stomach by producing the enzyme urease, which forms ammonia that neutralises the acid around it.\n4. As ulcers are caused solely by spicy food and mental stress, antibiotics have no role in their treatment.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 सही है: H. pylori का संक्रमण और नॉन-स्टेरॉयडल शोथरोधी दर्द-निवारकों का लंबा सेवन इसके दो मुख्य कारण हैं। कथन 2 सही है: रक्तस्राव और भित्ति का वेधन उपेक्षित अल्सर की मुख्य गंभीर जटिलताएँ हैं। कथन 3 सही है: यूरिएज यूरिया को तोड़कर अमोनिया बनाता है, जो जीवाणु को अम्ल से बचाती है; यूरिया श्वास परीक्षण भी इसी पर आधारित है। कथन 4 गलत है: मसालेदार भोजन और तनाव इसके मूल कारण नहीं हैं; H. pylori से हुए अल्सर अम्ल घटाने वाली औषधियों के साथ प्रतिजैविक देने से ठीक होते हैं।",
+   "en": "Statement 1 is correct: H. pylori infection and long-term use of non-steroidal anti-inflammatory painkillers are the two main causes. Statement 2 is correct: bleeding and perforation of the wall are the main dangerous complications of a neglected ulcer. Statement 3 is correct: urease splits urea to give ammonia, which protects the bacterium from acid; this is also the basis of the urea breath test. Statement 4 is incorrect: spicy food and stress are not the root cause; ulcers due to H. pylori are cured by antibiotics given along with acid-suppressing drugs."
+  }
+ },
+ {
+  "id": "ST-62-037",
+  "q": {
+   "hi": "पाचन पथ के विकारों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. गैस्ट्रो-इसोफेजियल रिफ्लक्स रोग (GERD) में निचली ग्रासनली अवरोधिनी (Sphincter) के दुर्बल होने से अम्ल वापस ग्रासनली में आ जाता है, जिससे सीने में जलन होती है।\n2. बवासीर (Haemorrhoids/Piles) मलाशय के निचले भाग और गुदा क्षेत्र की फूली हुई शिराएँ हैं, जो कब्ज़ और ज़ोर लगाने से बढ़ जाती हैं।\n3. इरिटेबल बाउल सिंड्रोम (IBS) एक क्रियात्मक विकार है, जिसमें आंत को कोई दृश्य संरचनात्मक क्षति हुए बिना मल-त्याग की आदत गड़बड़ा जाती है।\n4. क्रोन रोग (Crohn's disease) और अल्सरेटिव कोलाइटिस इरिटेबल बाउल सिंड्रोम के दो मुख्य रूप हैं।\n5. अपेंडिसाइटिस में दर्द सामान्यतः उदर के निचले बाएँ भाग में स्थिर हो जाता है।\nउपर्युक्त कथनों में से कौन-सा/कौन-से सही है/हैं?",
+   "en": "Consider the following statements about disorders of the digestive tract:\n1. In gastro-oesophageal reflux disease (GERD), a weak lower oesophageal sphincter lets acid flow back into the oesophagus, causing heartburn.\n2. Haemorrhoids (piles) are swollen veins in the lower rectum and anal region, and are made worse by constipation and straining.\n3. Irritable bowel syndrome (IBS) is a functional disorder in which bowel habit is disturbed without visible structural damage to the gut.\n4. Crohn's disease and ulcerative colitis are the two main forms of irritable bowel syndrome.\n5. In appendicitis, the pain typically settles in the lower left part of the abdomen.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3, 4 और 5",
+    "en": "1, 3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 4 और 5",
+    "en": "4 and 5 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 सही है: GERD में दुर्बल निचली ग्रासनली अवरोधिनी से आमाशय का अम्लीय पदार्थ वापस ऊपर आ जाता है। कथन 2 सही है: बवासीर गुदा नाल और मलाशय के निचले भाग की फूली हुई शिराएँ हैं; लंबे समय की कब्ज़ में मल-त्याग के समय ज़ोर लगाने से ये बढ़ती हैं, इसी कारण रेशे से भरपूर आहार और पर्याप्त पानी की सलाह दी जाती है। कथन 3 सही है: IBS में आंत सामान्य दिखने पर भी पेट दर्द, अफारा और मल-त्याग की आदत में परिवर्तन होते हैं। कथन 4 गलत है: क्रोन रोग और अल्सरेटिव कोलाइटिस इन्फ्लेमेटरी बाउल डिज़ीज़ (IBD) के रूप हैं, जिसमें वास्तविक शोथ और क्षति होती है; यह IBS से भिन्न स्थिति है। कथन 5 गलत है: अपेंडिक्स उदर के निचले दाएँ भाग में होता है और अपेंडिसाइटिस का दर्द सामान्यतः नाभि के आस-पास शुरू होकर निचले दाएँ भाग में स्थिर हो जाता है।",
+   "en": "Statement 1 is correct: GERD is the backflow of acid stomach contents through a weak lower oesophageal sphincter. Statement 2 is correct: haemorrhoids are enlarged veins of the anal canal and lower rectum; straining at stool, as in long-standing constipation, aggravates them, which is why a diet rich in fibre and enough water are advised. Statement 3 is correct: IBS causes pain, bloating and altered bowel habit although the gut looks normal. Statement 4 is incorrect: Crohn's disease and ulcerative colitis are forms of inflammatory bowel disease (IBD), which involves real inflammation and damage, and is a different condition from IBS. Statement 5 is incorrect: the appendix lies in the lower right abdomen, and the pain of appendicitis typically starts around the navel and settles in the lower right side."
+  }
+ },
+ {
+  "id": "ST-62-038",
+  "q": {
+   "hi": "खाद्य असहिष्णुताओं के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. सीलिएक रोग (Coeliac disease) में ग्लूटेन एक ऐसी प्रतिरक्षा अभिक्रिया उत्पन्न करता है, जो छोटी आंत के अंकुरों को क्षति पहुँचाती है।\n2. ग्लूटेन चावल और मक्का में पाया जाता है, परंतु गेहूँ या जौ में नहीं।\n3. लैक्टोज़ असहिष्णुता दुग्ध प्रोटीनों के विरुद्ध बनी प्रतिरक्षियों के कारण होने वाली एलर्जी है।\nउपर्युक्त कथनों में से कौन-सा/कौन-से सही नहीं है/हैं?",
+   "en": "Consider the following statements about food intolerances:\n1. In coeliac disease, gluten triggers an immune reaction that damages the villi of the small intestine.\n2. Gluten is found in rice and maize but not in wheat or barley.\n3. Lactose intolerance is an allergy caused by antibodies formed against milk proteins.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: सीलिएक रोग एक स्वप्रतिरक्षी स्थिति है, जिसमें ग्लूटेन के कारण अंकुर चपटे हो जाते हैं और अवशोषण घट जाता है। कथन 2 गलत है: ग्लूटेन गेहूँ, जौ और राई में पाया जाता है; चावल और मक्का ग्लूटेन-मुक्त हैं। कथन 3 गलत है: लैक्टोज़ असहिष्णुता एलर्जी नहीं है; यह लैक्टेज एंजाइम की कमी से होती है, जिससे बिना पची दुग्ध शर्करा का बृहदांत्र के जीवाणु किण्वन कर देते हैं।",
+   "en": "Statement 1 is correct: coeliac disease is an autoimmune condition in which gluten leads to flattening of the villi and poor absorption. Statement 2 is incorrect: gluten is found in wheat, barley and rye; rice and maize are free of gluten. Statement 3 is incorrect: lactose intolerance is not an allergy; it results from too little of the enzyme lactase, so undigested milk sugar is fermented by bacteria in the colon."
+  }
+ },
+ {
+  "id": "ST-62-039",
+  "q": {
+   "hi": "यकृत और पित्ताशय के विकारों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. विषाणुओं के अतिरिक्त यकृतशोथ (Hepatitis) एल्कोहॉल, कुछ औषधियों और स्वप्रतिरक्षी अभिक्रियाओं से भी हो सकता है।\n2. सिरोसिस (Cirrhosis) में यकृत का सामान्य ऊतक क्रमशः क्षतचिह्न (रेशेदार) ऊतक द्वारा प्रतिस्थापित होता जाता है।\n3. पित्त पथरियाँ कोलेस्टेरॉल की अथवा पित्त वर्णकों की बनी हो सकती हैं।\n4. वसीय यकृत (Fatty liver) केवल उन्हीं लोगों में होता है जो मद्यपान करते हैं।\nउपर्युक्त कथनों में से कितने सही हैं?",
+   "en": "Consider the following statements about disorders of the liver and gall bladder:\n1. Besides viruses, hepatitis can also be caused by alcohol, certain drugs and autoimmune reactions.\n2. In cirrhosis, normal liver tissue is progressively replaced by scar (fibrous) tissue.\n3. Gallstones may be composed of cholesterol or of bile pigments.\n4. Fatty liver occurs only in people who drink alcohol.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "सभी चार",
+    "en": "All four"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 सही है: हेपेटाइटिस का अर्थ केवल यकृत का शोथ है और इसके असंक्रामक कारण भी होते हैं। कथन 2 सही है: सिरोसिस यकृत में दीर्घकालिक रेशेदार क्षतचिह्न बनना है, जो प्रायः एल्कोहॉल या चिरकारी हेपेटाइटिस से होता है। कथन 3 सही है: पथरियाँ कोलेस्टेरॉल की, वर्णकों की तथा मिश्रित प्रकार की होती हैं। कथन 4 गलत है: बहुत-से ऐसे लोगों के यकृत में भी वसा जमा हो जाती है जो मद्यपान बहुत कम करते हैं या बिलकुल नहीं करते, विशेषकर मोटापे या मधुमेह से ग्रस्त लोगों में; इसे सामान्यतः गैर-मद्यजनित वसीय यकृत रोग कहा जाता है।",
+   "en": "Statement 1 is correct: hepatitis simply means inflammation of the liver and has non-infectious causes as well. Statement 2 is correct: cirrhosis is long-term scarring of the liver, commonly from alcohol or chronic hepatitis. Statement 3 is correct: there are cholesterol stones and pigment stones, as well as mixed ones. Statement 4 is incorrect: fat also builds up in the liver of many people who drink little or no alcohol, especially those with obesity or diabetes; this is commonly called non-alcoholic fatty liver disease."
+  }
+ },
+ {
+  "id": "ST-62-040",
+  "q": {
+   "hi": "पीलिया से ग्रस्त नवजात शिशुओं को प्रायः नीले प्रकाश में रखा जाता है (प्रकाश चिकित्सा)। यह प्रकाश इसलिए सहायक है, क्योंकि यह:",
+   "en": "Newborn babies with jaundice are often placed under blue light (phototherapy). The light helps because it:"
+  },
+  "o": [
+   {
+    "hi": "पीलिया उत्पन्न करने वाले विषाणु को मार देता है",
+    "en": "kills the virus that causes the jaundice"
+   },
+   {
+    "hi": "त्वचा में उपस्थित बिलिरुबिन को ऐसे रूपों में बदल देता है, जिन्हें शरीर अधिक सरलता से उत्सर्जित कर सकता है",
+    "en": "changes bilirubin in the skin into forms that the body can excrete more easily"
+   },
+   {
+    "hi": "शिशु की लाल रुधिर कोशिकाओं की संख्या बढ़ा देता है",
+    "en": "increases the number of red blood cells of the baby"
+   },
+   {
+    "hi": "पित्ताशय से अधिक पित्त बनवाता है",
+    "en": "makes the gall bladder produce more bile"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "नवजात शिशु में पीलिया प्रायः इसलिए होता है कि अपरिपक्व यकृत बिलिरुबिन को शीघ्रता से नहीं हटा पाता; यह सामान्यतः किसी संक्रमण से नहीं होता। नीला प्रकाश त्वचा के बिलिरुबिन को जल में घुलनशील रूपों में बदल देता है, जो यकृत में संसाधित हुए बिना पित्त और मूत्र के साथ बाहर निकल जाते हैं। पित्ताशय पित्त का केवल संचय करता है, उसे बनाता नहीं।",
+   "en": "Jaundice in the newborn is usually due to the immature liver being unable to clear bilirubin quickly, not usually to an infection. Blue light converts the bilirubin in the skin into water-soluble forms that can be passed out in bile and urine without needing to be processed by the liver. The gall bladder only stores bile and does not produce it."
+  }
+ },
+ {
+  "id": "ST-62-041",
+  "q": {
+   "hi": "मानव दाँत की संरचना के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. दंतधातु (Dentine) दाँत का अधिकांश भाग बनाती है और दंतवल्क (Enamel) के नीचे स्थित होती है।\n2. दाँत का मसूड़े के ऊपर दिखाई देने वाला भाग शिखर (Crown) तथा जबड़े की अस्थि में धँसा भाग जड़ (Root) कहलाता है।\n3. सीमेंटम (Cementum) दाँत की जड़ को ढकता है।\n4. दंतवल्क में जीवित कोशिकाएँ होती हैं और नष्ट हो जाने पर यह पुनः पूरी तरह बन जाता है।\n5. दाँत जबड़े के गर्त में परिदंत स्नायु (Periodontal ligament) द्वारा टिका रहता है।\nउपर्युक्त कथनों में से कौन-सा/कौन-से सही है/हैं?",
+   "en": "Consider the following statements about the structure of a human tooth:\n1. Dentine forms the bulk of the tooth and lies beneath the enamel.\n2. The part of a tooth that shows above the gum is the crown, and the part embedded in the jaw bone is the root.\n3. Cementum covers the root of the tooth.\n4. Enamel contains living cells and regrows completely once it has been lost.\n5. The tooth is held in its socket in the jaw by the periodontal ligament.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2, 3 और 5",
+    "en": "1, 2, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: दंतधातु दाँत का अधिकांश भाग बनाती है और शिखर के दंतवल्क के नीचे होती है। कथन 2 सही है: शिखर मसूड़े के ऊपर दिखाई देने वाला भाग है, जड़ जबड़े के गर्त में स्थित भाग है और इन दोनों के बीच का संकरा भाग ग्रीवा (Neck) कहलाता है। कथन 3 सही है: सीमेंटम जड़ को ढकने वाली अस्थि-जैसी परत है। कथन 4 गलत है: परिपक्व दंतवल्क में जीवित कोशिकाएँ नहीं होतीं, इसलिए नष्ट हो जाने पर शरीर इसे दोबारा नहीं बना सकता। कथन 5 सही है: परिदंत स्नायु के तंतु जड़ के सीमेंटम को गर्त की अस्थि से जोड़े रखते हैं।",
+   "en": "Statement 1 is correct: dentine makes up most of the tooth, under the enamel of the crown. Statement 2 is correct: the crown is the visible part above the gum, the root is the part fixed in the socket of the jaw, and the narrow region between them is called the neck. Statement 3 is correct: cementum is the bone-like layer covering the root. Statement 4 is incorrect: mature enamel has no living cells, so the body cannot regrow it once it is lost. Statement 5 is correct: fibres of the periodontal ligament anchor the cementum of the root to the bone of the socket."
+  }
+ },
+ {
+  "id": "ST-62-042",
+  "q": {
+   "hi": "दंत क्षय (Dental caries) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. स्ट्रेप्टोकोकस म्यूटन्स (Streptococcus mutans) दंत क्षय से संबंधित प्रमुख जीवाणुओं में से एक है।\n2. जब दाँत की सतह पर pH लगभग 8.5 से ऊपर चला जाता है, तब दंतवल्क से खनिज निकलने लगते हैं।\n3. दंत प्लाक (Plaque) दाँतों पर जीवाणुओं की चिपचिपी परत है; खनिजों के जमने से कठोर होकर यह टार्टर (कैलकुलस) बन जाती है, जिसे साधारण ब्रश करने से नहीं हटाया जा सकता।\nउपर्युक्त कथनों में से कौन-सा/कौन-से सही है/हैं?",
+   "en": "Consider the following statements about dental caries:\n1. Streptococcus mutans is one of the principal bacteria associated with dental caries.\n2. Enamel begins to lose minerals when the pH at the tooth surface rises above about 8.5.\n3. Dental plaque is a sticky film of bacteria on the teeth; when hardened by minerals it becomes tartar (calculus), which ordinary brushing cannot remove.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 सही है: स्ट्रेप्टोकोकस म्यूटन्स दंत प्लाक का एक प्रमुख अम्ल-उत्पादक जीवाणु है। कथन 2 गलत है: दंतवल्क का विखनिजीकरण तब शुरू होता है जब pH लगभग 5.5 से नीचे गिर जाता है, अर्थात् अम्लीय दशा में, क्षारीय दशा में नहीं। कथन 3 सही है: प्लाक जीवाणुओं की कोमल परत है और खनिजीकृत प्लाक टार्टर कहलाता है, जिसे दंत चिकित्सक ही हटा सकता है।",
+   "en": "Statement 1 is correct: Streptococcus mutans is a major acid-producing bacterium of dental plaque. Statement 2 is incorrect: enamel starts to demineralise when the pH falls below about 5.5, that is, in acidic and not in alkaline conditions. Statement 3 is correct: plaque is a soft bacterial film, and mineralised plaque is tartar, which has to be removed by a dentist."
+  }
+ },
+ {
+  "id": "ST-62-043",
+  "q": {
+   "hi": "मुख स्वास्थ्य के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. रूट कैनाल उपचार (Root canal treatment) में दाँत की संक्रमित मज्जा निकालकर साफ़ की गई नलिका को भर दिया जाता है, जिससे दाँत बचाया जा सके।\n2. पेयजल में फ्लुओराइड के लिए विश्व स्वास्थ्य संगठन का दिशानिर्देश मान 1.5 mg प्रति लीटर है।\n3. मसूड़ाशोथ (Gingivitis) मसूड़ों का शोथ है, जो सामान्यतः प्लाक के जमाव से होता है।\n4. परिदंतशोथ (Periodontitis) केवल दंतवल्क को प्रभावित करता है और दाँतों को सहारा देने वाली अस्थि को कभी नहीं।\nउपर्युक्त कथनों में से कौन-सा/कौन-से सही नहीं है/हैं?",
+   "en": "Consider the following statements about oral health:\n1. In root canal treatment, the infected pulp of a tooth is removed and the cleaned canal is filled, so that the tooth can be saved.\n2. The World Health Organization's guideline value for fluoride in drinking water is 1.5 mg per litre.\n3. Gingivitis is inflammation of the gums, commonly caused by the build-up of plaque.\n4. Periodontitis affects only the enamel and never the bone that supports the teeth.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 4",
+    "en": "4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: जब क्षय दंत मज्जा तक पहुँच जाता है, तो दंत चिकित्सक संक्रमित मज्जा निकालकर जड़ के भीतर की नलिका को साफ़ करके भर देता है और प्रायः दाँत पर टोपी (Cap) लगा देता है, जिससे दाँत उखाड़ना नहीं पड़ता। कथन 2 सही है: पेयजल में फ्लुओराइड के लिए विश्व स्वास्थ्य संगठन का दिशानिर्देश मान 1.5 mg/L है। कथन 3 सही है: मसूड़ाशोथ प्लाक से उत्पन्न मसूड़ों का शोथ है और अच्छी सफाई से ठीक हो जाता है। कथन 4 गलत है: परिदंतशोथ दाँतों को सहारा देने वाले ऊतकों, जैसे परिदंत स्नायु और जबड़े की अस्थि, को नष्ट करता है और दाँतों को ढीला कर सकता है।",
+   "en": "Statement 1 is correct: when decay reaches the pulp, the dentist removes the infected pulp, cleans and fills the canal inside the root and usually covers the tooth with a cap, so that it need not be pulled out. Statement 2 is correct: the WHO guideline value for fluoride in drinking water is 1.5 mg/L. Statement 3 is correct: gingivitis is plaque-induced inflammation of the gums and is reversible with good cleaning. Statement 4 is incorrect: periodontitis destroys the tissues supporting the teeth, including the periodontal ligament and jaw bone, and can loosen the teeth."
+  }
+ },
+ {
+  "id": "ST-62-044",
+  "q": {
+   "hi": "मानव की लार ग्रंथियों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. प्रमुख लार ग्रंथियों के तीन जोड़े होते हैं: कर्णपूर्व (Parotid), अधोजंभ (Submandibular) और अधोजिह्वा (Sublingual)।\n2. कर्णपूर्व (Parotid) ग्रंथियाँ सबसे बड़ी लार ग्रंथियाँ हैं और गलसुआ (Mumps) में सामान्यतः यही सूजती हैं।\n3. अधोजिह्वा (Sublingual) ग्रंथियाँ कानों के ठीक सामने स्थित होती हैं।\nउपर्युक्त कथनों में से कौन-सा/कौन-से सही है/हैं?",
+   "en": "Consider the following statements about the salivary glands of humans:\n1. There are three pairs of major salivary glands: parotid, submandibular and sublingual.\n2. The parotid glands are the largest salivary glands and are the ones that typically swell in mumps.\n3. The sublingual glands are located just in front of the ears.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: प्रमुख लार ग्रंथियों के यही तीन जोड़े होते हैं। कथन 2 सही है: कर्णपूर्व ग्रंथियाँ सबसे बड़ी लार ग्रंथियाँ हैं और गलसुआ का विषाणु विशेष रूप से इन्हीं में शोथ उत्पन्न करता है। कथन 3 गलत है: अधोजिह्वा ग्रंथियाँ जीभ के नीचे होती हैं; कानों के सामने और नीचे कर्णपूर्व ग्रंथियाँ होती हैं।",
+   "en": "Statement 1 is correct: these are the three pairs of major salivary glands. Statement 2 is correct: the parotids are the largest salivary glands, and the mumps virus characteristically inflames them. Statement 3 is incorrect: the sublingual glands lie under the tongue; it is the parotid glands that lie in front of and below the ears."
+  }
+ },
+ {
+  "id": "ST-62-045",
+  "q": {
+   "hi": "मनुष्य के 'अक्ल दाढ़' (Wisdom teeth), जो सबसे अंत में निकलने वाले दाँत हैं, वास्तव में कौन-से दाँत हैं?",
+   "en": "The 'wisdom teeth' of humans, which are the last teeth to appear, are the:"
+  },
+  "o": [
+   {
+    "hi": "तीसरे चर्वणक (Third molars)",
+    "en": "third molars"
+   },
+   {
+    "hi": "पहले चर्वणक (First molars)",
+    "en": "first molars"
+   },
+   {
+    "hi": "दूसरे अग्रचर्वणक (Second premolars)",
+    "en": "second premolars"
+   },
+   {
+    "hi": "रदनक (Canines)",
+    "en": "canines"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "अक्ल दाढ़ तीसरे चर्वणक होते हैं, जो प्रत्येक जबड़े के प्रत्येक अर्धभाग में सबसे पीछे का दाँत हैं; ये कुल चार होते हैं। ये प्रायः लगभग 17 से 25 वर्ष की आयु के बीच, अन्य स्थायी दाँतों के बहुत बाद, निकलते हैं और कुछ लोगों में स्थान की कमी के कारण कभी नहीं निकलते या जबड़े में ही फँसे रह जाते हैं। इसके विपरीत पहले चर्वणक सबसे पहले निकलने वाले स्थायी दाँतों में हैं और लगभग छह वर्ष की आयु में निकलते हैं।",
+   "en": "The wisdom teeth are the third molars, the last tooth at the back of each half of each jaw, four in all. They usually erupt between about 17 and 25 years of age, long after the other permanent teeth, and in some people they never erupt or remain stuck (impacted) in the jaw for want of space. The first molars, by contrast, are among the earliest permanent teeth and appear at about six years of age."
+  }
+ },
+ {
+  "id": "ST-62-046",
+  "q": {
+   "hi": "मानव आंत के सूक्ष्मजीवों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. आंत्र सूक्ष्मजीवों की सबसे अधिक संख्या बृहदांत्र में होती है, जबकि अम्ल के कारण आमाशय में ये अपेक्षाकृत बहुत कम होते हैं।\n2. शिशु की आंत में सूक्ष्मजीवों का बसना तभी शुरू होता है, जब उसे ठोस आहार देना शुरू किया जाता है।\n3. आंत के जीवाणु आहारीय रेशे का किण्वन करके ब्यूटिरेट जैसे लघु-शृंखला वसा अम्ल बनाते हैं, जो बृहदांत्र की अस्तर कोशिकाओं को पोषण देते हैं।\n4. ब्रॉड-स्पेक्ट्रम प्रतिजैविकों का लंबे समय तक प्रयोग आंत के सूक्ष्मजीव संतुलन को बिगाड़ सकता है, जिससे क्लॉस्ट्रिडिऑइडीज़ डिफिसाइल (Clostridioides difficile) की अतिवृद्धि होकर गंभीर दस्त हो सकते हैं।\n5. एशेरिकिया कोलाई (Escherichia coli) स्वस्थ मानव आंत में कभी नहीं पाया जाता और वहाँ इसकी उपस्थिति सदैव रोग का संकेत है।\nउपर्युक्त कथनों में से कौन-सा/कौन-से सही है/हैं?",
+   "en": "Consider the following statements about the microbes of the human gut:\n1. The colon harbours by far the largest number of gut microbes, whereas the stomach has relatively few because of its acid.\n2. A baby's gut begins to be colonised by microbes only after the baby is weaned on to solid food.\n3. Gut bacteria ferment dietary fibre to produce short-chain fatty acids such as butyrate, which nourish the cells lining the colon.\n4. Prolonged use of broad-spectrum antibiotics can disturb the gut flora and allow Clostridioides difficile to overgrow, causing severe diarrhoea.\n5. Escherichia coli is never found in a healthy human intestine, and its presence there always indicates disease.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 5",
+    "en": "1, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: सूक्ष्मजीवों की संख्या आहार नाल में आगे की ओर तेज़ी से बढ़ती है और बृहदांत्र में सर्वाधिक होती है; आमाशय का अम्ल वहाँ इन्हें कम रखता है। कथन 2 गलत है: सूक्ष्मजीवों का बसना जन्म के समय से ही माता और परिवेश से शुरू हो जाता है और दुग्धपान से आगे प्रभावित होता है। कथन 3 सही है: रेशे के किण्वन से बने लघु-शृंखला वसा अम्ल, विशेषकर ब्यूटिरेट, बृहदांत्र की कोशिकाओं का प्रमुख ईंधन हैं। कथन 4 सही है: सामान्य सूक्ष्मजीवों के नष्ट होने से प्रतिस्पर्धा हट जाती है और यह जीवाणु बढ़कर प्रतिजैविक-जनित बृहदांत्रशोथ उत्पन्न करता है। कथन 5 गलत है: E. coli स्वस्थ मानव की बड़ी आंत का सामान्य निवासी है; इसके केवल कुछ विभेद ही रोग उत्पन्न करते हैं।",
+   "en": "Statement 1 is correct: microbial numbers rise steeply along the gut and are greatest in the colon; stomach acid keeps them low there. Statement 2 is incorrect: colonisation begins at the time of birth, from the mother and the surroundings, and is shaped further by milk feeding. Statement 3 is correct: short-chain fatty acids from fibre fermentation, especially butyrate, are a major fuel of colon cells. Statement 4 is correct: killing the normal flora removes competition and lets this bacterium multiply and cause antibiotic-associated colitis. Statement 5 is incorrect: E. coli is a normal resident of the healthy human large intestine; only certain strains cause disease."
+  }
+ },
+ {
+  "id": "ST-62-047",
+  "q": {
+   "hi": "आहारीय रेशे के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. आहारीय रेशा मुख्यतः मांस, अंडे और दूध जैसे प्राणिजन्य खाद्य पदार्थों से प्राप्त होता है।\n2. जई और ईसबगोल की भूसी (Psyllium husk) में पाया जाने वाला घुलनशील रेशा जेल बनाता है, जो ग्लूकोज़ के अवशोषण को धीमा करता है और रुधिर कोलेस्टेरॉल घटाने में सहायक है।\n3. सेब और नींबू-वर्गीय फलों में पाया जाने वाला पेक्टिन (Pectin) घुलनशील रेशे का एक उदाहरण है।\nउपर्युक्त कथनों में से कौन-सा/कौन-से सही नहीं है/हैं?",
+   "en": "Consider the following statements about dietary fibre:\n1. Dietary fibre is obtained mainly from animal foods such as meat, eggs and milk.\n2. Soluble fibre, as in oats and isabgol (psyllium husk), forms a gel that slows the absorption of glucose and helps to lower blood cholesterol.\n3. Pectin, found in fruits such as apples and citrus fruits, is an example of soluble fibre.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 गलत है: आहारीय रेशा साबुत अनाज, दालों, फलों और सब्ज़ियों जैसे वनस्पति खाद्य पदार्थों से मिलता है; प्राणिजन्य खाद्य पदार्थों में यह लगभग नहीं होता। कथन 2 सही है: घुलनशील रेशा गाढ़ा जेल बनाता है, जो शर्करा के अवशोषण को धीमा करता है और पित्त अम्लों को बाँधकर कोलेस्टेरॉल घटाता है। कथन 3 सही है: पेक्टिन फलों की कोशिका भित्ति का घुलनशील रेशा है।",
+   "en": "Statement 1 is incorrect: dietary fibre comes from plant foods such as whole grains, pulses, fruits and vegetables; animal foods contain practically none. Statement 2 is correct: soluble fibre forms a viscous gel that slows sugar absorption and binds bile acids, lowering cholesterol. Statement 3 is correct: pectin is a soluble fibre of fruit cell walls."
+  }
+ },
+ {
+  "id": "ST-62-048",
+  "q": {
+   "hi": "मानव शरीर में जल के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. स्वस्थ वयस्क पुरुष के शरीर भार का लगभग 60% भाग जल होता है।\n2. शरीर का अधिकांश जल रुधिर प्लाज़्मा में उपस्थित होता है।\n3. कुछ जल, जिसे उपापचयी जल (Metabolic water) कहते हैं, पोषक तत्वों के ऑक्सीकरण के दौरान शरीर के भीतर ही बनता है।\n4. प्यास का केंद्र अनुमस्तिष्क (Cerebellum) में स्थित होता है।\nउपर्युक्त कथनों में से कितने सही हैं?",
+   "en": "Consider the following statements about water in the human body:\n1. Water makes up roughly 60% of the body weight of a healthy adult man.\n2. Most of the water of the body is present in the blood plasma.\n3. Some water, called metabolic water, is produced within the body during the oxidation of nutrients.\n4. The thirst centre is located in the cerebellum.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "सभी चार",
+    "en": "All four"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: वयस्क पुरुष के शरीर भार का लगभग 60% भाग जल होता है। कथन 2 गलत है: शरीर के जल का लगभग दो-तिहाई भाग कोशिकाओं के भीतर (अंतःकोशिकीय द्रव) होता है; प्लाज़्मा में इसका केवल थोड़ा-सा अंश होता है। कथन 3 सही है: कार्बोहाइड्रेट, वसा और प्रोटीन के ऑक्सीकरण में जल एक उत्पाद के रूप में बनता है। कथन 4 गलत है: प्यास का केंद्र हाइपोथैलेमस में होता है।",
+   "en": "Statement 1 is correct: water forms about 60% of the body weight of an adult man. Statement 2 is incorrect: about two-thirds of body water lies inside the cells (intracellular fluid); plasma holds only a small fraction. Statement 3 is correct: oxidation of carbohydrates, fats and proteins yields water as a product. Statement 4 is incorrect: the thirst centre lies in the hypothalamus."
+  }
+ },
+ {
+  "id": "ST-62-049",
+  "q": {
+   "hi": "थोड़े समय में बहुत अधिक मात्रा में सादा जल पी लेना खतरनाक हो सकता है, मुख्यतः इसलिए कि इससे:",
+   "en": "Drinking a very large quantity of plain water within a short time can be dangerous mainly because it:"
+  },
+  "o": [
+   {
+    "hi": "रुधिर का सोडियम तनु हो जाता है, जिससे जल कोशिकाओं में प्रवेश करके उन्हें फुला देता है",
+    "en": "dilutes the sodium in the blood, so that water enters the cells and makes them swell"
+   },
+   {
+    "hi": "सभी पाचक एंजाइमों का स्रावण रुक जाता है",
+    "en": "stops the secretion of all digestive enzymes"
+   },
+   {
+    "hi": "रुधिर प्रबल अम्लीय हो जाता है",
+    "en": "makes the blood strongly acidic"
+   },
+   {
+    "hi": "रुधिर ग्लूकोज़ का स्तर तेज़ी से बढ़ जाता है",
+    "en": "raises the blood glucose level sharply"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "जब जल उस गति से अधिक तेज़ी से लिया जाए जिससे वृक्क उसे निकाल सकते हैं, तब रुधिर का सोडियम तनु हो जाता है; इसे हाइपोनैट्रीमिया अथवा जल विषाक्तता कहते हैं। तब जल परासरण द्वारा कोशिकाओं में चला जाता है; मस्तिष्क कोशिकाओं के फूलने से सिरदर्द, भ्रम, दौरे और यहाँ तक कि मृत्यु भी हो सकती है। सादा जल रुधिर ग्लूकोज़ नहीं बढ़ाता और न ही रुधिर को अम्लीय बनाता है।",
+   "en": "Excess water taken faster than the kidneys can remove it dilutes the sodium of the blood, a condition called hyponatraemia or water intoxication. Water then moves by osmosis into the cells; swelling of brain cells can cause headache, confusion, fits and even death. Plain water does not raise blood glucose or acidify the blood."
+  }
+ },
+ {
+  "id": "ST-62-050",
+  "q": {
+   "hi": "ठंडी जलवायु में विश्राम की अवस्था में स्वस्थ वयस्क के शरीर से प्रतिदिन होने वाली जल हानि का सबसे बड़ा भाग किसके द्वारा होता है?",
+   "en": "In a healthy adult at rest in a cool climate, the largest share of the daily water loss from the body takes place through:"
+  },
+  "o": [
+   {
+    "hi": "मल",
+    "en": "Faeces"
+   },
+   {
+    "hi": "मूत्र",
+    "en": "Urine"
+   },
+   {
+    "hi": "निःश्वसित वायु",
+    "en": "Exhaled air"
+   },
+   {
+    "hi": "आँसू",
+    "en": "Tears"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "ठंडी जलवायु में सामान्य विश्राम की दशा में दैनिक जल हानि का सबसे बड़ा भाग, लगभग डेढ़ लीटर, मूत्र द्वारा होता है। इससे कम मात्रा त्वचा से वाष्पन और निःश्वसित वायु द्वारा तथा केवल लगभग 100-200 mL मल द्वारा निकलती है। पसीना केवल गर्मी में या भारी व्यायाम के दौरान जल हानि का प्रमुख मार्ग बनता है।",
+   "en": "Under ordinary resting conditions in a cool climate, urine accounts for the largest part of the daily water output, roughly one and a half litres. Smaller amounts are lost by evaporation from the skin and in the exhaled air, and only about 100-200 mL in the faeces. Sweat becomes the major route only in heat or during heavy exercise."
+  }
+ }
+]

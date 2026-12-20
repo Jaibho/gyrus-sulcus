@@ -1,0 +1,57 @@
+[
+ {
+  "key": "basics-1",
+  "hi": "मूल बातें 1: पाचन, श्वसन, परिसंचरण, उत्सर्जन",
+  "en": "Basics 1: Digestion, Respiration, Circulation, Excretion"
+ },
+ {
+  "key": "basics-2",
+  "hi": "मूल बातें 2: तंत्रिका, हार्मोन, कंकाल, जनन",
+  "en": "Basics 2: Nerves, Hormones, Skeleton, Reproduction"
+ },
+ {
+  "key": "digestive-system",
+  "hi": "पाचन तंत्र एवं उपापचय",
+  "en": "Digestive System and Metabolism"
+ },
+ {
+  "key": "respiration-circulation",
+  "hi": "श्वसन एवं परिसंचरण तंत्र",
+  "en": "Respiratory and Circulatory Systems"
+ },
+ {
+  "key": "blood-immunity",
+  "hi": "रक्त, लसीका एवं प्रतिरक्षा",
+  "en": "Blood, Lymph and Immunity"
+ },
+ {
+  "key": "excretion-skin",
+  "hi": "उत्सर्जन, त्वचा एवं समस्थिति",
+  "en": "Excretion, Skin and Homeostasis"
+ },
+ {
+  "key": "nervous-system",
+  "hi": "तंत्रिका तंत्र एवं मस्तिष्क",
+  "en": "Nervous System and Brain"
+ },
+ {
+  "key": "sense-organs",
+  "hi": "ज्ञानेंद्रियाँ",
+  "en": "Sense Organs"
+ },
+ {
+  "key": "endocrine-system",
+  "hi": "अंतःस्रावी तंत्र एवं हार्मोन",
+  "en": "Endocrine System and Hormones"
+ },
+ {
+  "key": "bones-muscles",
+  "hi": "कंकाल एवं पेशी तंत्र",
+  "en": "Skeletal and Muscular Systems"
+ },
+ {
+  "key": "reproduction",
+  "hi": "जनन, परिवर्धन एवं वृद्धि",
+  "en": "Reproduction, Development and Growth"
+ }
+]

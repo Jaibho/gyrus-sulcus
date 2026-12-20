@@ -6,7 +6,7 @@ import { Dancing_Script } from 'next/font/google'
 import { useLanguage } from '@/lib/LanguageContext'
 import {
   Microscope, Scale, BarChart3, Globe, Newspaper,
-  CheckCircle, Languages, Smartphone, FileDown, ArrowRight,
+  CheckCircle, Languages, Smartphone, FileDown, ArrowRight, HeartPulse,
   Play, Phone, Users, MessageCircle, BookOpen, FileText, Clock,
   ShoppingCart, Pen, BookMarked, Archive, Tag, GraduationCap
 } from 'lucide-react'
@@ -352,6 +352,13 @@ export default function HomePage({
               </span>
             </Link>
           ))}
+          <Link href="/practice/human-body" className="flex items-center gap-4 p-4 rounded-xl border bg-white hover:shadow-md transition-all group">
+            <div className="w-12 h-12 rounded-lg flex items-center justify-center text-rose-600 bg-rose-50"><HeartPulse size={22} /></div>
+            <div className="flex-1">
+              <h3 className="font-semibold text-gray-900">{t('मानव शरीर', 'Human Body')}</h3>
+              <p className="text-sm text-gray-500">{t('अभ्यास प्रश्न बैंक', 'Practice question bank')}</p>
+            </div>
+          </Link>
         </div>
       </section>
 

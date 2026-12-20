@@ -1,0 +1,1502 @@
+[
+ {
+  "id": "ST-65-001",
+  "q": {
+   "hi": "मानव वृक्कों (Kidneys) की स्थिति के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. ये श्रोणि गुहा (Pelvic cavity) में मूत्राशय के नीचे स्थित होते हैं।\n2. ये पश्च-पर्युदर्या (Retroperitoneal) होते हैं, अर्थात् पर्युदर्या (Peritoneum) के पीछे उदर की पिछली भित्ति से लगे रहते हैं।\n3. ऊपर स्थित यकृत के कारण दायाँ वृक्क सामान्यतः बाएँ वृक्क से कुछ नीचे होता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about the position of the human kidneys:\n1. They lie in the pelvic cavity, below the urinary bladder.\n2. They are retroperitoneal, i.e. they lie behind the peritoneum against the back wall of the abdomen.\n3. The right kidney usually lies slightly lower than the left because of the liver above it.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 गलत है: वृक्क उदर के ऊपरी भाग में मेरुदंड के दोनों ओर, लगभग अंतिम वक्षीय से तीसरी कटि कशेरुका के बीच, मूत्राशय से काफी ऊपर स्थित होते हैं। कथन 2 सही है: ये पर्युदर्या के पीछे स्थित होते हैं। कथन 3 सही है: दाईं ओर स्थित बड़ा यकृत दाएँ वृक्क को बाएँ की तुलना में थोड़ा नीचे रखता है।",
+   "en": "Statement 1 is incorrect: the kidneys lie high in the abdomen on either side of the backbone, roughly between the last thoracic and the third lumbar vertebrae, well above the bladder. Statement 2 is correct: they lie behind the peritoneum. Statement 3 is correct: the large liver on the right side pushes the right kidney a little lower than the left."
+  }
+ },
+ {
+  "id": "ST-65-002",
+  "q": {
+   "hi": "मानव वृक्क की संरचना के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. वयस्क वृक्क सेम के आकार का, लगभग 10–12 cm लंबा तथा लगभग 120–170 g भार का होता है।\n2. इसका बाहरी भाग प्रांतस्था (Cortex) तथा भीतरी भाग मध्यांश (Medulla) कहलाता है।\n3. मध्यांश में शंक्वाकार पिंड होते हैं जिन्हें वृक्क पिरामिड (Renal pyramids) कहते हैं।\n4. वृक्क स्तंभ (बर्टिनी के स्तंभ) मध्यांश के वे विस्तार हैं जो बाहर की ओर प्रांतस्था में घुसे रहते हैं।\n5. वृक्क श्रोणि (Renal pelvis) कीप के आकार का स्थान है जो आगे मूत्रवाहिनी (Ureter) के रूप में जारी रहता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about the structure of the human kidney:\n1. An adult kidney is bean-shaped, about 10–12 cm long and weighs roughly 120–170 g.\n2. Its outer region is the cortex and its inner region is the medulla.\n3. The medulla contains conical masses called renal pyramids.\n4. The renal columns (columns of Bertini) are extensions of the medulla that project outwards into the cortex.\n5. The renal pelvis is a funnel-shaped space that continues as the ureter.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 2, 3 और 5",
+    "en": "1, 2, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   },
+   {
+    "hi": "1, 2, 3, 4 और 5",
+    "en": "1, 2, 3, 4 and 5"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1, 2, 3 और 5 सही हैं: वयस्क वृक्क लगभग 10–12 cm लंबा सेमाकार अंग है, जिसमें बाहरी प्रांतस्था, वृक्क पिरामिडों से बना भीतरी मध्यांश तथा कीपाकार श्रोणि होती है जो मूत्रवाहिनी में खुलती है। कथन 4 गलत है: बर्टिनी के वृक्क स्तंभ प्रांतस्था के विस्तार हैं जो मध्यांश के पिरामिडों के बीच भीतर की ओर धँसे रहते हैं, ये मध्यांश के विस्तार नहीं हैं।",
+   "en": "Statements 1, 2, 3 and 5 are correct: the adult kidney is a bean-shaped organ about 10–12 cm long, with an outer cortex, an inner medulla made of renal pyramids, and a funnel-shaped pelvis that leads into the ureter. Statement 4 is incorrect: the renal columns of Bertini are extensions of the cortex that dip inwards between the medullary pyramids, not extensions of the medulla."
+  }
+ },
+ {
+  "id": "ST-65-003",
+  "q": {
+   "hi": "वृक्क की भीतरी अवतल सतह पर स्थित वह खाँच, जिससे होकर मूत्रवाहिनी, रुधिर वाहिकाएँ और तंत्रिकाएँ प्रवेश करती या बाहर निकलती हैं, क्या कहलाती है?",
+   "en": "The notch on the inner concave side of the kidney, through which the ureter, blood vessels and nerves enter or leave, is called the:"
+  },
+  "o": [
+   {
+    "hi": "नाभिका (Hilum)",
+    "en": "Hilum"
+   },
+   {
+    "hi": "वृक्क संपुट (Renal capsule)",
+    "en": "Renal capsule"
+   },
+   {
+    "hi": "वृक्क पिरामिड",
+    "en": "Renal pyramid"
+   },
+   {
+    "hi": "चषक (Calyx)",
+    "en": "Calyx"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "नाभिका (हाइलम) वृक्क के अवतल भीतरी किनारे की वह खाँच है जिससे वृक्क धमनी और तंत्रिकाएँ भीतर जाती हैं तथा वृक्क शिरा और मूत्रवाहिनी बाहर निकलती हैं। वृक्क संपुट बाहरी मज़बूत आवरण है, पिरामिड मध्यांश के भाग हैं और चषक प्याले जैसे स्थान हैं जो मूत्र एकत्र कर वृक्क श्रोणि में खुलते हैं।",
+   "en": "The hilum is the notch on the concave inner border of the kidney through which the renal artery and nerves enter and the renal vein and ureter leave. The renal capsule is the tough outer covering, the pyramids are parts of the medulla, and the calyces are cup-like spaces that collect urine and open into the renal pelvis."
+  }
+ },
+ {
+  "id": "ST-65-004",
+  "q": {
+   "hi": "मूत्र पथ तथा मूत्र-त्याग के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. मूत्राशय की पेशीय भित्ति डेट्रूसर (Detrusor) नामक चिकनी पेशी से बनी होती है।\n2. मूत्रवाहिनियों में मूत्र केवल गुरुत्व के कारण नीचे जाता है, क्योंकि उनकी भित्ति में पेशी नहीं होती।\n3. स्त्रियों में मूत्रमार्ग (Urethra) पुरुषों की तुलना में अधिक लंबा होता है।\n4. बाह्य मूत्रमार्ग अवरोधिनी (External urethral sphincter) कंकाल पेशी की बनी होती है और ऐच्छिक नियंत्रण में रहती है।\n5. मूत्र-त्याग की इच्छा तब उत्पन्न होती है जब भरते हुए मूत्राशय की भित्ति के खिंचाव ग्राही (Stretch receptors) उद्दीपित होते हैं।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about the urinary tract and the passing of urine:\n1. The muscular wall of the urinary bladder is formed by a smooth muscle called the detrusor.\n2. Urine moves down the ureters only under gravity, because their walls have no muscle.\n3. The urethra is longer in females than in males.\n4. The external urethral sphincter is made of skeletal muscle and is under voluntary control.\n5. The urge to pass urine arises when stretch receptors in the wall of the filling bladder are stimulated.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 5",
+    "en": "2, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 2 गलत है: मूत्रवाहिनियों की भित्ति में चिकनी पेशी होती है और वे क्रमाकुंचन तरंगों द्वारा मूत्र को मूत्राशय तक धकेलती हैं, इसलिए लेटे रहने पर भी मूत्र मूत्राशय में पहुँचता है। कथन 3 गलत है: स्त्रियों का मूत्रमार्ग (लगभग 4 cm) पुरुषों के मूत्रमार्ग (लगभग 20 cm) से बहुत छोटा होता है। कथन 1, 4 और 5 सही हैं: डेट्रूसर पेशी मूत्राशय की भित्ति बनाती है, बाह्य अवरोधिनी ऐच्छिक होती है और मूत्राशय की भित्ति का खिंचाव मूत्रण प्रतिवर्त आरंभ करता है।",
+   "en": "Statement 2 is incorrect: the ureters have smooth muscle in their walls and push urine to the bladder by peristaltic waves, so urine reaches the bladder even when a person is lying down. Statement 3 is incorrect: the female urethra is much shorter (about 4 cm) than the male urethra (about 20 cm). Statements 1, 4 and 5 are correct: the detrusor forms the bladder wall, the external sphincter is voluntary, and stretching of the bladder wall starts the micturition reflex."
+  }
+ },
+ {
+  "id": "ST-65-005",
+  "q": {
+   "hi": "वृक्क की रुधिर आपूर्ति के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. विश्राम की अवस्था में दोनों वृक्कों को मिलाकर हृदय द्वारा प्रति मिनट पंप किए गए रुधिर का लगभग पाँचवाँ भाग प्राप्त होता है।\n2. रुधिर केशिकागुच्छ (Glomerulus) में अपवाही धमनिका (Efferent arteriole) से प्रवेश करता है और अभिवाही धमनिका (Afferent arteriole) से बाहर निकलता है।\n3. केशिकागुच्छ से बाहर निकलने वाली धमनिका उसमें प्रवेश करने वाली धमनिका से संकरी होती है, जिससे केशिकागुच्छ में रुधिर दाब ऊँचा बना रहता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about the blood supply of the kidney:\n1. At rest, the two kidneys together receive about one-fifth of the blood pumped out by the heart every minute.\n2. Blood enters the glomerulus through the efferent arteriole and leaves it through the afferent arteriole.\n3. The arteriole that leaves the glomerulus is narrower than the one that enters it, which helps to keep the blood pressure in the glomerulus high.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: प्रति मिनट लगभग 1100–1200 mL रुधिर, अर्थात् हृदय निकास का लगभग पाँचवाँ भाग, वृक्कों से होकर बहता है। कथन 2 गलत है: रुधिर अभिवाही धमनिका से केशिकागुच्छ में प्रवेश करता है और अपवाही धमनिका से बाहर निकलता है। कथन 3 सही है: बाहर जाने वाली (अपवाही) धमनिका भीतर आने वाली धमनिका से संकरी होती है, इसलिए केशिकागुच्छ की केशिकाओं में दाब बढ़ता है जो निस्यंदन कराता है।",
+   "en": "Statement 1 is correct: about 1100–1200 mL of blood, roughly one-fifth of the cardiac output, flows through the kidneys each minute. Statement 2 is incorrect: blood enters the glomerulus through the afferent arteriole and leaves through the efferent arteriole. Statement 3 is correct: the outgoing (efferent) arteriole is narrower than the incoming one, so pressure builds up in the glomerular capillaries and drives filtration."
+  }
+ },
+ {
+  "id": "ST-65-006",
+  "q": {
+   "hi": "वृक्काणु (Nephron) के भागों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. केशिकागुच्छ और बोमन संपुट को मिलाकर वृक्क कणिका (Renal corpuscle) या मैल्पीघी काय कहते हैं।\n2. समीपस्थ संवलित नलिका (Proximal convoluted tubule) की कोशिकाओं में सूक्ष्मांकुरों की ब्रश-बॉर्डर होती है जो पुनरावशोषण के लिए सतह बढ़ाती है।\n3. निस्यंदित जल और सोडियम का सबसे बड़ा भाग दूरस्थ संवलित नलिका (Distal convoluted tubule) में पुनरावशोषित होता है।\n4. एक संग्राही नलिका (Collecting duct) में अनेक वृक्काणुओं का द्रव आता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about the parts of a nephron:\n1. The glomerulus together with Bowman's capsule is called the renal corpuscle or Malpighian body.\n2. The cells lining the proximal convoluted tubule have a brush border of microvilli that increases the surface for reabsorption.\n3. The largest share of the filtered water and sodium is reabsorbed in the distal convoluted tubule.\n4. A single collecting duct receives fluid from many nephrons.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1, 2 और 4 सही हैं: वृक्क कणिका केशिकागुच्छ और बोमन संपुट से बनती है, समीपस्थ नलिका में पुनरावशोषण हेतु ब्रश-बॉर्डर होती है और अनेक वृक्काणु एक ही संग्राही नलिका में खुलते हैं। कथन 3 गलत है: निस्यंदित जल और सोडियम का अधिकांश भाग (विद्युत-अपघट्यों और जल का लगभग 70–80 प्रतिशत) दूरस्थ नहीं, बल्कि समीपस्थ संवलित नलिका में पुनरावशोषित होता है।",
+   "en": "Statements 1, 2 and 4 are correct: the renal corpuscle consists of the glomerulus and Bowman's capsule, the proximal tubule has a brush border for reabsorption, and many nephrons drain into one collecting duct. Statement 3 is incorrect: most of the filtered water and sodium (about 70–80 per cent of the electrolytes and water) is reabsorbed in the proximal convoluted tubule, not the distal one."
+  }
+ },
+ {
+  "id": "ST-65-007",
+  "q": {
+   "hi": "केशिकागुच्छीय निस्यंदन (Glomerular filtration) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. स्वस्थ वयस्क में वृक्क प्रति मिनट लगभग 125 mL, अर्थात् प्रतिदिन लगभग 180 लीटर निस्यंद बनाते हैं।\n2. रुधिर कोशिकाएँ और बड़े प्लाज़्मा प्रोटीन सामान्यतः निस्यंदन झिल्ली से पार नहीं होते।\n3. यह एक सक्रिय प्रक्रिया है जिसमें कोशिकाएँ ATP का उपयोग कर चुने हुए पदार्थों को रुधिर से बाहर पंप करती हैं।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements about glomerular filtration:\n1. In a healthy adult the kidneys form about 125 mL of filtrate per minute, i.e. about 180 litres per day.\n2. Blood cells and large plasma proteins normally do not pass through the filtration membrane.\n3. It is an active process in which the cells use ATP to pump selected substances out of the blood.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "कोई नहीं",
+    "en": "None"
+   },
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "तीनों",
+    "en": "All three"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 सही है: स्वस्थ वयस्क की केशिकागुच्छीय निस्यंदन दर लगभग 125 mL प्रति मिनट, अर्थात् लगभग 180 लीटर प्रतिदिन होती है। कथन 2 सही है: निस्यंदक रुधिर कोशिकाओं और बड़े प्रोटीनों को रोक लेता है, इसलिए निस्यंद लगभग प्रोटीन-रहित प्लाज़्मा होता है। कथन 3 गलत है: निस्यंदन दाब से होने वाली निष्क्रिय अतिसूक्ष्म निस्यंदन क्रिया है जो पदार्थों को आकार के आधार पर अलग करती है और झिल्ली पर ATP का उपयोग नहीं होता। अतः दो कथन सही हैं।",
+   "en": "Statement 1 is correct: the glomerular filtration rate of a healthy adult is about 125 mL per minute, or about 180 litres a day. Statement 2 is correct: the filter holds back blood cells and large proteins, so the filtrate is almost protein-free plasma. Statement 3 is incorrect: filtration is a passive, pressure-driven ultrafiltration that separates substances by size and uses no ATP at the membrane. So two statements are correct."
+  }
+ },
+ {
+  "id": "ST-65-008",
+  "q": {
+   "hi": "वृक्काणुओं के प्रकारों तथा संबंधित संरचनाओं के बारे में निम्नलिखित कथनों पर विचार कीजिए:\n1. वासा रेक्टा (Vasa recta) प्रांतस्थ वृक्काणुओं में सुविकसित होती है, किंतु जक्स्टा-मध्यांश वृक्काणुओं में अनुपस्थित रहती है।\n2. मानव वृक्क के अधिकांश वृक्काणु प्रांतस्थ वृक्काणु (Cortical nephrons) होते हैं।\n3. जक्स्टा-मध्यांश वृक्काणुओं (Juxtamedullary nephrons) में हेनले के लूप लंबे होते हैं जो मध्यांश में गहराई तक जाते हैं।\n4. वासा रेक्टा हेयरपिन के आकार का केशिका-जाल है जो हेनले के लूप के साथ-साथ चलता है।\n5. जक्स्टाग्लोमेरुलर उपकरण (Juxtaglomerular apparatus) वहाँ बनता है जहाँ दूरस्थ संवलित नलिका उसी वृक्काणु की अभिवाही धमनिका को छूती है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about the types of nephrons and associated structures:\n1. The vasa recta is well developed in cortical nephrons but is absent in juxtamedullary nephrons.\n2. The great majority of nephrons in the human kidney are cortical nephrons.\n3. Juxtamedullary nephrons have long loops of Henle that run deep into the medulla.\n4. The vasa recta is a hairpin-shaped network of capillaries that runs alongside the loop of Henle.\n5. The juxtaglomerular apparatus is formed where the distal convoluted tubule touches the afferent arteriole of the same nephron.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 2, 3 और 5",
+    "en": "1, 2, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 3, 4 और 5",
+    "en": "2, 3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 4 और 5",
+    "en": "1, 4 and 5 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 गलत है: स्थिति इसके विपरीत है — वासा रेक्टा प्रांतस्थ वृक्काणुओं में अनुपस्थित या बहुत कम विकसित होती है और जक्स्टा-मध्यांश वृक्काणुओं में सुविकसित होती है। कथन 2 और 3 सही हैं: अधिकांश वृक्काणु छोटे लूप वाले प्रांतस्थ वृक्काणु होते हैं, जबकि कम संख्या वाले जक्स्टा-मध्यांश वृक्काणुओं के लंबे लूप मध्यांश में गहराई तक जाते हैं। कथन 4 सही है: वासा रेक्टा हेनले के लूप के समानांतर हेयरपिन-आकार का केशिका लूप है। कथन 5 सही है: जक्स्टाग्लोमेरुलर उपकरण दूरस्थ नलिका और अभिवाही धमनिका के संपर्क-स्थल पर बनता है।",
+   "en": "Statement 1 is incorrect: it is the other way round — the vasa recta is absent or highly reduced in cortical nephrons and well developed in juxtamedullary nephrons. Statements 2 and 3 are correct: most nephrons are cortical with short loops, while the fewer juxtamedullary nephrons have long loops reaching deep into the medulla. Statement 4 is correct: the vasa recta is a hairpin-shaped capillary loop parallel to Henle's loop. Statement 5 is correct: the juxtaglomerular apparatus forms at the contact between the distal tubule and the afferent arteriole."
+  }
+ },
+ {
+  "id": "ST-65-009",
+  "q": {
+   "hi": "वृक्काणु में नलिकीय स्रवण (Tubular secretion) मुख्यतः किस कारण महत्वपूर्ण है?",
+   "en": "Tubular secretion in the nephron is important mainly because it:"
+  },
+  "o": [
+   {
+    "hi": "यह दाब के कारण प्लाज़्मा को केशिकागुच्छ से बाहर धकेलता है",
+    "en": "forces plasma out of the glomerulus under pressure"
+   },
+   {
+    "hi": "यह निस्यंद में हाइड्रोजन और पोटैशियम आयन जोड़ता है, जिससे शरीर के द्रवों का आयनी तथा अम्ल–क्षार संतुलन बना रहता है",
+    "en": "adds hydrogen and potassium ions to the filtrate, helping to maintain the ionic and acid–base balance of body fluids"
+   },
+   {
+    "hi": "यह संग्राही नलिका की भित्ति को जल के लिए पारगम्य बनाता है",
+    "en": "makes the wall of the collecting duct permeable to water"
+   },
+   {
+    "hi": "यह निस्यंदित ग्लूकोज़ को रुधिर में लौटाता है",
+    "en": "returns the filtered glucose to the blood"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "नलिकीय स्रवण में नलिका की कोशिकाएँ हाइड्रोजन आयन, पोटैशियम आयन और अमोनिया जैसे पदार्थों को रुधिर से निस्यंद में डालती हैं। इससे शरीर के द्रवों का आयनी संघटन और pH सूक्ष्म रूप से नियंत्रित होता है। ग्लूकोज़ को रुधिर में लौटाना पुनरावशोषण है, प्लाज़्मा को केशिकागुच्छ से बाहर धकेलना निस्यंदन है और संग्राही नलिका की जल-पारगम्यता प्रतिमूत्रल हार्मोन द्वारा नियंत्रित होती है।",
+   "en": "In tubular secretion the tubule cells move substances such as hydrogen ions, potassium ions and ammonia from the blood into the filtrate. This fine-tunes the ionic composition and the pH of the body fluids. Returning glucose to the blood is reabsorption, pushing plasma out of the glomerulus is filtration, and the water permeability of the collecting duct is controlled by antidiuretic hormone."
+  }
+ },
+ {
+  "id": "ST-65-010",
+  "q": {
+   "hi": "हेनले के लूप (Loop of Henle) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. इसकी अवरोही भुजा (Descending limb) जल के लिए पारगम्य, किंतु विद्युत-अपघट्यों के लिए लगभग अपारगम्य होती है।\n2. इसकी आरोही भुजा (Ascending limb) जल के लिए पूर्णतः पारगम्य होती है, किंतु लवणों को बाहर नहीं जाने देती।\n3. अवरोही भुजा में नीचे की ओर जाते हुए निस्यंद अधिक सांद्र होता जाता है।\n4. आरोही भुजा से दूरस्थ नलिका की ओर जाने वाला निस्यंद लूप के मोड़ पर उपस्थित निस्यंद से अधिक सांद्र होता है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about the loop of Henle:\n1. Its descending limb is permeable to water but almost impermeable to electrolytes.\n2. Its ascending limb is freely permeable to water but does not allow salts to pass out.\n3. The filtrate becomes more concentrated as it moves down the descending limb.\n4. The filtrate that leaves the ascending limb for the distal tubule is more concentrated than the filtrate at the bend of the loop.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 और 3 सही हैं: अवरोही भुजा से जल परासरण द्वारा बाहर निकलता है जबकि लवण भीतर रहते हैं, इसलिए नीचे जाते हुए निस्यंद अधिक सांद्र होता जाता है। कथन 2 गलत है: आरोही भुजा जल के लिए अपारगम्य होती है, किंतु लवणों (सोडियम क्लोराइड) को, आंशिक रूप से सक्रिय परिवहन द्वारा, बाहर जाने देती है। कथन 4 गलत है: आरोही भुजा से लवण बिना जल के बाहर निकलते हैं, इसलिए दूरस्थ नलिका की ओर ऊपर जाते हुए निस्यंद उत्तरोत्तर तनु होता जाता है।",
+   "en": "Statements 1 and 3 are correct: water leaves the descending limb by osmosis while salts stay in, so the filtrate gets more concentrated on the way down. Statement 2 is incorrect: the ascending limb is impermeable to water but lets salts (sodium chloride) pass out, partly by active transport. Statement 4 is incorrect: because salts leave the ascending limb without water, the filtrate becomes progressively more dilute as it moves up towards the distal tubule."
+  }
+ },
+ {
+  "id": "ST-65-011",
+  "q": {
+   "hi": "वृक्क की प्रतिधारा क्रियाविधि (Counter-current mechanism) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. हेनले के लूप की दोनों भुजाओं में निस्यंद विपरीत दिशाओं में बहता है, जिससे प्रतिधारा बनती है।\n2. नलिकाओं के बीच के द्रव की विलेय सांद्रता प्रांतस्था में लगभग 300 mOsm/L से बढ़कर भीतरी मध्यांश में लगभग 1200 mOsm/L हो जाती है।\n3. मध्यांश की यह सांद्रता प्रवणता मुख्यतः ग्लूकोज़ और अमीनो अम्लों के कारण बनती है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about the counter-current mechanism of the kidney:\n1. In the two limbs of the loop of Henle the filtrate flows in opposite directions, forming a counter-current.\n2. The solute concentration of the fluid between the tubules rises from about 300 mOsm/L in the cortex to about 1200 mOsm/L in the inner medulla.\n3. This concentration gradient in the medulla is built up mainly by glucose and amino acids.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: निस्यंद अवरोही भुजा में नीचे की ओर और आरोही भुजा में ऊपर की ओर बहता है, जो प्रतिधारा व्यवस्था है। कथन 2 सही है: अंतराली द्रव की परासरणता प्रांतस्था में लगभग 300 mOsm/L से बढ़कर भीतरी मध्यांश में लगभग 1200 mOsm/L हो जाती है। कथन 3 गलत है: यह प्रवणता मुख्यतः सोडियम क्लोराइड और यूरिया के कारण बनती है, ग्लूकोज़ और अमीनो अम्लों के कारण नहीं।",
+   "en": "Statement 1 is correct: the filtrate flows downwards in the descending limb and upwards in the ascending limb, which is a counter-current arrangement. Statement 2 is correct: the osmolarity of the interstitial fluid increases from about 300 mOsm/L in the cortex to about 1200 mOsm/L in the inner medulla. Statement 3 is incorrect: this gradient is built up mainly by sodium chloride and urea, not by glucose and amino acids."
+  }
+ },
+ {
+  "id": "ST-65-012",
+  "q": {
+   "hi": "सांद्र मूत्र के निर्माण के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. हेनले के लूप की आरोही भुजा से बाहर निकला सोडियम क्लोराइड मध्यांश की विलेय सांद्रता बढ़ाता है।\n2. संग्राही नलिका के निचले भाग से बाहर विसरित होने वाला यूरिया भी मध्यांश की विलेय सांद्रता बढ़ाता है।\n3. वासा रेक्टा पुनरावशोषित जल को ले जाती है, परंतु मध्यांश की सांद्रता प्रवणता को नष्ट नहीं होने देती।\n4. इस क्रियाविधि के कारण मानव वृक्क रुधिर प्लाज़्मा की तुलना में लगभग चार गुना सांद्र मूत्र बना सकता है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements about the formation of concentrated urine:\n1. Sodium chloride transported out of the ascending limb of the loop of Henle adds to the solute concentration of the medulla.\n2. Urea that diffuses out of the lower part of the collecting duct also adds to the solute concentration of the medulla.\n3. The vasa recta carries away the reabsorbed water without washing out the concentration gradient of the medulla.\n4. Because of this mechanism, the human kidney can produce urine nearly four times as concentrated as the blood plasma.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "चारों",
+    "en": "All four"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "चारों कथन सही हैं। आरोही भुजा से निकलने वाला सोडियम क्लोराइड और संग्राही नलिका के निचले भाग से निकलने वाला यूरिया मिलकर मध्यांश को अत्यधिक सांद्र बनाते हैं। वासा रेक्टा, जो स्वयं प्रतिधारा लूप के रूप में व्यवस्थित है, पुनरावशोषित जल को हटा देती है और इस प्रवणता को बनाए रखती है। संग्राही नलिका जब इस सांद्र मध्यांश से होकर गुज़रती है तो उससे जल बाहर खिंच जाता है, इसलिए मूत्र की सांद्रता लगभग 1200 mOsm/L तक पहुँच सकती है, जो रुधिर प्लाज़्मा (लगभग 300 mOsm/L) की तुलना में लगभग चार गुना है।",
+   "en": "All four statements are correct. Sodium chloride leaving the ascending limb and urea leaving the lower collecting duct together make the medulla highly concentrated. The vasa recta, itself arranged as a counter-current loop, removes the reabsorbed water while leaving this gradient in place. As the collecting duct runs through this concentrated medulla, water is drawn out of it, so the urine can reach about 1200 mOsm/L, nearly four times the concentration of blood plasma (about 300 mOsm/L)."
+  }
+ },
+ {
+  "id": "ST-65-013",
+  "q": {
+   "hi": "समुद्र का जल पीने वाले व्यक्ति की प्यास बुझने के बजाय उसका निर्जलीकरण और बढ़ जाता है, मुख्यतः इसलिए क्योंकि:",
+   "en": "A person who drinks sea water becomes more dehydrated instead of quenching the thirst, chiefly because:"
+  },
+  "o": [
+   {
+    "hi": "समुद्री जल का आँत से अवशोषण बिल्कुल नहीं हो पाता",
+    "en": "sea water cannot be absorbed from the intestine at all"
+   },
+   {
+    "hi": "समुद्री जल के लवण केशिकागुच्छों में रुधिर के निस्यंदन को रोक देते हैं",
+    "en": "the salts of sea water block the filtration of blood in the glomeruli"
+   },
+   {
+    "hi": "समुद्री जल मानव वृक्क द्वारा बनाए जा सकने वाले सर्वाधिक सांद्र मूत्र से भी अधिक लवणीय होता है, इसलिए उसके लवण को निकालने में पिए गए जल से अधिक जल व्यय हो जाता है",
+    "en": "sea water is saltier than the most concentrated urine the human kidney can make, so removing its salt uses up more water than was drunk"
+   },
+   {
+    "hi": "समुद्री जल के लवण प्रतिमूत्रल हार्मोन (ADH) का स्राव रोक देते हैं",
+    "en": "the salts of sea water stop the secretion of antidiuretic hormone (ADH)"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "मानव वृक्क मूत्र को केवल एक सीमा तक, रुधिर प्लाज़्मा की सांद्रता के लगभग चार गुने तक, ही सांद्र कर सकता है, और मूत्र में यूरिया तथा अन्य अपशिष्ट भी निकालने होते हैं। समुद्री जल में लगभग 3.5 प्रतिशत लवण होता है, जो उतने ही आयतन के मूत्र में वृक्क द्वारा पहुँचाए जा सकने वाले लवण से अधिक है; इसलिए ग्रहण किए गए लवण को निकालने के लिए शरीर को पिए गए जल से अधिक जल त्यागना पड़ता है और निर्जलीकरण बढ़ जाता है। समुद्री जल आँत से अवशोषित हो जाता है; रुधिर में लवण की सांद्रता बढ़ने से प्रतिमूत्रल हार्मोन का स्राव रुकता नहीं बल्कि बढ़ता है; और केशिकागुच्छों में निस्यंदन चलता रहता है।",
+   "en": "The human kidney can concentrate urine only up to a limit, about four times the concentration of blood plasma, and the urine must also carry urea and other wastes. Sea water contains about 3.5 per cent salt, more than the kidney can put into the same volume of urine, so to get rid of the salt taken in, the body has to pass more water than it drank, and the dehydration becomes worse. Sea water is absorbed from the intestine; the rise in the salt concentration of the blood increases the secretion of antidiuretic hormone instead of stopping it; and filtration in the glomeruli goes on."
+  }
+ },
+ {
+  "id": "ST-65-014",
+  "q": {
+   "hi": "वृक्क पर प्रतिमूत्रल हार्मोन (ADH) की क्रिया के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. यह संग्राही नलिका की कोशिकाओं की झिल्लियों में एक्वापोरिन (Aquaporins) नामक जल-चैनल स्थापित कराकर उसे जल के लिए अधिक पारगम्य बनाता है।\n2. रुधिर के आयतन में भारी कमी, जैसे अत्यधिक रक्तस्राव के बाद, इसके स्रवण को घटा देती है।\n3. यह संग्राही नलिका के सबसे भीतरी भाग की यूरिया के प्रति पारगम्यता भी बढ़ाता है, जिससे मध्यांश को सांद्र बनाए रखने में सहायता मिलती है।\n4. इसकी अधिकतम क्रिया होने पर भी वयस्क को दिन भर के अपशिष्ट विलेयों को बाहर निकालने के लिए प्रतिदिन लगभग आधा लीटर मूत्र त्यागना ही पड़ता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about the action of antidiuretic hormone (ADH) on the kidney:\n1. It makes the collecting duct more permeable to water by causing water channels called aquaporins to be inserted into the membranes of its cells.\n2. A marked fall in blood volume, as after severe bleeding, reduces its release.\n3. It also increases the permeability of the innermost part of the collecting duct to urea, which helps to keep the medulla concentrated.\n4. Even when it acts at its maximum, an adult must still pass roughly half a litre of urine a day to carry away the day's waste solutes.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1, 3 और 4 सही हैं: ADH संग्राही नलिका की कोशिकाओं की झिल्लियों में एक्वापोरिन जल-चैनल स्थापित कराता है, जिससे अधिक जल पुनरावशोषित होता है; यह भीतरी मध्यांश की संग्राही नलिका की यूरिया-पारगम्यता भी बढ़ाता है, जिससे मध्यांश में यूरिया पहुँचता है और उसकी सांद्रता प्रवणता सुदृढ़ होती है; और चूँकि मूत्र को लगभग 1200 mOsm/L से अधिक सांद्र नहीं किया जा सकता, इसलिए अपशिष्ट विलेयों को बाहर निकालने के लिए प्रतिदिन लगभग आधा लीटर मूत्र फिर भी आवश्यक होता है। कथन 2 गलत है: रुधिर के आयतन या रुधिर दाब में भारी कमी एक प्रबल उद्दीपन है जो ADH के स्रवण को घटाता नहीं, बल्कि बढ़ाता है, ताकि जल की बचत हो सके।",
+   "en": "Statements 1, 3 and 4 are correct: ADH makes the cells of the collecting duct insert aquaporin water channels into their membranes, so more water is reabsorbed; it also raises the urea permeability of the inner medullary collecting duct, which adds urea to the medulla and strengthens its concentration gradient; and because urine cannot be concentrated beyond about 1200 mOsm/L, roughly half a litre of urine a day is still needed to carry away the waste solutes. Statement 2 is incorrect: a marked fall in blood volume or blood pressure is a strong stimulus that increases, not reduces, the release of ADH, so that water is conserved."
+  }
+ },
+ {
+  "id": "ST-65-015",
+  "q": {
+   "hi": "रेनिन–एंजियोटेंसिन तंत्र के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. केशिकागुच्छ में रुधिर दाब या रुधिर प्रवाह घटने पर वृक्क की जक्स्टाग्लोमेरुलर कोशिकाएँ रेनिन (Renin) मुक्त करती हैं।\n2. रेनिन यकृत द्वारा निर्मित प्लाज़्मा प्रोटीन एंजियोटेंसिनोजन को एंजियोटेंसिन I में बदलता है।\n3. फुफ्फुसों की केशिकाओं में प्रचुर मात्रा में पाया जाने वाला एंजियोटेंसिन-परिवर्तक एंजाइम (ACE) एंजियोटेंसिन I को एंजियोटेंसिन II में बदलता है।\n4. एंजियोटेंसिन II रुधिर वाहिकाओं को चौड़ा कर रुधिर दाब घटाता है।\n5. एंजियोटेंसिन II मस्तिष्क पर कार्य करके प्यास भी उत्पन्न करता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about the renin–angiotensin system:\n1. Renin is released by the juxtaglomerular cells of the kidney when blood pressure or blood flow in the glomerulus falls.\n2. Renin converts angiotensinogen, a plasma protein made by the liver, into angiotensin I.\n3. Angiotensin-converting enzyme, abundant in the capillaries of the lungs, converts angiotensin I into angiotensin II.\n4. Angiotensin II widens the blood vessels and thereby lowers the blood pressure.\n5. Angiotensin II also acts on the brain to stimulate thirst.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3, 4 और 5",
+    "en": "1, 3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2, 3 और 5",
+    "en": "1, 2, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1, 2, 3 और 5 सही हैं: केशिकागुच्छ में रुधिर दाब या प्रवाह घटने पर जक्स्टाग्लोमेरुलर कोशिकाएँ रेनिन मुक्त करती हैं, रेनिन यकृत से बने एंजियोटेंसिनोजन को एंजियोटेंसिन I में बदलता है, फुफ्फुसों की केशिकाओं में प्रचुर परिवर्तक एंजाइम उसे एंजियोटेंसिन II में बदलता है और एंजियोटेंसिन II मस्तिष्क पर कार्य करके प्यास भी उत्पन्न करता है, जिससे अधिक जल पिया जाता है और रुधिर का आयतन पुनः सामान्य होता है। कथन 4 गलत है: एंजियोटेंसिन II एक शक्तिशाली वाहिका-संकीर्णक है जो रुधिर वाहिकाओं को संकरा कर रुधिर दाब बढ़ाता है।",
+   "en": "Statements 1, 2, 3 and 5 are correct: a fall in glomerular blood pressure or flow makes the juxtaglomerular cells release renin, renin changes angiotensinogen from the liver into angiotensin I, the converting enzyme (rich in lung capillaries) changes it into angiotensin II, and angiotensin II also acts on the brain to produce thirst, so that more water is drunk and the blood volume is restored. Statement 4 is incorrect: angiotensin II is a powerful vasoconstrictor that narrows blood vessels and raises blood pressure."
+  }
+ },
+ {
+  "id": "ST-65-016",
+  "q": {
+   "hi": "एल्डोस्टेरॉन (Aldosterone) वृक्काणु के दूरस्थ भागों पर कार्य करके वृक्क से क्या करवाता है?",
+   "en": "Aldosterone acts on the distal parts of the nephron and makes the kidney:"
+  },
+  "o": [
+   {
+    "hi": "केशिकागुच्छ में निस्यंदन को रोकना",
+    "en": "stop filtration in the glomerulus"
+   },
+   {
+    "hi": "मूत्र में ग्लूकोज़ का उत्सर्जन",
+    "en": "excrete glucose in the urine"
+   },
+   {
+    "hi": "अधिक सोडियम का उत्सर्जन और अधिक पोटैशियम का संचय",
+    "en": "excrete more sodium and retain more potassium"
+   },
+   {
+    "hi": "अधिक सोडियम का पुनरावशोषण और अधिक पोटैशियम का उत्सर्जन",
+    "en": "reabsorb more sodium and excrete more potassium"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "अधिवृक्क प्रांतस्था का हार्मोन एल्डोस्टेरॉन दूरस्थ नलिका और संग्राही नलिका से सोडियम आयनों का पुनरावशोषण बढ़ाता है तथा मूत्र में पोटैशियम आयनों का स्रवण बढ़ाता है। सोडियम के साथ जल भी लौटता है, जिससे रुधिर का आयतन और रुधिर दाब बढ़ते हैं। ग्लूकोज़ के उत्सर्जन में इसकी कोई भूमिका नहीं है और यह केशिकागुच्छीय निस्यंदन को नहीं रोकता।",
+   "en": "Aldosterone, a hormone of the adrenal cortex, increases the reabsorption of sodium ions from the distal tubule and collecting duct and increases the secretion of potassium ions into the urine. Water follows the sodium, so blood volume and blood pressure rise. It has no role in excreting glucose and does not stop glomerular filtration."
+  }
+ },
+ {
+  "id": "ST-65-017",
+  "q": {
+   "hi": "एट्रियल नैट्रियूरेटिक फैक्टर (ANF) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. इसका स्रवण रुधिर के आयतन और रुधिर दाब के बढ़ने पर बढ़ता है, घटने पर नहीं।\n2. यह मूत्र में सोडियम का, और उसके साथ जल का, उत्सर्जन बढ़ाता है।\n3. यह रेनिन और एल्डोस्टेरॉन के स्रवण को उद्दीपित करता है और इस प्रकार रेनिन–एंजियोटेंसिन तंत्र को सुदृढ़ करता है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about atrial natriuretic factor (ANF):\n1. Its release increases when the blood volume and blood pressure rise, not when they fall.\n2. It increases the excretion of sodium, and with it water, in the urine.\n3. It stimulates the release of renin and aldosterone, and thus strengthens the renin–angiotensin system.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 और 2 सही हैं: ANF तब मुक्त होता है जब रुधिर का बढ़ा हुआ आयतन हृदय के अलिंदों को खींचता है, और यह मूत्र में सोडियम (नैट्रियूरेसिस) तथा जल की हानि बढ़ाता है, जिससे रुधिर का आयतन और रुधिर दाब घटते हैं। कथन 3 गलत है: ANF रेनिन और एल्डोस्टेरॉन के स्रवण को घटाता है, अतः यह रेनिन–एंजियोटेंसिन तंत्र को सुदृढ़ नहीं करता, बल्कि उस पर अंकुश लगाता है।",
+   "en": "Statements 1 and 2 are correct: ANF is released when a larger blood volume stretches the atria of the heart, and it increases the loss of sodium (natriuresis) and water in the urine, which brings the blood volume and blood pressure down. Statement 3 is incorrect: ANF reduces the release of renin and aldosterone, so it acts as a check on the renin–angiotensin system rather than strengthening it."
+  }
+ },
+ {
+  "id": "ST-65-018",
+  "q": {
+   "hi": "केशिकागुच्छीय निस्यंदन दर (GFR) के नियमन के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. दूरस्थ नलिका की मैक्युला डेन्सा (Macula densa) कोशिकाएँ अपने पास से बहते द्रव में सोडियम क्लोराइड की मात्रा को पहचानती हैं और उसी वृक्काणु की अभिवाही धमनिका को संकेत देती हैं।\n2. अनुकंपी तंत्रिकाओं (Sympathetic nerves) का प्रबल उद्दीपन, जैसे अत्यधिक रक्तस्राव के समय, अभिवाही धमनिकाओं को चौड़ा कर GFR बढ़ा देता है।\n3. धमनी रुधिर दाब की एक मध्यम सीमा के भीतर वृक्क अपनी ही धमनिकाओं की चौड़ाई को समायोजित करके GFR को लगभग स्थिर बनाए रखता है; इस गुण को स्वनियमन (Autoregulation) कहते हैं।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about the regulation of the glomerular filtration rate (GFR):\n1. The macula densa cells of the distal tubule sense the sodium chloride content of the fluid flowing past them and signal to the afferent arteriole of the same nephron.\n2. Strong stimulation of the sympathetic nerves, as during severe bleeding, widens the afferent arterioles and so raises the GFR.\n3. Over a moderate range of arterial blood pressure, the kidney keeps its GFR nearly constant by adjusting the width of its own arterioles, a property called autoregulation.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: मैक्युला डेन्सा, जो जक्स्टाग्लोमेरुलर उपकरण का भाग है, दूरस्थ नलिका में पहुँचने वाले सोडियम क्लोराइड पर निगरानी रखती है और अभिवाही धमनिका को संकेत देकर निस्यंदन तथा रेनिन के स्रवण को समायोजित करती है। कथन 2 गलत है: अनुकंपी तंत्रिकाओं का प्रबल उद्दीपन, जैसे अत्यधिक रक्तस्राव में, अभिवाही धमनिकाओं को संकरा करता है, जिससे GFR और मूत्र की मात्रा घटती है और शरीर का द्रव बचता है। कथन 3 सही है: धमनी दाब की एक मध्यम सीमा (लगभग 80 से 180 mm Hg) के भीतर वृक्क अपनी धमनिकाओं की चौड़ाई बदलकर अपने रुधिर प्रवाह और GFR को लगभग स्थिर रखता है; यही स्वनियमन है।",
+   "en": "Statement 1 is correct: the macula densa, part of the juxtaglomerular apparatus, monitors the sodium chloride reaching the distal tubule and signals to the afferent arteriole, adjusting filtration and renin release. Statement 2 is incorrect: strong sympathetic stimulation, as in severe blood loss, narrows the afferent arterioles, which lowers the GFR and urine output and so conserves body fluid. Statement 3 is correct: over a moderate range of arterial pressure (roughly 80 to 180 mm Hg) the kidney holds its blood flow and GFR almost steady by changing the width of its arterioles; this is autoregulation."
+  }
+ },
+ {
+  "id": "ST-65-019",
+  "q": {
+   "hi": "स्वस्थ वयस्क के मूत्र के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. इसके आयतन का केवल लगभग आधा भाग जल होता है।\n2. औसतन प्रतिदिन लगभग 1 से 1.5 लीटर मूत्र त्यागा जाता है।\n3. यह सामान्यतः हल्का अम्लीय होता है और इसका pH लगभग 6 होता है।\n4. इसका हल्का पीला रंग यूरोक्रोम (Urochrome) वर्णक के कारण होता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about the urine of a healthy adult:\n1. Water makes up only about half of its volume.\n2. On average about 1 to 1.5 litres of it is passed per day.\n3. It is usually slightly acidic, with a pH of about 6.\n4. Its pale yellow colour is due to the pigment urochrome.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 गलत है: सामान्य मूत्र का लगभग 95 प्रतिशत भाग जल होता है; शेष यूरिया, लवण और अन्य घुले हुए अपशिष्ट होते हैं। कथन 2, 3 और 4 सही हैं: स्वस्थ वयस्क प्रतिदिन लगभग 1–1.5 लीटर मूत्र त्यागता है, यह सामान्यतः लगभग 6 pH के साथ हल्का अम्लीय होता है और इसका हल्का पीला रंग यूरोक्रोम वर्णक से आता है।",
+   "en": "Statement 1 is incorrect: water forms about 95 per cent of normal urine; the rest is urea, salts and other dissolved wastes. Statements 2, 3 and 4 are correct: a healthy adult passes about 1–1.5 litres of urine a day, it is usually slightly acidic with a pH of about 6, and its pale yellow colour comes from the pigment urochrome."
+  }
+ },
+ {
+  "id": "ST-65-020",
+  "q": {
+   "hi": "निम्नलिखित पदों तथा उनसे सूचित मूत्र के असामान्य घटक के युग्मों पर विचार कीजिए:\n1. ग्लाइकोसूरिया (Glycosuria) — मूत्र में ग्लूकोज़।\n2. पायूरिया (Pyuria) — मूत्र में पित्त वर्णक।\n3. हीमेचूरिया (Haematuria) — मूत्र में रुधिर (लाल रुधिर कोशिकाएँ)।\n4. कीटोनूरिया (Ketonuria) — मूत्र में कीटोन काय, जैसा अनियंत्रित मधुमेह या लंबे उपवास में होता है।\n5. एल्बुमिनूरिया (Albuminuria) — मूत्र में एल्बुमिन प्रोटीन।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following pairs of terms and the abnormal constituent of urine that each denotes:\n1. Glycosuria — glucose in the urine.\n2. Pyuria — bile pigments in the urine.\n3. Haematuria — blood (red blood cells) in the urine.\n4. Ketonuria — ketone bodies in the urine, as in uncontrolled diabetes mellitus or prolonged starvation.\n5. Albuminuria — the protein albumin in the urine.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "केवल चार",
+    "en": "Only four"
+   },
+   {
+    "hi": "पाँचों",
+    "en": "All five"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1, 3, 4 और 5 सही हैं: ग्लाइकोसूरिया का अर्थ मूत्र में ग्लूकोज़, हीमेचूरिया का अर्थ रुधिर, कीटोनूरिया का अर्थ कीटोन काय (जो अनियंत्रित मधुमेह और लंबे उपवास में मिलते हैं) तथा एल्बुमिनूरिया का अर्थ एल्बुमिन की उपस्थिति है। कथन 2 गलत है: पायूरिया का अर्थ मूत्र में मवाद कोशिकाओं (श्वेत रुधिर कोशिकाओं) की उपस्थिति है, जो प्रायः मूत्र संक्रमण का संकेत है; मूत्र में पित्त वर्णक की उपस्थिति को बिलीरुबिनूरिया कहते हैं। अतः चार कथन सही हैं।",
+   "en": "Statements 1, 3, 4 and 5 are correct: glycosuria means glucose, haematuria means blood, ketonuria means ketone bodies (seen in uncontrolled diabetes mellitus and prolonged starvation) and albuminuria means albumin in the urine. Statement 2 is incorrect: pyuria means pus cells (white blood cells) in the urine, usually a sign of urinary infection; bile pigments in urine are described as bilirubinuria. So four statements are correct."
+  }
+ },
+ {
+  "id": "ST-65-021",
+  "q": {
+   "hi": "वृक्क रुधिर को कितनी अच्छी तरह छान रहे हैं, इसका अनुमान लगाने के लिए रुधिर में सामान्यतः किस पदार्थ का स्तर मापा जाता है?",
+   "en": "The level of which substance in the blood is most commonly measured to estimate how well the kidneys are filtering the blood?"
+  },
+  "o": [
+   {
+    "hi": "कोलेस्टेरॉल (Cholesterol)",
+    "en": "Cholesterol"
+   },
+   {
+    "hi": "क्रिएटिनिन (Creatinine)",
+    "en": "Creatinine"
+   },
+   {
+    "hi": "हीमोग्लोबिन (Haemoglobin)",
+    "en": "Haemoglobin"
+   },
+   {
+    "hi": "बिलीरुबिन (Bilirubin)",
+    "en": "Bilirubin"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "क्रिएटिनिन एक अपशिष्ट है जो पेशियों में लगभग स्थिर दर से बनता है और रुधिर से लगभग पूरी तरह वृक्कों में निस्यंदन द्वारा हटकर मूत्र के साथ बाहर निकलता है। केशिकागुच्छीय निस्यंदन दर घटने पर क्रिएटिनिन रुधिर में एकत्र होने लगता है, इसलिए रुधिर में इसका स्तर वृक्क की कार्यक्षमता के अनुमान की नियमित जाँच है। बिलीरुबिन हीमोग्लोबिन के विघटन और यकृत की क्रिया को दर्शाता है, कोलेस्टेरॉल वसा उपापचय से संबंधित है और हीमोग्लोबिन रुधिर की ऑक्सीजन-वहन क्षमता को दर्शाता है।",
+   "en": "Creatinine is a waste formed in the muscles at a fairly steady rate and is removed from the blood almost entirely by filtration in the kidneys, after which it is passed in the urine. When the glomerular filtration rate falls, creatinine accumulates, so its level in the blood is the routine test used to estimate kidney function. Bilirubin reflects the breakdown of haemoglobin and the working of the liver, cholesterol relates to fat metabolism, and haemoglobin shows the oxygen-carrying capacity of the blood."
+  }
+ },
+ {
+  "id": "ST-65-022",
+  "q": {
+   "hi": "मानव मूत्र के नाइट्रोजनी अपशिष्टों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. स्वस्थ वयस्क प्रतिदिन लगभग 25–30 g यूरिया उत्सर्जित करता है।\n2. मूत्र का क्रिएटिनिन (Creatinine) यकृत में हीमोग्लोबिन के विघटन से बनता है।\n3. मानव मूत्र का यूरिक अम्ल प्रोटीनों से प्राप्त अमीनो अम्लों के विघटन का अंतिम उत्पाद है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about the nitrogenous wastes in human urine:\n1. A healthy adult excretes roughly 25–30 g of urea per day.\n2. The creatinine in urine is produced by the breakdown of haemoglobin in the liver.\n3. Uric acid in human urine is the end product of the breakdown of amino acids obtained from proteins.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: प्रतिदिन लगभग 25–30 g यूरिया मूत्र के साथ बाहर निकलता है। कथन 2 गलत है: क्रिएटिनिन पेशियों में क्रिएटिन फॉस्फेट के विघटन से बनता है; हीमोग्लोबिन के विघटन से बिलीरुबिन जैसे पित्त वर्णक बनते हैं। कथन 3 गलत है: मनुष्य में यूरिक अम्ल प्यूरीनों, अर्थात् न्यूक्लिक अम्लों के नाइट्रोजनी क्षारों, के विघटन का अंतिम उत्पाद है, जबकि अमीनो अम्लों की नाइट्रोजन मुख्यतः यूरिया के रूप में उत्सर्जित होती है।",
+   "en": "Statement 1 is correct: about 25–30 g of urea is passed out in the urine every day. Statement 2 is incorrect: creatinine comes from the breakdown of creatine phosphate in muscles; the breakdown of haemoglobin gives bile pigments such as bilirubin. Statement 3 is incorrect: in humans uric acid is the end product of the breakdown of purines, the nitrogen bases of nucleic acids, whereas the nitrogen of amino acids is excreted mainly as urea."
+  }
+ },
+ {
+  "id": "ST-65-023",
+  "q": {
+   "hi": "मूत्र के गुणों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. रखे हुए बासी मूत्र की अमोनिया जैसी गंध जीवाणुओं द्वारा यूरिया के विघटन के कारण होती है।\n2. सामान्य मूत्र का आपेक्षिक घनत्व (Specific gravity) शुद्ध जल से कम होता है।\n3. अवरोधी पीलिया (Obstructive jaundice) में मूत्र गहरे रंग का हो सकता है क्योंकि उसमें बिलीरुबिन निकलता है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about the properties of urine:\n1. The ammonia-like smell of stale urine is due to the breakdown of urea by bacteria.\n2. The specific gravity of normal urine is lower than that of pure water.\n3. In obstructive jaundice the urine may turn dark because bilirubin is passed in it.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: जीवाणु रखे हुए मूत्र के यूरिया को अमोनिया में बदल देते हैं, जिससे तीखी गंध आती है। कथन 2 गलत है: मूत्र में विलेय घुले होते हैं, इसलिए उसका आपेक्षिक घनत्व (लगभग 1.003 से 1.030) शुद्ध जल (1.000) से सदैव कुछ अधिक होता है। कथन 3 सही है: पित्त का प्रवाह अवरुद्ध होने पर जल में घुलनशील बिलीरुबिन रुधिर में पहुँचकर मूत्र में निकलता है और उसे गहरा रंग देता है।",
+   "en": "Statement 1 is correct: bacteria convert the urea of standing urine into ammonia, which gives the sharp smell. Statement 2 is incorrect: urine contains dissolved solutes, so its specific gravity (about 1.003 to 1.030) is always slightly higher than that of pure water (1.000). Statement 3 is correct: when the flow of bile is blocked, water-soluble bilirubin enters the blood and is passed in the urine, making it dark."
+  }
+ },
+ {
+  "id": "ST-65-024",
+  "q": {
+   "hi": "वृक्क विकारों से संबंधित पदों के बारे में निम्नलिखित कथनों पर विचार कीजिए:\n1. पॉलीयूरिया (Polyuria) का अर्थ मूत्र निर्माण का पूर्णतः बंद हो जाना है।\n2. यूरीमिया (Uremia) वृक्कों के ठीक से कार्य न करने के कारण रुधिर में यूरिया का संचय है।\n3. ग्लोमेरुलोनेफ्राइटिस (Glomerulonephritis) वृक्क के केशिकागुच्छों की शोथ (सूजन) है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about terms related to kidney disorders:\n1. Polyuria means the complete stoppage of urine formation.\n2. Uremia is the accumulation of urea in the blood owing to the malfunctioning of the kidneys.\n3. Glomerulonephritis is the inflammation of the glomeruli of the kidney.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 गलत है: पॉलीयूरिया का अर्थ असामान्य रूप से अधिक मात्रा में मूत्र त्यागना है; मूत्र निर्माण के बंद हो जाने को एन्यूरिया (Anuria) कहते हैं। कथन 2 सही है: वृक्कों के विफल होने पर रुधिर में यूरिया एकत्र हो जाता है, इस हानिकारक अवस्था को यूरीमिया कहते हैं। कथन 3 सही है: ग्लोमेरुलोनेफ्राइटिस केशिकागुच्छों की शोथ है।",
+   "en": "Statement 1 is incorrect: polyuria means the passing of an abnormally large volume of urine; the stoppage of urine formation is called anuria. Statement 2 is correct: when the kidneys fail, urea piles up in the blood, a harmful condition called uremia. Statement 3 is correct: glomerulonephritis is the inflammation of the glomeruli."
+  }
+ },
+ {
+  "id": "ST-65-025",
+  "q": {
+   "hi": "हीमोडायलिसिस (कृत्रिम वृक्क) में प्रयुक्त अपोहन द्रव का संघटन लगभग रुधिर प्लाज़्मा जैसा ही होता है, सिवाय इसके कि उसमें नहीं होते:",
+   "en": "The dialysing fluid used in haemodialysis (the artificial kidney) has nearly the same composition as blood plasma, except that it lacks:"
+  },
+  "o": [
+   {
+    "hi": "सोडियम और क्लोराइड आयन",
+    "en": "sodium and chloride ions"
+   },
+   {
+    "hi": "यूरिया जैसे नाइट्रोजनी अपशिष्ट",
+    "en": "nitrogenous wastes such as urea"
+   },
+   {
+    "hi": "ग्लूकोज़",
+    "en": "glucose"
+   },
+   {
+    "hi": "जल",
+    "en": "water"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "अपोहन द्रव में लवण और अन्य उपयोगी विलेय लगभग सामान्य प्लाज़्मा जितनी ही सांद्रता में रखे जाते हैं, किंतु उसमें नाइट्रोजनी अपशिष्ट नहीं होते। इसलिए यूरिया, क्रिएटिनिन और ऐसे ही अपशिष्ट अपनी सांद्रता प्रवणता के अनुसार रुधिर से द्रव में विसरित हो जाते हैं, जबकि ग्लूकोज़ तथा सोडियम और क्लोराइड आयन जैसे उपयोगी पदार्थ, झिल्ली के दोनों ओर लगभग समान सांद्रता में होने के कारण, रुधिर से नष्ट नहीं होते। जल इस द्रव का विलायक है।",
+   "en": "The dialysing fluid is prepared with salts and other useful solutes in about the same concentrations as normal plasma, but with no nitrogenous wastes. Urea, creatinine and similar wastes therefore diffuse out of the blood into the fluid down their concentration gradient, while useful substances such as glucose and sodium and chloride ions, being at similar concentrations on both sides of the membrane, are not lost from the blood. Water is the solvent of the fluid."
+  }
+ },
+ {
+  "id": "ST-65-026",
+  "q": {
+   "hi": "हीमोडायलिसिस (Haemodialysis) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. रोगी के रुधिर में थक्कारोधी हेपैरिन (Heparin) मिलाया जाता है ताकि वह मशीन में न जमे।\n2. अपोहक (Dialyser) में रुधिर अर्धपारगम्य झिल्ली की नलिकाओं से होकर बहता है, जो अपोहन द्रव से घिरी रहती हैं।\n3. यूरिया जैसे अपशिष्ट अपनी सांद्रता प्रवणता के अनुसार विसरण द्वारा रुधिर से अपोहन द्रव में चले जाते हैं।\n4. स्वच्छ किया गया रुधिर एक शिरा के माध्यम से रोगी के शरीर में लौटा दिया जाता है।\n5. जिस व्यक्ति के वृक्क स्थायी रूप से विफल हो चुके हों, उसे सामान्यतः वर्ष में लगभग एक बार ही हीमोडायलिसिस की आवश्यकता होती है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about haemodialysis:\n1. The anticoagulant heparin is added to the patient's blood so that it does not clot in the machine.\n2. In the dialyser the blood flows through tubes of a semi-permeable membrane that are surrounded by the dialysing fluid.\n3. Wastes such as urea pass from the blood into the dialysing fluid by diffusion down their concentration gradient.\n4. The cleaned blood is returned to the patient's body through a vein.\n5. A person whose kidneys have failed permanently usually needs haemodialysis only about once a year.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3, 4 और 5",
+    "en": "3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4 only"
+   },
+   {
+    "hi": "1, 2, 3, 4 और 5",
+    "en": "1, 2, 3, 4 and 5"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 से 4 सही हैं: हेपैरिन रुधिर को जमने से रोकता है, रुधिर अपोहन द्रव में डूबी अर्धपारगम्य नलिकाओं के भीतर बहता है, यूरिया जैसे अपशिष्ट सांद्रता प्रवणता के अनुसार बाहर विसरित हो जाते हैं और स्वच्छ रुधिर शिरा द्वारा वापस जाता है। कथन 5 गलत है: अपशिष्ट और अतिरिक्त जल शरीर में निरंतर फिर से एकत्र होते रहते हैं, इसलिए स्थायी वृक्क विफलता वाले व्यक्ति को सामान्यतः सप्ताह में लगभग तीन बार हीमोडायलिसिस कराना पड़ता है और प्रत्येक सत्र लगभग चार घंटे का होता है।",
+   "en": "Statements 1 to 4 are correct: heparin keeps the blood from clotting, the blood flows inside semi-permeable tubing bathed in dialysing fluid, wastes such as urea diffuse out along their concentration gradient, and the cleaned blood goes back through a vein. Statement 5 is incorrect: wastes and excess water build up again continuously, so a person with permanent kidney failure typically needs haemodialysis about three times a week, each session lasting around four hours."
+  }
+ },
+ {
+  "id": "ST-65-027",
+  "q": {
+   "hi": "वृक्क प्रत्यारोपण (Kidney transplantation) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. औसतन जीवित दाता से प्राप्त वृक्क मृत दाता से प्राप्त वृक्क की तुलना में अधिक समय तक कार्य करता है।\n2. दान में मिले वृक्क की धमनी और शिरा को ग्राही की श्रोणि में स्थित श्रोणिफलक (Iliac) रुधिर वाहिकाओं से जोड़ा जाता है।\n3. ग्राही को प्रतिरक्षा-दमनकारी औषधियों की आवश्यकता केवल शल्यक्रिया के बाद पहले सप्ताह तक होती है।\n4. दान में मिले वृक्क की मूत्रवाहिनी को ग्राही के मूत्राशय से जोड़ा जाता है।\n5. दान में मिला वृक्क सामान्यतः उदर के निचले भाग में लगाया जाता है और रोगी के अपने वृक्क प्रायः यथास्थान छोड़ दिए जाते हैं।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about kidney transplantation:\n1. On average, a kidney from a living donor works for longer than a kidney from a deceased donor.\n2. The artery and vein of the donated kidney are joined to the iliac blood vessels of the recipient in the pelvis.\n3. The recipient needs immunity-suppressing medicines only during the first week after the operation.\n4. The ureter of the donated kidney is joined to the recipient's urinary bladder.\n5. The donated kidney is usually placed in the lower abdomen, and the patient's own kidneys are generally left in place.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2, 4 और 5",
+    "en": "1, 2, 4 and 5 only"
+   },
+   {
+    "hi": "1, 2, 3, 4 और 5",
+    "en": "1, 2, 3, 4 and 5"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 5",
+    "en": "2, 3 and 5 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1, 2, 4 और 5 सही हैं: जीवित दाता से प्राप्त वृक्क सामान्यतः मृत दाता से प्राप्त वृक्क की तुलना में अधिक समय तक कार्य करते हैं, नए वृक्क की वृक्क धमनी और शिरा को ग्राही की श्रोणिफलक (इलियक) धमनी और शिरा से सिला जाता है, नए वृक्क की मूत्रवाहिनी ग्राही के मूत्राशय से जोड़ी जाती है, और नया वृक्क सामान्यतः उदर के निचले भाग में लगाया जाता है जबकि विफल वृक्क प्रायः निकाले नहीं जाते। कथन 3 गलत है: ग्राही का प्रतिरक्षा तंत्र किसी भी समय प्रत्यारोपित अंग पर आक्रमण कर सकता है, इसलिए प्रतिरक्षा-दमनकारी औषधियाँ तब तक लेनी पड़ती हैं जब तक प्रत्यारोपित वृक्क कार्य करता है।",
+   "en": "Statements 1, 2, 4 and 5 are correct: kidneys from living donors generally go on working for longer than those from deceased donors, the renal artery and vein of the new kidney are stitched to the recipient's iliac artery and vein, the ureter of the new kidney is joined to the recipient's bladder, and the new kidney is normally placed in the lower abdomen while the failed kidneys are usually not removed. Statement 3 is incorrect: the recipient's immune system can attack the graft at any time, so immunity-suppressing medicines have to be continued for as long as the transplanted kidney works."
+  }
+ },
+ {
+  "id": "ST-65-028",
+  "q": {
+   "hi": "वृक्क रोग तथा वृक्क पथरी के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. मधुमेह और उच्च रक्तचाप दीर्घकालिक वृक्क रोग (Chronic kidney disease) के प्रमुख कारण हैं।\n2. कुछ दर्द-निवारक औषधियों का लंबे समय तक अधिक उपयोग वृक्कों को क्षति पहुँचा सकता है।\n3. वृक्क से मूत्रवाहिनी में पहुँची पथरी से तीव्र दर्द हो सकता है, जो पीठ या बगल से उरुसंधि (जाँघ के जोड़) की ओर फैलता है।\n4. खूब पानी पीने से पथरी बनने का जोखिम बढ़ता है, क्योंकि इससे मूत्र अधिक सांद्र हो जाता है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about kidney disease and kidney stones:\n1. Diabetes and high blood pressure are the leading causes of chronic kidney disease.\n2. Long-term heavy use of certain painkillers can damage the kidneys.\n3. A stone that passes from the kidney into the ureter can cause severe pain that spreads from the back or side towards the groin.\n4. Drinking plenty of water raises the risk of stone formation because it makes the urine more concentrated.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 4",
+    "en": "4 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1, 2 और 3 सही हैं: मधुमेह और उच्च रक्तचाप वृक्क की सूक्ष्म रुधिर वाहिकाओं को धीरे-धीरे क्षति पहुँचाते हैं; कुछ दर्द-निवारकों का लंबे समय तक अधिक उपयोग वृक्क ऊतक को हानि पहुँचा सकता है; और वृक्क में शांत पड़ी पथरी से संभवतः कोई कष्ट न हो, परंतु जब वह संकरी मूत्रवाहिनी में पहुँचकर मूत्र का प्रवाह रोकती है तो अत्यंत तीव्र दर्द की लहरें उठती हैं, जो कमर के बगल से उरुसंधि की ओर जाती हैं, और प्रायः मूत्र में रक्त भी आता है। कथन 4 गलत है: खूब पानी पीने से मूत्र अधिक तनु हो जाता है, जिससे लवणों के क्रिस्टल बनकर पथरी बनने की संभावना घटती है।",
+   "en": "Statements 1, 2 and 3 are correct: diabetes and high blood pressure slowly damage the fine blood vessels of the kidney; prolonged heavy use of some painkillers can injure kidney tissue; and a stone lying quietly in the kidney may cause no trouble, but when it enters the narrow ureter and blocks the flow of urine it produces waves of very severe pain that travel from the loin towards the groin, often with blood in the urine. Statement 4 is incorrect: plenty of water makes the urine more dilute, which lowers the chance of salts crystallising into stones."
+  }
+ },
+ {
+  "id": "ST-65-029",
+  "q": {
+   "hi": "मानव त्वचा की अधिचर्म (Epidermis) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. यह पलकों पर सबसे मोटी तथा हथेलियों और तलवों पर सबसे पतली होती है।\n2. गोखरू और घट्टे (Corns and calluses) बार-बार के घर्षण या दाब से अधिचर्म के स्थानीय रूप से मोटे हो जाने से बनते हैं।\n3. नई कोशिकाएँ इसकी सबसे गहरी (आधारी) परत में कोशिका विभाजन से बनती हैं।\n4. इसकी सबसे बाहरी परत किरेटिन से भरी मृत, चपटी कोशिकाओं की होती है, जो निरंतर झड़ती रहती हैं।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about the epidermis of human skin:\n1. It is thickest on the eyelids and thinnest on the palms and soles.\n2. Corns and calluses are local thickenings of the epidermis produced by repeated friction or pressure.\n3. New cells are produced by cell division in its deepest (basal) layer.\n4. Its outermost layer consists of dead, flattened cells filled with keratin, which are continually shed.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 गलत है: स्थिति इसके विपरीत है — अधिचर्म हथेलियों और तलवों पर, जहाँ सर्वाधिक घर्षण होता है, सबसे मोटी तथा पलकों पर सबसे पतली होती है। कथन 2, 3 और 4 सही हैं: जहाँ त्वचा पर बार-बार रगड़ या दाब पड़ता है वहाँ अधिचर्म मोटी होकर गोखरू और घट्टे बना लेती है; इसकी आधारी परत विभाजित होकर नई कोशिकाएँ देती रहती है और ये कोशिकाएँ बाहर की ओर खिसककर किरेटिन से भरी मृत सतही परत बनाती हैं जो निरंतर झड़ती रहती है।",
+   "en": "Statement 1 is incorrect: it is the reverse — the epidermis is thickest on the palms and soles, which face the most friction, and thinnest on the eyelids. Statements 2, 3 and 4 are correct: where the skin is rubbed or pressed again and again the epidermis responds by growing thicker, forming corns and calluses; its basal layer keeps dividing to supply new cells, and the cells move outwards to form the dead, keratin-filled surface layer that is constantly shed."
+  }
+ },
+ {
+  "id": "ST-65-030",
+  "q": {
+   "hi": "त्वचा की गहरी परतों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. चर्म (Dermis) संयोजी ऊतक की परत है जिसमें कोलैजन और इलास्टिन तंतु प्रचुर होते हैं।\n2. चर्म के नीचे की परत (अधस्त्वचा/Hypodermis) में वसा होती है, जो शरीर को ऊष्मारोधी बनाती है और ऊर्जा संचित करती है।\n3. गोदना (टैटू) स्थायी इसलिए होता है क्योंकि उसकी स्याही चर्म (Dermis) में जमा की जाती है, जिसकी कोशिकाएँ अधिचर्म की कोशिकाओं की भाँति झड़ती नहीं हैं।\n4. चमड़ा (Leather) पशुओं की खाल की अधिचर्म से तैयार किया जाता है।\n5. वृद्धावस्था में त्वचा पर झुर्रियाँ पड़ना चर्म में कोलैजन और इलास्टिन की वृद्धि से जुड़ा है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about the deeper layers of the skin:\n1. The dermis is a connective tissue layer rich in collagen and elastin fibres.\n2. The layer beneath the dermis (hypodermis) contains fat, which insulates the body and stores energy.\n3. A tattoo is permanent because its ink is deposited in the dermis, whose cells are not shed as those of the epidermis are.\n4. Leather is prepared from the epidermis of animal hides.\n5. The wrinkling of skin in old age is linked to an increase of collagen and elastin in the dermis.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 4",
+    "en": "4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 5",
+    "en": "1, 2 and 5 only"
+   },
+   {
+    "hi": "केवल 4 और 5",
+    "en": "4 and 5 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1, 2 और 3 सही हैं: चर्म कोलैजन और इलास्टिन से भरपूर संयोजी ऊतक है, इसके नीचे की वसायुक्त परत ऊष्मारोधन और ऊर्जा संचय करती है, और टैटू की स्याही चर्म में डाली जाती है, जो अधिचर्म की भाँति घिसकर नई नहीं बनती रहती, इसलिए निशान जीवन भर बना रहता है। कथन 4 गलत है: चमड़ा खाल की मज़बूत, कोलैजन-प्रचुर चर्म (डर्मिस) के शोधन (टैनिंग) से बनता है; अधिचर्म हटा दी जाती है। कथन 5 गलत है: झुर्रियाँ इसलिए पड़ती हैं क्योंकि आयु के साथ चर्म में कोलैजन और इलास्टिन घटते और क्षीण होते हैं, बढ़ते नहीं।",
+   "en": "Statements 1, 2 and 3 are correct: the dermis is collagen- and elastin-rich connective tissue, the fatty layer below it insulates and stores energy, and tattoo ink is placed in the dermis, which is not worn away and renewed like the epidermis, so the mark stays for life. Statement 4 is incorrect: leather is made by tanning the tough, collagen-rich dermis of the hide; the epidermis is removed. Statement 5 is incorrect: wrinkles appear because collagen and elastin in the dermis decrease and degenerate with age, not because they increase."
+  }
+ },
+ {
+  "id": "ST-65-031",
+  "q": {
+   "hi": "त्वचा के कार्यों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. पराबैंगनी-B किरणें त्वचा में उपस्थित 7-डीहाइड्रोकोलेस्टेरॉल को विटामिन D3 में बदल देती हैं।\n2. स्वस्थ त्वचा की सतह हल्की अम्लीय होती है, जो अनेक सूक्ष्मजीवों की वृद्धि को रोकती है।\n3. रोंगटे खड़े होना (Goose bumps) स्वेद ग्रंथियों के संकुचन से होता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about the functions of the skin:\n1. Ultraviolet-B rays convert 7-dehydrocholesterol present in the skin into vitamin D3.\n2. The surface of healthy skin is slightly acidic, which discourages the growth of many microbes.\n3. Goose bumps are produced by the contraction of sweat glands.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 सही है: पराबैंगनी-B प्रकाश अधिचर्म के 7-डीहाइड्रोकोलेस्टेरॉल को विटामिन D3 (कोलेकैल्सिफेरॉल) में बदल देता है। कथन 2 सही है: स्वेद और सीबम त्वचा की सतह पर हल्की अम्लीय परत (pH लगभग 5) बनाते हैं, जो अनेक सूक्ष्मजीवों के लिए प्रतिकूल होती है। कथन 3 गलत है: रोंगटे रोम कूपों से जुड़ी सूक्ष्म रोमोत्थापक पेशियों (Arrector pili) के संकुचन से खड़े होते हैं, जो बालों को सीधा खींचती हैं।",
+   "en": "Statement 1 is correct: ultraviolet-B light changes 7-dehydrocholesterol in the epidermis into vitamin D3 (cholecalciferol). Statement 2 is correct: sweat and sebum give the skin surface a slightly acidic film (pH around 5) that is unfavourable to many microbes. Statement 3 is incorrect: goose bumps are caused by the contraction of tiny arrector pili muscles attached to the hair follicles, which pull the hairs upright."
+  }
+ },
+ {
+  "id": "ST-65-032",
+  "q": {
+   "hi": "त्वचा के जलने (Burns) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. प्रथम श्रेणी का दाह, जैसे हल्का सनबर्न, केवल अधिचर्म को क्षति पहुँचाता है।\n2. फफोले (Blisters) द्वितीय श्रेणी के दाह के विशिष्ट लक्षण हैं, जो चर्म तक पहुँचता है।\n3. तृतीय श्रेणी के दाह सबसे अधिक पीड़ादायक होते हैं क्योंकि इनमें त्वचा के तंत्रिका सिरे सुरक्षित रहते हैं।\n4. विस्तृत दाह मुख्यतः शरीर के द्रव की हानि और संक्रमण के जोखिम के कारण प्राणघातक होते हैं।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements about burns of the skin:\n1. A first-degree burn, such as mild sunburn, damages only the epidermis.\n2. Blisters are typical of second-degree burns, which extend into the dermis.\n3. Third-degree burns are the most painful of all because the nerve endings of the skin remain intact in them.\n4. Extensive burns are life-threatening mainly because of the loss of body fluid and the risk of infection.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "चारों",
+    "en": "All four"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1, 2 और 4 सही हैं: प्रथम श्रेणी के दाह में केवल अधिचर्म प्रभावित होती है, द्वितीय श्रेणी का दाह चर्म तक पहुँचकर फफोले बनाता है, और बड़े दाह मुख्यतः द्रव की हानि और संक्रमण से घातक होते हैं क्योंकि रक्षक अवरोध नष्ट हो जाता है। कथन 3 गलत है: तृतीय श्रेणी का दाह त्वचा की पूरी मोटाई को उसके तंत्रिका सिरों सहित नष्ट कर देता है, इसलिए जला हुआ भाग सबसे पीड़ादायक होने के बजाय प्रायः सुन्न रहता है। अतः तीन कथन सही हैं।",
+   "en": "Statements 1, 2 and 4 are correct: first-degree burns involve only the epidermis, second-degree burns reach the dermis and form blisters, and large burns kill mainly through loss of fluid and infection because the protective barrier is destroyed. Statement 3 is incorrect: a third-degree burn destroys the full thickness of the skin together with its nerve endings, so the burnt area itself is often numb rather than the most painful. So three statements are correct."
+  }
+ },
+ {
+  "id": "ST-65-033",
+  "q": {
+   "hi": "बाल और नाखूनों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. बाल और नाखून मुख्यतः किरेटिन (Keratin) प्रोटीन के बने होते हैं।\n2. बाल का दिखाई देने वाला भाग (Shaft) मृत कोशिकाओं का बना होता है, इसीलिए बाल काटने पर पीड़ा नहीं होती।\n3. बाल अपने रोम कूप (Follicle) के आधार पर स्थित कोशिकाओं के विभाजन से बढ़ता है।\n4. हाथ के नाखून पैर के नाखूनों की तुलना में धीमी गति से बढ़ते हैं।\n5. नाखून अपने आधार पर त्वचा के नीचे स्थित नख आधात्री (Nail matrix) से बढ़ता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about hair and nails:\n1. Hair and nails are made chiefly of the protein keratin.\n2. The visible shaft of a hair consists of dead cells, which is why cutting hair does not hurt.\n3. A hair grows by the division of cells at the base of its follicle.\n4. Fingernails grow more slowly than toenails.\n5. A nail grows from the nail matrix lying under the skin at its base.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "1, 2, 3, 4 और 5",
+    "en": "1, 2, 3, 4 and 5"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 3, 4 और 5",
+    "en": "3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2, 3 और 5",
+    "en": "1, 2, 3 and 5 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1, 2, 3 और 5 सही हैं: बाल और नाखून किरेटिन की संरचनाएँ हैं, बाल का बाहरी भाग मृत ऊतक है, बाल रोम कूप के आधार की विभाजनशील कोशिकाओं से बढ़ता है और नाखून अपनी जड़ पर त्वचा के नीचे छिपी आधात्री से बढ़ता है। कथन 4 गलत है: हाथ के नाखून पैर के नाखूनों से स्पष्ट रूप से तेज़ बढ़ते हैं, इसीलिए पैर के नाखून कम बार काटने पड़ते हैं।",
+   "en": "Statements 1, 2, 3 and 5 are correct: hair and nails are keratin structures, the hair shaft is dead tissue, hair grows from dividing cells at the base of the follicle, and a nail grows from the matrix hidden under the skin at its root. Statement 4 is incorrect: fingernails grow distinctly faster than toenails, which is why toenails need trimming less often."
+  }
+ },
+ {
+  "id": "ST-65-034",
+  "q": {
+   "hi": "त्वचा की ग्रंथियों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. एक्राइन स्वेद ग्रंथियाँ (Eccrine sweat glands) लगभग पूरे शरीर पर फैली होती हैं और हथेलियों, तलवों तथा माथे पर विशेष रूप से अधिक होती हैं।\n2. एपोक्राइन स्वेद ग्रंथियाँ (Apocrine sweat glands) मुख्यतः काँख और जाँघ-संधि क्षेत्र में होती हैं तथा यौवनारंभ पर सक्रिय होती हैं।\n3. ताज़ा स्रावित स्वेद में अपनी तीव्र गंध होती है और शरीर की दुर्गंध में त्वचा के जीवाणुओं की कोई भूमिका नहीं होती।\n4. तैल ग्रंथियाँ (Sebaceous glands) हथेलियों और तलवों पर सर्वाधिक होती हैं।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about the glands of the skin:\n1. Eccrine sweat glands are spread over almost the whole body and are especially numerous on the palms, soles and forehead.\n2. Apocrine sweat glands are found mainly in the armpits and groin and become active at puberty.\n3. Freshly secreted sweat has a strong smell of its own, and skin bacteria play no part in body odour.\n4. Sebaceous glands are most numerous on the palms and soles.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 4",
+    "en": "4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 और 2 सही हैं: एक्राइन ग्रंथियाँ लगभग सर्वत्र होती हैं और हथेलियों, तलवों तथा माथे पर सबसे घनी होती हैं, जबकि एपोक्राइन ग्रंथियाँ काँख और जाँघ-संधि क्षेत्र में केंद्रित होती हैं और यौवनारंभ पर कार्य आरंभ करती हैं। कथन 3 गलत है: ताज़ा स्वेद लगभग गंधहीन होता है; शरीर की दुर्गंध तब उत्पन्न होती है जब त्वचा के जीवाणु स्वेद, विशेषकर एपोक्राइन स्वेद, के पदार्थों का विघटन करते हैं। कथन 4 गलत है: तैल ग्रंथियाँ हथेलियों और तलवों पर नहीं होतीं तथा चेहरे और सिर की त्वचा पर सर्वाधिक होती हैं।",
+   "en": "Statements 1 and 2 are correct: eccrine glands occur almost everywhere and are densest on the palms, soles and forehead, while apocrine glands are concentrated in the armpits and groin and start working at puberty. Statement 3 is incorrect: fresh sweat is practically odourless; body odour arises when skin bacteria break down substances in sweat, especially apocrine sweat. Statement 4 is incorrect: sebaceous glands are absent from the palms and soles and are most numerous on the face and scalp."
+  }
+ },
+ {
+  "id": "ST-65-035",
+  "q": {
+   "hi": "कान का मैल (सेरुमेन/Cerumen) बाह्य कर्ण नलिका में किसके द्वारा बनता है?",
+   "en": "Ear wax (cerumen) is produced in the outer ear canal by:"
+  },
+  "o": [
+   {
+    "hi": "कर्णपटह (Eardrum)",
+    "en": "the eardrum"
+   },
+   {
+    "hi": "सेरुमिनस ग्रंथियाँ, जो रूपांतरित स्वेद ग्रंथियाँ हैं",
+    "en": "ceruminous glands, which are modified sweat glands"
+   },
+   {
+    "hi": "कर्णावर्त (Cochlea)",
+    "en": "the cochlea"
+   },
+   {
+    "hi": "लार ग्रंथियाँ",
+    "en": "the salivary glands"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "बाह्य कर्ण नलिका की त्वचा में सेरुमिनस ग्रंथियाँ होती हैं, जो रूपांतरित स्वेद ग्रंथियाँ हैं। इनका स्राव सीबम और मृत त्वचा कोशिकाओं के साथ मिलकर कान का मैल बनाता है, जो धूल को रोकता है और नलिका की रक्षा करता है। कर्णपटह केवल ध्वनि से कंपन करता है, कर्णावर्त आंतरिक कर्ण का श्रवण अंग है और लार ग्रंथियाँ मुख में खुलती हैं।",
+   "en": "The skin lining the outer ear canal contains ceruminous glands, which are modified sweat glands. Their secretion, mixed with sebum and dead skin cells, forms ear wax that traps dust and protects the canal. The eardrum only vibrates with sound, the cochlea is the hearing organ of the inner ear, and the salivary glands open into the mouth."
+  }
+ },
+ {
+  "id": "ST-65-036",
+  "q": {
+   "hi": "किशोरावस्था में सामान्य मुँहासे (Acne) मुख्यतः किसका विकार है?",
+   "en": "Acne (pimples), common in adolescence, is primarily a disorder of the:"
+  },
+  "o": [
+   {
+    "hi": "तैल ग्रंथियाँ (Sebaceous glands) और रोम कूप",
+    "en": "sebaceous glands and hair follicles"
+   },
+   {
+    "hi": "नख आधात्री",
+    "en": "nail matrix"
+   },
+   {
+    "hi": "मेलानोसाइट",
+    "en": "melanocytes"
+   },
+   {
+    "hi": "एक्राइन स्वेद ग्रंथियाँ",
+    "en": "eccrine sweat glands"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "तैल ग्रंथियाँ रोम कूपों में खुलती हैं। यौवनारंभ पर लिंग हार्मोन इनसे अधिक सीबम बनवाते हैं; जब कोई रोम कूप सीबम और मृत कोशिकाओं से अवरुद्ध हो जाता है और उसमें जीवाणु बढ़ते हैं, तो शोथयुक्त मुँहासा बन जाता है। स्वेद ग्रंथियाँ, वर्णक कोशिकाएँ (मेलानोसाइट) और नख आधात्री मुँहासों का स्थल नहीं हैं।",
+   "en": "Sebaceous glands open into hair follicles. At puberty, sex hormones make them produce more sebum; when a follicle gets blocked with sebum and dead cells and bacteria multiply in it, an inflamed pimple forms. Sweat glands, the pigment cells (melanocytes) and the nail matrix are not the seat of acne."
+  }
+ },
+ {
+  "id": "ST-65-037",
+  "q": {
+   "hi": "मेलानिन (Melanin) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. यह अधिचर्म की आधारी परत में स्थित मेलानोसाइट (Melanocytes) नामक कोशिकाओं द्वारा बनाया जाता है।\n2. शरीर में इसका संश्लेषण ट्रिप्टोफैन (Tryptophan) अमीनो अम्ल से होता है।\n3. मनुष्यों की त्वचा के रंग में अंतर मुख्यतः बनने वाले मेलानिन की मात्रा और प्रकार पर निर्भर करता है, मेलानोसाइट की संख्या पर नहीं।\n4. पराबैंगनी किरणों के संपर्क से मेलानिन का निर्माण बढ़ता है, जिससे त्वचा साँवली (Tanning) हो जाती है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about melanin:\n1. It is produced by cells called melanocytes located in the basal layer of the epidermis.\n2. It is synthesised in the body from the amino acid tryptophan.\n3. Differences in human skin colour depend mainly on the amount and type of melanin produced, not on the number of melanocytes.\n4. Exposure to ultraviolet rays increases melanin production, which causes tanning.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1, 3 और 4 सही हैं: अधिचर्म की आधारी परत के मेलानोसाइट मेलानिन बनाते हैं, गहरे और हल्के रंग के लोगों में मेलानोसाइट की संख्या लगभग समान होती है किंतु इन कोशिकाओं द्वारा बनाए गए मेलानिन की मात्रा और प्रकार भिन्न होते हैं, और पराबैंगनी किरणों के संपर्क से मेलानिन का निर्माण बढ़कर त्वचा साँवली हो जाती है। कथन 2 गलत है: मेलानिन का संश्लेषण टाइरोसिनेज़ एंजाइम की सहायता से टाइरोसिन (Tyrosine) अमीनो अम्ल से होता है, ट्रिप्टोफैन से नहीं।",
+   "en": "Statements 1, 3 and 4 are correct: melanocytes of the basal epidermis make melanin, people of dark and light complexion have a broadly similar number of melanocytes but differ in how much and which kind of melanin these cells make, and ultraviolet exposure steps up melanin production, producing a tan. Statement 2 is incorrect: melanin is synthesised from the amino acid tyrosine with the help of the enzyme tyrosinase, not from tryptophan."
+  }
+ },
+ {
+  "id": "ST-65-038",
+  "q": {
+   "hi": "त्वचा और बालों के रंग में परिवर्तन के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. रंजकहीनता (Albinism) एक वंशागत अवस्था है जिसमें मेलानिन अनुपस्थित या बहुत कम होता है।\n2. विटिलिगो/सफ़ेद दाग (Vitiligo) में सफ़ेद चकत्ते इसलिए बनते हैं क्योंकि उन भागों से मेलानोसाइट नष्ट हो जाते हैं, और यह रोग संक्रामक नहीं है।\n3. आयु के साथ बालों का सफ़ेद होना बाल में कैल्सियम लवणों के जमाव के कारण होता है।\n4. झाइयाँ (Freckles) त्वचा के वे छोटे, चपटे भूरे धब्बे हैं जिनमें मेलानिन अधिक मात्रा में जमा होता है, और धूप लगने पर ये प्रायः गहरे हो जाते हैं।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about changes in the colour of skin and hair:\n1. Albinism is an inherited condition in which melanin is absent or greatly reduced.\n2. In vitiligo, white patches appear because melanocytes are lost from those areas, and the condition is not contagious.\n3. Greying of hair with age is caused by the deposition of calcium salts in the hair shaft.\n4. Freckles are small flat brown spots in which extra melanin has been laid down, and they tend to darken on exposure to sunlight.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1, 2 और 4 सही हैं: रंजकहीनता मेलानिन की आनुवंशिक कमी है; विटिलिगो त्वचा के कुछ भागों से मेलानोसाइट का असंक्रामक रूप से नष्ट होना है; और झाइयाँ त्वचा के वे छोटे भाग हैं जिनके मेलानोसाइट आसपास की त्वचा से अधिक मेलानिन बनाते हैं; धूप इन्हें और उद्दीपित करती है, इसलिए झाइयाँ गर्मियों में गहरी और सर्दियों में हल्की पड़ जाती हैं। कथन 3 गलत है: बाल इसलिए सफ़ेद होते हैं क्योंकि रोम कूप के मेलानोसाइट बढ़ते हुए बाल को मेलानिन देना धीरे-धीरे बंद कर देते हैं; इसका कैल्सियम के जमाव से कोई संबंध नहीं है।",
+   "en": "Statements 1, 2 and 4 are correct: albinism is a genetic lack of melanin; vitiligo is a non-contagious loss of melanocytes from patches of skin; and freckles are small patches of skin whose melanocytes make more melanin than those of the surrounding skin; sunlight stimulates them further, so freckles darken in summer and fade in winter. Statement 3 is incorrect: hair turns grey or white because the melanocytes of the hair follicle gradually stop supplying melanin to the growing hair; calcium deposition has nothing to do with it."
+  }
+ },
+ {
+  "id": "ST-65-039",
+  "q": {
+   "hi": "ठंडे वातावरण में मानव शरीर की अनुक्रिया के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. त्वचा की रुधिर वाहिकाएँ संकुचित हो जाती हैं, जिससे ऊष्मा की हानि घटती है।\n2. उपापचय की दर बढ़ जाती है, जिसमें एड्रीनलिन और थायरॉक्सिन जैसे हार्मोनों का बढ़ा हुआ स्राव सहायक होता है, और इस प्रकार अधिक ऊष्मा उत्पन्न होती है।\n3. स्वेद (पसीने) का निर्माण बढ़ जाता है।\n4. नवजात शिशु मुख्यतः कँपकँपी के बजाय भूरी वसा (Brown fat) के दहन से ऊष्मा उत्पन्न करते हैं।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about how the human body responds to cold surroundings:\n1. Blood vessels of the skin constrict, which reduces the loss of heat.\n2. The rate of metabolism rises, helped by an increased secretion of hormones such as adrenaline and thyroxine, so that more heat is produced.\n3. The production of sweat increases.\n4. Newborn babies produce heat mainly by burning brown fat rather than by shivering.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1, 2 और 4 सही हैं: ठंड में त्वचा की रुधिर वाहिकाएँ संकरी होकर गर्म रुधिर को सतह से दूर रखती हैं, एड्रीनलिन और थायरॉक्सिन जैसे हार्मोनों के प्रभाव में शरीर अपना उपापचय तेज़ करके अधिक ऊष्मा उत्पन्न करता है, और नवजात शिशु, जो ठीक से काँप नहीं पाते, भूरी वसा में उत्पन्न ऊष्मा पर निर्भर रहते हैं। कथन 3 गलत है: पसीना आना गर्मी के प्रति अनुक्रिया है; ठंड में स्वेद का निर्माण न्यूनतम हो जाता है।",
+   "en": "Statements 1, 2 and 4 are correct: in the cold, skin blood vessels narrow to keep warm blood away from the surface, the body steps up its metabolism under the influence of hormones such as adrenaline and thyroxine and so produces more heat, and newborns, who shiver poorly, depend on heat produced in brown fat. Statement 3 is incorrect: sweating is a response to heat; in the cold, sweat production falls to a minimum."
+  }
+ },
+ {
+  "id": "ST-65-040",
+  "q": {
+   "hi": "ज्वर (Fever) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. ज्वरनाशी (Antipyretic) औषधि संक्रमण उत्पन्न करने वाले सूक्ष्मजीवों को मारकर ज्वर ठीक करती है।\n2. ज्वर में हाइपोथैलेमस का ताप निर्धारण बिंदु (Set point) सामान्य स्तर से ऊँचा हो जाता है।\n3. ज्वरकारी पदार्थ (Pyrogens) हाइपोथैलेमस में प्रोस्टाग्लैंडिन का निर्माण बढ़ाकर कार्य करते हैं।\n4. पैरासिटामॉल प्रोस्टाग्लैंडिन का निर्माण घटाकर ज्वर कम करता है।\n5. ज्वर के आरंभ में ठंड लगना और कँपकँपी इसलिए होती है क्योंकि शरीर का ताप नए निर्धारण बिंदु से नीचे होता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about fever:\n1. A fever-reducing (antipyretic) medicine cures fever by killing the microbes that cause the infection.\n2. In fever the temperature set point in the hypothalamus is raised above its normal level.\n3. Fever-producing substances (pyrogens) act by increasing the formation of prostaglandins in the hypothalamus.\n4. Paracetamol lowers fever by reducing the formation of prostaglandins.\n5. The chills and shivering felt at the onset of fever occur because the body temperature is below the new set point.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 3 और 5",
+    "en": "2, 3 and 5 only"
+   },
+   {
+    "hi": "1, 2, 3, 4 और 5",
+    "en": "1, 2, 3, 4 and 5"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2, 3, 4 और 5",
+    "en": "2, 3, 4 and 5 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 गलत है: ज्वरनाशी औषधि केवल बढ़े हुए ताप को घटाती है; यह सूक्ष्मजीवों को नहीं मारती, यह कार्य प्रतिरक्षा तंत्र या प्रतिसूक्ष्मजीवी औषधियों का है। कथन 2 से 5 सही हैं: ज्वरकारी पदार्थ प्रोस्टाग्लैंडिन के माध्यम से हाइपोथैलेमस का निर्धारण बिंदु ऊँचा कर देते हैं, पैरासिटामॉल जैसी औषधियाँ प्रोस्टाग्लैंडिन का निर्माण घटाकर ज्वर कम करती हैं, और जब तक शरीर नए निर्धारण बिंदु से ठंडा रहता है, व्यक्ति को ठंड लगती है और वह ऊष्मा उत्पन्न करने के लिए काँपता है।",
+   "en": "Statement 1 is incorrect: an antipyretic only brings the raised temperature down; it does not kill microbes, which is the work of the immune system or of antimicrobial medicines. Statements 2 to 5 are correct: pyrogens raise the hypothalamic set point through prostaglandins, medicines such as paracetamol lower fever by reducing prostaglandin formation, and while the body is still cooler than the new set point the person feels cold and shivers to produce heat."
+  }
+ },
+ {
+  "id": "ST-65-041",
+  "q": {
+   "hi": "कौन-सी अवस्था एक चिकित्सीय आपातस्थिति है जिसमें शरीर का ताप-नियंत्रण विफल हो जाता है, आंतरिक ताप लगभग 40 °C से ऊपर चला जाता है और व्यक्ति भ्रमित या अचेत हो जाता है?",
+   "en": "Which condition is a medical emergency in which the body's temperature control fails, the core temperature rises above about 40 °C and the person becomes confused or unconscious?"
+  },
+  "o": [
+   {
+    "hi": "तुषार-दंश (Frostbite)",
+    "en": "Frostbite"
+   },
+   {
+    "hi": "लू लगना/ऊष्माघात (Heat stroke)",
+    "en": "Heat stroke"
+   },
+   {
+    "hi": "अल्पताप (Hypothermia)",
+    "en": "Hypothermia"
+   },
+   {
+    "hi": "ताप ऐंठन (Heat cramps)",
+    "en": "Heat cramps"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "ऊष्माघात में शरीर ऊष्मा को बाहर नहीं निकाल पाता, आंतरिक ताप लगभग 40 °C से ऊपर चला जाता है और मस्तिष्क प्रभावित होता है, जिससे भ्रम, दौरे या अचेतता होती है; शरीर को तुरंत ठंडा करना आवश्यक होता है। ताप ऐंठन लवण और जल की हानि से होने वाली पेशियों की पीड़ादायक ऐंठन है जिसमें ताप लगभग सामान्य रहता है, जबकि तुषार-दंश और अल्पताप गर्मी से नहीं, ठंड से होते हैं।",
+   "en": "In heat stroke the body can no longer get rid of heat, the core temperature climbs above about 40 °C and the brain is affected, causing confusion, fits or unconsciousness; rapid cooling is urgently needed. Heat cramps are painful muscle spasms caused by loss of salt and water with a near-normal temperature, while frostbite and hypothermia are caused by cold, not heat."
+  }
+ },
+ {
+  "id": "ST-65-042",
+  "q": {
+   "hi": "शरीर पर ठंड के प्रभावों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. ऐल्कोहॉल पीना व्यक्ति को अल्पताप से बचाता है क्योंकि यह शरीर के आंतरिक भाग को गर्म करता है।\n2. शरीर के आंतरिक ताप का लगभग 35 °C से नीचे गिर जाना अल्पताप (Hypothermia) कहलाता है।\n3. तुषार-दंश (Frostbite) शरीर के ऊतकों का जम जाना है और यह प्रायः हाथ-पैर की अँगुलियों, नाक और कानों को प्रभावित करता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about the effects of cold on the body:\n1. Drinking alcohol protects a person from hypothermia because it warms the core of the body.\n2. Hypothermia is defined as a fall of the core body temperature below about 35 °C.\n3. Frostbite is the freezing of body tissues and most often affects the fingers, toes, nose and ears.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 गलत है: ऐल्कोहॉल त्वचा की रुधिर वाहिकाओं को चौड़ा कर देता है, जिससे गर्मी का आभास तो होता है किंतु वास्तव में ऊष्मा की हानि बढ़ती है और अल्पताप का जोखिम बढ़ जाता है। कथन 2 सही है: अल्पताप का अर्थ आंतरिक ताप का लगभग 35 °C से नीचे होना है। कथन 3 सही है: तुषार-दंश ऊतकों की जमने से होने वाली क्षति है, जो अँगुलियों, नाक और कान जैसे खुले सिरों में सबसे सामान्य है।",
+   "en": "Statement 1 is incorrect: alcohol widens the blood vessels of the skin, which gives a feeling of warmth but actually increases heat loss and so raises the risk of hypothermia. Statement 2 is correct: hypothermia means a core temperature below about 35 °C. Statement 3 is correct: frostbite is a freezing injury of tissues, commonest in exposed extremities such as fingers, toes, nose and ears."
+  }
+ },
+ {
+  "id": "ST-65-043",
+  "q": {
+   "hi": "ऊष्मा की हानि और शरीर के ताप के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. आर्द्र मौसम में पसीना धीरे-धीरे वाष्पित होता है, इसलिए पसीने द्वारा शीतलन कम प्रभावी हो जाता है।\n2. जब वायु त्वचा से अधिक गर्म हो, तब शरीर के लिए ऊष्मा खोने का व्यावहारिक रूप से एकमात्र उपाय पसीने का वाष्पन रह जाता है।\n3. गर्म वातावरण में त्वचा की रुधिर वाहिकाएँ संकुचित हो जाती हैं ताकि सतह तक कम रुधिर पहुँचे।\n4. शरीर का सामान्य ताप देर दोपहर में सबसे कम और प्रातःकाल में सबसे अधिक होता है।\n5. ठंडे कमरे में विश्राम कर रहे हल्के वस्त्र पहने व्यक्ति में ऊष्मा का सबसे बड़ा भाग विकिरण द्वारा नष्ट होता है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements about heat loss and body temperature:\n1. In humid weather sweat evaporates slowly, so cooling by sweating becomes less effective.\n2. When the air is hotter than the skin, evaporation of sweat is practically the only way left for the body to lose heat.\n3. In hot surroundings the blood vessels of the skin constrict so that less blood reaches the surface.\n4. Normal body temperature is lowest in the late afternoon and highest in the early morning.\n5. For a lightly clothed person resting in a cool room, the largest share of heat is lost by radiation.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "केवल चार",
+    "en": "Only four"
+   },
+   {
+    "hi": "पाँचों",
+    "en": "All five"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1, 2 और 5 सही हैं: आर्द्र वायु वाष्पन को धीमा कर पसीने द्वारा शीतलन को कमज़ोर करती है; जब वायु त्वचा से अधिक गर्म हो तो शरीर विकिरण और चालन से ऊष्मा ग्रहण करता है और केवल वाष्पन द्वारा ही उसे खो सकता है; तथा ठंडे कमरे में विश्राम की अवस्था में ऊष्मा हानि का सबसे बड़ा भाग विकिरण से होता है। कथन 3 गलत है: गर्मी में त्वचा की वाहिकाएँ फैल जाती हैं, जिससे अधिक गर्म रुधिर सतह तक पहुँचता है। कथन 4 गलत है: शरीर का ताप प्रातःकाल में सबसे कम और देर दोपहर या संध्या में सबसे अधिक होता है। अतः तीन कथन सही हैं।",
+   "en": "Statements 1, 2 and 5 are correct: humid air slows evaporation and so weakens cooling by sweat; when the air is hotter than the skin the body gains heat by radiation and conduction and can lose it only by evaporation; and at rest in a cool room radiation accounts for the largest part of heat loss. Statement 3 is incorrect: in the heat the skin vessels dilate, bringing more warm blood to the surface. Statement 4 is incorrect: body temperature is lowest in the early morning and highest in the late afternoon or evening. So three statements are correct."
+  }
+ },
+ {
+  "id": "ST-65-044",
+  "q": {
+   "hi": "अतिताप (Hyperthermia, जैसे ऊष्माघात में) ज्वर से किस प्रकार भिन्न है?",
+   "en": "How does hyperthermia (as in heat stroke) differ from fever?"
+  },
+  "o": [
+   {
+    "hi": "अतिताप में हाइपोथैलेमस का निर्धारण बिंदु अपरिवर्तित रहता है और शरीर जितनी ऊष्मा खो सकता है उससे अधिक तेज़ी से ऊष्मा ग्रहण करता है",
+    "en": "In hyperthermia the hypothalamic set point is unchanged and the body simply gains heat faster than it can lose it"
+   },
+   {
+    "hi": "अतिताप केवल संक्रमण के समय होता है, जबकि ज्वर कभी नहीं होता",
+    "en": "Hyperthermia occurs only during infections, whereas fever never does"
+   },
+   {
+    "hi": "अतिताप में हाइपोथैलेमस का निर्धारण बिंदु ज्वरकारी पदार्थों से ऊँचा हो जाता है, जबकि ज्वर में वह अपरिवर्तित रहता है",
+    "en": "In hyperthermia the hypothalamic set point is raised by pyrogens, whereas in fever it is unchanged"
+   },
+   {
+    "hi": "अतिताप पैरासिटामॉल से सदैव आसानी से उतर जाता है, जबकि ज्वर नहीं उतरता",
+    "en": "Hyperthermia always comes down readily with paracetamol, whereas fever does not"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "ज्वर ताप की नियंत्रित वृद्धि है: ज्वरकारी पदार्थ हाइपोथैलेमस के ताप-नियामक को ऊँचे स्तर पर स्थापित कर देते हैं और शरीर उस स्तर तक पहुँचने का प्रयास करता है, इसलिए निर्धारण बिंदु घटाने वाली औषधियाँ ताप उतार देती हैं। अतिताप में निर्धारण बिंदु सामान्य रहता है, परंतु वातावरण या परिश्रम से मिली ऊष्मा शरीर की ऊष्मा खोने की क्षमता से अधिक हो जाती है; इसलिए ज्वरनाशी औषधियाँ काम नहीं करतीं और शरीर को भौतिक रूप से ठंडा करना पड़ता है।",
+   "en": "Fever is a regulated rise: pyrogens reset the hypothalamic thermostat to a higher level and the body works to reach it, so medicines that lower the set point bring the temperature down. In hyperthermia the set point stays normal, but heat gained from the surroundings or from exertion exceeds the body's capacity to lose it; fever-reducing medicines therefore do not help, and the body must be cooled physically."
+  }
+ },
+ {
+  "id": "ST-65-045",
+  "q": {
+   "hi": "मानव शरीर में जल के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. वृद्धावस्था में शरीर में जल का अनुपात घटने लगता है।\n2. कोशिकाओं के बाहर के द्रव में ऊतकों को घेरे रहने वाले द्रव का आयतन रुधिर प्लाज़्मा से अधिक होता है।\n3. नवजात शिशु के शरीर में जल का अनुपात वयस्क की तुलना में कम होता है।\n4. वसा ऊतक में पेशी जैसे वसा-रहित ऊतक की तुलना में बहुत कम जल होता है।\n5. कोशिकाओं के बाहर के द्रव में रुधिर प्लाज़्मा और ऊतकों को घेरे रहने वाला द्रव सम्मिलित हैं।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about water in the human body:\n1. The proportion of water in the body tends to fall in old age.\n2. Of the fluid outside the cells, the fluid that bathes the tissues is larger in volume than the blood plasma.\n3. A newborn baby has a lower proportion of water in its body than an adult.\n4. Fat tissue contains much less water than lean tissue such as muscle.\n5. The fluid outside the cells includes the blood plasma and the fluid that bathes the tissues.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3, 4 और 5",
+    "en": "3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "1, 2, 3, 4 और 5",
+    "en": "1, 2, 3, 4 and 5"
+   },
+   {
+    "hi": "केवल 1, 2, 4 और 5",
+    "en": "1, 2, 4 and 5 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1, 2, 4 और 5 सही हैं: वृद्धावस्था में शरीर भार में जल का भाग घटता है, मुख्यतः इसलिए कि वसा-रहित ऊतक कम होता है और वसा का अनुपात बढ़ता है; कोशिका-बाह्य द्रव का लगभग तीन-चौथाई भाग ऊतक (अंतराली) द्रव और केवल लगभग एक-चौथाई भाग प्लाज़्मा होता है; वसा में पेशी की तुलना में बहुत कम जल होता है (इसलिए अधिक वसा वाले शरीर में जल का प्रतिशत कम होता है); और कोशिका-बाह्य द्रव मुख्यतः प्लाज़्मा और ऊतक द्रव से बना होता है। कथन 3 गलत है: नवजात में जल का अनुपात अधिक, शरीर भार का लगभग 75 प्रतिशत, होता है, जो शिशुओं के शीघ्र निर्जलित होने का एक कारण है।",
+   "en": "Statements 1, 2, 4 and 5 are correct: the share of water in body weight declines in old age, largely because lean tissue is lost and the proportion of fat rises; of the extracellular fluid, roughly three-quarters is tissue (interstitial) fluid and only about one-quarter is plasma; fat holds far less water than muscle (so a body with more fat has a lower percentage of water); and the extracellular fluid consists mainly of plasma and tissue fluid. Statement 3 is incorrect: a newborn has a higher proportion of water, about 75 per cent of body weight, which is one reason why infants become dehydrated quickly."
+  }
+ },
+ {
+  "id": "ST-65-046",
+  "q": {
+   "hi": "निर्जलीकरण (Dehydration) और उसके उपचार के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. मुँह का सूखना, आँखों का धँसना, मूत्र की मात्रा घटना और चुटकी भरने पर त्वचा का धीरे-धीरे पूर्व स्थिति में लौटना निर्जलीकरण के लक्षण हैं।\n2. शिशुओं और वृद्ध व्यक्तियों में निर्जलीकरण का जोखिम स्वस्थ युवा वयस्कों की तुलना में अधिक होता है।\n3. तीव्र दस्त में ORS की तुलना में सादा पानी बेहतर उपचार है, क्योंकि लवण निर्जलीकरण को बढ़ाते हैं।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about dehydration and its treatment:\n1. A dry mouth, sunken eyes, reduced urine output and skin that goes back slowly when pinched are signs of dehydration.\n2. Infants and elderly people are at greater risk of dehydration than healthy young adults.\n3. In severe diarrhoea plain water is a better treatment than oral rehydration solution (ORS), because salts worsen dehydration.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: ये शरीर के जल की हानि के प्रमुख लक्षण हैं। कथन 2 सही है: शिशु अपने छोटे शरीर के अनुपात में तेज़ी से जल खोते हैं और स्वयं पानी नहीं माँग सकते, जबकि वृद्धावस्था में प्यास की अनुभूति मंद पड़ जाती है और वृक्क जल की बचत कम कर पाते हैं। कथन 3 गलत है: दस्त में जल के साथ लवण भी निकल जाते हैं, इसलिए सादा पानी इस हानि की पूर्ति नहीं कर सकता; लवण और ग्लूकोज़ का सही अनुपात वाला घोल ही उचित उपचार है।",
+   "en": "Statement 1 is correct: these are the classic signs of loss of body water. Statement 2 is correct: infants lose water quickly in relation to their small body size and cannot ask for a drink, while in old age the sense of thirst is blunted and the kidneys conserve water less well. Statement 3 is incorrect: diarrhoea drains salts as well as water, so plain water cannot replace the loss; the correctly balanced solution of salts and glucose is the proper treatment."
+  }
+ },
+ {
+  "id": "ST-65-047",
+  "q": {
+   "hi": "शरीर के जल संतुलन के अध्ययन में 'असंवेद्य जल हानि' (Insensible water loss) से आशय उस जल से है जो शरीर से निकलता है:",
+   "en": "In the study of the body's water balance, 'insensible water loss' refers to the water that is lost:"
+  },
+  "o": [
+   {
+    "hi": "त्वचा से वाष्पन द्वारा और बाहर छोड़ी गई साँस के साथ, जिसका हमें पता नहीं चलता",
+    "en": "by evaporation from the skin and in the breathed-out air, without our noticing it"
+   },
+   {
+    "hi": "भारी व्यायाम के समय दिखाई देने वाले पसीने के रूप में",
+    "en": "as visible sweat during heavy exercise"
+   },
+   {
+    "hi": "मल के साथ",
+    "en": "in the faeces"
+   },
+   {
+    "hi": "मूत्र के साथ",
+    "en": "in the urine"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "त्वचा की सतह से तथा फुफ्फुसों और श्वास मार्गों की नम भीतरी परत से जल निरंतर वाष्प के रूप में निकलता रहता है। यह हानि न तो अनुभव होती है, न दिखाई देती है और न ही सीधे मापी जा सकती है, इसलिए इसे असंवेद्य हानि कहते हैं; वयस्क में यह प्रतिदिन कुछ सौ मिलीलीटर होती है और शरीर में जल की कमी होने पर भी चलती रहती है। मूत्र, मल और दिखाई देने वाला पसीना ऐसी हानियाँ हैं जिन्हें देखा और मापा जा सकता है।",
+   "en": "Water is constantly lost as vapour from the surface of the skin and from the moist lining of the lungs and air passages. Because this loss is neither felt nor seen and cannot be measured directly, it is called insensible loss; in an adult it amounts to several hundred millilitres a day, and it goes on even when the body is short of water. Urine, faeces and visible sweat are losses that can be noticed and measured."
+  }
+ },
+ {
+  "id": "ST-65-048",
+  "q": {
+   "hi": "शरीर के द्रवों के विद्युत-अपघट्यों (Electrolytes) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. सोडियम कोशिकाओं के बाहर के द्रव का प्रमुख धनायन है।\n2. पोटैशियम कोशिकाओं के भीतर के द्रव का प्रमुख धनायन है।\n3. हाइपोनैट्रीमिया (Hyponatraemia) का अर्थ रुधिर में सोडियम का असामान्य रूप से ऊँचा स्तर है।\n4. रुधिर में पोटैशियम की अत्यधिक वृद्धि हृदय की लय को खतरनाक रूप से बिगाड़ सकती है।\n5. क्लोराइड कोशिकाओं के बाहर के द्रव का प्रमुख ऋणायन है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about electrolytes of the body fluids:\n1. Sodium is the main positive ion of the fluid outside the cells.\n2. Potassium is the main positive ion of the fluid inside the cells.\n3. Hyponatraemia means an abnormally high level of sodium in the blood.\n4. A marked rise in blood potassium can dangerously disturb the rhythm of the heart.\n5. Chloride is the main negative ion of the fluid outside the cells.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 5",
+    "en": "1 and 5 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1, 2 और 5 सही हैं: सोडियम और क्लोराइड कोशिका-बाह्य द्रव के प्रमुख आयन हैं, जबकि पोटैशियम कोशिकाओं के भीतर का प्रमुख धनायन है। कथन 4 सही है: पोटैशियम हृद्पेशी की विद्युत अवस्था को नियंत्रित करता है, इसलिए इसकी अत्यधिक वृद्धि (हाइपरकैलीमिया) हृदय की लय में प्राणघातक गड़बड़ी उत्पन्न कर सकती है। कथन 3 गलत है: हाइपोनैट्रीमिया का अर्थ रुधिर में सोडियम का असामान्य रूप से कम स्तर है; ऊँचे स्तर को हाइपरनैट्रीमिया कहते हैं।",
+   "en": "Statements 1, 2 and 5 are correct: sodium and chloride are the chief ions of the extracellular fluid, while potassium is the chief positive ion inside cells. Statement 4 is correct: because potassium governs the electrical state of heart muscle, a marked rise (hyperkalaemia) can cause life-threatening disturbances of heart rhythm. Statement 3 is incorrect: hyponatraemia means an abnormally low level of sodium in the blood; a high level is called hypernatraemia."
+  }
+ },
+ {
+  "id": "ST-65-049",
+  "q": {
+   "hi": "शरीर के अम्ल–क्षार संतुलन के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. शरीर का अपना उपापचय रुधिर में निरंतर अम्ल जोड़ता रहता है, जैसे कार्बन डाइऑक्साइड, जो कार्बोनिक अम्ल बनाती है; इसलिए अम्ल को लगातार हटाते रहना पड़ता है।\n2. रुधिर के रासायनिक उभय-प्रतिरोधी कुछ ही सेकंड में कार्य करते हैं, फुफ्फुस कुछ मिनटों में pH को समायोजित करते हैं, जबकि वृक्कों को इसमें घंटों से लेकर दिनों तक का समय लगता है।\n3. अनियंत्रित मधुमेह में रुधिर में एकत्र होने वाले कीटोन पिंड (Ketone bodies) उसे अधिक क्षारीय बना देते हैं।\n4. तीव्र अतिसार (दस्त), जिसमें बाइकार्बोनेट-प्रचुर आंत्र द्रव शरीर से निकल जाता है, उपापचयी अम्लरक्तता (Metabolic acidosis) उत्पन्न करने की प्रवृत्ति रखता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about the acid–base balance of the body:\n1. The body's own metabolism continually adds acid to the blood, for example carbon dioxide, which forms carbonic acid, so acid has to be removed all the time.\n2. The chemical buffers of the blood act within seconds, the lungs adjust the pH within minutes, and the kidneys take hours to days to do so.\n3. In uncontrolled diabetes, the ketone bodies that accumulate in the blood make it more alkaline.\n4. Severe diarrhoea, in which bicarbonate-rich intestinal fluid is lost, tends to cause metabolic acidosis.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1, 2 और 4 सही हैं: भोजन के ऑक्सीकरण से निरंतर कार्बन डाइऑक्साइड बनती है, जो रुधिर में घुलकर कार्बोनिक अम्ल बनाती है, और इसके अतिरिक्त कुछ अन्य अम्ल भी थोड़ी मात्रा में बनते हैं, इसलिए शरीर को सदैव अम्ल का भार हटाना पड़ता है; pH में परिवर्तन के विरुद्ध शरीर की तीन रक्षा-पंक्तियाँ हैं, जिनमें रासायनिक उभय-प्रतिरोधी लगभग तुरंत कार्य करते हैं, फुफ्फुस बाहर निकाली जाने वाली कार्बन डाइऑक्साइड की मात्रा बदलकर कुछ मिनटों में अनुक्रिया करते हैं, और वृक्क सबसे धीमे होने पर भी घंटों से दिनों में सबसे पूर्ण सुधार करते हैं; तथा आँत के स्राव बाइकार्बोनेट से भरपूर होते हैं, इसलिए तीव्र अतिसार में उनकी हानि से रुधिर अपेक्षाकृत अम्लीय हो जाता है। कथन 3 गलत है: कीटोन पिंड अम्लीय होते हैं, इसलिए अनियंत्रित मधुमेह में इनके एकत्र होने से रुधिर का pH घटता है और उपापचयी अम्लरक्तता उत्पन्न होती है।",
+   "en": "Statements 1, 2 and 4 are correct: the oxidation of food continually yields carbon dioxide, which dissolves in the blood as carbonic acid, besides smaller amounts of other acids, so the body always has an acid load to get rid of; the body has three lines of defence against a change of pH, of which the chemical buffers act almost at once, the lungs respond within minutes by changing the amount of carbon dioxide breathed out, and the kidneys, though the slowest, give the most complete correction over hours to days; and the secretions of the intestine are rich in bicarbonate, so their loss in severe diarrhoea leaves the blood relatively acidic. Statement 3 is incorrect: ketone bodies are acidic, so their accumulation in uncontrolled diabetes lowers the pH of the blood and produces a metabolic acidosis."
+  }
+ },
+ {
+  "id": "ST-65-050",
+  "q": {
+   "hi": "आमाशय की सामग्री की लंबे समय तक तीव्र उल्टी होने से कौन-सा अम्ल–क्षार विकार होने की सर्वाधिक संभावना रहती है?",
+   "en": "Prolonged, severe vomiting of stomach contents is most likely to cause which acid–base disturbance?"
+  },
+  "o": [
+   {
+    "hi": "श्वसनी क्षाररक्तता (Respiratory alkalosis)",
+    "en": "Respiratory alkalosis"
+   },
+   {
+    "hi": "उपापचयी अम्लरक्तता (Metabolic acidosis)",
+    "en": "Metabolic acidosis"
+   },
+   {
+    "hi": "श्वसनी अम्लरक्तता (Respiratory acidosis)",
+    "en": "Respiratory acidosis"
+   },
+   {
+    "hi": "उपापचयी क्षाररक्तता (Metabolic alkalosis)",
+    "en": "Metabolic alkalosis"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "आमाशय से होने वाली उल्टी के साथ हाइड्रोक्लोरिक अम्ल शरीर से निकल जाता है। इस अम्ल की हानि से रुधिर में बाइकार्बोनेट अपेक्षाकृत अधिक रह जाता है और उसका pH बढ़ जाता है — यही उपापचयी क्षाररक्तता है। उपापचयी अम्लरक्तता तब होती है जब अम्ल एकत्र हो जाए या बाइकार्बोनेट की हानि हो, जैसे अनियंत्रित मधुमेह या तीव्र दस्त में, जबकि श्वसनी विकार फुफ्फुसों द्वारा कार्बन डाइऑक्साइड के निष्कासन में परिवर्तन से उत्पन्न होते हैं।",
+   "en": "Vomit from the stomach carries away hydrochloric acid. Losing this acid leaves the blood with relatively more bicarbonate, so its pH rises — a metabolic alkalosis. Metabolic acidosis is seen when acid accumulates or bicarbonate is lost, as in uncontrolled diabetes or severe diarrhoea, while the respiratory disturbances arise from changes in the removal of carbon dioxide by the lungs."
+  }
+ }
+]

@@ -1,0 +1,1502 @@
+[
+ {
+  "id": "ST-68-001",
+  "q": {
+   "hi": "हार्मोनों की रासायनिक प्रकृति के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. कॉर्टिसोल, टेस्टोस्टेरॉन और एस्ट्राडायोल स्टेरॉइड हार्मोन हैं, जो कोलेस्टेरॉल से बनते हैं।\n2. थायरॉक्सिन कोलेस्टेरॉल से बनने वाला एक स्टेरॉइड हार्मोन है।\n3. एड्रीनलिन और नॉरएड्रीनलिन एमीन हार्मोन हैं, जो टायरोसीन नामक अमीनो अम्ल से बनते हैं।\n4. ग्लूकागॉन, ऑक्सीटोसिन और वृद्धि हार्मोन पेप्टाइड अथवा प्रोटीन हार्मोन हैं।\n5. एल्डोस्टेरॉन अमीनो अम्लों की शृंखला से बना एक पेप्टाइड हार्मोन है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about the chemical nature of hormones:\n1. Cortisol, testosterone and oestradiol are steroid hormones derived from cholesterol.\n2. Thyroxine is a steroid hormone derived from cholesterol.\n3. Adrenaline and noradrenaline are amine hormones derived from the amino acid tyrosine.\n4. Glucagon, oxytocin and growth hormone are peptide or protein hormones.\n5. Aldosterone is a peptide hormone made of a chain of amino acids.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 5",
+    "en": "2, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 3, 4 और 5",
+    "en": "1, 3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1, 3 और 4 सही हैं: अधिवृक्क प्रांतस्था और जनन ग्रंथियों के हार्मोन कोलेस्टेरॉल से बने स्टेरॉइड हैं, कैटेकोलएमीन टायरोसीन से बने एमीन हैं, तथा ग्लूकागॉन, ऑक्सीटोसिन और वृद्धि हार्मोन अमीनो अम्लों की शृंखलाएँ हैं। कथन 2 गलत है: थायरॉक्सिन टायरोसीन अमीनो अम्ल का आयोडीनयुक्त व्युत्पन्न है, स्टेरॉइड नहीं। कथन 5 गलत है: एल्डोस्टेरॉन अधिवृक्क प्रांतस्था का स्टेरॉइड हार्मोन है।",
+   "en": "Statements 1, 3 and 4 are correct: the hormones of the adrenal cortex and the gonads are steroids made from cholesterol, the catecholamines are amines made from tyrosine, and glucagon, oxytocin and growth hormone are chains of amino acids. Statement 2 is incorrect: thyroxine is an iodine-containing derivative of the amino acid tyrosine, not a steroid. Statement 5 is incorrect: aldosterone is a steroid hormone of the adrenal cortex."
+  }
+ },
+ {
+  "id": "ST-68-002",
+  "q": {
+   "hi": "हार्मोन अपनी लक्ष्य कोशिकाओं पर किस प्रकार कार्य करते हैं, इस संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. अपना कार्य कर चुकने के बाद हार्मोन मुख्यतः यकृत और वृक्कों में विघटित कर दिए जाते हैं, इसलिए उनका प्रभाव अनिश्चित काल तक नहीं बना रहता।\n2. कोशिका के भीतर स्थित ग्राहियों से जुड़ने वाले हार्मोन मुख्यतः विशेष जीनों को सक्रिय या निष्क्रिय करके कार्य करते हैं, इसलिए उनका प्रभाव झिल्ली-ग्राहियों के माध्यम से कार्य करने वाले हार्मोनों की तुलना में सामान्यतः धीरे प्रकट होता है।\n3. कोई भी हार्मोन जिस-जिस ऊतक तक पहुँचता है, उन सबमें सदैव एक ही प्रभाव उत्पन्न करता है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about the way hormones act on their target cells:\n1. Once they have acted, hormones are broken down, mainly in the liver and kidneys, so their effect does not go on indefinitely.\n2. Hormones that bind to receptors inside the cell act mainly by switching particular genes on or off, so their effects generally appear more slowly than those of hormones acting through membrane receptors.\n3. A given hormone always produces the same effect in every tissue that it reaches.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: हार्मोन मुख्यतः यकृत और वृक्कों द्वारा लगातार निष्क्रिय किए जाते रहते हैं और उनके विघटन-उत्पाद मूत्र के साथ बाहर निकल जाते हैं, इसलिए प्रभाव बनाए रखने के लिए ग्रंथि को हार्मोन का स्रवण जारी रखना पड़ता है। कथन 2 सही है: अंतःकोशिकीय ग्राही से जुड़ा हार्मोन विशेष जीनों की सक्रियता बदलता है, और नए प्रोटीन बनने में समय लगता है, इसलिए यह अनुक्रिया झिल्ली-ग्राहियों से होने वाली अनुक्रिया से धीमी होती है। कथन 3 सही नहीं है: प्रभाव ऊतक पर और उस पर उपस्थित ग्राहियों पर निर्भर करता है; उदाहरण के लिए एड्रिनलिन हृदय की धड़कन तेज़ करता है और त्वचा की रक्त वाहिकाओं को संकुचित करता है, किंतु फुफ्फुसों के वायु-मार्गों को चौड़ा करता है।",
+   "en": "Statement 1 is correct: hormones are continually inactivated, chiefly by the liver and kidneys, and their breakdown products pass out in the urine, so a gland must keep secreting a hormone for its effect to continue. Statement 2 is correct: a hormone bound to its intracellular receptor changes the activity of particular genes, and the making of new proteins takes time, so the response is slower than that produced through membrane receptors. Statement 3 is not correct: the effect depends on the tissue and on the receptors it carries; adrenaline, for example, makes the heart beat faster and narrows the blood vessels of the skin, yet widens the air passages of the lungs."
+  }
+ },
+ {
+  "id": "ST-68-003",
+  "q": {
+   "hi": "एड्रीनलिन और ग्लूकागॉन जैसे हार्मोन रक्त में अत्यंत सूक्ष्म मात्रा में संचरित होते हैं, फिर भी प्रत्येक अपनी लक्ष्य कोशिका में बड़ी अनुक्रिया उत्पन्न करता है। इसका मुख्य कारण क्या है?",
+   "en": "Hormones such as adrenaline and glucagon circulate in the blood in extremely small amounts, yet each produces a large response in its target cell. What is the main reason for this?"
+  },
+  "o": [
+   {
+    "hi": "हार्मोन केंद्रक में प्रवेश करके गुणसूत्रों की संख्या दुगुनी कर देता है",
+    "en": "The hormone enters the nucleus and doubles the number of chromosomes"
+   },
+   {
+    "hi": "ग्राही से जुड़ा हार्मोन का एक अणु द्वितीय संदेशवाहक और एंजाइमों के अनेक अणुओं को सक्रिय करता है, जिससे प्रत्येक चरण पर संकेत प्रवर्धित होता जाता है",
+    "en": "One hormone molecule bound to its receptor activates many molecules of second messenger and enzymes, so the signal is amplified at each step"
+   },
+   {
+    "hi": "हार्मोन का प्रत्येक अणु लक्ष्य कोशिका के भीतर अपनी अनेक प्रतिलिपियाँ बना लेता है",
+    "en": "Each hormone molecule copies itself many times inside the target cell"
+   },
+   {
+    "hi": "लक्ष्य कोशिका हार्मोन का उपयोग ऊर्जा के समृद्ध स्रोत के रूप में करती है",
+    "en": "The hormone is used by the target cell as a rich source of energy"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "एड्रीनलिन और ग्लूकागॉन कोशिका झिल्ली पर स्थित ग्राहियों से जुड़ते हैं। हार्मोन से जुड़ा एक ग्राही अगले घटक के कई अणुओं को सक्रिय करता है, प्रत्येक सक्रिय एंजाइम द्वितीय संदेशवाहक चक्रीय AMP के अनेक अणु बनाता है, और ये आगे ऐसे एंजाइमों को सक्रिय करते हैं जिनमें से प्रत्येक अनेक क्रियाधार अणुओं पर कार्य करता है। इस सोपानी क्रम के प्रत्येक चरण पर संकेत कई गुना बढ़ता जाता है, इसलिए हार्मोन की अत्यंत सूक्ष्म मात्रा भी बड़ा प्रभाव उत्पन्न करती है। हार्मोन न तो अपनी प्रतिलिपि बनाते हैं, न ईंधन के रूप में प्रयुक्त होते हैं और न ही गुणसूत्रों की संख्या बदलते हैं।",
+   "en": "Adrenaline and glucagon bind to receptors on the cell membrane. A single occupied receptor activates several molecules of the next component, each activated enzyme forms many molecules of the second messenger cyclic AMP, and these in turn switch on enzymes that each act on many substrate molecules. Because the signal is multiplied at every step of this cascade, a very small amount of hormone produces a large effect. Hormones do not copy themselves, are not used as fuel and do not change the number of chromosomes."
+  }
+ },
+ {
+  "id": "ST-68-004",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. मेलाटोनिन ट्रिप्टोफैन नामक अमीनो अम्ल से बनता है।\n2. थायरॉइड हार्मोन मुख्यतः लक्ष्य कोशिका के केंद्रक में स्थित ग्राहियों के माध्यम से कार्य करते हैं।\n3. इंसुलिन लक्ष्य कोशिका के भीतर प्रवेश करके उसके केंद्रक में स्थित ग्राही से जुड़कर कार्य करता है।\n4. पेप्टाइड हार्मोन अन्य प्रोटीनों की भाँति राइबोसोम पर बनते हैं और मुक्त होने तक प्रायः स्रावी पुटिकाओं में संचित रहते हैं।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Melatonin is derived from the amino acid tryptophan.\n2. Thyroid hormones act mainly through receptors located in the nucleus of the target cell.\n3. Insulin acts by entering the target cell and binding to a receptor in its nucleus.\n4. Peptide hormones are synthesised on ribosomes like other proteins and are usually stored in secretory vesicles until they are released.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "सभी चार",
+    "en": "All four"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "तीन कथन सही हैं। कथन 1 सही है: मेलाटोनिन ट्रिप्टोफैन से सेरोटोनिन के माध्यम से बनता है। कथन 2 सही है: थायरॉइड हार्मोन अमीनो अम्ल से बने होने पर भी कोशिका में प्रवेश करके केंद्रकीय ग्राहियों पर कार्य करते हैं और जीन अभिव्यक्ति बदलते हैं। कथन 3 गलत है: इंसुलिन प्रोटीन है और झिल्ली को पार नहीं कर सकता; वह कोशिका की सतह पर स्थित ग्राही से जुड़ता है। कथन 4 सही है: पेप्टाइड हार्मोन राइबोसोम पर बनकर पुटिकाओं में भरे जाते हैं और बहिःकोशिकता (Exocytosis) द्वारा मुक्त होते हैं।",
+   "en": "Three statements are correct. Statement 1 is correct: melatonin is made from tryptophan through serotonin. Statement 2 is correct: although thyroid hormones are derived from an amino acid, they enter the cell and act on nuclear receptors to change gene expression. Statement 3 is incorrect: insulin is a protein that cannot cross the membrane; it binds to a receptor on the cell surface. Statement 4 is correct: peptide hormones are made on ribosomes, packed into vesicles and released by exocytosis."
+  }
+ },
+ {
+  "id": "ST-68-005",
+  "q": {
+   "hi": "हाइपोथैलेमस के हार्मोनों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. गोनैडोट्रॉपिन मोचक हार्मोन (GnRH) अग्र पीयूष को FSH और LH मुक्त करने के लिए उद्दीपित करता है।\n2. हाइपोथैलेमस से स्रावित सोमैटोस्टैटिन वृद्धि हार्मोन के स्राव को रोकता है।\n3. थायरोट्रॉपिन मोचक हार्मोन (TRH) थायरॉइड उद्दीपक हार्मोन के स्राव को उद्दीपित करता है।\n4. हाइपोथैलेमस से स्रावित डोपामीन प्रोलैक्टिन के स्राव को उद्दीपित करता है।\n5. कॉर्टिकोट्रॉपिन मोचक हार्मोन (CRH) ACTH के स्राव को उद्दीपित करता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about the hormones of the hypothalamus:\n1. Gonadotropin-releasing hormone (GnRH) stimulates the anterior pituitary to release FSH and LH.\n2. Somatostatin from the hypothalamus inhibits the release of growth hormone.\n3. Thyrotropin-releasing hormone (TRH) stimulates the release of thyroid-stimulating hormone.\n4. Dopamine from the hypothalamus stimulates the release of prolactin.\n5. Corticotropin-releasing hormone (CRH) stimulates the release of ACTH.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 5",
+    "en": "1, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2, 3 और 5",
+    "en": "1, 2, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2, 4 और 5",
+    "en": "1, 2, 4 and 5 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1, 2, 3 और 5 सही हैं: GnRH गोनैडोट्रॉपिनों का, TRH थायरॉइड उद्दीपक हार्मोन का और CRH ACTH का मोचक हार्मोन है, जबकि सोमैटोस्टैटिन वृद्धि हार्मोन का निरोधी हार्मोन है। कथन 4 गलत है: डोपामीन प्रोलैक्टिन-निरोधी हार्मोन के रूप में कार्य करता है, अर्थात् वह प्रोलैक्टिन के स्राव को बढ़ाता नहीं बल्कि दबाता है।",
+   "en": "Statements 1, 2, 3 and 5 are correct: GnRH is the releasing hormone for the gonadotropins, TRH for TSH and CRH for ACTH, while somatostatin is the growth-hormone-inhibiting hormone. Statement 4 is incorrect: dopamine acts as the prolactin-inhibiting hormone, so it suppresses rather than stimulates prolactin release."
+  }
+ },
+ {
+  "id": "ST-68-006",
+  "q": {
+   "hi": "हाइपोथैलेमस और पीयूष ग्रंथि के संबंध के बारे में निम्नलिखित कथनों पर विचार कीजिए:\n1. पीयूष की अग्र पालि को न्यूरोहाइपोफाइसिस तथा पश्च पालि को एडीनोहाइपोफाइसिस कहते हैं।\n2. हाइपोथैलेमस के मोचक हार्मोन रक्त वाहिनियों के एक निवाहिका तंत्र (Portal system) द्वारा अग्र पीयूष तक पहुँचते हैं।\n3. पश्च पीयूष से मुक्त होने वाले हार्मोन हाइपोथैलेमस की तंत्रिकास्रावी कोशिकाओं के तंत्रिकाक्षों (Axons) से होकर वहाँ पहुँचते हैं।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about the link between the hypothalamus and the pituitary gland:\n1. The anterior lobe of the pituitary is called the neurohypophysis and the posterior lobe is called the adenohypophysis.\n2. Hypothalamic releasing hormones reach the anterior pituitary through a portal system of blood vessels.\n3. Hormones released from the posterior pituitary travel to it along the axons of neurosecretory cells of the hypothalamus.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही नहीं है क्योंकि नाम आपस में बदल दिए गए हैं: अग्र पालि एडीनोहाइपोफाइसिस (ग्रंथिल भाग) है और पश्च पालि न्यूरोहाइपोफाइसिस (तंत्रिकीय भाग) है। कथन 2 सही है: हाइपोफाइसियल निवाहिका वाहिनियाँ मोचक एवं निरोधी हार्मोनों को सीधे अग्र पालि तक ले जाती हैं। कथन 3 सही है: पश्च पालि हाइपोथैलेमस का ही नीचे की ओर बढ़ा हुआ भाग है और उसे हार्मोन तंत्रिका तंतुओं के माध्यम से मिलते हैं।",
+   "en": "Statement 1 is not correct because the names are interchanged: the anterior lobe is the adenohypophysis (glandular part) and the posterior lobe is the neurohypophysis (nervous part). Statement 2 is correct: the hypophyseal portal vessels carry releasing and inhibiting hormones directly to the anterior lobe. Statement 3 is correct: the posterior lobe is a downward extension of the hypothalamus and receives its hormones through nerve fibres."
+  }
+ },
+ {
+  "id": "ST-68-007",
+  "q": {
+   "hi": "एक रोगी में स्वयं थायरॉइड ग्रंथि निष्क्रिय हो गई है और बहुत कम थायरॉक्सिन बना रही है, जबकि हाइपोथैलेमस और पीयूष सामान्य हैं। रक्त की जाँच में सबसे अधिक संभावना किसकी होगी?",
+   "en": "In a patient the thyroid gland itself has failed and produces very little thyroxine, while the hypothalamus and pituitary are normal. What would a blood test most likely show?"
+  },
+  "o": [
+   {
+    "hi": "थायरॉक्सिन अधिक और TSH का स्तर बढ़ा हुआ",
+    "en": "High thyroxine with a raised level of TSH"
+   },
+   {
+    "hi": "थायरॉक्सिन कम और TSH का स्तर बढ़ा हुआ",
+    "en": "Low thyroxine with a raised level of TSH"
+   },
+   {
+    "hi": "थायरॉक्सिन कम और TSH का स्तर बहुत कम",
+    "en": "Low thyroxine with a very low level of TSH"
+   },
+   {
+    "hi": "थायरॉक्सिन सामान्य और TSH पूर्णतः अनुपस्थित",
+    "en": "Normal thyroxine with no TSH at all"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "थायरॉक्सिन सामान्यतः हाइपोथैलेमस और अग्र पीयूष पर ऋणात्मक पुनर्भरण (Negative feedback) डालता है। थायरॉइड के निष्क्रिय होने पर यह रोक हट जाती है, इसलिए स्वस्थ पीयूष ग्रंथि को सक्रिय करने के प्रयास में अधिकाधिक TSH स्रावित करता है। अतः जब दोष स्वयं थायरॉइड में हो तो थायरॉक्सिन कम और TSH अधिक मिलना विशिष्ट लक्षण है; इसी कारण प्रारंभिक जाँच (Screening) के रूप में प्रायः TSH का परीक्षण किया जाता है।",
+   "en": "Thyroxine normally exerts negative feedback on the hypothalamus and the anterior pituitary. When the thyroid fails, this brake is lost, so the healthy pituitary secretes more and more TSH in an attempt to drive the gland. Low thyroxine with high TSH is therefore the typical finding when the fault lies in the thyroid itself, which is why TSH is the usual screening test."
+  }
+ },
+ {
+  "id": "ST-68-008",
+  "q": {
+   "hi": "हार्मोनों के पुनर्भरण नियमन (Feedback regulation) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. प्रसव के आगे बढ़ने के साथ ऑक्सीटोसिन का बढ़ता स्राव ऋणात्मक पुनर्भरण का उदाहरण है।\n2. रक्त में कॉर्टिसोल का ऊँचा स्तर CRH और ACTH के स्राव को दबा देता है।\n3. ऋणात्मक पुनर्भरण में किसी हार्मोन का स्तर बढ़ने पर उसका अपना आगे का स्राव घटने लगता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about feedback regulation of hormones:\n1. The rising release of oxytocin as labour progresses is an example of negative feedback.\n2. A high level of cortisol in the blood suppresses the secretion of CRH and ACTH.\n3. In negative feedback, a rise in the level of a hormone tends to reduce its own further secretion.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 गलत है: प्रसव के समय गर्भाशय ग्रीवा के खिंचाव से ऑक्सीटोसिन निकलता है, जो संकुचनों को तेज़ करता है और इससे और अधिक ऑक्सीटोसिन निकलता है; स्वयं को बढ़ाने वाला यह चक्र धनात्मक पुनर्भरण है। कथन 2 सही है: कॉर्टिसोल हाइपोथैलेमस और अग्र पीयूष दोनों को संदमित करता है। कथन 3 सही है: ऋणात्मक पुनर्भरण परिवर्तन का विरोध करके हार्मोन के स्तर को सीमित परास में बनाए रखता है।",
+   "en": "Statement 1 is incorrect: during labour, stretching of the cervix releases oxytocin, which strengthens contractions and causes still more oxytocin release; this self-amplifying loop is positive feedback. Statement 2 is correct: cortisol inhibits both the hypothalamus and the anterior pituitary. Statement 3 is correct: negative feedback keeps hormone levels within a narrow range by opposing the change."
+  }
+ },
+ {
+  "id": "ST-68-009",
+  "q": {
+   "hi": "प्रत्येक अंतःस्रावी ग्रंथि मुख्यतः पीयूष के किसी ट्रॉपिक हार्मोन से संचालित नहीं होती। इस संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. पैराथायरॉइड हार्मोन का स्राव मुख्यतः रक्त में कैल्सियम के स्तर से नियंत्रित होता है।\n2. इंसुलिन का स्राव मुख्यतः रक्त में ग्लूकोज़ के स्तर से नियंत्रित होता है।\n3. अग्न्याशय की एल्फा कोशिकाओं से ग्लूकागॉन का स्राव तब बढ़ता है जब रक्त में ग्लूकोज़ का स्तर गिरता है।\n4. एल्डोस्टेरॉन का स्राव मुख्यतः रेनिन–एंजियोटेंसिन तंत्र तथा रक्त में पोटैशियम के स्तर से नियंत्रित होता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Not every endocrine gland is driven mainly by a tropic hormone of the pituitary. In this context, consider the following statements:\n1. The secretion of parathyroid hormone is regulated mainly by the level of calcium in the blood.\n2. The secretion of insulin is regulated mainly by the level of glucose in the blood.\n3. The secretion of glucagon by the alpha cells of the pancreas increases when the level of glucose in the blood falls.\n4. The secretion of aldosterone is regulated mainly by the renin–angiotensin system and the level of potassium in the blood.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "चारों कथन सही हैं। कथन 1: रक्त में कैल्सियम घटने पर पैराथायरॉइड ग्रंथियाँ सीधे उद्दीपित होती हैं। कथन 2: बीटा कोशिकाएँ रक्त ग्लूकोज़ बढ़ने पर सीधे अनुक्रिया करती हैं। कथन 3: एल्फा कोशिकाएँ रक्त ग्लूकोज़ घटने पर सीधे अनुक्रिया करके ग्लूकागॉन मुक्त करती हैं, जो इस स्तर को पुनः बढ़ा देता है। कथन 4: एंजियोटेंसिन II और रक्त में बढ़ा हुआ पोटैशियम एल्डोस्टेरॉन के प्रमुख उद्दीपक हैं, ACTH की भूमिका गौण है।",
+   "en": "All four statements are correct. Statement 1: a fall in blood calcium directly stimulates the parathyroid glands. Statement 2: the beta cells respond directly to a rise in blood glucose. Statement 3: the alpha cells respond directly to a fall in blood glucose by releasing glucagon, which brings the level back up. Statement 4: angiotensin II and a raised blood potassium are the chief stimuli for aldosterone, with ACTH playing only a minor role."
+  }
+ },
+ {
+  "id": "ST-68-010",
+  "q": {
+   "hi": "पीयूष ग्रंथि के हार्मोनों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. प्रोलैक्टिन पीयूष की पश्च पालि से मुक्त होता है।\n2. ACTH अधिवृक्क प्रांतस्था को ग्लूकोकॉर्टिकॉइड स्रावित करने के लिए उद्दीपित करता है।\n3. वृद्धि हार्मोन को सोमैटोस्टैटिन भी कहा जाता है।\n4. पुरुषों में ल्यूटिनाइज़िंग हार्मोन वृषण की लेडिग कोशिकाओं को एंड्रोजन स्रावित करने के लिए उद्दीपित करता है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about the hormones of the pituitary gland:\n1. Prolactin is released from the posterior lobe of the pituitary.\n2. ACTH stimulates the adrenal cortex to secrete glucocorticoids.\n3. Growth hormone is also known as somatostatin.\n4. In males, luteinising hormone stimulates the Leydig cells of the testes to secrete androgens.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही नहीं है: प्रोलैक्टिन अग्र पालि का हार्मोन है; पश्च पालि से केवल ऑक्सीटोसिन और वैसोप्रेसिन मुक्त होते हैं। कथन 2 सही है: एड्रीनोकॉर्टिकोट्रॉपिक हार्मोन कॉर्टिसोल के स्राव को प्रेरित करता है। कथन 3 सही नहीं है: वृद्धि हार्मोन को सोमैटोट्रॉपिन कहते हैं, जबकि सोमैटोस्टैटिन उसके स्राव को रोकने वाला हार्मोन है। कथन 4 सही है: LH लेडिग कोशिकाओं पर कार्य करता है, इसीलिए पुरुषों में इसे अंतराली कोशिका उद्दीपक हार्मोन भी कहते हैं।",
+   "en": "Statement 1 is not correct: prolactin is a hormone of the anterior lobe; the posterior lobe releases only oxytocin and vasopressin. Statement 2 is correct: adrenocorticotropic hormone drives cortisol secretion. Statement 3 is not correct: growth hormone is called somatotropin, whereas somatostatin is the hormone that inhibits its release. Statement 4 is correct: LH acts on the Leydig cells, which is why it is also called interstitial-cell-stimulating hormone in males."
+  }
+ },
+ {
+  "id": "ST-68-011",
+  "q": {
+   "hi": "वयस्क में वृद्धि हार्मोन की अधिकता से लंबाई बहुत अधिक बढ़ने के बजाय एक्रोमेगली (हाथ, पैर और जबड़े का बढ़ जाना) होती है। इसका कारण क्या है?",
+   "en": "Excess growth hormone in an adult produces acromegaly (enlarged hands, feet and jaw) rather than a great increase in height. Why?"
+  },
+  "o": [
+   {
+    "hi": "वयस्कों की लंबी अस्थियों में वृद्धि हार्मोन के ग्राही नहीं होते",
+    "en": "Adults have no receptors for growth hormone in the long bones"
+   },
+   {
+    "hi": "लंबी अस्थियों की वृद्धि पट्टिकाएँ पहले ही जुड़ चुकी होती हैं, इसलिए अस्थियाँ लंबी नहीं हो सकतीं",
+    "en": "The growth plates of the long bones have already fused, so the bones cannot lengthen"
+   },
+   {
+    "hi": "वयस्कों में वृद्धि हार्मोन केवल त्वचा पर कार्य करता है, अस्थि पर नहीं",
+    "en": "In adults growth hormone acts only on the skin and not on bone"
+   },
+   {
+    "hi": "वयस्कों में थायरॉइड ग्रंथि वृद्धि हार्मोन की क्रिया को रोक देती है",
+    "en": "In adults the thyroid gland blocks the action of growth hormone"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "लंबाई तभी तक बढ़ती है जब तक लंबी अस्थियों के सिरों के पास की उपास्थिमय वृद्धि पट्टिकाएँ (Epiphyseal plates) खुली रहती हैं। यौवनारंभ के बाद ये पट्टिकाएँ बंद हो जाती हैं, इसलिए वयस्क में वृद्धि हार्मोन की अधिकता अस्थियों को लंबा नहीं कर सकती। इसके स्थान पर अस्थियाँ और कोमल ऊतक मोटे होते हैं, जो हाथ, पैर, जबड़े और चेहरे की बनावट में सबसे स्पष्ट दिखाई देता है।",
+   "en": "Height increases only while the cartilaginous growth plates (epiphyseal plates) near the ends of the long bones are open. These plates close after puberty, so in an adult excess growth hormone cannot lengthen the bones. Instead it thickens bones and soft tissues, which shows most clearly in the hands, feet, jaw and facial features."
+  }
+ },
+ {
+  "id": "ST-68-012",
+  "q": {
+   "hi": "वृद्धि हार्मोन के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. यह यकृत को इंसुलिन-सदृश वृद्धि कारक (Insulin-like growth factors) बनाने के लिए उद्दीपित करता है, जिनके माध्यम से वृद्धि पर इसका अधिकांश प्रभाव पड़ता है।\n2. लंबाई की वृद्धि समाप्त होते ही इसका स्राव पूरी तरह बंद हो जाता है।\n3. यह रक्त ग्लूकोज़ के स्तर को बढ़ाने की प्रवृत्ति रखता है, जो इंसुलिन के प्रभाव के विपरीत है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about growth hormone:\n1. It stimulates the liver to produce insulin-like growth factors, which mediate much of its effect on growth.\n2. Its secretion stops completely once growth in height has ended.\n3. It tends to raise the blood glucose level, an effect opposite to that of insulin.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: वृद्धि हार्मोन मुख्यतः यकृत में बनने वाले इंसुलिन-सदृश वृद्धि कारक 1 के माध्यम से कार्य करता है। कथन 2 गलत है: वृद्धि हार्मोन का स्राव जीवन भर चलता रहता है, अधिकतर गहरी नींद के दौरान स्पंदों में, और वयस्कों में भी यह उपापचय का नियमन करता रहता है। कथन 3 सही है: यह ऊतकों द्वारा ग्लूकोज़ का अंतर्ग्रहण घटाता है और वसा के अपघटन को बढ़ाता है, जिससे रक्त ग्लूकोज़ बढ़ता है।",
+   "en": "Statement 1 is correct: growth hormone acts largely through insulin-like growth factor 1 made in the liver. Statement 2 is incorrect: growth hormone continues to be secreted throughout life, mostly in pulses during deep sleep, and goes on regulating metabolism in adults. Statement 3 is correct: it reduces glucose uptake by tissues and promotes fat breakdown, so it raises blood glucose."
+  }
+ },
+ {
+  "id": "ST-68-013",
+  "q": {
+   "hi": "प्रतिमूत्रल हार्मोन (ADH) और ऑक्सीटोसिन के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. ADH वृक्काणु की दूरस्थ नलिका और संग्राहक वाहिनी में जल के पुनरवशोषण को बढ़ाता है।\n2. ADH को वैसोप्रेसिन भी कहते हैं क्योंकि अधिक सांद्रता में यह रक्त वाहिनियों को संकुचित करके रक्तचाप बढ़ाता है।\n3. ऐल्कोहॉल ADH का स्राव बढ़ाता है और इस कारण मूत्र की मात्रा घटा देता है।\n4. ADH और ऑक्सीटोसिन दोनों बड़े प्रोटीन हैं, जिनमें से प्रत्येक 190 से अधिक अमीनो अम्लों का बना है।\n5. रक्त की परासरणी सांद्रता घटने पर ADH का स्राव बढ़ जाता है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements about antidiuretic hormone (ADH) and oxytocin:\n1. ADH increases the reabsorption of water in the distal tubule and collecting duct of the nephron.\n2. ADH is also called vasopressin because in high concentration it constricts blood vessels and raises blood pressure.\n3. Alcohol increases the secretion of ADH and therefore reduces the volume of urine.\n4. ADH and oxytocin are both large proteins made of more than 190 amino acids each.\n5. The release of ADH increases when the osmotic concentration of the blood falls.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "केवल चार",
+    "en": "Only four"
+   },
+   {
+    "hi": "सभी पाँच",
+    "en": "All five"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "केवल दो कथन सही हैं। कथन 1 और 2 सही हैं: ADH दूरस्थ नलिका और संग्राहक वाहिनी को जल के लिए अधिक पारगम्य बनाता है, और इसका दूसरा नाम वाहिनियों को संकुचित करने की क्रिया को दर्शाता है। कथन 3 गलत है: ऐल्कोहॉल ADH के स्राव को दबाता है, इसी कारण उससे मूत्र की मात्रा बढ़ती है। कथन 4 गलत है: दोनों हार्मोन केवल नौ-नौ अमीनो अम्लों के बहुत छोटे पेप्टाइड हैं। कथन 5 गलत है: ADH तब मुक्त होता है जब रक्त अधिक सांद्र हो जाए या उसका आयतन घटे, तनु होने पर नहीं।",
+   "en": "Only two statements are correct. Statements 1 and 2 are correct: ADH makes the distal tubule and collecting duct more permeable to water, and its other name refers to its vessel-constricting action. Statement 3 is incorrect: alcohol suppresses ADH release, which is why it increases urine output. Statement 4 is incorrect: both hormones are very small peptides of nine amino acids each. Statement 5 is incorrect: ADH is released when the blood becomes more concentrated or its volume falls, not when it is dilute."
+  }
+ },
+ {
+  "id": "ST-68-014",
+  "q": {
+   "hi": "डायबिटीज़ इन्सिपिडस और डायबिटीज़ मेलिटस की तुलना के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. ADH की कमी से होने वाले डायबिटीज़ इन्सिपिडस का उपचार प्रायः डेस्मोप्रेसिन से किया जाता है, जो ADH का संश्लेषित अनुरूप (Analogue) है।\n2. डायबिटीज़ मेलिटस में अत्यधिक मूत्र आना ADH की कमी के कारण होता है।\n3. नेफ्रोजेनिक (वृक्कजन्य) डायबिटीज़ इन्सिपिडस में ADH स्रावित तो होता है, किंतु वृक्क उसके प्रति अनुक्रिया नहीं करते।\n4. अत्यधिक मूत्र आना और अत्यधिक प्यास लगना दोनों दशाओं में होता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements comparing diabetes insipidus and diabetes mellitus:\n1. Diabetes insipidus caused by a lack of ADH is commonly treated with desmopressin, a synthetic analogue of ADH.\n2. The excessive urination of diabetes mellitus is caused by a deficiency of ADH.\n3. In nephrogenic diabetes insipidus, ADH is secreted but the kidneys fail to respond to it.\n4. Excessive urination and excessive thirst occur in both conditions.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: रोग के केंद्रीय रूप में डेस्मोप्रेसिन अनुपस्थित हार्मोन की पूर्ति करता है। कथन 2 गलत है: डायबिटीज़ मेलिटस में मूत्र में छनकर आया अतिरिक्त ग्लूकोज़ परासरण द्वारा जल को रोके रखता है और अपने साथ बाहर ले जाता है; अतः कारण ग्लूकोज़ है, ADH की कमी नहीं। कथन 3 सही है: नेफ्रोजेनिक रूप में दोष वृक्क की अनुक्रिया में होता है। कथन 4 सही है: अधिक मूत्र और प्यास दोनों में समान हैं, इसी कारण दोनों के नाम में डायबिटीज़ शब्द है।",
+   "en": "Statement 1 is correct: desmopressin replaces the missing hormone in the central form of the disease. Statement 2 is incorrect: in diabetes mellitus the excess glucose filtered into the urine holds water osmotically and carries it out, so the cause is glucose and not a lack of ADH. Statement 3 is correct: in the nephrogenic form the fault lies in the kidney's response. Statement 4 is correct: large urine volume and thirst are common to both, which is why they share the name diabetes."
+  }
+ },
+ {
+  "id": "ST-68-015",
+  "q": {
+   "hi": "थायरॉइड हार्मोनों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. थायरॉक्सिन (T4) के एक अणु में आयोडीन के तीन परमाणु होते हैं।\n2. थायरॉइड T3 की तुलना में T4 बहुत अधिक स्रावित करती है, किंतु T3 अधिक सक्रिय रूप है।\n3. शरीर का अधिकांश T3 यकृत और वृक्क जैसे ऊतकों में T4 से आयोडीन का एक परमाणु हटने से बनता है।\n4. थायरॉइड हार्मोन ग्रंथि की पुटिकाओं (Follicles) में थायरोग्लोब्युलिन प्रोटीन के भाग के रूप में संचित रहते हैं।\n5. थायरॉइड की पुटिका कोशिकाएँ रक्त से आयोडाइड का सक्रिय रूप से अंतर्ग्रहण करती हैं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about the thyroid hormones:\n1. A molecule of thyroxine (T4) contains three atoms of iodine.\n2. The thyroid secretes much more T4 than T3, but T3 is the more active form.\n3. Most of the T3 in the body is formed by the removal of one iodine atom from T4 in tissues such as the liver and kidney.\n4. Thyroid hormones are stored within the follicles of the gland as part of the protein thyroglobulin.\n5. The follicular cells of the thyroid actively take up iodide from the blood.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 3, 4 और 5",
+    "en": "2, 3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 5",
+    "en": "1, 3 and 5 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 गलत है: थायरॉक्सिन टेट्राआयोडोथायरोनीन है, जिसमें आयोडीन के चार परमाणु होते हैं, जबकि T3 (ट्राइआयोडोथायरोनीन) में तीन होते हैं। कथन 2 सही है: T4 मुख्य स्रावित उत्पाद है, परंतु T3 कई गुना अधिक प्रभावी है। कथन 3 सही है: परिधीय ऊतक T4 को T3 में बदलते हैं। कथन 4 सही है: हार्मोन कोलॉइड में थायरोग्लोब्युलिन से जुड़े रहकर संचित रहते हैं, जिससे ग्रंथि में बड़ा भंडार रहता है। कथन 5 सही है: ग्रंथि सक्रिय परिवहन द्वारा रक्त से आयोडाइड ग्रहण करती है।",
+   "en": "Statement 1 is incorrect: thyroxine is tetraiodothyronine with four iodine atoms, while T3 (triiodothyronine) has three. Statement 2 is correct: T4 is the main secreted product but T3 is several times more potent. Statement 3 is correct: peripheral tissues convert T4 into T3. Statement 4 is correct: the hormones are stored in the colloid bound to thyroglobulin, giving the gland a large reserve. Statement 5 is correct: the gland traps iodide from the blood by active transport."
+  }
+ },
+ {
+  "id": "ST-68-016",
+  "q": {
+   "hi": "रक्त कैल्सियम के हार्मोनी नियंत्रण के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. पैराथायरॉइड हार्मोन वृक्क में कैल्सियम के पुनरवशोषण तथा अस्थि से कैल्सियम के मुक्त होने को बढ़ाता है।\n2. कैल्सिटोनिन अस्थि को घोलने वाली ऑस्टियोक्लास्ट कोशिकाओं को उद्दीपित करके रक्त कैल्सियम बढ़ाता है।\n3. पैराथायरॉइड हार्मोन वृक्क में विटामिन D के सक्रिय रूप के निर्माण को बढ़ाता है, जिससे आँत से कैल्सियम का अवशोषण बढ़ता है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about the hormonal control of blood calcium:\n1. Parathyroid hormone increases the reabsorption of calcium in the kidney and the release of calcium from bone.\n2. Calcitonin raises blood calcium by stimulating the bone-dissolving cells called osteoclasts.\n3. Parathyroid hormone promotes the formation of the active form of vitamin D in the kidney, which increases the absorption of calcium from the intestine.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: पैराथायरॉइड हार्मोन वृक्क और अस्थि पर कार्य करके रक्त में अधिक कैल्सियम पहुँचाता है। कथन 2 सही नहीं है: कैल्सिटोनिन रक्त कैल्सियम को घटाता है, और ऐसा वह ऑस्टियोक्लास्ट कोशिकाओं को संदमित करके करता है, जिससे अस्थि कम घुलती है। कथन 3 सही है: सक्रिय विटामिन D (कैल्सिट्रायॉल) के निर्माण को बढ़ाकर पैराथायरॉइड हार्मोन अप्रत्यक्ष रूप से भोजन से कैल्सियम का अवशोषण बढ़ाता है।",
+   "en": "Statement 1 is correct: parathyroid hormone acts on the kidney and on bone to bring more calcium into the blood. Statement 2 is not correct: calcitonin lowers blood calcium, and it does so by inhibiting osteoclasts so that less bone is dissolved. Statement 3 is correct: by stimulating the production of active vitamin D (calcitriol), parathyroid hormone indirectly increases calcium absorption from food."
+  }
+ },
+ {
+  "id": "ST-68-017",
+  "q": {
+   "hi": "थायरॉइड ग्रंथि को शल्यक्रिया द्वारा निकालने के कुछ दिन बाद एक रोगी को मुँह के आसपास झुनझुनी और हाथों की पेशियों में पीड़ादायक ऐंठन होने लगती है। इसका सबसे संभावित कारण क्या है?",
+   "en": "A few days after surgical removal of the thyroid gland, a patient develops tingling around the mouth and painful spasms of the muscles of the hands. What is the most likely cause?"
+  },
+  "o": [
+   {
+    "hi": "शल्यक्रिया के दौरान थायरॉक्सिन का अत्यधिक मुक्त होना",
+    "en": "Excess of thyroxine released during the operation"
+   },
+   {
+    "hi": "शल्यक्रिया के बाद रक्त में आयोडीन की कमी",
+    "en": "Deficiency of iodine in the blood after the operation"
+   },
+   {
+    "hi": "कैल्सिटोनिन के अभाव से रक्त ग्लूकोज़ का बढ़ जाना",
+    "en": "Rise in blood glucose due to loss of calcitonin"
+   },
+   {
+    "hi": "पैराथायरॉइड ग्रंथियों के अनजाने में निकल जाने या क्षतिग्रस्त होने से रक्त कैल्सियम का घट जाना",
+    "en": "Fall in blood calcium due to accidental removal of or damage to the parathyroid glands"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "छोटी-छोटी पैराथायरॉइड ग्रंथियाँ थायरॉइड की पिछली सतह पर स्थित होती हैं और थायरॉइड की शल्यक्रिया के दौरान निकल सकती हैं या क्षतिग्रस्त हो सकती हैं। इससे पैराथायरॉइड हार्मोन की कमी होकर रक्त कैल्सियम घट जाता है, और कैल्सियम कम होने पर तंत्रिकाएँ तथा पेशियाँ अति-उत्तेजनशील हो जाती हैं। परिणामस्वरूप झुनझुनी और पेशियों की लगातार ऐंठन होती है, जिसे टेटनी (Tetany) कहते हैं।",
+   "en": "The small parathyroid glands lie on the back surface of the thyroid and can be removed or injured during thyroid surgery. The resulting lack of parathyroid hormone lowers blood calcium, and low calcium makes nerves and muscles over-excitable. This produces tingling and sustained muscle spasms, a condition called tetany."
+  }
+ },
+ {
+  "id": "ST-68-018",
+  "q": {
+   "hi": "थायरॉइड ग्रंथि के विकारों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. ग्रेव्स रोग एक स्वप्रतिरक्षी विकार है, जिसमें प्रतिरक्षी (Antibodies) थायरॉइड के TSH ग्राहियों को उद्दीपित करते हैं।\n2. भार बढ़ना, ठंड सहन न होना और हृदय गति का धीमा होना अतिथायरॉइडता (Hyperthyroidism) के विशिष्ट लक्षण हैं।\n3. हाशिमोटो थायरॉइडाइटिस एक स्वप्रतिरक्षी रोग है, जिससे प्रायः अवथायरॉइडता (Hypothyroidism) हो जाती है।\n4. आयोडीन की कमी से होने वाले घेंघा में ग्रंथि इसलिए बढ़ती है कि TSH का बढ़ा हुआ स्तर उसे लगातार उद्दीपित करता रहता है।\n5. अतिथायरॉइडता शरीर की आधारी उपापचय दर को घटा देती है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about disorders of the thyroid gland:\n1. Graves' disease is an autoimmune disorder in which antibodies stimulate the TSH receptors of the thyroid.\n2. Weight gain, intolerance of cold and a slow heart rate are typical features of hyperthyroidism.\n3. Hashimoto's thyroiditis is an autoimmune disease that commonly leads to hypothyroidism.\n4. In goitre caused by iodine deficiency, the gland enlarges because it is continuously stimulated by a raised level of TSH.\n5. Hyperthyroidism lowers the basal metabolic rate of the body.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   },
+   {
+    "hi": "केवल 3, 4 और 5",
+    "en": "3, 4 and 5 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: ग्रेव्स रोग में प्रतिरक्षी TSH की तरह कार्य करके ग्रंथि से अधिक स्राव कराते हैं। कथन 2 गलत है: ये अवथायरॉइडता के लक्षण हैं; अतिथायरॉइडता में भार घटता है, गर्मी सहन नहीं होती और हृदय गति तेज़ हो जाती है। कथन 3 सही है: हाशिमोटो रोग में प्रतिरक्षा तंत्र थायरॉइड ऊतक को धीरे-धीरे नष्ट करता है। कथन 4 सही है: आयोडीन कम होने पर थायरॉक्सिन घटता है, TSH बढ़ता है और ग्रंथि बढ़ जाती है। कथन 5 गलत है: थायरॉइड हार्मोन की अधिकता उपापचय दर को बढ़ाती है।",
+   "en": "Statement 1 is correct: in Graves' disease the antibodies mimic TSH and drive the gland to over-secrete. Statement 2 is incorrect: these are features of hypothyroidism; hyperthyroidism causes weight loss, intolerance of heat and a fast heart rate. Statement 3 is correct: in Hashimoto's disease the immune system gradually destroys thyroid tissue. Statement 4 is correct: with too little iodine, thyroxine falls, TSH rises and the gland grows. Statement 5 is incorrect: excess thyroid hormone raises the metabolic rate."
+  }
+ },
+ {
+  "id": "ST-68-019",
+  "q": {
+   "hi": "अवथायरॉइडता (Hypothyroidism) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. क्रेटिनिज़्म (अवटुवामनता) में शारीरिक वृद्धि रुकने के साथ-साथ मानसिक विकास भी अवरुद्ध होता है।\n2. नवजात शिशुओं में जन्मजात अवथायरॉइडता की जाँच रक्त परीक्षण से की जा सकती है, और थायरॉक्सिन द्वारा शीघ्र उपचार से बौद्धिक अक्षमता को रोका जा सकता है।\n3. मिक्सीडीमा में चेहरे की सूजन और त्वचा का मोटा होना त्वचा के नीचे श्लेष्म-सदृश पदार्थों के जमा होने से होता है।\n4. भ्रूण और शिशु में मस्तिष्क के सामान्य विकास के लिए थायरॉइड हार्मोन अनिवार्य है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements about hypothyroidism:\n1. In cretinism, stunted physical growth is accompanied by impaired mental development.\n2. Newborn babies can be screened for congenital hypothyroidism by a blood test, and early treatment with thyroxine prevents intellectual disability.\n3. The puffy face and thickened skin of myxoedema result from the deposition of mucus-like substances under the skin.\n4. Thyroid hormone is essential for the normal development of the brain in the foetus and the infant.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "सभी चार",
+    "en": "All four"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "चारों कथन सही हैं। कथन 1: जीवन के आरंभ में थायरॉइड हार्मोन की कमी कंकाल और मस्तिष्क दोनों को प्रभावित करती है। कथन 2: एड़ी से लिए गए रक्त में TSH या थायरॉक्सिन की जाँच से जन्म के तुरंत बाद इस दशा का पता चल जाता है और समय पर हार्मोन देने से विकास सामान्य रहता है। कथन 3: वयस्क अवथायरॉइडता में म्यूकोपॉलिसैकेराइड त्वचा में जमा होकर जल रोकते हैं, जिससे विशिष्ट सूजन आती है। कथन 4: विकासशील मस्तिष्क थायरॉइड हार्मोन पर निर्भर है, इसीलिए अनुपचारित क्रेटिनिज़्म की क्षति स्थायी होती है।",
+   "en": "All four statements are correct. Statement 1: lack of thyroid hormone in early life affects both the skeleton and the brain. Statement 2: a heel-prick blood test for TSH or thyroxine detects the condition soon after birth, and prompt replacement allows normal development. Statement 3: in adult hypothyroidism, mucopolysaccharides collect in the skin and hold water, producing the characteristic swelling. Statement 4: the developing brain depends on thyroid hormone, which is why the damage of untreated cretinism is permanent."
+  }
+ },
+ {
+  "id": "ST-68-020",
+  "q": {
+   "hi": "पैराथायरॉइड ग्रंथियों की दीर्घकालिक अतिसक्रियता (Hyperparathyroidism) से निम्नलिखित में से किसके होने की सबसे अधिक संभावना है?",
+   "en": "Long-standing over-activity of the parathyroid glands (hyperparathyroidism) is most likely to result in which of the following?"
+  },
+  "o": [
+   {
+    "hi": "नेत्रगोलकों का बाहर उभर आना और भार घटना",
+    "en": "Protruding eyeballs and loss of weight"
+   },
+   {
+    "hi": "त्वचा का काला पड़ना और निम्न रक्तचाप",
+    "en": "Darkening of the skin and low blood pressure"
+   },
+   {
+    "hi": "अस्थियों का कमज़ोर होना और वृक्क में पथरी",
+    "en": "Weakened bones and kidney stones"
+   },
+   {
+    "hi": "रक्त कैल्सियम कम होने से पेशियों में ऐंठन",
+    "en": "Muscle spasms due to a low level of blood calcium"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "पैराथायरॉइड हार्मोन की अधिकता अस्थियों से लगातार कैल्सियम निकालती रहती है, जिससे वे पतली हो जाती हैं और आसानी से टूट सकती हैं। इससे रक्त और मूत्र में कैल्सियम का स्तर बढ़ जाता है, जो कैल्सियमयुक्त वृक्क पथरी बनने में सहायक होता है। पेशियों की ऐंठन इसकी विपरीत दशा में होती है, जब पैराथायरॉइड हार्मोन और रक्त कैल्सियम कम होते हैं।",
+   "en": "Excess parathyroid hormone keeps drawing calcium out of the bones, which become thin and liable to fracture. The resulting high level of calcium in the blood and urine favours the formation of calcium-containing kidney stones. Muscle spasms belong to the opposite condition, in which parathyroid hormone and blood calcium are low."
+  }
+ },
+ {
+  "id": "ST-68-021",
+  "q": {
+   "hi": "अधिवृक्क प्रांतस्था (Adrenal cortex) की परतों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. ज़ोना ग्लोमेरुलोसा मुख्यतः एल्डोस्टेरॉन जैसे मिनरलोकॉर्टिकॉइड स्रावित करती है।\n2. ज़ोना फैसिकुलेटा मुख्यतः एड्रीनलिन स्रावित करती है।\n3. ज़ोना रेटिकुलेरिस प्रांतस्था की सबसे बाहरी परत है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about the layers of the adrenal cortex:\n1. The zona glomerulosa secretes mainly mineralocorticoids such as aldosterone.\n2. The zona fasciculata secretes mainly adrenaline.\n3. The zona reticularis is the outermost layer of the cortex.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: सबसे बाहरी परत ज़ोना ग्लोमेरुलोसा एल्डोस्टेरॉन बनाती है। कथन 2 गलत है: मध्य परत ज़ोना फैसिकुलेटा मुख्यतः कॉर्टिसोल जैसे ग्लूकोकॉर्टिकॉइड स्रावित करती है; एड्रीनलिन अधिवृक्क मध्यांश से आता है। कथन 3 गलत है: ज़ोना रेटिकुलेरिस प्रांतस्था की सबसे भीतरी परत है, जो मध्यांश से सटी होती है और मुख्यतः एंड्रोजन स्रावित करती है।",
+   "en": "Statement 1 is correct: the outermost layer, the zona glomerulosa, makes aldosterone. Statement 2 is incorrect: the middle layer, the zona fasciculata, secretes mainly glucocorticoids such as cortisol; adrenaline comes from the adrenal medulla. Statement 3 is incorrect: the zona reticularis is the innermost layer of the cortex, next to the medulla, and secretes mainly androgens."
+  }
+ },
+ {
+  "id": "ST-68-022",
+  "q": {
+   "hi": "कॉर्टिसोल के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. यह यकृत में अकार्बोहाइड्रेट स्रोतों से ग्लूकोज़ के निर्माण को उद्दीपित करके रक्त ग्लूकोज़ बढ़ाता है।\n2. यह शोथ (Inflammation) को घटाता है और प्रतिरक्षा अनुक्रिया को दबाता है।\n3. सामान्य निद्रा-क्रम वाले व्यक्ति में रक्त में इसका स्तर मध्यरात्रि के आसपास सर्वाधिक और प्रातःकाल में न्यूनतम होता है।\n4. यह पेशियों में प्रोटीन के अपघटन को बढ़ाता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about cortisol:\n1. It raises blood glucose by stimulating the formation of glucose from non-carbohydrate sources in the liver.\n2. It reduces inflammation and suppresses the immune response.\n3. In a person with a normal sleep routine, its level in the blood is highest around midnight and lowest in the early morning.\n4. It promotes the breakdown of proteins in muscle.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: कॉर्टिसोल ग्लूकोनियोजेनेसिस को बढ़ाता है, इसी कारण इसे ग्लूकोकॉर्टिकॉइड कहते हैं। कथन 2 सही है: यही गुण कॉर्टिकोस्टेरॉइड औषधियों के चिकित्सीय उपयोग का आधार है। कथन 3 गलत है: कॉर्टिसोल की दैनिक लय में इसका स्तर प्रातःकाल जागने के समय के आसपास सर्वाधिक और मध्यरात्रि के आसपास न्यूनतम होता है। कथन 4 सही है: यह पेशी प्रोटीन को तोड़कर ग्लूकोज़ निर्माण के लिए अमीनो अम्ल उपलब्ध कराता है।",
+   "en": "Statement 1 is correct: cortisol promotes gluconeogenesis, which is why it is called a glucocorticoid. Statement 2 is correct: this property is the basis of the medical use of corticosteroids. Statement 3 is incorrect: cortisol follows a daily rhythm in which the level peaks in the early morning around the time of waking and is lowest around midnight. Statement 4 is correct: it breaks down muscle protein and supplies amino acids for glucose formation."
+  }
+ },
+ {
+  "id": "ST-68-023",
+  "q": {
+   "hi": "अधिवृक्क प्रांतस्था के विकारों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. कुशिंग सिंड्रोम लंबे समय तक कॉर्टिसोल की अधिकता से होता है।\n2. गोल 'चंद्रमा-सदृश' चेहरा और धड़ पर वसा का जमाव एडिसन रोग के विशिष्ट लक्षण हैं।\n3. एडिसन रोग में त्वचा का काला पड़ना ACTH के बहुत ऊँचे स्तर से संबंधित है।\n4. एडिसन रोग में उच्च रक्तचाप और रक्त में सोडियम का बढ़ा हुआ स्तर पाया जाता है।\n5. कॉर्टिकोस्टेरॉइड औषधियों का अधिक मात्रा में दीर्घकालिक उपयोग कुशिंग सिंड्रोम उत्पन्न कर सकता है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about disorders of the adrenal cortex:\n1. Cushing's syndrome results from a prolonged excess of cortisol.\n2. A rounded 'moon' face and deposition of fat on the trunk are characteristic features of Addison's disease.\n3. Darkening of the skin in Addison's disease is linked to the very high level of ACTH.\n4. Addison's disease is marked by high blood pressure and a raised level of sodium in the blood.\n5. Long-term use of corticosteroid medicines in high doses can produce Cushing's syndrome.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 4",
+    "en": "4 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 5",
+    "en": "1 and 5 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 और 5 सही हैं: कुशिंग सिंड्रोम कॉर्टिसोल की अधिकता का परिणाम है, चाहे हार्मोन शरीर से आए या औषधियों से। कथन 2 सही नहीं है: चंद्रमा-सदृश चेहरा और धड़ का मोटापा कुशिंग सिंड्रोम के लक्षण हैं, एडिसन रोग के नहीं। कथन 3 सही है: प्रांतस्था के निष्क्रिय होने पर ACTH बढ़ता है और त्वचा की वर्णक कोशिकाओं को उद्दीपित करता है। कथन 4 सही नहीं है: एडिसन रोग में एल्डोस्टेरॉन और कॉर्टिसोल की कमी से रक्तचाप कम, सोडियम कम और पोटैशियम अधिक हो जाता है।",
+   "en": "Statements 1 and 5 are correct: Cushing's syndrome is the picture of cortisol excess, whether the hormone comes from the body or from medicines. Statement 2 is not correct: the moon face and central obesity belong to Cushing's syndrome, not Addison's disease. Statement 3 is correct: with the cortex failing, ACTH rises and stimulates the pigment cells of the skin. Statement 4 is not correct: lack of aldosterone and cortisol in Addison's disease causes low blood pressure, low sodium and high potassium."
+  }
+ },
+ {
+  "id": "ST-68-024",
+  "q": {
+   "hi": "'लड़ो या भागो' की स्थिति में स्रावित एड्रीनलिन का निम्नलिखित में से कौन-सा प्रभाव नहीं है?",
+   "en": "Which of the following is NOT an effect of adrenaline released during a 'fight-or-flight' situation?"
+  },
+  "o": [
+   {
+    "hi": "आँखों की पुतलियों का फैलना",
+    "en": "Widening of the pupils of the eyes"
+   },
+   {
+    "hi": "यकृत में ग्लाइकोजन का अपघटन",
+    "en": "Breakdown of glycogen in the liver"
+   },
+   {
+    "hi": "फुफ्फुसों के वायु मार्गों का चौड़ा होना",
+    "en": "Widening of the air passages of the lungs"
+   },
+   {
+    "hi": "पाचन नाल की गतियों का तेज़ होना",
+    "en": "Speeding up of the movements of the digestive tract"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "एड्रीनलिन शरीर को अचानक परिश्रम के लिए तैयार करता है: पुतलियाँ और श्वसनिकाएँ फैल जाती हैं, हृदय तेज़ धड़कता है और ग्लूकोज़ उपलब्ध कराने के लिए यकृत का ग्लाइकोजन टूटता है। जो क्रियाएँ तत्काल आवश्यक नहीं होतीं वे धीमी पड़ जाती हैं, इसलिए पाचन नाल की गतियाँ और स्राव घट जाते हैं तथा रक्त आहार नाल से हटकर पेशियों की ओर चला जाता है।",
+   "en": "Adrenaline prepares the body for sudden exertion: the pupils and the bronchioles widen, the heart beats faster and liver glycogen is broken down to supply glucose. Activities that are not immediately needed are slowed, so the movements and secretions of the digestive tract decrease and blood is diverted away from the gut to the muscles."
+  }
+ },
+ {
+  "id": "ST-68-025",
+  "q": {
+   "hi": "तनाव के प्रति शरीर की हार्मोनी अनुक्रिया के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. तनाव में हाइपोथैलेमस CRH मुक्त करता है, जिससे ACTH के माध्यम से कॉर्टिसोल का स्राव बढ़ जाता है।\n2. एड्रीनलिन कंकाल पेशियों में रक्त का प्रवाह बढ़ाता है, जबकि त्वचा और पाचन अंगों में प्रवाह घटाता है।\n3. तनाव के प्रति अधिवृक्क मध्यांश की अनुक्रिया, अधिवृक्क प्रांतस्था की कॉर्टिसोल अनुक्रिया की तुलना में देर से आरंभ होती है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about the body's hormonal response to stress:\n1. Under stress the hypothalamus releases CRH, which leads through ACTH to an increased secretion of cortisol.\n2. Adrenaline increases the flow of blood to the skeletal muscles while reducing the flow to the skin and the digestive organs.\n3. The response of the adrenal medulla to stress is slower to begin than the cortisol response of the adrenal cortex.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: यह शृंखला हाइपोथैलेमस–पीयूष–अधिवृक्क अक्ष कहलाती है, जो तनाव के प्रति दीर्घकालिक अनुक्रिया को नियंत्रित करती है। कथन 2 सही है: एड्रीनलिन रक्त को उन पेशियों की ओर मोड़ देता है जिनकी क्रिया के लिए आवश्यकता होगी। कथन 3 गलत है: अधिवृक्क मध्यांश तंत्रिकाओं द्वारा सीधे उद्दीपित होकर कुछ ही सेकंड में एड्रीनलिन मुक्त करता है, जबकि हार्मोनों की शृंखला पर निर्भर कॉर्टिसोल अनुक्रिया मिनटों से घंटों में विकसित होती है।",
+   "en": "Statement 1 is correct: this chain is the hypothalamus–pituitary–adrenal axis, which governs the longer-lasting response to stress. Statement 2 is correct: adrenaline redistributes blood towards the muscles that will be needed for action. Statement 3 is incorrect: the adrenal medulla is triggered directly by nerves and releases adrenaline within seconds, whereas the cortisol response, which depends on a chain of hormones, develops over minutes to hours."
+  }
+ },
+ {
+  "id": "ST-68-026",
+  "q": {
+   "hi": "अधिवृक्क मध्यांश (Adrenal medulla) और उसके हार्मोनों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. अधिवृक्क मध्यांश एड्रीनलिन की तुलना में नॉरएड्रीनलिन बहुत अधिक स्रावित करता है।\n2. अधिवृक्क मध्यांश तंत्रिका ऊतक से विकसित होता है और एक रूपांतरित अनुकंपी गुच्छिका (Sympathetic ganglion) की तरह कार्य करता है।\n3. गंभीर एलर्जी अभिक्रिया (Anaphylaxis) में एड्रीनलिन का इंजेक्शन प्राथमिक आपातकालीन उपचार है।\n4. एड्रीनलिन और नॉरएड्रीनलिन को सम्मिलित रूप से कैटेकोलएमीन कहा जाता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about the adrenal medulla and its hormones:\n1. The adrenal medulla secretes much more noradrenaline than adrenaline.\n2. The adrenal medulla develops from nervous tissue and works like a modified sympathetic ganglion.\n3. An injection of adrenaline is the first-line emergency treatment for a severe allergic reaction (anaphylaxis).\n4. Adrenaline and noradrenaline are together called catecholamines.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 गलत है: मानव अधिवृक्क मध्यांश के स्राव का लगभग चार-पंचमांश एड्रीनलिन और केवल लगभग एक-पंचमांश नॉरएड्रीनलिन होता है। कथन 2 सही है: इसकी कोशिकाएँ रूपांतरित तंत्रिका कोशिकाएँ हैं, जिन तक अनुकंपी तंतु पहुँचते हैं। कथन 3 सही है: एनाफिलैक्सिस में एड्रीनलिन वायु मार्गों को शीघ्र खोलता है और रक्तचाप बढ़ाता है। कथन 4 सही है: दोनों एमीन हार्मोनों के कैटेकोलएमीन वर्ग में आते हैं।",
+   "en": "Statement 1 is incorrect: about four-fifths of the secretion of the human adrenal medulla is adrenaline and only about one-fifth is noradrenaline. Statement 2 is correct: its cells are modified nerve cells supplied by sympathetic fibres. Statement 3 is correct: adrenaline quickly opens the airways and raises the blood pressure in anaphylaxis. Statement 4 is correct: both belong to the catecholamine group of amine hormones."
+  }
+ },
+ {
+  "id": "ST-68-027",
+  "q": {
+   "hi": "लैंगरहैंस की द्वीपिकाओं और इंसुलिन के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. इंसुलिन पहले प्रोइंसुलिन नामक एकल-शृंखला पूर्वगामी के रूप में बनता है, जिसमें से एक संयोजी खंड (C-पेप्टाइड) के कटकर अलग होने पर सक्रिय इंसुलिन बनता है।\n2. इंसुलिन पेशी और वसा कोशिकाओं द्वारा ग्लूकोज़ के अंतर्ग्रहण को बढ़ाता है।\n3. द्वीपिकाओं की बीटा कोशिकाएँ मुख्यतः तब इंसुलिन मुक्त करती हैं जब रक्त ग्लूकोज़ का स्तर सामान्य से नीचे गिर जाता है।\n4. इंसुलिन वसा ऊतक में संचित वसा के अपघटन को बढ़ाता है।\n5. इंसुलिन कोशिकाओं द्वारा अमीनो अम्लों के अंतर्ग्रहण और प्रोटीनों के संश्लेषण को बढ़ाता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about the islets of Langerhans and insulin:\n1. Insulin is first made as a single-chain precursor called proinsulin, from which a connecting segment (C-peptide) is cut out to give active insulin.\n2. Insulin promotes the uptake of glucose by muscle and fat cells.\n3. The beta cells of the islets release insulin mainly when the blood glucose level falls below normal.\n4. Insulin promotes the breakdown of stored fat in adipose tissue.\n5. Insulin promotes the uptake of amino acids by cells and the synthesis of proteins.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 5",
+    "en": "1, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 5",
+    "en": "1, 2 and 5 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1, 2 और 5 सही हैं: बीटा कोशिकाएँ प्रोइंसुलिन बनाती हैं और C-पेप्टाइड के हटने पर दो शृंखलाओं वाला सक्रिय हार्मोन शेष रहता है; इंसुलिन एक संचय कराने वाला (उपचयी) हार्मोन है जो ग्लूकोज़ को पेशी और वसा कोशिकाओं में पहुँचाता है और कोशिकाओं द्वारा अमीनो अम्लों के अंतर्ग्रहण तथा प्रोटीन निर्माण को भी बढ़ाता है। कथन 3 गलत है: इंसुलिन तब मुक्त होता है जब रक्त ग्लूकोज़ का स्तर बढ़ता है, जैसे भोजन के बाद; रक्त ग्लूकोज़ घटने पर इंसुलिन का स्राव रुक जाता है और उसके स्थान पर ग्लूकागॉन स्रावित होता है। कथन 4 गलत है: इंसुलिन वसा के अपघटन को रोकता है और उसके संचय को बढ़ावा देता है।",
+   "en": "Statements 1, 2 and 5 are correct: the beta cells make proinsulin, and removal of the C-peptide leaves the active hormone with its two chains; insulin is a storage (anabolic) hormone that moves glucose into muscle and fat cells and also makes cells take up amino acids and build proteins. Statement 3 is incorrect: insulin is released when the blood glucose level rises, as after a meal; a fall in blood glucose shuts off insulin secretion and calls out glucagon instead. Statement 4 is incorrect: insulin inhibits the breakdown of fat and favours its storage."
+  }
+ },
+ {
+  "id": "ST-68-028",
+  "q": {
+   "hi": "डायबिटीज़ मेलिटस (मधुमेह) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. ग्लाइकेटेड हीमोग्लोबिन (HbA1c) परीक्षण लगभग पिछले दो से तीन माह के औसत रक्त ग्लूकोज़ स्तर को दर्शाता है।\n2. जब रक्त ग्लूकोज़ का स्तर लगभग 180 mg/dL की वृक्कीय देहली (Renal threshold) से ऊपर चला जाता है, तब मूत्र में ग्लूकोज़ आने लगता है।\n3. अनियंत्रित टाइप 1 मधुमेह में वसा के अत्यधिक अपघटन के कारण कीटोन काय (Ketone bodies) एकत्र हो जाते हैं।\n4. गर्भावस्था में पहली बार प्रकट होने वाला मधुमेह (गर्भकालीन मधुमेह) प्रसव के बाद सदैव जीवन भर बना रहता है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements about diabetes mellitus:\n1. The glycated haemoglobin (HbA1c) test reflects the average blood glucose level over roughly the previous two to three months.\n2. Glucose appears in the urine when the blood glucose level rises above the renal threshold of about 180 mg/dL.\n3. In uncontrolled Type 1 diabetes, ketone bodies accumulate because of the excessive breakdown of fats.\n4. Diabetes that first appears during pregnancy (gestational diabetes) always persists for life after delivery.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "सभी चार",
+    "en": "All four"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "तीन कथन सही हैं। कथन 1 सही है: ग्लूकोज़ लाल रक्त कोशिका के पूरे जीवनकाल तक हीमोग्लोबिन से जुड़ा रहता है, इसलिए HbA1c दीर्घकालिक औसत बताता है। कथन 2 सही है: लगभग 180 mg/dL से ऊपर वृक्क नलिकाएँ छने हुए समस्त ग्लूकोज़ का पुनरवशोषण नहीं कर पातीं। कथन 3 सही है: इंसुलिन के अभाव में शरीर वसा का उपयोग करता है और बनने वाले कीटोन काय रक्त को अम्लीय कर देते हैं। कथन 4 गलत है: गर्भकालीन मधुमेह प्रायः प्रसव के बाद समाप्त हो जाता है, यद्यपि इससे स्त्री में आगे चलकर टाइप 2 मधुमेह का जोखिम बढ़ जाता है।",
+   "en": "Three statements are correct. Statement 1 is correct: glucose attaches to haemoglobin for the life of the red blood cell, so HbA1c gives a long-term average. Statement 2 is correct: above about 180 mg/dL the kidney tubules cannot reabsorb all the filtered glucose. Statement 3 is correct: without insulin the body burns fat, and the ketone bodies formed make the blood acidic. Statement 4 is incorrect: gestational diabetes usually disappears after delivery, although it raises the woman's risk of Type 2 diabetes later."
+  }
+ },
+ {
+  "id": "ST-68-029",
+  "q": {
+   "hi": "इंसुलिन लेने वाला एक मधुमेह रोगी रक्त ग्लूकोज़ बहुत अधिक गिर जाने से बेहोश हो जाता है और कुछ निगल नहीं सकता। ऐसी स्थिति में रक्त ग्लूकोज़ को शीघ्र बढ़ाने के लिए कौन-सा हार्मोन आपातकालीन इंजेक्शन के रूप में रखा जाता है?",
+   "en": "A diabetic person on insulin becomes unconscious because the blood glucose has fallen very low, and cannot swallow anything. Which hormone is kept as an emergency injection to raise the blood glucose quickly in such a case?"
+  },
+  "o": [
+   {
+    "hi": "थायरॉक्सिन",
+    "en": "Thyroxine"
+   },
+   {
+    "hi": "कैल्सिटोनिन",
+    "en": "Calcitonin"
+   },
+   {
+    "hi": "ग्लूकागॉन",
+    "en": "Glucagon"
+   },
+   {
+    "hi": "वैसोप्रेसिन",
+    "en": "Vasopressin"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "ग्लूकागॉन यकृत पर कार्य करके संचित ग्लाइकोजन को तेज़ी से तोड़ता है और ग्लूकोज़ को रक्त में मुक्त करता है। इसलिए जब मुँह से शर्करा देना संभव न हो, तब गंभीर अल्पग्लूकोज़रक्तता (Hypoglycaemia) में इसे आपातकालीन इंजेक्शन के रूप में दिया जाता है। कैल्सिटोनिन, थायरॉक्सिन और वैसोप्रेसिन में रक्त ग्लूकोज़ को शीघ्र बढ़ाने की क्षमता नहीं होती।",
+   "en": "Glucagon acts on the liver, where it rapidly breaks down stored glycogen and releases glucose into the blood. It is therefore supplied as an emergency injection for severe hypoglycaemia when sugar cannot be given by mouth. Calcitonin, thyroxine and vasopressin have no rapid glucose-raising action."
+  }
+ },
+ {
+  "id": "ST-68-030",
+  "q": {
+   "hi": "डायबिटीज़ मेलिटस के दो प्रमुख प्रकारों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. टाइप 1 मधुमेह एक स्वप्रतिरक्षी दशा है, जो प्रायः बाल्यावस्था या किशोरावस्था में आरंभ होती है, यद्यपि यह किसी भी आयु में प्रकट हो सकती है।\n2. मोटापा और शारीरिक निष्क्रियता टाइप 2 मधुमेह के प्रमुख जोखिम कारक हैं।\n3. टाइप 1 मधुमेह को बिना इंसुलिन के केवल गोलियों से पूरी तरह नियंत्रित किया जा सकता है।\n4. टाइप 2 मधुमेह में व्यापक रूप से प्रयुक्त मेटफॉर्मिन मुख्यतः यकृत में ग्लूकोज़ का निर्माण घटाकर रक्त ग्लूकोज़ कम करती है।\n5. टाइप 2 मधुमेह के रोगी को रोग की किसी भी अवस्था में इंसुलिन की आवश्यकता कभी नहीं पड़ती।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about the two main types of diabetes mellitus:\n1. Type 1 diabetes is an autoimmune condition that often begins in childhood or adolescence, although it can appear at any age.\n2. Obesity and physical inactivity are major risk factors for Type 2 diabetes.\n3. Type 1 diabetes can be fully controlled with tablets alone, without any insulin.\n4. Metformin, widely used in Type 2 diabetes, lowers blood glucose mainly by reducing glucose production in the liver.\n5. A person with Type 2 diabetes never needs insulin at any stage of the disease.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1, 2 और 4 सही हैं: टाइप 1 इंसुलिन बनाने वाली कोशिकाओं के प्रतिरक्षी विनाश से होता है और प्रायः जीवन के आरंभिक वर्षों में शुरू होता है, यद्यपि यह किसी भी आयु में आरंभ हो सकता है, टाइप 2 का अधिक भार और व्यायाम की कमी से गहरा संबंध है, तथा मेटफॉर्मिन मुख्यतः यकृत पर कार्य करती है और इंसुलिन के प्रति संवेदनशीलता भी सुधारती है। कथन 3 गलत है: टाइप 1 में शरीर बहुत कम या बिल्कुल इंसुलिन नहीं बनाता, इसलिए जीवन भर इंसुलिन देना पड़ता है। कथन 5 गलत है: लंबे समय से टाइप 2 मधुमेह वाले अनेक रोगियों को बीटा कोशिकाओं के कमज़ोर पड़ने पर अंततः इंसुलिन की आवश्यकता होती है।",
+   "en": "Statements 1, 2 and 4 are correct: Type 1 arises from immune destruction of the insulin-producing cells and often starts early in life, though it may begin at any age, Type 2 is strongly linked to excess weight and lack of exercise, and metformin acts chiefly on the liver while also improving sensitivity to insulin. Statement 3 is incorrect: because the body makes little or no insulin in Type 1, insulin has to be given for life. Statement 5 is incorrect: many people with long-standing Type 2 diabetes eventually need insulin as the beta cells weaken."
+  }
+ },
+ {
+  "id": "ST-68-031",
+  "q": {
+   "hi": "रक्त ग्लूकोज़ के हार्मोनी नियंत्रण के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. ग्लूकागॉन मुख्यतः कंकाल पेशियों में संचित ग्लाइकोजन को तोड़कर रक्त ग्लूकोज़ बढ़ाता है।\n2. ग्लूकागॉन के अतिरिक्त एड्रीनलिन, कॉर्टिसोल और वृद्धि हार्मोन भी रक्त ग्लूकोज़ को बढ़ाने की प्रवृत्ति रखते हैं।\n3. इंसुलिन शरीर का एकमात्र प्रमुख हार्मोन है जो रक्त ग्लूकोज़ को घटाता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about the hormonal control of blood glucose:\n1. Glucagon raises blood glucose mainly by breaking down the glycogen stored in skeletal muscles.\n2. Besides glucagon, the hormones adrenaline, cortisol and growth hormone also tend to raise blood glucose.\n3. Insulin is the only major hormone of the body that lowers blood glucose.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 गलत है: ग्लूकागॉन मुख्यतः यकृत पर कार्य करता है; पेशी का ग्लाइकोजन पेशी के भीतर ही प्रयुक्त होता है और ग्लूकोज़ के रूप में रक्त में मुक्त नहीं होता। कथन 2 सही है: कई हार्मोन रक्त ग्लूकोज़ को बढ़ाते हैं, जिससे मस्तिष्क ईंधन की कमी से सुरक्षित रहता है। कथन 3 सही है: ग्लूकोज़ घटाने की प्रमुख क्रिया केवल इंसुलिन में है, इसीलिए उसकी कमी की पूर्ति कोई अन्य हार्मोन नहीं कर सकता।",
+   "en": "Statement 1 is incorrect: glucagon acts mainly on the liver; muscle glycogen is used within the muscle itself and is not released into the blood as glucose. Statement 2 is correct: several hormones raise blood glucose, which protects the brain from a shortage of fuel. Statement 3 is correct: only insulin has a major glucose-lowering action, which is why its deficiency cannot be made up by any other hormone."
+  }
+ },
+ {
+  "id": "ST-68-032",
+  "q": {
+   "hi": "हार्मोनों और यौवनारंभ (Puberty) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. यौवनारंभ हाइपोथैलेमस से GnRH के स्पंदित स्राव में वृद्धि के साथ आरंभ होता है।\n2. वृषण की सर्टोली कोशिकाओं द्वारा स्रावित इन्हिबिन FSH के स्राव को दबाता है।\n3. टेस्टोस्टेरॉन केवल पुरुषों में बनता है और स्त्रियों में पूर्णतः अनुपस्थित होता है।\n4. लड़कियों और लड़कों दोनों में लंबी अस्थियों की वृद्धि पट्टिकाओं के बंद होने के लिए एस्ट्रोजन उत्तरदायी है।\n5. अधिवृक्क प्रांतस्था के एंड्रोजन जघन और बगल के बालों की वृद्धि में योगदान देते हैं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about hormones and puberty:\n1. Puberty begins with an increase in the pulsed release of GnRH from the hypothalamus.\n2. Inhibin secreted by the Sertoli cells of the testes suppresses the secretion of FSH.\n3. Testosterone is produced only in males and is completely absent in females.\n4. Oestrogen is responsible for the closure of the growth plates of long bones in both girls and boys.\n5. Androgens from the adrenal cortex contribute to the growth of pubic and underarm hair.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 2, 3, 4 और 5",
+    "en": "2, 3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 4 और 5",
+    "en": "1, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2, 4 और 5",
+    "en": "1, 2, 4 and 5 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1, 2, 4 और 5 सही हैं: यौवनारंभ GnRH के स्पंदों से आरंभ होता है, इन्हिबिन FSH पर ऋणात्मक पुनर्भरण डालता है, एस्ट्रोजन (जो लड़कों में टेस्टोस्टेरॉन से बनता है) दोनों लिंगों में वृद्धि पट्टिकाओं को बंद करता है, और अधिवृक्क के एंड्रोजन जघन तथा बगल के बाल उगाते हैं। कथन 3 गलत है: स्त्रियों के अंडाशय और अधिवृक्क प्रांतस्था भी टेस्टोस्टेरॉन बनाते हैं, यद्यपि वृषण की तुलना में बहुत कम मात्रा में।",
+   "en": "Statements 1, 2, 4 and 5 are correct: puberty is switched on by GnRH pulses, inhibin provides negative feedback on FSH, oestrogen (formed from testosterone in boys) closes the growth plates in both sexes, and adrenal androgens bring about pubic and underarm hair. Statement 3 is incorrect: the ovaries and the adrenal cortex of females also produce testosterone, though in much smaller amounts than the testes."
+  }
+ },
+ {
+  "id": "ST-68-033",
+  "q": {
+   "hi": "गर्भावस्था के दौरान हार्मोनों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. ह्यूमन कोरियोनिक गोनैडोट्रॉपिन (hCG) आरंभिक गर्भावस्था में पीत पिंड (Corpus luteum) को सक्रिय बनाए रखता है, और मूत्र में इसकी उपस्थिति गर्भ परीक्षण किट का आधार है।\n2. रिलैक्सिन प्रसव के समय के निकट श्रोणि के स्नायुओं (Ligaments) और गर्भाशय ग्रीवा को शिथिल करता है।\n3. गर्भावस्था के पहले तीन माह के दौरान (मोटे तौर पर सातवें से दसवें सप्ताह के बीच) प्रोजेस्टेरॉन के मुख्य स्रोत के रूप में पीत पिंड का स्थान धीरे-धीरे अपरा (Placenta) ले लेती है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about hormones during pregnancy:\n1. Human chorionic gonadotropin (hCG) keeps the corpus luteum active in early pregnancy, and its presence in urine is the basis of pregnancy test kits.\n2. Relaxin softens the ligaments of the pelvis and the cervix towards the time of delivery.\n3. During the first three months of pregnancy (roughly between the seventh and tenth weeks), the placenta gradually takes over from the corpus luteum as the main source of progesterone.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "तीनों कथन सही हैं। कथन 1: विकसित होती अपरा का hCG पीत पिंड को नष्ट होने से रोकता है, और गर्भ की मूत्र जाँच में यही हार्मोन पहचाना जाता है। कथन 2: रिलैक्सिन श्रोणि की संधियों को ढीला और गर्भाशय ग्रीवा को कोमल बनाता है, जिससे शिशु बाहर आ सके। कथन 3: पीत पिंड केवल आरंभिक सप्ताहों में प्रोजेस्टेरॉन का मुख्य स्रोत रहता है; पहले तीन माह के भीतर अपरा धीरे-धीरे यह कार्य सँभाल लेती है (सटीक समय अनुमानित है और भिन्न हो सकता है) और उसके बाद गर्भावस्था बनाए रखने के लिए आवश्यक अधिक मात्रा वही बनाती है।",
+   "en": "All three statements are correct. Statement 1: hCG from the developing placenta prevents the corpus luteum from degenerating, and it is the hormone detected in urine tests for pregnancy. Statement 2: relaxin loosens the pelvic joints and softens the cervix so that the baby can pass. Statement 3: the corpus luteum is the main source of progesterone only in the early weeks; the placenta takes over gradually within the first trimester (the exact timing is approximate and varies) and thereafter produces the large amounts needed to maintain pregnancy."
+  }
+ },
+ {
+  "id": "ST-68-034",
+  "q": {
+   "hi": "रजोनिवृत्ति (Menopause) के बाद अंडाशय अनुक्रिया करना बंद कर देते हैं और बहुत कम एस्ट्रोजन स्रावित करते हैं। इसके परिणामस्वरूप पीयूष हार्मोन FSH और LH के रक्त स्तर में क्या परिवर्तन होता है?",
+   "en": "After menopause the ovaries stop responding and secrete very little oestrogen. How do the blood levels of the pituitary hormones FSH and LH change as a result?"
+  },
+  "o": [
+   {
+    "hi": "दोनों लगभग शून्य हो जाते हैं",
+    "en": "Both fall to nearly zero"
+   },
+   {
+    "hi": "दोनों ठीक पहले जैसे बने रहते हैं",
+    "en": "Both remain exactly as before"
+   },
+   {
+    "hi": "FSH घटता है जबकि LH अपरिवर्तित रहता है",
+    "en": "FSH falls while LH remains unchanged"
+   },
+   {
+    "hi": "दोनों अपने पहले के स्तर से काफ़ी ऊपर बढ़ जाते हैं",
+    "en": "Both rise well above their earlier levels"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "अंडाशय से निकलने वाले एस्ट्रोजन और इन्हिबिन सामान्यतः ऋणात्मक पुनर्भरण द्वारा FSH और LH के स्राव को रोके रखते हैं। रजोनिवृत्ति पर जब अंडाशय इन्हें बनाना बंद कर देते हैं तो यह रोक हट जाती है और पीयूष FSH तथा LH की कहीं अधिक मात्रा स्रावित करने लगता है। FSH का लगातार बढ़ा हुआ स्तर वास्तव में रजोनिवृत्ति के प्रयोगशाला सूचक के रूप में प्रयुक्त होता है।",
+   "en": "Oestrogen and inhibin from the ovaries normally hold back the secretion of FSH and LH by negative feedback. When the ovaries stop producing them at menopause, this restraint is removed and the pituitary secretes much larger amounts of FSH and LH. A persistently raised FSH level is in fact used as a laboratory indicator of menopause."
+  }
+ },
+ {
+  "id": "ST-68-035",
+  "q": {
+   "hi": "लिंग हार्मोनों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. शरीर में एस्ट्रोजन, ऐरोमैटेज़ एंजाइम की क्रिया द्वारा एंड्रोजन से बनते हैं।\n2. पुरुषों में भी थोड़ी मात्रा में एस्ट्रोजन बनता है, और स्त्रियों में थोड़ी मात्रा में टेस्टोस्टेरॉन।\n3. प्रोजेस्टेरॉन पूरी गर्भावस्था के दौरान गर्भाशय की पेशी में प्रबल संकुचन उत्पन्न करता है।\n4. टेस्टोस्टेरॉन पेशी द्रव्यमान की वृद्धि और लाल रक्त कोशिकाओं के निर्माण को बढ़ावा देता है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about the sex hormones:\n1. In the body, oestrogens are formed from androgens by the action of the enzyme aromatase.\n2. Men also produce small amounts of oestrogen, and women small amounts of testosterone.\n3. Progesterone stimulates strong contractions of the uterine muscle throughout pregnancy.\n4. Testosterone promotes the growth of muscle mass and the formation of red blood cells.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 सही है: ऐरोमैटेज़ अंडाशय, वसा और अन्य ऊतकों में एंड्रोजन को एस्ट्रोजन में बदलता है। कथन 2 सही है: इनमें से कोई भी हार्मोन केवल एक लिंग तक सीमित नहीं है; पुरुषों में कुछ टेस्टोस्टेरॉन एस्ट्रोजन में बदल जाता है, और स्त्रियों में अंडाशय तथा अधिवृक्क ग्रंथियाँ थोड़ी मात्रा में एंड्रोजन बनाती हैं। कथन 3 सही नहीं है: प्रोजेस्टेरॉन गर्भावस्था में गर्भाशय की पेशी को शिथिल और शांत रखता है; संकुचन प्रसव के समय ऑक्सीटोसिन द्वारा उत्पन्न होते हैं। कथन 4 सही है: टेस्टोस्टेरॉन पेशियों पर उपचयी प्रभाव डालता है और लाल रक्त कोशिकाओं के निर्माण को उद्दीपित करता है।",
+   "en": "Statement 1 is correct: aromatase converts androgens into oestrogens in the ovary, fat and other tissues. Statement 2 is correct: neither hormone is confined to one sex; in men some testosterone is converted into oestrogen, and in women the ovaries and adrenal glands make small amounts of androgens. Statement 3 is not correct: progesterone keeps the uterine muscle relaxed and quiet during pregnancy; contractions are stimulated by oxytocin at the time of labour. Statement 4 is correct: testosterone has anabolic effects on muscle and stimulates red cell formation."
+  }
+ },
+ {
+  "id": "ST-68-036",
+  "q": {
+   "hi": "हार्मोनों और लंबाई की वृद्धि के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. लंबाई की सामान्य वृद्धि के लिए वृद्धि हार्मोन के अतिरिक्त थायरॉइड हार्मोन भी आवश्यक हैं।\n2. लंबी अस्थियों की लंबाई में वृद्धि उनके सिरों के पास स्थित उपास्थिमय वृद्धि पट्टिकाओं पर होती है।\n3. यौवनारंभ में होने वाली तीव्र वृद्धि लिंग हार्मोनों और वृद्धि हार्मोन की सम्मिलित क्रिया से होती है।\n4. इंसुलिन पूर्णतः अपचयी हार्मोन है और वृद्धि में इसकी कोई भूमिका नहीं है।\n5. बच्चे में लंबे समय तक कॉर्टिसोल की अधिकता से उसकी लंबाई तेज़ी से बढ़ती है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements about hormones and growth in height:\n1. Normal growth in height requires thyroid hormones in addition to growth hormone.\n2. Increase in the length of long bones takes place at the cartilaginous growth plates near their ends.\n3. The growth spurt of puberty is brought about by the sex hormones acting together with growth hormone.\n4. Insulin is a purely catabolic hormone and plays no part in growth.\n5. A prolonged excess of cortisol in a child makes the child grow taller faster.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "केवल चार",
+    "en": "Only four"
+   },
+   {
+    "hi": "सभी पाँच",
+    "en": "All five"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "केवल तीन कथन सही हैं। कथन 1, 2 और 3 सही हैं: वृद्धि पट्टिकाओं के कार्य के लिए वृद्धि हार्मोन और थायरॉइड हार्मोन दोनों आवश्यक हैं, तथा यौवनारंभ पर लिंग स्टेरॉइड इनके प्रभाव में जुड़कर तीव्र वृद्धि उत्पन्न करते हैं। कथन 4 गलत है: इंसुलिन एक उपचयी हार्मोन है जो पोषकों के अंतर्ग्रहण और प्रोटीन संश्लेषण को बढ़ाता है तथा वृद्धि में सहायक है। कथन 5 गलत है: लंबे समय तक कॉर्टिसोल की अधिकता वृद्धि को धीमा करती है और बच्चे का कद छोटा रह सकता है।",
+   "en": "Only three statements are correct. Statements 1, 2 and 3 are correct: growth hormone and thyroid hormones are both needed for the growth plates to work, and at puberty the sex steroids add to their effect to produce the growth spurt. Statement 4 is incorrect: insulin is an anabolic hormone that promotes the uptake of nutrients and the synthesis of proteins, and it supports growth. Statement 5 is incorrect: long-continued excess of cortisol slows growth and can leave a child short."
+  }
+ },
+ {
+  "id": "ST-68-037",
+  "q": {
+   "hi": "उन अंगों द्वारा बनाए जाने वाले हार्मोनों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए, जो मूलतः अंतःस्रावी ग्रंथियाँ नहीं हैं:\n1. हृदय के अलिंदों की भित्ति से स्रावित एट्रियल नैट्रियूरेटिक फैक्टर रक्तचाप को घटाता है।\n2. वृक्क से मुक्त होने वाला रेनिन एक हार्मोन है, जो रक्त वाहिनियों को सीधे संकुचित करता है।\n3. वृक्क द्वारा बनाया जाने वाला एरिथ्रोपोइटिन लाल रक्त कोशिकाओं के निर्माण को उद्दीपित करता है।\n4. विटामिन D को उसके सक्रिय रूप कैल्सिट्रायॉल में बदलने का अंतिम चरण वृक्क में संपन्न होता है।\n5. थाइमस से स्रावित थाइमोसिन T-लसीकाणुओं के विभेदन में सहायता करते हैं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about hormones produced by organs that are not primarily endocrine glands:\n1. Atrial natriuretic factor, secreted by the wall of the atria of the heart, lowers blood pressure.\n2. Renin, released by the kidney, is a hormone that directly constricts blood vessels.\n3. Erythropoietin, produced by the kidney, stimulates the formation of red blood cells.\n4. The kidney carries out the final step that converts vitamin D into its active form, calcitriol.\n5. Thymosins, secreted by the thymus, help in the differentiation of T-lymphocytes.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3, 4 और 5",
+    "en": "1, 3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 5",
+    "en": "1, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1, 3, 4 और 5 सही हैं: अलिंदों के खिंचने पर हृदय एट्रियल नैट्रियूरेटिक फैक्टर मुक्त करता है, जो रक्त वाहिनियों को फैलाता और सोडियम का उत्सर्जन बढ़ाता है; वृक्क एरिथ्रोपोइटिन बनाता है और विटामिन D को सक्रिय करता है; तथा थाइमोसिन T-लसीकाणुओं के विकास में सहायक हैं। कथन 2 गलत है: रेनिन एक एंजाइम है जो एंजियोटेंसिनोजन को एंजियोटेंसिन I में बदलता है; रक्त वाहिनियों को संकुचित करने वाला पदार्थ एंजियोटेंसिन II है, जो इस शृंखला में बाद में बनता है।",
+   "en": "Statements 1, 3, 4 and 5 are correct: the heart releases atrial natriuretic factor when the atria are stretched, which widens blood vessels and increases sodium loss; the kidney makes erythropoietin and activates vitamin D; and thymosins support the development of T-lymphocytes. Statement 2 is incorrect: renin is an enzyme that converts angiotensinogen into angiotensin I; the substance that constricts blood vessels is angiotensin II, formed later in the chain."
+  }
+ },
+ {
+  "id": "ST-68-038",
+  "q": {
+   "hi": "पाचन नाल के हार्मोनों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. आँत के हार्मोन GLP-1 की भाँति कार्य करने वाली औषधियाँ, जैसे लिराग्लूटाइड और सेमाग्लूटाइड, टाइप 2 मधुमेह के उपचार में प्रयुक्त होती हैं।\n2. मुँह से लिया गया ग्लूकोज़, उतनी ही मात्रा में सीधे शिरा में दिए गए ग्लूकोज़ की तुलना में इंसुलिन का अधिक स्राव कराता है।\n3. शरीर का अपना GLP-1 कुछ ही मिनटों में DPP-4 नामक एंजाइम द्वारा नष्ट कर दिया जाता है, और इस एंजाइम को रोकने वाली औषधियाँ (ग्लिप्टिन, जैसे सिटाग्लिप्टिन) भी टाइप 2 मधुमेह में प्रयुक्त होती हैं।\n4. आहार नाल की हार्मोन-स्रावी कोशिकाएँ ग्रहणी से जुड़ी एक ही सघन ग्रंथि में एकत्र रहती हैं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about hormones of the digestive tract:\n1. Medicines that mimic the gut hormone GLP-1, such as liraglutide and semaglutide, are used in the treatment of Type 2 diabetes.\n2. Glucose taken by mouth produces a larger insulin response than the same amount of glucose given directly into a vein.\n3. The body's own GLP-1 is broken down within a few minutes by the enzyme DPP-4, and medicines that block this enzyme (gliptins, such as sitagliptin) are also used in Type 2 diabetes.\n4. The hormone-secreting cells of the gut are collected into a single compact gland attached to the duodenum.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: GLP-1 भोजन के बाद आँत से मुक्त होता है, और उसके ग्राही पर कार्य करने वाली दीर्घ-क्रिया औषधियाँ टाइप 2 मधुमेह में रक्त ग्लूकोज़ घटाने के लिए व्यापक रूप से प्रयुक्त होती हैं। कथन 2 सही है: आँत में पहुँचा ग्लूकोज़ इन्क्रेटिन नामक आंत्र हार्मोन मुक्त कराता है, जो इंसुलिन का स्राव बढ़ाते हैं; इसलिए मुँह से लिया गया ग्लूकोज़ शिरा में दिए गए ग्लूकोज़ से अधिक इंसुलिन स्रावित कराता है। कथन 3 सही है: प्राकृतिक GLP-1 रक्त में कुछ ही मिनट टिकता है क्योंकि DPP-4 एंजाइम उसे नष्ट कर देता है; ग्लिप्टिन इस एंजाइम को रोककर शरीर के अपने आंत्र हार्मोनों की क्रिया को लंबा कर देते हैं। कथन 4 गलत है: आहार नाल की अंतःस्रावी कोशिकाएँ आमाशय और आँत के अस्तर में अलग-अलग बिखरी रहती हैं और कोई पृथक ग्रंथि नहीं बनातीं।",
+   "en": "Statement 1 is correct: GLP-1 is released from the intestine after a meal, and long-acting medicines that act on its receptor are widely used to lower blood glucose in Type 2 diabetes. Statement 2 is correct: glucose in the gut releases gut hormones called incretins, which boost insulin secretion, so oral glucose stimulates more insulin than intravenous glucose. Statement 3 is correct: natural GLP-1 lasts only a few minutes in the blood because the enzyme DPP-4 destroys it; gliptins inhibit this enzyme and so prolong the action of the body's own gut hormones. Statement 4 is incorrect: the endocrine cells of the gut are scattered singly through the lining of the stomach and intestine and do not form a separate gland."
+  }
+ },
+ {
+  "id": "ST-68-039",
+  "q": {
+   "hi": "लंबे समय से वृक्क की विफलता से पीड़ित रोगियों में प्रायः रक्ताल्पता (Anaemia) हो जाती है। इसका मुख्य कारण किस हार्मोन का कम बनना है?",
+   "en": "Patients with long-standing kidney failure very often become anaemic. The main reason is the reduced production of which hormone?"
+  },
+  "o": [
+   {
+    "hi": "एल्डोस्टेरॉन",
+    "en": "Aldosterone"
+   },
+   {
+    "hi": "थाइमोसिन",
+    "en": "Thymosin"
+   },
+   {
+    "hi": "कैल्सिटोनिन",
+    "en": "Calcitonin"
+   },
+   {
+    "hi": "एरिथ्रोपोइटिन",
+    "en": "Erythropoietin"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "एरिथ्रोपोइटिन मुख्यतः वृक्कों द्वारा ऑक्सीजन का स्तर कम होने पर बनाया जाता है और अस्थि मज्जा को लाल रक्त कोशिकाएँ बनाने के लिए उद्दीपित करता है। क्षतिग्रस्त वृक्क इसे बहुत कम बनाते हैं, जिससे लाल रक्त कोशिकाएँ कम बनती हैं और रक्ताल्पता हो जाती है। एल्डोस्टेरॉन सोडियम संतुलन से संबंधित अधिवृक्क हार्मोन है, तथा कैल्सिटोनिन और थाइमोसिन की लाल रक्त कोशिकाओं के निर्माण में कोई भूमिका नहीं है।",
+   "en": "Erythropoietin is produced mainly by the kidneys in response to a low oxygen level and stimulates the bone marrow to form red blood cells. Damaged kidneys make too little of it, so fewer red cells are produced and anaemia develops. Aldosterone is an adrenal hormone concerned with sodium balance, and calcitonin and thymosin have no role in red cell formation."
+  }
+ },
+ {
+  "id": "ST-68-040",
+  "q": {
+   "hi": "पीनियल ग्रंथि और मेलाटोनिन के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. पीनियल ग्रंथि मस्तिष्क की गहराई में, अग्रमस्तिष्क के पृष्ठीय भाग में स्थित एक छोटी ग्रंथि है।\n2. मेलाटोनिन वह गहरा वर्णक है जो मानव त्वचा और बालों को रंग प्रदान करता है।\n3. मेलाटोनिन का उपयोग यात्रियों को जेट लैग से सामंजस्य बिठाने में सहायता के लिए औषधि के रूप में किया जाता है।\n4. भेड़ जैसे अनेक ऋतु-विशेष में प्रजनन करने वाले स्तनधारियों में मेलाटोनिन के रात्रिकालीन स्राव की अवधि दिन की लंबाई का संकेत देती है और प्रजनन का समय निर्धारित करने में सहायक होती है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about the pineal gland and melatonin:\n1. The pineal gland is a small gland lying deep in the brain, on the dorsal side of the forebrain.\n2. Melatonin is the dark pigment that gives colour to human skin and hair.\n3. Melatonin is used as a medicine to help travellers adjust to jet lag.\n4. In many seasonally breeding mammals such as sheep, the length of the nightly period of melatonin secretion serves as a signal of day length and helps to time reproduction.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: पीनियल एक बहुत छोटी ग्रंथि है, जो अग्रमस्तिष्क के पृष्ठीय भाग में तृतीय निलय की छत से जुड़ी होती है। कथन 2 सही नहीं है: त्वचा और बालों का वर्णक मेलानिन है, जिसे मेलानोसाइट कोशिकाएँ बनाती हैं; मेलाटोनिन एक हार्मोन है, वर्णक नहीं। कथन 3 सही है: उचित समय पर लेने से यह समय-क्षेत्रों के पार यात्रा के बाद शरीर की जैविक घड़ी को समायोजित करने में सहायता करता है। कथन 4 सही है: लंबी रातों में मेलाटोनिन का संकेत छोटी रातों की तुलना में अधिक देर तक बना रहता है, और भेड़ तथा हैम्स्टर जैसे जंतु इसी संकेत से ऋतु को पहचानकर अपने प्रजनन का समय निर्धारित करते हैं।",
+   "en": "Statement 1 is correct: the pineal is a tiny gland attached to the roof of the third ventricle, on the dorsal side of the forebrain. Statement 2 is not correct: the pigment of skin and hair is melanin, made by melanocytes; melatonin is a hormone and not a pigment. Statement 3 is correct: taken at the right time, it helps to shift the body clock after travel across time zones. Statement 4 is correct: long nights give a longer melatonin signal than short nights, and animals such as sheep and hamsters use this signal to recognise the season and time their breeding."
+  }
+ },
+ {
+  "id": "ST-68-041",
+  "q": {
+   "hi": "विटामिन D को प्रायः केवल विटामिन न मानकर हार्मोन भी कहा जाता है। निम्नलिखित में से कौन-सा तर्क इस कथन को सबसे अच्छी तरह उचित ठहराता है?",
+   "en": "Vitamin D is often described as a hormone rather than only a vitamin. Which of the following best justifies this description?"
+  },
+  "o": [
+   {
+    "hi": "यह शरीर में बहुत अधिक मात्रा में संचित रहता है",
+    "en": "It is stored in the body in very large quantities"
+   },
+   {
+    "hi": "यह हाइपोथैलेमस के नियंत्रण में पीयूष ग्रंथि द्वारा स्रावित होता है",
+    "en": "It is secreted by the pituitary gland under the control of the hypothalamus"
+   },
+   {
+    "hi": "यह त्वचा में बन सकता है, यकृत और वृक्क में सक्रिय होता है, और फिर दूरस्थ अंगों पर ग्राहियों के माध्यम से कार्य करता है",
+    "en": "It can be made in the skin, is activated in the liver and kidney, and then acts through receptors on distant organs"
+   },
+   {
+    "hi": "यह इंसुलिन की भाँति अमीनो अम्लों से बना प्रोटीन है",
+    "en": "It is a protein made of amino acids like insulin"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "सही अर्थ में विटामिन वह है जो आहार से ही प्राप्त हो, जबकि विटामिन D धूप में त्वचा में बन सकता है। इसके बाद यह यकृत में और अंततः वृक्क में कैल्सिट्रायॉल में बदलता है, जो रक्त द्वारा पहुँचकर आँत, अस्थि और अन्य अंगों में विशिष्ट ग्राहियों के माध्यम से कार्य करता है। एक स्थान पर बनकर ग्राहियों द्वारा दूरस्थ लक्ष्य कोशिकाओं पर कार्य करना ही हार्मोन का व्यवहार है; रासायनिक दृष्टि से यह स्टेरॉइड व्युत्पन्न है, प्रोटीन नहीं।",
+   "en": "A vitamin, strictly, must come from the diet, whereas vitamin D can be made in the skin under sunlight. It is then converted in the liver and finally in the kidney into calcitriol, which travels in the blood and acts through specific receptors in the intestine, bone and other organs. Being produced in one place and acting on distant target cells through receptors is exactly how a hormone behaves; chemically it is a steroid derivative, not a protein."
+  }
+ },
+ {
+  "id": "ST-68-042",
+  "q": {
+   "hi": "पादप हार्मोनों और जंतु हार्मोनों की तुलना के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. पादपों में विशिष्ट अंतःस्रावी ग्रंथियाँ नहीं होतीं; उनके हार्मोन वर्धी शीर्ष, तरुण पत्तियों और जड़ों जैसे ऊतकों में बनते हैं।\n2. जंतु हार्मोन सामान्यतः रक्त द्वारा ले जाए जाते हैं, जबकि पादप हार्मोन कोशिका से कोशिका में विसरण द्वारा तथा संवहन ऊतकों से होकर गति करते हैं।\n3. सभी पादप हार्मोन प्रोटीन होते हैं।\n4. एक ही पादप हार्मोन अपनी सांद्रता और जिस ऊतक पर वह कार्य करता है उसके अनुसार बिल्कुल भिन्न प्रभाव उत्पन्न कर सकता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements comparing plant hormones with animal hormones:\n1. Plants have no specialised endocrine glands; their hormones are made in tissues such as growing tips, young leaves and roots.\n2. Animal hormones are typically carried by the blood, whereas plant hormones move by diffusion from cell to cell and through the vascular tissues.\n3. All plant hormones are proteins.\n4. A single plant hormone can produce quite different effects depending on its concentration and the tissue on which it acts.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: पादप हार्मोन सामान्य ऊतकों द्वारा बनाए जाते हैं, पृथक नलिकाविहीन ग्रंथियों द्वारा नहीं। कथन 2 सही है: पादपों में रक्त नहीं होता, इसलिए हार्मोन विसरण द्वारा तथा जाइलम और फ्लोएम से होकर फैलते हैं। कथन 3 गलत है: प्रमुख पादप हार्मोन (ऑक्सिन, जिबरेलिन, साइटोकाइनिन, एब्सिसिक अम्ल और एथिलीन) छोटे अप्रोटीन अणु हैं; उदाहरण के लिए ऑक्सिन एक इंडोल यौगिक है और एथिलीन एक सरल गैस है। कथन 4 सही है: उदाहरण के लिए ऑक्सिन की जो सांद्रता तने के दीर्घीकरण को बढ़ाती है, वही जड़ों की वृद्धि को रोकती है।",
+   "en": "Statement 1 is correct: plant hormones are produced by ordinary tissues, not by separate ductless glands. Statement 2 is correct: plants have no blood, so hormones spread by diffusion and through xylem and phloem. Statement 3 is incorrect: the classical plant hormones (auxins, gibberellins, cytokinins, abscisic acid and ethylene) are small non-protein molecules; for example, auxin is an indole compound and ethylene is a simple gas. Statement 4 is correct: auxin, for instance, promotes the elongation of stems at a concentration that inhibits the growth of roots."
+  }
+ },
+ {
+  "id": "ST-68-043",
+  "q": {
+   "hi": "जंतुओं में रासायनिक समन्वय के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. कीटों का निर्मोचन हार्मोन एक्डाइसोन एक प्रोटीन हार्मोन है, जो कॉर्पोरा एलाटा द्वारा स्रावित होता है।\n2. टैडपोल के मेंढक में कायांतरण (Metamorphosis) के लिए थायरॉक्सिन आवश्यक है।\n3. कीटों में जुवेनाइल हार्मोन का ऊँचा स्तर प्रत्येक निर्मोचन पर लार्वा को लार्वा अवस्था में ही बनाए रखता है और समय-पूर्व कायांतरण को रोकता है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about chemical coordination in animals:\n1. Ecdysone, the moulting hormone of insects, is a protein hormone secreted by the corpora allata.\n2. Thyroxine is necessary for the metamorphosis of a tadpole into a frog.\n3. In insects, a high level of juvenile hormone keeps the larva in its larval form at each moult and prevents premature metamorphosis.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 सही नहीं है: एक्डाइसोन एक स्टेरॉइड हार्मोन है, जो प्रोथोरैसिक ग्रंथियों में कोलेस्टेरॉल से बनता है; कॉर्पोरा एलाटा जुवेनाइल हार्मोन स्रावित करती हैं। कथन 2 सही है: थायरॉइड हार्मोन के अभाव में टैडपोल मेंढक में परिवर्तित नहीं हो पाता। कथन 3 सही है: जब तक जुवेनाइल हार्मोन पर्याप्त मात्रा में रहता है, प्रत्येक निर्मोचन से एक और लार्वा अवस्था बनती है; कायांतरण तभी होता है जब इसका स्तर गिर जाता है।",
+   "en": "Statement 1 is not correct: ecdysone is a steroid hormone made from cholesterol in the prothoracic glands; the corpora allata secrete juvenile hormone. Statement 2 is correct: a tadpole deprived of thyroid hormone fails to change into a frog. Statement 3 is correct: as long as juvenile hormone is plentiful, each moult produces another larval stage; metamorphosis follows only when its level falls."
+  }
+ },
+ {
+  "id": "ST-68-044",
+  "q": {
+   "hi": "ब्रैसिनोस्टेरॉइड पादप वृद्धि नियामकों का एक वर्ग है। रासायनिक दृष्टि से ये जंतु हार्मोनों के किस वर्ग से सर्वाधिक समानता रखते हैं?",
+   "en": "Brassinosteroids are a group of plant growth regulators. Chemically, they most closely resemble which group of animal hormones?"
+  },
+  "o": [
+   {
+    "hi": "लिंग हार्मोनों जैसे स्टेरॉइड हार्मोन",
+    "en": "Steroid hormones such as the sex hormones"
+   },
+   {
+    "hi": "थायरॉक्सिन जैसे आयोडीनयुक्त हार्मोन",
+    "en": "Iodine-containing hormones such as thyroxine"
+   },
+   {
+    "hi": "इंसुलिन जैसे पेप्टाइड हार्मोन",
+    "en": "Peptide hormones such as insulin"
+   },
+   {
+    "hi": "एड्रीनलिन जैसे एमीन हार्मोन",
+    "en": "Amine hormones such as adrenaline"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "ब्रैसिनोस्टेरॉइड, जो सर्वप्रथम ब्रैसिका वंश के एक पादप के परागकणों से प्राप्त हुए, में वही चार वलयों वाला स्टेरॉइड ढाँचा होता है जो एस्ट्रोजन, टेस्टोस्टेरॉन और कॉर्टिसोल जैसे जंतु स्टेरॉइड हार्मोनों में पाया जाता है। पादपों में ये कोशिका दीर्घीकरण और विभाजन को बढ़ाते हैं। यह उन विरल उदाहरणों में से है जहाँ पादप और जंतु रासायनिक रूप से मिलते-जुलते अणुओं का हार्मोन के रूप में उपयोग करते हैं।",
+   "en": "Brassinosteroids, first obtained from the pollen of a Brassica plant, have the same four-ring steroid skeleton that is found in animal steroid hormones such as oestrogen, testosterone and cortisol. In plants they promote cell elongation and division. This is a rare case of plants and animals using chemically similar molecules as hormones."
+  }
+ },
+ {
+  "id": "ST-68-045",
+  "q": {
+   "hi": "तंत्रिकीय और हार्मोनी समन्वय की तुलना के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. तंत्रिकीय अनुक्रियाएँ सामान्यतः तीव्र और अल्पकालिक होती हैं, जबकि हार्मोनी अनुक्रियाएँ देर से आरंभ होती हैं और अधिक समय तक बनी रहती हैं।\n2. नॉरएड्रीनलिन तंत्रिका-संचारक (Neurotransmitter) और हार्मोन दोनों के रूप में कार्य करता है।\n3. कोई हार्मोन केवल उन्हीं कोशिकाओं को प्रभावित कर सकता है जिनसे कोई तंत्रिका तंतु सीधे जुड़ा हो।\n4. हाइपोथैलेमस की तंत्रिकास्रावी कोशिकाएँ साधारण ग्रंथि कोशिकाएँ हैं, जो तंत्रिका आवेग का संचरण नहीं कर सकतीं।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements comparing nervous and hormonal coordination:\n1. Nervous responses are generally rapid and short-lived, whereas hormonal responses are slower to begin and longer-lasting.\n2. Noradrenaline acts both as a neurotransmitter and as a hormone.\n3. A hormone can affect only those cells to which a nerve fibre is directly connected.\n4. The neurosecretory cells of the hypothalamus are ordinary gland cells that cannot conduct nerve impulses.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "सभी चार",
+    "en": "All four"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "केवल दो कथन सही हैं। कथन 1 सही है: तंत्रिका आवेग निश्चित पथों पर मिलीसेकंडों में चलते हैं, जबकि हार्मोन रक्त द्वारा फैलते हैं और अधिक समय तक कार्य करते हैं। कथन 2 सही है: नॉरएड्रीनलिन अनुकंपी तंत्रिकाओं के सिरों से मुक्त होता है और अधिवृक्क मध्यांश द्वारा रक्त में भी छोड़ा जाता है। कथन 3 गलत है: हार्मोन रक्त द्वारा सभी ऊतकों तक पहुँचता है और उस प्रत्येक कोशिका पर कार्य करता है जिसमें उसका ग्राही हो। कथन 4 गलत है: तंत्रिकास्रावी कोशिकाएँ वास्तविक तंत्रिका कोशिकाएँ हैं, जो आवेग का संचरण करती हैं और अपने तंत्रिकाक्ष के सिरों से हार्मोन रक्त में मुक्त करती हैं।",
+   "en": "Only two statements are correct. Statement 1 is correct: nerve impulses travel in milliseconds along fixed pathways, while hormones spread through the blood and act for longer. Statement 2 is correct: noradrenaline is released at sympathetic nerve endings and also into the blood by the adrenal medulla. Statement 3 is incorrect: a hormone reaches all tissues through the blood and acts on any cell that carries its receptor. Statement 4 is incorrect: neurosecretory cells are true neurons that conduct impulses and release their hormones into the blood from their axon endings."
+  }
+ },
+ {
+  "id": "ST-68-046",
+  "q": {
+   "hi": "औषधि के रूप में प्रयुक्त हार्मोनों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. पुनर्योगज DNA प्रौद्योगिकी से बनाया गया वृद्धि हार्मोन, वृद्धि हार्मोन की कमी वाले बच्चों के उपचार में प्रयुक्त होता है।\n2. लीवोथायरॉक्सिन थायरॉक्सिन का संश्लेषित रूप है, जो अवथायरॉइडता के उपचार में प्रयुक्त होता है।\n3. संश्लेषित ऑक्सीटोसिन का उपयोग प्रसव आरंभ कराने या प्रसव-संकुचनों को प्रबल करने के लिए किया जाता है।\n4. डेक्सामेथासोन और प्रेडनिसोलोन संश्लेषित मिनरलोकॉर्टिकॉइड हैं, जिनका उपयोग मुख्यतः रक्तचाप बढ़ाने के लिए किया जाता है।\n5. ह्यूमन कोरियोनिक गोनैडोट्रॉपिन का उपयोग बंध्यता के उपचार में अंडोत्सर्ग प्रेरित करने के लिए किया जाता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about hormones used as medicines:\n1. Growth hormone made by recombinant DNA technology is used to treat children with growth hormone deficiency.\n2. Levothyroxine is a synthetic form of thyroxine used to treat hypothyroidism.\n3. Synthetic oxytocin is used to induce or strengthen labour.\n4. Dexamethasone and prednisolone are synthetic mineralocorticoids used mainly to raise the blood pressure.\n5. Human chorionic gonadotropin is used in the treatment of infertility to trigger ovulation.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2, 3 और 5",
+    "en": "1, 2, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 3, 4 और 5",
+    "en": "2, 3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 5",
+    "en": "1, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1, 2, 3 और 5 सही हैं: पुनर्योगज वृद्धि हार्मोन, लीवोथायरॉक्सिन और संश्लेषित ऑक्सीटोसिन मानक प्रतिस्थापन अथवा प्रसूति औषधियाँ हैं, तथा hCG, जो LH की तरह कार्य करता है, बंध्यता उपचार में अंडोत्सर्ग कराने के लिए इंजेक्शन द्वारा दिया जाता है। कथन 4 गलत है: डेक्सामेथासोन और प्रेडनिसोलोन संश्लेषित ग्लूकोकॉर्टिकॉइड हैं, जिनका उपयोग मुख्यतः शोथ और प्रतिरक्षा अभिक्रियाओं को दबाने के लिए किया जाता है।",
+   "en": "Statements 1, 2, 3 and 5 are correct: recombinant growth hormone, levothyroxine and synthetic oxytocin are standard replacement or obstetric medicines, and hCG, which acts like LH, is injected to bring about ovulation in fertility treatment. Statement 4 is incorrect: dexamethasone and prednisolone are synthetic glucocorticoids, used mainly to suppress inflammation and immune reactions."
+  }
+ },
+ {
+  "id": "ST-68-047",
+  "q": {
+   "hi": "खेलों में हार्मोनों के दुरुपयोग के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. मानव वृद्धि हार्मोन का खिलाड़ियों द्वारा पेशी-द्रव्यमान बढ़ाने की आशा में दुरुपयोग किया गया है, और यह खेलों में लंबे समय से प्रतिबंधित है।\n2. पुरुषों द्वारा एनाबॉलिक स्टेरॉइड के दीर्घकालिक सेवन से शरीर में टेस्टोस्टेरॉन का अपना निर्माण बढ़ जाता है और वृषण बड़े हो जाते हैं।\n3. एरिथ्रोपोइटिन का सहनशक्ति वाले खेलों में दुरुपयोग हुआ है, क्योंकि यह लाल रक्त कोशिकाओं की संख्या बढ़ाता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about the misuse of hormones in sport:\n1. Human growth hormone has been misused by athletes in the hope of increasing muscle mass, and it has long been banned in sport.\n2. Prolonged use of anabolic steroids by men increases the body's own production of testosterone and enlarges the testes.\n3. Erythropoietin has been misused in endurance sports because it increases the number of red blood cells.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: वृद्धि हार्मोन प्रोटीन निर्माण को बढ़ावा देता है, इसी कारण इसे डोपिंग पदार्थ के रूप में लिया गया है; यह खेलों में निषिद्ध पदार्थों की सूची में है। कथन 2 गलत है: बाहर से लिया गया स्टेरॉइड ऋणात्मक पुनर्भरण द्वारा LH और FSH को दबा देता है, जिससे वृषण कम टेस्टोस्टेरॉन और कम शुक्राणु बनाते हैं और वास्तव में सिकुड़ जाते हैं। कथन 3 सही है: अधिक लाल रक्त कोशिकाएँ पेशियों तक अधिक ऑक्सीजन पहुँचाती हैं, इसी कारण खेलों में एरिथ्रोपोइटिन प्रतिबंधित है।",
+   "en": "Statement 1 is correct: growth hormone promotes the building of protein, which is why it has been taken as a doping agent; it is on the list of substances prohibited in sport. Statement 2 is incorrect: the extra steroid suppresses LH and FSH by negative feedback, so the testes produce less testosterone and fewer sperm and actually shrink. Statement 3 is correct: more red cells carry more oxygen to the muscles, which is why erythropoietin is banned in sport."
+  }
+ },
+ {
+  "id": "ST-68-048",
+  "q": {
+   "hi": "इंसुलिन उपचार के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. तीव्र-क्रिया वाले लिस्प्रो और दीर्घ-क्रिया वाले ग्लार्जीन जैसे इंसुलिन अनुरूप (Analogues) मानव इंसुलिन के अमीनो अम्ल क्रम में थोड़ा परिवर्तन करके बनाए जाते हैं।\n2. इंसुलिन की अधिक मात्रा से रक्त ग्लूकोज़ का स्तर खतरनाक रूप से बढ़ जाता है।\n3. इंसुलिन प्रायः त्वचा के नीचे के वसा ऊतक में इंजेक्शन द्वारा दिया जाता है, और इंसुलिन पंप इसे वहीं निरंतर पहुँचाता रहता है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about insulin treatment:\n1. Insulin analogues such as the rapid-acting lispro and the long-acting glargine are made by slightly altering the amino acid sequence of human insulin.\n2. An overdose of insulin causes a dangerous rise in the blood glucose level.\n3. Insulin is usually injected into the fatty tissue under the skin, and an insulin pump delivers it there continuously.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 सही है: अमीनो अम्ल क्रम में छोटे परिवर्तन इंसुलिन के अवशोषण की गति को बदल देते हैं, जिससे तीव्र-क्रिया और दीर्घ-क्रिया वाले रूप मिलते हैं। कथन 2 सही नहीं है: इंसुलिन की अधिकता रक्त ग्लूकोज़ को बहुत नीचे गिरा देती है (अल्पग्लूकोज़रक्तता), जिससे पसीना, कँपकँपी, भ्रम और बेहोशी तक हो सकती है। कथन 3 सही है: इंसुलिन त्वचा के नीचे दिया जाता है, या तो बार-बार इंजेक्शन से या पंप द्वारा निरंतर।",
+   "en": "Statement 1 is correct: small changes in the amino acid sequence alter how quickly the insulin is absorbed, giving rapid-acting and long-acting forms. Statement 2 is not correct: too much insulin drives the blood glucose too low (hypoglycaemia), causing sweating, trembling, confusion and even unconsciousness. Statement 3 is correct: insulin is given subcutaneously, either by repeated injections or continuously through a pump."
+  }
+ },
+ {
+  "id": "ST-68-049",
+  "q": {
+   "hi": "कई माह तक अधिक मात्रा में कॉर्टिकोस्टेरॉइड की गोलियाँ लेने वाले रोगी को मात्रा धीरे-धीरे घटाने और अचानक बंद न करने की सलाह दी जाती है। इसका मुख्य कारण क्या है?",
+   "en": "A patient who has taken corticosteroid tablets in high doses for many months is advised to reduce the dose gradually and never to stop suddenly. What is the main reason?"
+  },
+  "o": [
+   {
+    "hi": "औषधि हटाने पर अग्न्याशय इंसुलिन बनाना बंद कर देता है",
+    "en": "The pancreas stops making insulin when the medicine is withdrawn"
+   },
+   {
+    "hi": "औषधि वर्षों तक अस्थियों में संचित रहती है और एक साथ मुक्त हो जाती है",
+    "en": "The medicine stays stored in the bones for years and is released all at once"
+   },
+   {
+    "hi": "औषधि बंद करने से थायरॉइड ग्रंथि अतिसक्रिय हो जाती है",
+    "en": "Stopping the medicine makes the thyroid gland overactive"
+   },
+   {
+    "hi": "रोगी की अपनी अधिवृक्क प्रांतस्था दब चुकी होती है और तुरंत पर्याप्त कॉर्टिसोल नहीं बना सकती",
+    "en": "The patient's own adrenal cortex has been suppressed and cannot at once produce enough cortisol"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कॉर्टिकोस्टेरॉइड औषधियाँ कॉर्टिसोल की तरह कार्य करती हैं और ऋणात्मक पुनर्भरण द्वारा CRH तथा ACTH के स्राव को बंद कर देती हैं। ACTH के अभाव में अधिवृक्क प्रांतस्था निष्क्रिय होकर सिकुड़ जाती है। औषधि अचानक बंद करने पर ग्रंथि तुरंत कॉर्टिसोल बनाना आरंभ नहीं कर पाती और कॉर्टिसोल की खतरनाक कमी हो सकती है; मात्रा धीरे-धीरे घटाने से हाइपोथैलेमस, पीयूष और अधिवृक्क प्रांतस्था को पुनः सक्रिय होने का समय मिल जाता है।",
+   "en": "Corticosteroid medicines act like cortisol and, by negative feedback, switch off the secretion of CRH and ACTH. Without ACTH the adrenal cortex becomes inactive and shrinks. If the medicine is stopped abruptly, the gland cannot immediately resume cortisol production, and a dangerous cortisol deficiency may follow; gradual reduction gives the hypothalamus, pituitary and adrenal cortex time to recover."
+  }
+ },
+ {
+  "id": "ST-68-050",
+  "q": {
+   "hi": "कॉर्टिकोस्टेरॉइड के चिकित्सीय उपयोग के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. इनका उपयोग दमा और रूमेटॉइड आर्थराइटिस जैसी दशाओं में तथा प्रतिरोपित अंगों की अस्वीकृति रोकने के लिए किया जाता है।\n2. समय-पूर्व प्रसव के जोखिम वाली माता को ये इसलिए दिए जाते हैं कि शिशु के फुफ्फुसों का परिपक्वन शीघ्र हो सके।\n3. इनके दीर्घकालिक उपयोग से अस्थियाँ पतली हो सकती हैं और रक्त ग्लूकोज़ का स्तर बढ़ सकता है।\n4. एडिसन रोग में हाइड्रोकॉर्टिसोन प्रतिस्थापन चिकित्सा के रूप में दिया जाता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about the medical use of corticosteroids:\n1. They are used in conditions such as asthma and rheumatoid arthritis and to prevent the rejection of transplanted organs.\n2. They are given to a mother at risk of premature delivery in order to speed up the maturation of the baby's lungs.\n3. Their long-term use can cause thinning of the bones and a rise in the blood glucose level.\n4. Hydrocortisone is given as replacement therapy in Addison's disease.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "चारों कथन सही हैं। कथन 1: ग्लूकोकॉर्टिकॉइड शोथ और प्रतिरक्षा को दबाते हैं, जो एलर्जी तथा स्वप्रतिरक्षी रोगों में और प्रतिरोपण के बाद उपयोगी है। कथन 2: समय-पूर्व जन्म से पहले देने पर ये भ्रूण के फुफ्फुसों में सर्फैक्टेंट के निर्माण को तेज़ करते हैं। कथन 3: ऑस्टियोपोरोसिस और बढ़ा हुआ रक्त ग्लूकोज़ दीर्घकालिक उपचार के सुविदित प्रभाव हैं, जो कॉर्टिसोल की स्वाभाविक क्रियाओं को ही दर्शाते हैं। कथन 4: हाइड्रोकॉर्टिसोन, जो कॉर्टिसोल का औषधीय रूप है, अधिवृक्क की विफलता में अनुपस्थित हार्मोन की पूर्ति करता है।",
+   "en": "All four statements are correct. Statement 1: glucocorticoids suppress inflammation and immunity, which is useful in allergic and autoimmune diseases and after transplants. Statement 2: given before a premature birth, they hasten the formation of surfactant in the foetal lungs. Statement 3: osteoporosis and raised blood glucose are well-known effects of prolonged treatment, reflecting the natural actions of cortisol. Statement 4: hydrocortisone, the medicinal form of cortisol, replaces the missing hormone in adrenal failure."
+  }
+ }
+]

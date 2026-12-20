@@ -1,0 +1,1502 @@
+[
+ {
+  "id": "ST-64-001",
+  "q": {
+   "hi": "मनुष्य में रक्त कोशिका निर्माण (Haematopoiesis) के स्थलों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. मानव भ्रूण की सबसे पहली रक्त कोशिकाएँ पीतक कोष (Yolk sac) में बनती हैं।\n2. गर्भकाल के मध्य के महीनों में यकृत रक्त बनाने वाला प्रमुख अंग होता है।\n3. अस्थि मज्जा (Bone marrow) में रक्त कोशिकाओं का निर्माण शिशु के जन्म के बाद ही आरंभ होता है।\n4. वयस्कों के कुछ रोगों में यकृत और प्लीहा फिर से रक्त कोशिकाएँ बनाना आरंभ कर सकते हैं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about the sites of blood cell formation (haematopoiesis) in humans:\n1. The earliest blood cells of the human embryo are formed in the yolk sac.\n2. During the middle months of foetal life, the liver is the chief blood-forming organ.\n3. The bone marrow starts forming blood cells only after the baby is born.\n4. In certain diseases of adults, the liver and spleen can again start forming blood cells.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: रक्त निर्माण भ्रूणीय जीवन के आरंभिक सप्ताहों में पीतक कोष में शुरू होता है। कथन 2 सही है: इसके बाद कई महीनों तक भ्रूण का यकृत मुख्य स्थल रहता है। कथन 3 गलत है: अस्थि मज्जा जन्म से काफी पहले, गर्भ के लगभग चौथे-पाँचवें महीने से, रक्त कोशिकाएँ बनाने लगती है और जन्म के समय तक मुख्य स्थल बन चुकी होती है। कथन 4 सही है: जब मज्जा विफल हो जाए या माँग बहुत बढ़ जाए, तब यकृत और प्लीहा में मज्जा के बाहर रक्त निर्माण (Extramedullary haematopoiesis) फिर प्रकट हो जाता है।",
+   "en": "Statement 1 is correct: blood formation begins in the yolk sac in the first weeks of embryonic life. Statement 2 is correct: the foetal liver then becomes the main site for several months. Statement 3 is incorrect: the bone marrow begins forming blood cells well before birth, around the fourth to fifth month of foetal life, and is the main site by the time of birth. Statement 4 is correct: when the marrow fails or demand is very high, blood formation outside the marrow (extramedullary haematopoiesis) reappears in the liver and spleen."
+  }
+ },
+ {
+  "id": "ST-64-002",
+  "q": {
+   "hi": "स्वस्थ वयस्क में रक्त कोशिकाएँ बनाने वाली सक्रिय (लाल) अस्थि मज्जा मुख्यतः कहाँ पाई जाती है?",
+   "en": "In a healthy adult, active (red) bone marrow that forms blood cells is found chiefly in the:"
+  },
+  "o": [
+   {
+    "hi": "संधियों पर अस्थियों के सिरों को ढकने वाली उपास्थि में",
+    "en": "cartilage covering the ends of bones at joints"
+   },
+   {
+    "hi": "उरोस्थि (Sternum), पसलियों, कशेरुकाओं और श्रोणि (कूल्हे) की अस्थियों में",
+    "en": "sternum, ribs, vertebrae and hip bones"
+   },
+   {
+    "hi": "हाथ-पैर की अँगुलियों की छोटी अस्थियों में",
+    "en": "small bones of the fingers and toes"
+   },
+   {
+    "hi": "टाँगों की लंबी अस्थियों के दंड (Shaft) में",
+    "en": "shafts of the long bones of the legs"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "वयस्कों में लाल मज्जा मुख्यतः धड़ की अस्थियों — उरोस्थि, पसलियों, कशेरुकाओं और श्रोणि की अस्थियों — तक सीमित रहती है; इसके अतिरिक्त यह कपाल तथा फीमर और ह्यूमरस के ऊपरी सिरों में भी मिलती है। लंबी अस्थियों के दंड में बचपन की लाल मज्जा धीरे-धीरे वसायुक्त पीली मज्जा में बदल जाती है, जो सामान्यतः रक्त कोशिकाएँ नहीं बनाती। इसी कारण मज्जा का नमूना प्रायः श्रोणि की अस्थि या उरोस्थि से लिया जाता है।",
+   "en": "In adults, red marrow is largely confined to the bones of the trunk — the sternum, ribs, vertebrae and hip bones — along with the skull and the upper ends of the femur and humerus. In the shafts of the long bones the red marrow of childhood is gradually replaced by fatty yellow marrow, which does not normally form blood cells. This is why marrow samples are usually taken from the hip bone or the sternum."
+  }
+ },
+ {
+  "id": "ST-64-003",
+  "q": {
+   "hi": "मानव हीमोग्लोबिन के प्रकारों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. वयस्क का मुख्य हीमोग्लोबिन (HbA) दो अल्फा और दो बीटा ग्लोबिन शृंखलाओं से बना होता है।\n2. भ्रूणीय हीमोग्लोबिन (HbF) दो अल्फा और दो गामा ग्लोबिन शृंखलाओं से बना होता है।\n3. सिकल-सेल हीमोग्लोबिन (HbS) में दोष अल्फा ग्लोबिन शृंखलाओं में होता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about the types of human haemoglobin:\n1. The main adult haemoglobin (HbA) has two alpha and two beta globin chains.\n2. Foetal haemoglobin (HbF) has two alpha and two gamma globin chains.\n3. In sickle-cell haemoglobin (HbS), the abnormality lies in the alpha globin chains.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 सही है: HbA, जो वयस्क के हीमोग्लोबिन का लगभग 97% होता है, अल्फा-2 बीटा-2 के रूप में लिखा जाता है। कथन 2 सही है: HbF में बीटा शृंखलाओं का स्थान गामा शृंखलाएँ ले लेती हैं। कथन 3 गलत है: HbS में दोष बीटा शृंखला में होता है, जहाँ एक अमीनो अम्ल (ग्लूटामिक अम्ल) के स्थान पर वैलीन आ जाता है; अल्फा शृंखलाएँ सामान्य रहती हैं।",
+   "en": "Statement 1 is correct: HbA, which forms about 97% of adult haemoglobin, is written as alpha-2 beta-2. Statement 2 is correct: in HbF the beta chains are replaced by gamma chains. Statement 3 is incorrect: in HbS the defect is in the beta chain, where a single amino acid (glutamic acid) is replaced by valine; the alpha chains are normal."
+  }
+ },
+ {
+  "id": "ST-64-004",
+  "q": {
+   "hi": "थैलेसीमिया (Thalassaemia) वंशागत रक्त विकार हैं जिनमें मूल दोष है:",
+   "en": "Thalassaemias are inherited blood disorders in which the basic defect is the:"
+  },
+  "o": [
+   {
+    "hi": "अस्थि मज्जा द्वारा श्वेत रक्त कोशिकाएँ न बना पाना",
+    "en": "failure of the bone marrow to form white blood cells"
+   },
+   {
+    "hi": "आंत द्वारा भोजन से लौह का अवशोषण न कर पाना",
+    "en": "inability of the intestine to absorb iron from food"
+   },
+   {
+    "hi": "प्लाज़्मा में किसी स्कंदन कारक का अभाव",
+    "en": "absence of a clotting factor from the plasma"
+   },
+   {
+    "hi": "हीमोग्लोबिन की किसी एक ग्लोबिन शृंखला का कम बनना या बिल्कुल न बनना",
+    "en": "reduced or absent production of one of the globin chains of haemoglobin"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "थैलेसीमिया में जीन के दोष के कारण किसी ग्लोबिन शृंखला का निर्माण घट जाता है या बंद हो जाता है — अल्फा-थैलेसीमिया में अल्फा शृंखला का और बीटा-थैलेसीमिया में बीटा शृंखला का — इसलिए सामान्य हीमोग्लोबिन बहुत कम बनता है और लाल कोशिकाएँ छोटी, फीकी तथा अल्पजीवी होती हैं। इस प्रकार यह ग्लोबिन की मात्रा का दोष है, जबकि सिकल-सेल रोग में बदली हुई संरचना वाली ग्लोबिन शृंखला बनती है। गंभीर रूप से प्रभावित बच्चों को नियमित रक्त आधान की आवश्यकता होती है, जिससे आगे चलकर शरीर में लौह की अधिकता हो सकती है।",
+   "en": "In thalassaemia a gene defect reduces or abolishes the production of a globin chain — the alpha chain in alpha-thalassaemia and the beta chain in beta-thalassaemia — so too little normal haemoglobin is made and the red cells are small, pale and short-lived. It is thus a defect in the quantity of globin, unlike sickle-cell disease, in which a globin chain of altered structure is made. Severely affected children need regular blood transfusions, which in turn can overload the body with iron."
+  }
+ },
+ {
+  "id": "ST-64-005",
+  "q": {
+   "hi": "हीमोग्लोबिन के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. पुरानी लाल रक्त कोशिकाओं के टूटने पर हीमोग्लोबिन का हीम बिलिरुबिन में बदल जाता है, जबकि उसका लौह बचाकर पुनः उपयोग में लाया जाता है।\n2. ऑक्सीजन को बाँधने के लिए हीमोग्लोबिन का लौह फेरिक (Fe3+) अवस्था में होना आवश्यक है।\n3. मेटहीमोग्लोबिन (Methaemoglobin) में लौह ऑक्सीकृत रूप में होता है, इसलिए वह ऑक्सीजन का वहन नहीं कर सकता।\n4. हीमोग्लोबिन द्वारा वहन की जाने वाली कार्बन डाइऑक्साइड हीम समूह के लौह से, उसी स्थान पर जुड़ती है जहाँ ऑक्सीजन जुड़ती है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about haemoglobin:\n1. When old red blood cells are broken down, the haem of haemoglobin is converted into bilirubin, while its iron is saved and reused.\n2. The iron of haemoglobin must be in the ferric (Fe3+) state in order to bind oxygen.\n3. In methaemoglobin the iron is in the oxidised form, and so it cannot carry oxygen.\n4. The carbon dioxide carried by haemoglobin is attached to the iron of the haem group, at the same site as oxygen.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 सही है: मुख्यतः प्लीहा और यकृत के मैक्रोफेज घिस चुकी लाल कोशिकाओं के हीमोग्लोबिन को तोड़ते हैं; हीम पित्त वर्णक बिलिरुबिन में बदल जाता है और लौह पुनः उपयोग के लिए अस्थि मज्जा को लौटा दिया जाता है। कथन 2 गलत है: ऑक्सीजन तभी बँधती है जब लौह फेरस (Fe2+) अवस्था में हो। कथन 3 सही है: मेटहीमोग्लोबिन में लौह फेरिक (Fe3+) अवस्था में होता है और वह ऑक्सीजन परिवहन के लिए अनुपयोगी है। कथन 4 गलत है: कार्बन डाइऑक्साइड ग्लोबिन शृंखलाओं के ऐमीनो समूहों से जुड़कर कार्बामिनोहीमोग्लोबिन बनाती है, हीम के उस लौह से नहीं जिससे ऑक्सीजन बँधती है।",
+   "en": "Statement 1 is correct: macrophages, chiefly of the spleen and liver, break down the haemoglobin of worn-out red cells; the haem is turned into the bile pigment bilirubin and the iron is returned to the bone marrow for reuse. Statement 2 is incorrect: oxygen is bound only when the iron is in the ferrous (Fe2+) state. Statement 3 is correct: methaemoglobin contains ferric (Fe3+) iron and is useless for oxygen transport. Statement 4 is incorrect: carbon dioxide combines with the amino groups of the globin chains, forming carbaminohaemoglobin, and not with the iron of haem, to which oxygen is bound."
+  }
+ },
+ {
+  "id": "ST-64-006",
+  "q": {
+   "hi": "लाल रक्त कोशिका सूचकांकों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. हीमेटोक्रिट (Packed cell volume) रक्त के आयतन का वह प्रतिशत है जो लाल रक्त कोशिकाओं द्वारा घेरा जाता है।\n2. लौह की कमी से होने वाली रक्ताल्पता में लाल रक्त कोशिकाएँ सामान्यतः सामान्य से बड़ी होती हैं।\n3. माध्य कणिका आयतन (MCV) एक लाल रक्त कोशिका के औसत आकार को व्यक्त करता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about red cell indices:\n1. Haematocrit (packed cell volume) is the percentage of the volume of blood that is occupied by red blood cells.\n2. In anaemia caused by iron deficiency, the red blood cells are typically larger than normal.\n3. Mean corpuscular volume (MCV) expresses the average size of a red blood cell.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: हीमेटोक्रिट रक्त आयतन का वह अंश है जो लाल कोशिकाओं से बना होता है; सामान्यतः यह आधे से कुछ कम होता है। कथन 2 गलत है: लौह-अल्पता रक्ताल्पता में लाल कोशिकाएँ सामान्य से छोटी और फीकी (Microcytic, hypochromic) होती हैं, इसलिए MCV कम होता है। कथन 3 सही है: MCV एक लाल कोशिका का औसत आयतन है और इसके आधार पर रक्ताल्पता को छोटी, सामान्य या बड़ी कोशिकाओं वाली श्रेणियों में बाँटा जाता है।",
+   "en": "Statement 1 is correct: haematocrit is the fraction of blood volume made up of red cells, normally a little under half. Statement 2 is incorrect: in iron-deficiency anaemia the red cells are smaller and paler than normal (microcytic and hypochromic), so the MCV is low. Statement 3 is correct: MCV is the average volume of one red cell and is used to classify anaemias as small-celled, normal-celled or large-celled."
+  }
+ },
+ {
+  "id": "ST-64-007",
+  "q": {
+   "hi": "रक्त स्कंदन कारकों (Clotting factors) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. स्कंदन कारकों को परंपरागत रूप से रोमन अंकों द्वारा निर्दिष्ट किया जाता है।\n2. कारक I फाइब्रिनोजन है और कारक II प्रोथ्रॉम्बिन है।\n3. कारक IV कैल्शियम आयन है।\n4. अधिकांश स्कंदन कारकों का संश्लेषण अस्थि मज्जा में होता है।\n5. कारक XIII फाइब्रिन के तंतुओं को आपस में जोड़कर (Cross-linking) थक्के को स्थिर बनाता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about blood clotting factors:\n1. Clotting factors are conventionally designated by Roman numerals.\n2. Factor I is fibrinogen and factor II is prothrombin.\n3. Factor IV is the calcium ion.\n4. Most clotting factors are synthesised in the bone marrow.\n5. Factor XIII stabilises the clot by cross-linking the fibrin threads.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2, 3 और 5",
+    "en": "1, 2, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 3, 4 और 5",
+    "en": "1, 3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: कारकों को रोमन अंकों में I से XIII तक क्रमांक दिए गए हैं। कथन 2 और 3 सही हैं: कारक I फाइब्रिनोजन, कारक II प्रोथ्रॉम्बिन और कारक IV कैल्शियम है। कथन 4 गलत है: अधिकांश स्कंदन कारक प्लाज़्मा प्रोटीन हैं जो यकृत में बनते हैं; इसी कारण यकृत के गंभीर रोग में रक्तस्राव की प्रवृत्ति हो जाती है। कथन 5 सही है: कारक XIII (फाइब्रिन-स्थायीकारी कारक) फाइब्रिन तंतुओं को आपस में जोड़कर थक्के को मज़बूत बनाता है।",
+   "en": "Statement 1 is correct: the factors are numbered I to XIII in Roman numerals. Statements 2 and 3 are correct: factor I is fibrinogen, factor II is prothrombin and factor IV is calcium. Statement 4 is incorrect: most clotting factors are plasma proteins made in the liver, which is why severe liver disease causes a bleeding tendency. Statement 5 is correct: factor XIII, the fibrin-stabilising factor, cross-links fibrin and makes the clot firm."
+  }
+ },
+ {
+  "id": "ST-64-008",
+  "q": {
+   "hi": "निम्नलिखित में से कौन-सा मनुष्यों में सबसे सामान्य वंशागत रक्तस्राव विकार है?",
+   "en": "Which of the following is the most common inherited bleeding disorder in humans?"
+  },
+  "o": [
+   {
+    "hi": "वॉन विलेब्रांड रोग (Von Willebrand disease)",
+    "en": "Von Willebrand disease"
+   },
+   {
+    "hi": "थैलेसीमिया",
+    "en": "Thalassaemia"
+   },
+   {
+    "hi": "हीमोफीलिया A",
+    "en": "Haemophilia A"
+   },
+   {
+    "hi": "हीमोफीलिया B (क्रिसमस रोग)",
+    "en": "Haemophilia B (Christmas disease)"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "वॉन विलेब्रांड रोग सबसे सामान्य वंशागत रक्तस्राव विकार है। यह वॉन विलेब्रांड कारक की कमी या दोष से होता है; यह प्लाज़्मा प्रोटीन प्लेटलेटों को क्षतिग्रस्त वाहिका-भित्ति से चिपकने में सहायता करता है और रक्त में कारक VIII का वहन भी करता है। यह रोग स्त्री और पुरुष दोनों में होता है और प्रायः हल्का होता है। हीमोफीलिया इससे बहुत अधिक दुर्लभ है और अधिकतर पुरुषों में होता है, जबकि थैलेसीमिया हीमोग्लोबिन निर्माण का विकार है, स्कंदन का नहीं।",
+   "en": "Von Willebrand disease is the most common inherited bleeding disorder. It is caused by a shortage or defect of von Willebrand factor, a plasma protein that helps platelets to stick to a damaged vessel wall and also carries factor VIII in the blood. It affects both sexes and is usually mild. The haemophilias are much rarer and occur mostly in males, while thalassaemia is a disorder of haemoglobin production, not of clotting."
+  }
+ },
+ {
+  "id": "ST-64-009",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. सीरम वह द्रव है जो रक्त के जमने के बाद शेष रहता है; यह वह प्लाज़्मा है जिसमें फाइब्रिनोजन तथा थक्के में खप चुके अन्य स्कंदन प्रोटीन नहीं होते।\n2. थ्रॉम्बस (Thrombus) वह रक्त का थक्का है जो किसी अक्षत रक्त वाहिका या हृदय के भीतर बनता है।\n3. प्लेटलेट की संख्या में भारी कमी होने पर रक्त वाहिकाओं के भीतर रक्त बहुत आसानी से जमने लगता है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Serum is the fluid left after blood has clotted; it is plasma without fibrinogen and the other clotting proteins used up in the clot.\n2. A thrombus is a blood clot that forms inside an unbroken blood vessel or the heart.\n3. A marked fall in the number of platelets makes the blood clot too readily inside the blood vessels.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "तीनों",
+    "en": "All three"
+   },
+   {
+    "hi": "कोई नहीं",
+    "en": "None"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "केवल दो कथन सही हैं। कथन 1 सही है: सीरम वह प्लाज़्मा है जिसमें से फाइब्रिनोजन और स्कंदन के दौरान खप चुके कारक निकल गए हों। कथन 2 सही है: अक्षत परिसंचरण तंत्र के भीतर बना थक्का थ्रॉम्बस कहलाता है। कथन 3 गलत है: प्लेटलेट क्षतिग्रस्त वाहिका को बंद करते हैं और स्कंदन आरंभ करने में सहायता करते हैं, इसलिए इनकी संख्या में भारी कमी से रक्तस्राव की प्रवृत्ति उत्पन्न होती है, जिसमें आसानी से नील पड़ते हैं और रक्त देर तक बहता है; इससे अत्यधिक स्कंदन नहीं होता।",
+   "en": "Only two statements are correct. Statement 1 is correct: serum is plasma minus fibrinogen and the clotting factors consumed during clotting. Statement 2 is correct: a clot formed within the intact circulation is a thrombus. Statement 3 is incorrect: platelets plug a damaged vessel and help to start clotting, so a marked fall in their number leads to a tendency to bleed, with easy bruising and prolonged bleeding, and not to excessive clotting."
+  }
+ },
+ {
+  "id": "ST-64-010",
+  "q": {
+   "hi": "प्रतिस्कंदकों (Anticoagulants) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. हेपरिन एक प्राकृतिक प्रतिस्कंदक है जो मास्ट कोशिकाओं और बेसोफिल के कणों में पाया जाता है।\n2. वारफेरिन विटामिन K की क्रिया में बाधा डालकर कार्य करता है।\n3. परखनली में एकत्र किए गए रक्त में वारफेरिन मिला देने भर से वह रक्त को जमने से रोक देता है।\n4. हेपरिन शरीर के भीतर और एकत्र किए गए रक्त, दोनों में स्कंदन को रोकता है।\n5. EDTA कैल्शियम आयनों को बाँधकर स्कंदन रोकता है और प्रायः कोशिका गणना के लिए लिए गए रक्त नमूनों में प्रयुक्त होता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about anticoagulants:\n1. Heparin is a natural anticoagulant present in the granules of mast cells and basophils.\n2. Warfarin acts by interfering with the action of vitamin K.\n3. Warfarin prevents clotting when it is simply added to blood collected in a test tube.\n4. Heparin prevents clotting both inside the body and in collected blood.\n5. EDTA prevents clotting by binding calcium ions and is commonly used for blood samples meant for cell counts.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 3, 4 और 5",
+    "en": "1, 3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 5",
+    "en": "2, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2, 4 और 5",
+    "en": "1, 2, 4 and 5 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: हेपरिन मास्ट कोशिकाओं और बेसोफिल में बनता और संचित रहता है। कथन 2 सही है: वारफेरिन विटामिन K के पुनर्चक्रण को रोकता है, जिससे यकृत विटामिन K पर निर्भर स्कंदन कारकों के निष्क्रिय रूप बनाता है। कथन 3 गलत है: वारफेरिन केवल यकृत के माध्यम से कार्य करता है, इसलिए परखनली के रक्त पर उसका कोई प्रभाव नहीं होता; वह केवल शरीर के भीतर प्रभावी है। कथन 4 सही है: हेपरिन सीधे स्कंदन प्रोटीनों पर क्रिया करता है और दोनों स्थितियों में कार्य करता है। कथन 5 सही है: EDTA स्कंदन के लिए आवश्यक कैल्शियम को हटा देता है और रक्त कोशिकाओं की आकृति को सुरक्षित रखता है।",
+   "en": "Statement 1 is correct: heparin is made and stored in mast cells and basophils. Statement 2 is correct: warfarin blocks the recycling of vitamin K, so the liver produces inactive forms of the vitamin K-dependent clotting factors. Statement 3 is incorrect: because warfarin works only through the liver, it has no effect on blood in a test tube and acts only inside the body. Statement 4 is correct: heparin acts directly on the clotting proteins and works in both situations. Statement 5 is correct: EDTA removes the calcium needed for clotting and preserves the shape of blood cells."
+  }
+ },
+ {
+  "id": "ST-64-011",
+  "q": {
+   "hi": "रक्त-संग्रह थैली के विलयन में उपस्थित सिट्रेट दान किए गए रक्त को जमने से इसलिए रोकता है क्योंकि वह:",
+   "en": "The citrate present in the solution of a blood-collection bag keeps the donated blood from clotting because it:"
+  },
+  "o": [
+   {
+    "hi": "स्कंदन के लिए आवश्यक कैल्शियम आयनों को बाँध लेता है",
+    "en": "binds the calcium ions needed for clotting"
+   },
+   {
+    "hi": "रक्त के प्लेटलेट को नष्ट कर देता है",
+    "en": "destroys the platelets in the blood"
+   },
+   {
+    "hi": "फाइब्रिनोजन को फाइब्रिन में बदल देता है",
+    "en": "converts fibrinogen into fibrin"
+   },
+   {
+    "hi": "यकृत को विटामिन K का उपयोग करने से रोक देता है",
+    "en": "stops the liver from using vitamin K"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "स्कंदन शृंखला के कई चरण मुक्त कैल्शियम आयनों के बिना आगे नहीं बढ़ सकते। सिट्रेट कैल्शियम से संयोग करके उसे अभिक्रिया से हटा देता है, इसलिए संचित रक्त द्रव बना रहता है। यह प्रभाव उत्क्रमणीय है: आधान के बाद प्राप्तकर्ता के शरीर में सिट्रेट का अपघटन हो जाता है और कैल्शियम फिर उपलब्ध हो जाता है।",
+   "en": "Several steps of the clotting cascade cannot proceed without free calcium ions. Citrate combines with calcium and removes it from the reaction, so the stored blood stays fluid. The effect is reversible: after transfusion the citrate is broken down in the recipient's body and calcium becomes available again."
+  }
+ },
+ {
+  "id": "ST-64-012",
+  "q": {
+   "hi": "बॉम्बे रक्त समूह (Oh फीनोटाइप) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. यह अत्यंत दुर्लभ रक्त समूह है; भारत में भी, जहाँ यह अधिकांश अन्य देशों की तुलना में अधिक मिलता है, लगभग 10,000 में से केवल 1 व्यक्ति में यह पाया जाता है।\n2. चूँकि ऐसे व्यक्ति का रक्त O समूह का प्रतीत होता है, इसलिए वह अपनी संतान को A या B प्रतिजन का जीन कभी नहीं दे सकता।\n3. ऐसे व्यक्ति का Rh प्रकार इस अवस्था से स्वतंत्र रूप से निर्धारित होता है, इसलिए वह Rh-धनात्मक भी हो सकता है और Rh-ऋणात्मक भी।\n4. अनुकूल दाता बहुत कम होने के कारण ऐसे व्यक्ति को यह सलाह दी जा सकती है कि नियोजित शल्यक्रिया से पहले उसका अपना रक्त निकालकर सुरक्षित रख लिया जाए (स्वरक्त-दान, Autologous donation)।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about the Bombay blood group (Oh phenotype):\n1. It is a very rare blood group; even in India, where it is commoner than in most other countries, only about 1 person in 10,000 has it.\n2. Since the blood of such a person appears to be of group O, he or she can never pass on a gene for the A or the B antigen to a child.\n3. The Rh type of such a person is decided independently of this condition, so he or she may be either Rh-positive or Rh-negative.\n4. Because compatible donors are so few, such a person may be advised to have his or her own blood collected and stored before a planned operation (autologous donation).\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: बॉम्बे फीनोटाइप, जिसका नाम उस नगर पर पड़ा जहाँ इसका वर्णन सबसे पहले हुआ, भारत में लगभग 10,000 में से 1 व्यक्ति में मिलता है और यूरोप में इससे कहीं अधिक दुर्लभ है। कथन 2 गलत है: ऐसे व्यक्ति में A या B का जीन हो सकता है; H प्रतिजन के अभाव में वह केवल अभिव्यक्त नहीं हो पाता, इसीलिए सामान्य समूह-निर्धारण में रक्त O समूह का प्रतीत होता है, और जिस संतान को दूसरे जनक से क्रियाशील H जीन मिल जाए उसका समूह A, B या AB हो सकता है। कथन 3 सही है: Rh प्रतिजन का नियंत्रण ABO और H तंत्रों के जीनों से बिलकुल अलग जीन करते हैं, इसलिए बॉम्बे फीनोटाइप के व्यक्ति दोनों Rh प्रकारों के मिलते हैं। कथन 4 सही है: ऐसे व्यक्ति को केवल इसी दुर्लभ फीनोटाइप का रक्त चढ़ाया जा सकता है, इसलिए रक्त बैंक ऐसे दुर्लभ दाताओं की सूची रखते हैं, और नियोजित शल्यक्रिया से पहले व्यक्ति का अपना रक्त भी सुरक्षित रखा जा सकता है।",
+   "en": "Statement 1 is correct: the Bombay phenotype, named after the city where it was first described, occurs in roughly 1 in 10,000 persons in India and is far rarer in Europe. Statement 2 is incorrect: such a person may well carry the gene for A or B; it simply cannot be expressed without the H antigen, which is why the blood looks like group O in routine grouping, and a child who receives a working H gene from the other parent can be of group A, B or AB. Statement 3 is correct: the Rh antigen is controlled by genes quite separate from those of the ABO and H systems, so persons of the Bombay phenotype are found with either Rh type. Statement 4 is correct: such a person can be given only blood of the same rare phenotype, so blood banks keep registers of these rare donors, and the person's own blood may be stored in advance of a planned operation."
+  }
+ },
+ {
+  "id": "ST-64-013",
+  "q": {
+   "hi": "रक्त घटकों के भंडारण और उपयोग के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. संकेंद्रित लाल कोशिकाओं (Packed red cells) को रेफ्रिजरेटर में लगभग 4 °C पर रखा जाता है।\n2. प्लेटलेट सांद्र (Platelet concentrate) को −18 °C या उससे कम ताप पर जमाकर रखा जाता है।\n3. फ्रेश फ्रोज़न प्लाज़्मा का उपयोग स्कंदन कारकों के स्रोत के रूप में किया जाता है।\n4. संचित प्लेटलेट की भंडारण-अवधि प्रशीतित लाल कोशिकाओं की तुलना में बहुत कम होती है।\n5. दान किए गए संपूर्ण रक्त की एक इकाई को ऐसे घटकों में अलग किया जा सकता है जिनसे एक से अधिक रोगियों को लाभ मिले।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about the storage and use of blood components:\n1. Packed red cells are stored in a refrigerator at about 4 °C.\n2. Platelet concentrates are stored frozen at −18 °C or below.\n3. Fresh frozen plasma is used as a source of clotting factors.\n4. Stored platelets have a much shorter shelf life than refrigerated red cells.\n5. One unit of donated whole blood can be separated into components that benefit more than one patient.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 3 और 5",
+    "en": "3 and 5 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: लाल कोशिकाओं को ठंडा, लगभग 4 °C (मोटे तौर पर 2–6 °C) पर रखा जाता है और परिरक्षक विलयन के अनुसार वे लगभग पाँच से छह सप्ताह तक संचित रह सकती हैं। कथन 2 गलत है: ठंड में प्लेटलेट अपनी क्रियाशीलता खो देते हैं, इसलिए उन्हें कक्ष ताप (20–24 °C) पर लगातार हल्के से हिलाते हुए रखा जाता है; जमाकर प्लाज़्मा रखा जाता है, सामान्यतः लगभग −18 °C या उससे कम ताप पर। कथन 3 सही है: संग्रह के शीघ्र बाद जमाए गए प्लाज़्मा में स्कंदन कारक सुरक्षित रहते हैं। कथन 4 सही है: प्लेटलेट को सामान्यतः केवल लगभग पाँच दिन (कुछ प्रणालियों में लगभग सात दिन) तक रखा जा सकता है। कथन 5 सही है: एक ही रक्तदान से प्राप्त लाल कोशिकाएँ, प्लेटलेट और प्लाज़्मा अलग-अलग रोगियों को दिए जा सकते हैं।",
+   "en": "Statement 1 is correct: red cells are kept cold, at about 4 °C (roughly 2–6 °C), and can be stored for about five to six weeks, depending on the preservative solution. Statement 2 is incorrect: platelets lose their function in the cold, so they are kept at room temperature (20–24 °C) with continuous gentle agitation; it is plasma that is stored frozen, generally at about −18 °C or colder. Statement 3 is correct: plasma frozen soon after collection retains the clotting factors. Statement 4 is correct: platelets can generally be kept for only about five days (up to about seven in some systems). Statement 5 is correct: red cells, platelets and plasma from one donation can go to different patients."
+  }
+ },
+ {
+  "id": "ST-64-014",
+  "q": {
+   "hi": "रक्त आधान (Blood transfusion) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. ABO तंत्र के अनुसार, O समूह के दाता का प्लाज़्मा प्रत्येक रक्त समूह के रोगी के लिए सबसे सुरक्षित प्लाज़्मा है।\n2. ABO तंत्र के अनुसार, AB समूह के दाता का प्लाज़्मा किसी भी रक्त समूह के रोगी को दिया जा सकता है।\n3. क्रॉस-मैचिंग में आधान से पहले दाता की लाल कोशिकाओं का प्राप्तकर्ता के सीरम के साथ परीक्षण किया जाता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about blood transfusion:\n1. Considering the ABO system, plasma from a group O donor is the safest plasma for patients of every blood group.\n2. Considering the ABO system, plasma from a group AB donor can be given to patients of any blood group.\n3. In cross-matching, the donor's red cells are tested against the recipient's serum before transfusion.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 गलत है: O समूह के प्लाज़्मा में एंटी-A और एंटी-B दोनों प्रतिरक्षी होते हैं, जो A, B और AB समूह के रोगियों की लाल कोशिकाओं पर आक्रमण करेंगे; O केवल लाल कोशिकाओं के लिए सार्वत्रिक दाता है। कथन 2 सही है: AB प्लाज़्मा में इनमें से कोई प्रतिरक्षी नहीं होता, इसलिए प्लाज़्मा के लिए सार्वत्रिक दाता समूह AB है — जो लाल कोशिकाओं के नियम का उलटा है। कथन 3 सही है: क्रॉस-मैचिंग में दाता की कोशिकाओं को प्राप्तकर्ता के सीरम के साथ मिलाकर यह सुनिश्चित किया जाता है कि कोई समूहन या विनाश न हो।",
+   "en": "Statement 1 is incorrect: group O plasma contains both anti-A and anti-B antibodies, which would attack the red cells of A, B and AB patients; O is the universal donor only for red cells. Statement 2 is correct: AB plasma carries neither of these antibodies, so for plasma the universal donor group is AB — the reverse of the rule for red cells. Statement 3 is correct: cross-matching mixes donor cells with the recipient's serum to make sure no clumping or destruction occurs."
+  }
+ },
+ {
+  "id": "ST-64-015",
+  "q": {
+   "hi": "मानव प्लीहा (Spleen) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. यह शरीर का सबसे बड़ा लसीकाभ (Lymphoid) अंग है।\n2. यह उदर के ऊपरी दाएँ भाग में, यकृत के ठीक नीचे स्थित होती है।\n3. इसका श्वेत गूदा (White pulp) लसीकाणुओं (Lymphocytes) से भरपूर होता है।\n4. इसके निकाल दिए जाने के बाद भी व्यक्ति जीवित रह सकता है, यद्यपि कुछ गंभीर जीवाणु संक्रमणों का जोखिम बढ़ जाता है।\n5. इसमें प्लेटलेट का एक भंडार रहता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about the human spleen:\n1. It is the largest lymphoid organ of the body.\n2. It lies in the upper right part of the abdomen, just below the liver.\n3. Its white pulp is rich in lymphocytes.\n4. A person can live after its removal, although the risk of certain serious bacterial infections increases.\n5. It holds a reserve of platelets.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   },
+   {
+    "hi": "1, 2, 3, 4 और 5",
+    "en": "1, 2, 3, 4 and 5"
+   },
+   {
+    "hi": "केवल 1, 3, 4 और 5",
+    "en": "1, 3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 सही है: प्लीहा लसीकाभ ऊतक का सबसे बड़ा एकल पिंड है। कथन 2 गलत है: यह उदर के ऊपरी बाएँ भाग में, आमाशय के पीछे और डायाफ्राम के नीचे स्थित होती है। कथन 3 सही है: श्वेत गूदा लसीकाणुओं से बना होता है, जबकि लाल गूदा रक्त को छानता है। कथन 4 सही है: प्लीहा जीवन के लिए अनिवार्य नहीं है, परंतु इसके बिना व्यक्ति न्यूमोकोकस जैसे संपुटधारी (Capsulated) जीवाणुओं के संक्रमण के प्रति अधिक संवेदनशील हो जाता है। कथन 5 सही है: शरीर के प्लेटलेट का एक बड़ा भाग सामान्यतः प्लीहा में संचित रहता है।",
+   "en": "Statement 1 is correct: the spleen is the largest single mass of lymphoid tissue. Statement 2 is incorrect: it lies in the upper left part of the abdomen, behind the stomach and under the diaphragm. Statement 3 is correct: the white pulp consists of lymphocytes, while the red pulp filters the blood. Statement 4 is correct: the spleen is not essential for life, but people without it are more prone to infections by capsulated bacteria such as the pneumococcus. Statement 5 is correct: a considerable share of the body's platelets is normally held in the spleen."
+  }
+ },
+ {
+  "id": "ST-64-016",
+  "q": {
+   "hi": "लसीकाभ अंगों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. लसीका ग्रंथियाँ (Lymph nodes) और प्लीहा द्वितीयक लसीकाभ अंग हैं, जहाँ परिपक्व लसीकाणु प्रतिजनों के संपर्क में आते हैं।\n2. लसीका ग्रंथि की भाँति प्लीहा भी अपने भीतर आने वाली लसीका वाहिकाओं द्वारा लाई गई लसीका को छानती है।\n3. श्लेष्मा-संबद्ध लसीकाभ ऊतक (MALT), जो श्वसन, पाचन और मूत्र-जनन पथों के अस्तर में पाया जाता है, द्वितीयक लसीकाभ ऊतकों में गिना जाता है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about lymphoid organs:\n1. Lymph nodes and the spleen are secondary lymphoid organs, where mature lymphocytes encounter antigens.\n2. Like a lymph node, the spleen filters the lymph brought to it by incoming lymphatic vessels.\n3. Mucosa-associated lymphoid tissue (MALT), found in the lining of the respiratory, digestive and urogenital tracts, is counted among the secondary lymphoid tissues.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 सही है: द्वितीयक लसीकाभ अंगों में पहले से परिपक्व हो चुके लसीकाणु प्रतिजनों से मिलते हैं और गुणन करते हैं। कथन 2 गलत है: प्लीहा लसीका को नहीं, रक्त को छानती है; लसीका ग्रंथि के विपरीत इसमें लसीका लाने वाली वाहिकाएँ नहीं होतीं। कथन 3 सही है: MALT, जिसमें टॉन्सिल और इन पथों के अस्तर में स्थित लसीकाभ ऊतक के ऐसे ही समूह आते हैं, उन सतहों की रक्षा करता है जिनसे होकर अधिकांश सूक्ष्मजीव प्रवेश करते हैं; लसीका ग्रंथियों और प्लीहा की भाँति यह द्वितीयक लसीकाभ ऊतक है, जबकि प्राथमिक लसीकाभ अंग अस्थि मज्जा और थाइमस हैं।",
+   "en": "Statement 1 is correct: in secondary lymphoid organs, lymphocytes that have already matured meet antigens and multiply. Statement 2 is incorrect: the spleen filters blood, not lymph; unlike a lymph node, it has no lymphatic vessels bringing lymph into it. Statement 3 is correct: MALT, which includes the tonsils and similar patches of lymphoid tissue in the linings of these tracts, guards the surfaces through which most microbes enter; like the lymph nodes and the spleen it is secondary lymphoid tissue, the primary lymphoid organs being the bone marrow and the thymus."
+  }
+ },
+ {
+  "id": "ST-64-017",
+  "q": {
+   "hi": "शरीर की भक्षक (Phagocytic) कोशिकाओं के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. मोनोसाइट रक्त से निकलकर ऊतकों में मैक्रोफेज (Macrophage) में विकसित हो जाते हैं।\n2. कुफ्फर कोशिकाएँ (Kupffer cells) यकृत के मैक्रोफेज हैं।\n3. फुफ्फुसों के वायुकोषों (Alveoli) में उपस्थित मैक्रोफेज लैंगरहैंस कोशिकाएँ (Langerhans cells) कहलाते हैं।\n4. माइक्रोग्लिया (Microglia) मस्तिष्क और मेरुरज्जु की मैक्रोफेज-जैसी रक्षक कोशिकाएँ हैं।\n5. अस्थि का अपघटन करने वाली कोशिकाएँ, ऑस्टियोक्लास्ट (Osteoclasts), B-लसीकाणुओं से व्युत्पन्न होती हैं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about phagocytic cells of the body:\n1. Monocytes leave the blood and develop into macrophages in the tissues.\n2. Kupffer cells are the macrophages of the liver.\n3. The macrophages present in the air sacs (alveoli) of the lungs are called Langerhans cells.\n4. Microglia are the macrophage-like defence cells of the brain and spinal cord.\n5. Osteoclasts, the cells that break down bone, are derived from B-lymphocytes.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 3, 4 और 5",
+    "en": "1, 3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: मोनोसाइट थोड़े समय रक्त में घूमते हैं और फिर ऊतकों में मैक्रोफेज के रूप में बस जाते हैं। कथन 2 सही है: कुफ्फर कोशिकाएँ यकृत की रक्त-नलिकाओं के अस्तर में होती हैं। कथन 3 गलत है: वायुकोषों के मैक्रोफेज वायुकोषीय मैक्रोफेज या धूलि कोशिकाएँ (Dust cells) कहलाते हैं; लैंगरहैंस कोशिकाएँ त्वचा की बाहरी परत की प्रतिजन-प्रस्तुतकारी कोशिकाएँ हैं। कथन 4 सही है: माइक्रोग्लिया केंद्रीय तंत्रिका तंत्र की स्थायी भक्षक कोशिकाएँ हैं। कथन 5 गलत है: ऑस्टियोक्लास्ट मोनोसाइट–मैक्रोफेज वंश के हैं, लसीकाणु वंश के नहीं।",
+   "en": "Statement 1 is correct: monocytes circulate briefly and then settle in tissues as macrophages. Statement 2 is correct: Kupffer cells line the blood channels of the liver. Statement 3 is incorrect: the macrophages of the alveoli are called alveolar macrophages or dust cells; Langerhans cells are antigen-presenting cells of the outer layer of the skin. Statement 4 is correct: microglia are the resident phagocytes of the central nervous system. Statement 5 is incorrect: osteoclasts belong to the monocyte–macrophage line, not to the lymphocyte line."
+  }
+ },
+ {
+  "id": "ST-64-018",
+  "q": {
+   "hi": "परजीवी कृमियों के संक्रमण और एलर्जी की दशाओं में किस श्वेत रक्त कोशिका की संख्या में वृद्धि सबसे विशिष्ट लक्षण है?",
+   "en": "A rise in the number of which white blood cells is most characteristic of infestation by parasitic worms and of allergic conditions?"
+  },
+  "o": [
+   {
+    "hi": "मोनोसाइट",
+    "en": "Monocytes"
+   },
+   {
+    "hi": "न्यूट्रोफिल",
+    "en": "Neutrophils"
+   },
+   {
+    "hi": "लिम्फोसाइट (लसीकाणु)",
+    "en": "Lymphocytes"
+   },
+   {
+    "hi": "इओसिनोफिल",
+    "en": "Eosinophils"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "इओसिनोफिल अपने कणों से ऐसे पदार्थ मुक्त करते हैं जो परजीवी कृमियों को क्षति पहुँचाते हैं, क्योंकि कृमि इतने बड़े होते हैं कि उनका भक्षण नहीं किया जा सकता; ये एलर्जी की अभिक्रियाओं में भी भाग लेते हैं। इसलिए इओसिनोफिल की बढ़ी हुई संख्या (Eosinophilia) कृमि संक्रमण या एलर्जी का उपयोगी संकेत है। इसके विपरीत, न्यूट्रोफिल की वृद्धि तीव्र जीवाणु संक्रमण में अधिक विशिष्ट है।",
+   "en": "Eosinophils release substances from their granules that damage parasitic worms, which are too large to be engulfed, and they also take part in allergic reactions. A raised eosinophil count (eosinophilia) is therefore a useful pointer to worm infestation or allergy. A rise in neutrophils, in contrast, is more typical of acute bacterial infection."
+  }
+ },
+ {
+  "id": "ST-64-019",
+  "q": {
+   "hi": "लसीकाणुओं (Lymphocytes) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. प्राकृतिक मारक (Natural killer – NK) कोशिकाएँ वे लसीकाणु हैं जो सहज (Innate) प्रतिरक्षा तंत्र का भाग हैं।\n2. NK कोशिकाएँ विषाणु-संक्रमित कोशिकाओं और अर्बुद (ट्यूमर) कोशिकाओं को उनसे पूर्व संपर्क के बिना ही मार सकती हैं।\n3. कोशिका-विषी (Cytotoxic) T कोशिकाओं पर CD4 चिह्नक होता है, जबकि सहायक (Helper) T कोशिकाओं पर CD8 चिह्नक होता है।\n4. प्रतिरक्षी स्रावित करने वाली प्लाज़्मा कोशिकाएँ सक्रिय हुए B-लसीकाणुओं से विकसित होती हैं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about lymphocytes:\n1. Natural killer (NK) cells are lymphocytes that belong to the innate immune system.\n2. NK cells can kill virus-infected cells and tumour cells without any previous exposure to them.\n3. Cytotoxic T cells carry the CD4 marker, whereas helper T cells carry the CD8 marker.\n4. Plasma cells, which secrete antibodies, develop from activated B-lymphocytes.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 और 2 सही हैं: NK कोशिकाएँ सहज प्रतिरक्षा के बड़े लसीकाणु हैं जो संक्रमित या कैंसर कोशिकाओं को बिना पूर्व-तैयारी के तुरंत नष्ट कर देते हैं। कथन 3 गलत है क्योंकि चिह्नक आपस में बदल दिए गए हैं: सहायक T कोशिकाओं पर CD4 और कोशिका-विषी T कोशिकाओं पर CD8 होता है। कथन 4 सही है: सक्रिय हुई B कोशिका गुणन करती है और उसकी संतति कोशिकाएँ प्रतिरक्षी स्रावित करने वाली प्लाज़्मा कोशिकाएँ बन जाती हैं।",
+   "en": "Statements 1 and 2 are correct: NK cells are large lymphocytes of innate immunity that destroy infected or cancerous cells at once, without needing to be primed. Statement 3 is incorrect because the markers are interchanged: helper T cells carry CD4 and cytotoxic T cells carry CD8. Statement 4 is correct: an activated B cell multiplies and its descendants become antibody-secreting plasma cells."
+  }
+ },
+ {
+  "id": "ST-64-020",
+  "q": {
+   "hi": "प्रतिरक्षियों (इम्यूनोग्लोब्युलिन) के वर्गों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. IgG रक्त सीरम में सर्वाधिक मात्रा में पाया जाने वाला प्रतिरक्षी वर्ग है।\n2. IgG एकमात्र प्रतिरक्षी वर्ग है जो अपरा को पार करके माँ से भ्रूण तक पहुँचता है।\n3. प्राथमिक प्रतिरक्षा अनुक्रिया में सबसे पहले बनने वाला प्रतिरक्षी वर्ग IgM है।\n4. प्रतिरक्षी वर्गों में IgG का अणु सबसे बड़ा होता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about the classes of antibodies (immunoglobulins):\n1. IgG is the most abundant antibody class in blood serum.\n2. IgG is the only antibody class that crosses the placenta from mother to foetus.\n3. IgM is the first antibody class to be produced in a primary immune response.\n4. Among the antibody classes, IgG has the largest molecule.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: सीरम के प्रतिरक्षियों का लगभग तीन-चौथाई भाग IgG होता है। कथन 2 सही है: IgG को सक्रिय रूप से अपरा के पार पहुँचाया जाता है और यह नवजात की पहले कुछ महीनों तक रक्षा करता है। कथन 3 सही है: नए प्रतिजन से सामना होने पर सबसे पहले IgM प्रकट होता है। कथन 4 गलत है: IgG एकल इकाई वाला छोटा अणु है; सबसे बड़ा प्रतिरक्षी IgM है, जो पाँच इकाइयों के समूह के रूप में परिसंचरण करता है।",
+   "en": "Statement 1 is correct: IgG makes up roughly three-quarters of serum antibody. Statement 2 is correct: IgG is actively carried across the placenta and protects the newborn for the first few months. Statement 3 is correct: IgM appears first after a new antigen is met. Statement 4 is incorrect: IgG is a small single-unit molecule; the largest antibody is IgM, which circulates as a cluster of five units."
+  }
+ },
+ {
+  "id": "ST-64-021",
+  "q": {
+   "hi": "प्रतिरक्षी वर्गों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. सभी प्रतिरक्षी वर्गों में IgD रक्त सीरम में सर्वाधिक सांद्रता में उपस्थित होता है।\n2. आँसू, लार और खीस (Colostrum) जैसे स्रावों में मुख्य प्रतिरक्षी वर्ग IgA है।\n3. सामान्यतः रक्त सीरम में सबसे कम सांद्रता वाला प्रतिरक्षी वर्ग IgE है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about antibody classes:\n1. Among all antibody classes, IgD is present in the highest concentration in blood serum.\n2. IgA is the main antibody class in secretions such as tears, saliva and colostrum.\n3. IgE is normally the antibody class present in the lowest concentration in blood serum.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 गलत है: IgD सीरम में केवल अत्यल्प मात्रा में होता है; सीरम में सर्वाधिक सांद्रता वाला वर्ग IgG है। कथन 2 सही है: स्रावी IgA आंत, श्वसन मार्ग और आँखों की नम सतहों की रक्षा करता है और माँ के पहले दूध में प्रचुर होता है। कथन 3 सही है: सीरम में सभी वर्गों में सबसे कम मात्रा सामान्यतः IgE की होती है, शरीर के IgE का बड़ा भाग मास्ट कोशिकाओं और बेसोफिल से जुड़ा रहता है।",
+   "en": "Statement 1 is incorrect: IgD occurs only in traces in serum; the class with the highest serum concentration is IgG. Statement 2 is correct: secretory IgA guards the moist surfaces of the gut, airways and eyes and is abundant in the mother's first milk. Statement 3 is correct: IgE is normally present in the smallest amount of all the classes in serum, much of the body's IgE being attached to mast cells and basophils."
+  }
+ },
+ {
+  "id": "ST-64-022",
+  "q": {
+   "hi": "इंटरफेरॉन (Interferons) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. ये वे प्रोटीन हैं जिन्हें शरीर की कोशिकाएँ विषाणु से संक्रमित होने पर मुक्त करती हैं।\n2. ये रक्त में उपस्थित विषाणु कणों को सीधे नष्ट करके कार्य करते हैं।\n3. एक विषाणु के विरुद्ध बना इंटरफेरॉन किसी अन्य विषाणु से कोई सुरक्षा नहीं देता।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about interferons:\n1. They are proteins released by the body's cells when these are infected by a virus.\n2. They act by directly destroying the virus particles present in the blood.\n3. An interferon produced against one virus gives no protection against any other virus.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: इंटरफेरॉन संकेतक प्रोटीन हैं जो विषाणु-संक्रमित कोशिकाओं द्वारा स्रावित होते हैं। कथन 2 गलत है: ये विषाणु कणों पर आक्रमण नहीं करते; ये पड़ोस की असंक्रमित कोशिकाओं से जुड़कर उनसे ऐसे प्रोटीन बनवाते हैं जो विषाणुओं के गुणन को रोक देते हैं। कथन 3 गलत है: यह सुरक्षात्मक अवस्था उसे प्रेरित करने वाले विषाणु तक सीमित नहीं होती, इसलिए यह अनेक भिन्न विषाणुओं के विरुद्ध काम करती है।",
+   "en": "Statement 1 is correct: interferons are signalling proteins secreted by virus-infected cells. Statement 2 is incorrect: they do not attack virus particles; they bind to neighbouring uninfected cells and make them produce proteins that block the multiplication of viruses. Statement 3 is incorrect: this protective state is not specific to the virus that triggered it, so it works against many different viruses."
+  }
+ },
+ {
+  "id": "ST-64-023",
+  "q": {
+   "hi": "अतिसंवेदनशीलता (Hypersensitivity) अभिक्रियाओं के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. तीव्रग्राहिता (Anaphylaxis) तात्कालिक (प्रकार I) अतिसंवेदनशीलता अभिक्रिया है।\n2. बेमेल रक्त आधान से होने वाली अभिक्रिया प्रतिरक्षी-मध्यस्थ (प्रकार II) अभिक्रिया है।\n3. ट्यूबरकुलिन परीक्षण में त्वचा की अभिक्रिया विलंबित (प्रकार IV) अभिक्रिया है।\n4. विलंबित (प्रकार IV) अभिक्रियाएँ T कोशिकाओं द्वारा नहीं, बल्कि प्रतिरक्षियों द्वारा होती हैं।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements about hypersensitivity reactions:\n1. Anaphylaxis is an immediate (type I) hypersensitivity reaction.\n2. The reaction to a mismatched blood transfusion is an antibody-mediated (type II) reaction.\n3. The skin reaction to the tuberculin test is a delayed (type IV) reaction.\n4. Delayed (type IV) reactions are brought about by antibodies and not by T cells.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "सभी चार",
+    "en": "All four"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "केवल तीन कथन सही हैं। कथन 1 सही है: तीव्रग्राहिता कुछ ही मिनटों में विकसित होती है और प्रकार I अभिक्रिया का गंभीर, सर्वांगी रूप है। कथन 2 सही है: बेमेल आधान में प्राप्तकर्ता के प्रतिरक्षी दाता की लाल कोशिकाओं से जुड़कर उन्हें नष्ट कर देते हैं। कथन 3 सही है: परीक्षण स्थल पर सूजन विकसित होने में लगभग दो से तीन दिन लगते हैं। कथन 4 गलत है: विलंबित अभिक्रियाएँ संवेदीकृत T कोशिकाओं और उनके द्वारा बुलाई गई कोशिकाओं से होती हैं; इनमें प्रतिरक्षियों की कोई भूमिका नहीं होती।",
+   "en": "Only three statements are correct. Statement 1 is correct: anaphylaxis develops within minutes and is the severe, body-wide form of type I reaction. Statement 2 is correct: in a mismatched transfusion, the recipient's antibodies bind to the donor's red cells and destroy them. Statement 3 is correct: the swelling at the test site takes about two to three days to develop. Statement 4 is incorrect: delayed reactions are produced by sensitised T cells and the cells they recruit, without any role of antibodies."
+  }
+ },
+ {
+  "id": "ST-64-024",
+  "q": {
+   "hi": "प्रतिरक्षा तंत्र से जुड़े रोगों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. मायस्थीनिया ग्रेविस (Myasthenia gravis) में प्रतिरक्षी तंत्रिका–पेशी संधियों पर स्थित एसिटिलकोलीन ग्राहियों के विरुद्ध कार्य करते हैं, जिससे पेशियों में दुर्बलता आती है।\n2. हाशिमोटो थायरॉइडाइटिस (Hashimoto's thyroiditis) में प्रतिरक्षा तंत्र थायरॉइड ग्रंथि पर आक्रमण करता है।\n3. सिस्टेमिक ल्यूपस एरिथेमेटोसस (SLE) त्वचा, संधियों और वृक्कों सहित अनेक अंगों को प्रभावित कर सकता है।\n4. विटिलिगो (सफेद दाग) में त्वचा की वर्णक बनाने वाली कोशिकाएँ (Melanocytes) नष्ट हो जाती हैं।\n5. ऑस्टियोआर्थराइटिस (Osteoarthritis) मूलतः एक स्वप्रतिरक्षी रोग है जिसमें प्रतिरक्षी लाल रक्त कोशिकाओं को नष्ट करते हैं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about diseases of the immune system:\n1. In myasthenia gravis, antibodies act against the acetylcholine receptors at nerve–muscle junctions, causing muscle weakness.\n2. In Hashimoto's thyroiditis, the immune system attacks the thyroid gland.\n3. Systemic lupus erythematosus (SLE) can affect many organs, including the skin, joints and kidneys.\n4. In vitiligo, the pigment-forming cells (melanocytes) of the skin are destroyed.\n5. Osteoarthritis is primarily an autoimmune disease in which antibodies destroy the red blood cells.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   },
+   {
+    "hi": "1, 2, 3, 4 और 5",
+    "en": "1, 2, 3, 4 and 5"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 से 4 सही हैं। मायस्थीनिया ग्रेविस, हाशिमोटो थायरॉइडाइटिस और SLE स्वप्रतिरक्षी रोग हैं जिनमें शरीर के अपने ऊतक निशाना बनते हैं: पेशी के ग्राही, थायरॉइड ग्रंथि और अनेक अंग। विटिलिगो में मेलानोसाइट नष्ट हो जाते हैं, जिससे त्वचा पर सफेद धब्बे बन जाते हैं; इसे व्यापक रूप से स्वप्रतिरक्षी दशा माना जाता है। कथन 5 गलत है: ऑस्टियोआर्थराइटिस मुख्यतः आयु और उपयोग के साथ संधि की उपास्थि के घिसने का अपक्षयी (Degenerative) रोग है; यह स्वप्रतिरक्षी रोग नहीं है और इसमें लाल रक्त कोशिकाओं का विनाश नहीं होता।",
+   "en": "Statements 1 to 4 are correct. Myasthenia gravis, Hashimoto's thyroiditis and SLE are autoimmune diseases in which the body's own tissues are the target: receptors on muscle, the thyroid gland and many organs. In vitiligo the melanocytes are lost, leaving white patches on the skin; it is widely regarded as an autoimmune condition. Statement 5 is incorrect: osteoarthritis is mainly a degenerative wearing away of joint cartilage with age and use; it is not an autoimmune disease and does not involve destruction of red blood cells."
+  }
+ },
+ {
+  "id": "ST-64-025",
+  "q": {
+   "hi": "एक समरूप जुड़वाँ (Identical twin) से दूसरे में प्रत्यारोपित वृक्क किसका उदाहरण है?",
+   "en": "A kidney transplanted from one identical twin to the other is an example of:"
+  },
+  "o": [
+   {
+    "hi": "स्वनिरोप (Autograft)",
+    "en": "an autograft"
+   },
+   {
+    "hi": "विषमनिरोप (Xenograft)",
+    "en": "a xenograft"
+   },
+   {
+    "hi": "समनिरोप (Isograft)",
+    "en": "an isograft"
+   },
+   {
+    "hi": "अपरनिरोप (Allograft)",
+    "en": "an allograft"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "आनुवंशिक रूप से एक-समान दो व्यक्तियों, जैसे समरूप जुड़वाँ, के बीच का निरोप समनिरोप (Isograft) कहलाता है; ऊतक प्रतिजन समान होने के कारण सामान्यतः इसे अस्वीकार नहीं किया जाता। स्वनिरोप में ऊतक उसी व्यक्ति के एक स्थान से दूसरे स्थान पर लगाया जाता है, अपरनिरोप एक ही जाति के आनुवंशिक रूप से भिन्न सदस्यों के बीच होता है, और विषमनिरोप भिन्न जातियों के बीच होता है।",
+   "en": "A graft between two genetically identical individuals, such as identical twins, is an isograft (syngeneic graft); because the tissue antigens are the same, it is normally not rejected. An autograft is tissue moved from one site to another in the same person, an allograft is between genetically different members of the same species, and a xenograft is between different species."
+  }
+ },
+ {
+  "id": "ST-64-026",
+  "q": {
+   "hi": "रक्त कोशिका निर्माण के नियंत्रण के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. थ्रॉम्बोपोइटिन (Thrombopoietin), जो मुख्यतः यकृत द्वारा बनाया जाता है, प्लेटलेट के निर्माण को प्रेरित करता है।\n2. प्लेटलेट रक्त परिसंचरण में केवल लगभग एक सप्ताह से दस दिन तक जीवित रहते हैं, इसलिए इनका निर्माण निरंतर होते रहना आवश्यक है।\n3. अधिकांश जीवाणु संक्रमणों में अस्थि मज्जा न्यूट्रोफिल का निर्माण घटा देती है, इसलिए रक्त में श्वेत कोशिकाओं की संख्या प्रायः गिर जाती है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about the control of blood cell formation:\n1. Thrombopoietin, produced chiefly by the liver, stimulates the formation of platelets.\n2. Platelets survive in the circulation for only about a week to ten days, so they have to be produced continuously.\n3. During most bacterial infections, the bone marrow cuts down its output of neutrophils, so the white cell count of the blood usually falls.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: थ्रॉम्बोपोइटिन, जो मुख्यतः यकृत में (और कुछ मात्रा में वृक्कों में) बनता है, प्लेटलेट उत्पादन का प्रमुख नियामक है। कथन 2 सही है: प्लेटलेट रक्त में केवल लगभग 7 से 10 दिन तक रहता है, जिसके बाद उसे मुख्यतः प्लीहा और यकृत हटा देते हैं, अतः मज्जा को इनकी पूर्ति लगातार करनी पड़ती है। कथन 3 गलत है: अधिकांश जीवाणु संक्रमणों में संक्रमण स्थल से आने वाले रासायनिक संकेत मज्जा को अधिक न्यूट्रोफिल बनाने और रक्त में छोड़ने के लिए उद्दीपित करते हैं, इसलिए रक्त में श्वेत कोशिकाओं की संख्या प्रायः बढ़ जाती है; इसी कारण बढ़ी हुई संख्या को संक्रमण का संकेत माना जाता है।",
+   "en": "Statement 1 is correct: thrombopoietin, made mainly in the liver (with a smaller contribution from the kidneys), is the chief regulator of platelet production. Statement 2 is correct: a platelet lasts only about 7 to 10 days in the blood, after which it is removed mainly by the spleen and the liver, so the marrow must keep replacing them. Statement 3 is incorrect: in most bacterial infections chemical signals from the site of infection stimulate the marrow to make and release more neutrophils, so the white cell count of the blood usually rises; this is why a raised count is taken as a sign of infection."
+  }
+ },
+ {
+  "id": "ST-64-027",
+  "q": {
+   "hi": "रक्त कोशिकाओं की उत्पत्ति के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. वयस्कों में सभी प्रकार की रक्त कोशिकाएँ अस्थि मज्जा की रक्तोत्पादक स्टेम कोशिकाओं (Haematopoietic stem cells) से उत्पन्न होती हैं।\n2. लाल रक्त कोशिकाएँ और प्लेटलेट माइलॉइड (Myeloid) वंश की कोशिकाओं से बनते हैं।\n3. B-लसीकाणु और T-लसीकाणु लिम्फॉइड (Lymphoid) वंश की कोशिकाओं से बनते हैं।\n4. न्यूट्रोफिल लिम्फॉइड वंश की कोशिकाओं से बनते हैं।\n5. रेटिकुलोसाइट (Reticulocyte) वह अपरिपक्व लाल रक्त कोशिका है जो अपना केंद्रक खो चुकी होती है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements about the origin of blood cells:\n1. In adults, all types of blood cells arise from haematopoietic stem cells of the bone marrow.\n2. Red blood cells and platelets arise from the myeloid line of cells.\n3. B-lymphocytes and T-lymphocytes arise from the lymphoid line of cells.\n4. Neutrophils arise from the lymphoid line of cells.\n5. A reticulocyte is an immature red blood cell that has already lost its nucleus.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "केवल चार",
+    "en": "Only four"
+   },
+   {
+    "hi": "सभी पाँच",
+    "en": "All five"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "केवल चार कथन सही हैं। कथन 1 सही है: मज्जा की एक साझा स्टेम कोशिका से प्रत्येक प्रकार की रक्त कोशिका बनती है। कथन 2 और 3 सही हैं: माइलॉइड वंश से लाल कोशिकाएँ, प्लेटलेट, कणिकामय श्वेत कोशिकाएँ और मोनोसाइट बनते हैं, जबकि लिम्फॉइड वंश से B, T और प्राकृतिक मारक कोशिकाएँ बनती हैं। कथन 4 गलत है: न्यूट्रोफिल कणिकामय श्वेत कोशिकाएँ (Granulocytes) हैं और माइलॉइड वंश के हैं। कथन 5 सही है: रेटिकुलोसाइट अपना केंद्रक बाहर निकाल चुका होता है पर उसमें कुछ RNA शेष रहता है, और रक्त में पहुँचने के एक-दो दिन में वह परिपक्व लाल कोशिका बन जाता है।",
+   "en": "Only four statements are correct. Statement 1 is correct: a common stem cell in the marrow gives rise to every blood cell type. Statements 2 and 3 are correct: the myeloid line yields red cells, platelets, granulocytes and monocytes, while the lymphoid line yields B, T and natural killer cells. Statement 4 is incorrect: neutrophils are granulocytes and belong to the myeloid line. Statement 5 is correct: a reticulocyte has expelled its nucleus but still retains some RNA, and it matures into a red cell within a day or two of entering the blood."
+  }
+ },
+ {
+  "id": "ST-64-028",
+  "q": {
+   "hi": "मायोग्लोबिन, हीमोग्लोबिन से इस बात में भिन्न है कि मायोग्लोबिन:",
+   "en": "Myoglobin differs from haemoglobin in that myoglobin:"
+  },
+  "o": [
+   {
+    "hi": "में चार पॉलिपेप्टाइड शृंखलाएँ होती हैं और यह लाल रक्त कोशिकाओं के भीतर पाया जाता है",
+    "en": "has four polypeptide chains and occurs inside red blood cells"
+   },
+   {
+    "hi": "में लौह के स्थान पर ताँबा होता है",
+    "en": "contains copper in place of iron"
+   },
+   {
+    "hi": "रक्त प्लाज़्मा में घुला रहता है और कार्बन डाइऑक्साइड का वहन करता है",
+    "en": "is dissolved in blood plasma and carries carbon dioxide"
+   },
+   {
+    "hi": "में एक हीम समूह वाली एक ही पॉलिपेप्टाइड शृंखला होती है और यह पेशियों में ऑक्सीजन संचित करता है",
+    "en": "has a single polypeptide chain with one haem group and stores oxygen in muscle"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "मायोग्लोबिन पेशियों का ऑक्सीजन-संचयी वर्णक है। इसमें एक पॉलिपेप्टाइड शृंखला होती है जिस पर लौह-युक्त एक हीम समूह रहता है, इसलिए यह एक ही ऑक्सीजन अणु को बाँधता है; जबकि हीमोग्लोबिन में चार शृंखलाएँ और चार हीम समूह होते हैं और वह लाल रक्त कोशिकाओं में ऑक्सीजन का परिवहन करता है। मायोग्लोबिन ऑक्सीजन को हीमोग्लोबिन से अधिक दृढ़ता से पकड़े रखता है और कार्यरत पेशी में ऑक्सीजन कम पड़ने पर उसे मुक्त करता है।",
+   "en": "Myoglobin is the oxygen-storing pigment of muscle. It consists of one polypeptide chain carrying one iron-containing haem group, so it binds a single oxygen molecule, whereas haemoglobin has four chains and four haem groups and transports oxygen in red blood cells. Myoglobin holds oxygen more tightly than haemoglobin and releases it when the working muscle runs short."
+  }
+ },
+ {
+  "id": "ST-64-029",
+  "q": {
+   "hi": "हीमोग्लोबिन के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. HbA2, जो वयस्कों का एक गौण हीमोग्लोबिन है, में बीटा शृंखलाओं के स्थान पर डेल्टा शृंखलाएँ होती हैं।\n2. जन्म के लगभग छह महीने बाद तक अधिकांश भ्रूणीय हीमोग्लोबिन का स्थान वयस्क हीमोग्लोबिन ले चुका होता है।\n3. वयस्क स्त्रियों में हीमोग्लोबिन की सामान्य सांद्रता सामान्यतः वयस्क पुरुषों से अधिक होती है।\n4. विश्व स्वास्थ्य संगठन की हीमोग्लोबिन सीमा (समुद्र तल पर रहने वाले व्यक्तियों के लिए) के अनुसार, जो वयस्क स्त्री गर्भवती नहीं है, वह रक्ताल्पता से ग्रस्त मानी जाती है यदि उसका हीमोग्लोबिन 12 g/dL से कम हो।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about haemoglobin:\n1. HbA2, a minor haemoglobin of adults, has delta chains in place of beta chains.\n2. By about six months after birth, most of the foetal haemoglobin has been replaced by adult haemoglobin.\n3. The normal haemoglobin concentration of adult women is generally higher than that of adult men.\n4. By the World Health Organization's haemoglobin cut-off (for persons living at sea level), a non-pregnant adult woman is anaemic if her haemoglobin is below 12 g/dL.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: HbA2 (अल्फा-2 डेल्टा-2) वयस्क हीमोग्लोबिन का केवल लगभग 2–3% होता है। कथन 2 सही है: जन्म के बाद गामा शृंखलाओं का निर्माण घटता जाता है और पहले लगभग छह महीनों में वयस्क हीमोग्लोबिन उसका स्थान ले लेता है। कथन 3 गलत है: स्त्रियों में सामान्य परास पुरुषों से कम होता है, जिसका मुख्य कारण मासिक धर्म में रक्त की हानि और पुरुष लिंग हॉर्मोन का कम स्तर है। कथन 4 सही है: विश्व स्वास्थ्य संगठन की सीमाएँ, जो उसके 2024 के दिशानिर्देश में भी बनाए रखी गई हैं, गैर-गर्भवती स्त्रियों के लिए 12 g/dL और पुरुषों के लिए 13 g/dL हैं; गर्भावस्था में सीमा कम होती है तथा ऊँचाई और धूम्रपान के लिए समायोजन किया जाता है।",
+   "en": "Statement 1 is correct: HbA2 (alpha-2 delta-2) forms only about 2–3% of adult haemoglobin. Statement 2 is correct: gamma-chain production falls after birth and adult haemoglobin takes over during the first six months or so. Statement 3 is incorrect: the normal range is lower in women than in men, largely because of menstrual blood loss and the lower level of male sex hormone. Statement 4 is correct: the World Health Organization's cut-offs, retained in its 2024 guideline, are 12 g/dL for non-pregnant women and 13 g/dL for men; lower values apply in pregnancy and adjustments are made for altitude and smoking."
+  }
+ },
+ {
+  "id": "ST-64-030",
+  "q": {
+   "hi": "रक्त परीक्षणों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. एरिथ्रोसाइट अवसादन दर (ESR) यह मापती है कि जमने से रोके गए रक्त के स्तंभ में लाल रक्त कोशिकाएँ कितनी तेज़ी से नीचे बैठती हैं।\n2. ल्यूकोपीनिया (Leucopenia) का अर्थ है श्वेत रक्त कोशिकाओं की संख्या का सामान्य परास से कम होना।\n3. पॉलिसाइथीमिया (Polycythaemia) का अर्थ है लाल रक्त कोशिकाओं की संख्या का असामान्य रूप से कम होना।\n4. बढ़ी हुई ESR केवल क्षय रोग (तपेदिक) में मिलती है और उस रोग की पुष्टि के लिए पर्याप्त है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about blood tests:\n1. The erythrocyte sedimentation rate (ESR) measures how fast red blood cells settle in a column of blood that has been prevented from clotting.\n2. Leucopenia means a white blood cell count that is below the normal range.\n3. Polycythaemia means an abnormally low number of red blood cells.\n4. A raised ESR is specific to tuberculosis and is enough to confirm that disease.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: ESR वह दूरी है जो खड़ी नली में लाल कोशिकाएँ एक घंटे में नीचे की ओर तय करती हैं। कथन 2 सही है: ल्यूकोपीनिया श्वेत कोशिकाओं की कम संख्या है, जो ल्यूकोसाइटोसिस का विपरीत है। कथन 3 गलत है: पॉलिसाइथीमिया में लाल कोशिकाओं की संख्या असामान्य रूप से अधिक होती है; कम संख्या या कम हीमोग्लोबिन को रक्ताल्पता कहते हैं। कथन 4 गलत है: ESR अनेक संक्रमणों, शोथ रोगों, कैंसर और गर्भावस्था में भी बढ़ जाती है, इसलिए यह एक अविशिष्ट संकेत है और किसी एक रोग की पुष्टि नहीं कर सकती।",
+   "en": "Statement 1 is correct: ESR is the distance the red cells fall in one hour in an upright tube. Statement 2 is correct: leucopenia is a low white cell count, the opposite of leucocytosis. Statement 3 is incorrect: polycythaemia is an abnormally high red cell count; a low count or low haemoglobin is anaemia. Statement 4 is incorrect: ESR rises in many infections, inflammatory diseases, cancers and even in pregnancy, so it is a non-specific pointer and cannot confirm any single disease."
+  }
+ },
+ {
+  "id": "ST-64-031",
+  "q": {
+   "hi": "विटामिन B12 या फोलिक अम्ल की कमी से सामान्यतः किस प्रकार की रक्ताल्पता होती है?",
+   "en": "A deficiency of vitamin B12 or of folic acid typically produces which type of anaemia?"
+  },
+  "o": [
+   {
+    "hi": "असामान्य रूप से बड़ी लाल कोशिकाओं वाली रक्ताल्पता (महालोहितप्रसू/Megaloblastic रक्ताल्पता)",
+    "en": "Anaemia with abnormally large red cells (megaloblastic anaemia)"
+   },
+   {
+    "hi": "प्रतिरक्षियों द्वारा लाल कोशिकाओं के फटने से होने वाली रक्ताल्पता (Haemolytic रक्ताल्पता)",
+    "en": "Anaemia due to rupture of red cells by antibodies (haemolytic anaemia)"
+   },
+   {
+    "hi": "हँसिया-आकार की लाल कोशिकाओं वाली रक्ताल्पता",
+    "en": "Anaemia with sickle-shaped red cells"
+   },
+   {
+    "hi": "छोटी, फीकी लाल कोशिकाओं वाली रक्ताल्पता (Microcytic hypochromic रक्ताल्पता)",
+    "en": "Anaemia with small, pale red cells (microcytic hypochromic anaemia)"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "विटामिन B12 और फोलिक अम्ल DNA के निर्माण के लिए आवश्यक हैं। इनमें से किसी की कमी होने पर मज्जा में विकसित हो रही लाल कोशिकाएँ ठीक से विभाजित नहीं हो पातीं, जबकि उनकी वृद्धि जारी रहती है; फलस्वरूप संख्या में कम पर असामान्य रूप से बड़ी कोशिकाएँ रक्त में आती हैं और माध्य कणिका आयतन बढ़ जाता है। छोटी, फीकी कोशिकाएँ इसके विपरीत लौह की कमी की पहचान हैं।",
+   "en": "Vitamin B12 and folic acid are needed for making DNA. When either is lacking, the developing red cells in the marrow cannot divide properly although they keep growing, so fewer but abnormally large cells are released and the mean corpuscular volume is raised. Small, pale cells are instead the mark of iron deficiency."
+  }
+ },
+ {
+  "id": "ST-64-032",
+  "q": {
+   "hi": "रक्त स्कंदन के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. विटामिन K पर निर्भर स्कंदन कारकों में कारक II, VII, IX और X सम्मिलित हैं।\n2. प्लाज़्मिन (Plasmin) वह एंज़ाइम है जो प्रोथ्रॉम्बिन को थ्रॉम्बिन में बदलता है।\n3. वॉन विलेब्रांड कारक (Von Willebrand factor) प्लेटलेट को रक्त वाहिका की क्षतिग्रस्त भित्ति से चिपकने में सहायता करता है।\n4. थ्रॉम्बोसाइटोपीनिया (Thrombocytopenia) का अर्थ है प्लेटलेट की संख्या का असामान्य रूप से कम होना।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about blood clotting:\n1. The clotting factors that depend on vitamin K include factors II, VII, IX and X.\n2. Plasmin is the enzyme that converts prothrombin into thrombin.\n3. Von Willebrand factor helps platelets to stick to the damaged wall of a blood vessel.\n4. Thrombocytopenia means an abnormally low platelet count.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: कारक II, VII, IX और X के क्रियाशील रूप बनाने के लिए यकृत को विटामिन K की आवश्यकता होती है। कथन 2 गलत है: प्लाज़्मिन थक्के को घोलने वाला एंज़ाइम है जो घाव भरने के दौरान फाइब्रिन को तोड़ता है; यह थ्रॉम्बिन नहीं बनाता। कथन 3 सही है: वॉन विलेब्रांड कारक प्लेटलेट को वाहिका की उघड़ी हुई भित्ति से जोड़ता है, और इसकी वंशागत कमी से एक सामान्य रक्तस्राव विकार होता है। कथन 4 सही है: प्लेटलेट की कम संख्या से आसानी से नील पड़ते हैं और रक्तस्राव होता है।",
+   "en": "Statement 1 is correct: the liver needs vitamin K to make working forms of factors II, VII, IX and X. Statement 2 is incorrect: plasmin is the clot-dissolving enzyme that breaks down fibrin once healing is under way; it does not form thrombin. Statement 3 is correct: von Willebrand factor anchors platelets to the exposed vessel wall, and its inherited deficiency causes a common bleeding disorder. Statement 4 is correct: a low platelet count leads to easy bruising and bleeding."
+  }
+ },
+ {
+  "id": "ST-64-033",
+  "q": {
+   "hi": "शिराओं के भीतर बनने वाले थक्कों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. लंबे समय तक गतिहीन रहना, जैसे बड़ी शल्यक्रिया के बाद या बहुत लंबी यात्राओं के दौरान, गहरी शिरा घनास्रता (Deep vein thrombosis) के जोखिम को कम करता है।\n2. गहरी शिरा घनास्रता किसी गहरी शिरा में, प्रायः टाँग की शिरा में, थक्के का बनना है।\n3. गहरी शिरा घनास्रता में हेपरिन जैसी प्रतिस्कंदक औषधियों का उपयोग थक्के को बढ़ने से रोकने के लिए किया जाता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about clots formed inside veins:\n1. Long periods of immobility, as after major surgery or during very long journeys, lower the risk of deep vein thrombosis.\n2. Deep vein thrombosis is the formation of a clot in a deep vein, most often of the leg.\n3. Anticoagulant drugs such as heparin are used in deep vein thrombosis to keep the clot from growing.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 गलत है: गतिहीनता टाँगों की शिराओं में रक्त प्रवाह को धीमा कर देती है और इस प्रकार थक्का बनने का जोखिम घटाती नहीं, बढ़ाती है; इसी कारण शल्यक्रिया के बाद शीघ्र चलने-फिरने के लिए प्रोत्साहित किया जाता है। कथन 2 सही है: गहरी शिरा घनास्रता प्रायः पिंडली या जाँघ की गहरी शिराओं में शुरू होती है। कथन 3 सही है: प्रतिस्कंदक इसके उपचार का मुख्य आधार हैं; ये बने हुए थक्के को घोलते नहीं, बल्कि उसे बढ़ने से और नए थक्के बनने से रोकते हैं, जबकि शरीर धीरे-धीरे थक्के को स्वयं तोड़ता है।",
+   "en": "Statement 1 is incorrect: immobility slows the flow of blood in the leg veins and so raises, not lowers, the risk of clotting; this is why early movement is encouraged after surgery. Statement 2 is correct: deep vein thrombosis usually begins in the deep veins of the calf or thigh. Statement 3 is correct: anticoagulants are the mainstay of treatment; they do not dissolve the existing clot but stop it from enlarging and new clots from forming, while the body gradually breaks the clot down."
+  }
+ },
+ {
+  "id": "ST-64-034",
+  "q": {
+   "hi": "स्कंदन को प्रभावित करने वाले पदार्थों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. अल्प मात्रा में एस्पिरिन प्लेटलेट की आपस में गुच्छित होने की क्षमता घटाकर थक्का बनना कम करती है।\n2. चूहे मारने के कई विष, जैसे वारफ़ेरिन और ब्रोमैडायोलोन, रक्त का स्कंदन रोककर काम करते हैं, जिससे जंतु आंतरिक रक्तस्राव से मर जाता है।\n3. हिरुडिन (Hirudin), जो एक प्राकृतिक प्रतिस्कंदक है, जोंक की लार से प्राप्त होता है।\n4. ग्लूकोज़ आकलन के लिए लिए गए रक्त नमूनों में सोडियम फ्लुओराइड इसलिए मिलाया जाता है क्योंकि यह कोशिकाओं को अतिरिक्त ग्लूकोज़ प्रदान करता है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about substances that affect clotting:\n1. Low-dose aspirin reduces clot formation by making platelets less able to clump together.\n2. Several rat poisons, such as warfarin and bromadiolone, kill by preventing the blood from clotting, so that the animal dies of internal bleeding.\n3. Hirudin, a natural anticoagulant, is obtained from the saliva of leeches.\n4. Sodium fluoride is added to blood samples meant for glucose estimation because it supplies extra glucose to the cells.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 4",
+    "en": "4 only"
+   },
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: एस्पिरिन एक प्लेटलेट-रोधी औषधि है जो प्लेटलेट में गुच्छन के संकेतक पदार्थ का बनना रोकती है। कथन 2 सही है: ये स्कंदनरोधी विष यकृत को क्रियाशील स्कंदन कारक बनाने से रोक देते हैं, जिससे कुछ दिनों बाद चूहे में आंतरिक रक्तस्राव होने लगता है; वारफ़ेरिन, जिसे बाद में औषधि के रूप में अपनाया गया, पहले चूहे मारने के विष के रूप में ही बेचा गया था। कथन 3 सही है: औषधीय जोंक हिरुडिन स्रावित करती है, जो थ्रॉम्बिन को रोककर रक्त चूसते समय रक्त को बहता रखता है। कथन 4 गलत है: फ्लुओराइड रक्त कोशिकाओं द्वारा ग्लूकोज़ के विघटन (Glycolysis) को रोक देता है, जिससे परीक्षण से पहले नमूने में ग्लूकोज़ का स्तर नहीं गिरता।",
+   "en": "Statement 1 is correct: aspirin is an antiplatelet drug that blocks the formation of a clumping signal in platelets. Statement 2 is correct: these anticoagulant poisons stop the liver from making working clotting factors, so that after a few days the rat bleeds internally; warfarin, later adopted as a medicine, was first marketed as a rat poison. Statement 3 is correct: the medicinal leech secretes hirudin, which inhibits thrombin and keeps the blood flowing while it feeds. Statement 4 is incorrect: fluoride stops the blood cells from breaking down glucose (glycolysis), so the glucose level in the sample does not fall before testing."
+  }
+ },
+ {
+  "id": "ST-64-035",
+  "q": {
+   "hi": "प्रतिस्कंदक औषधियों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. वारफेरिन के प्रभाव को उलटने के लिए विटामिन K दिया जाता है।\n2. हेपरिन इंजेक्शन द्वारा दिया जाता है क्योंकि मुँह से लेने पर यह प्रभावी नहीं होता।\n3. प्रतिस्कंदक औषधियाँ रक्त की श्यानता (गाढ़ेपन) को कम करके कार्य करती हैं।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements about anticoagulant drugs:\n1. Vitamin K is given to reverse the effect of warfarin.\n2. Heparin is given by injection because it is not effective when taken by mouth.\n3. Anticoagulant drugs work by reducing the viscosity (thickness) of blood.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "तीनों",
+    "en": "All three"
+   },
+   {
+    "hi": "कोई नहीं",
+    "en": "None"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "केवल दो कथन सही हैं। कथन 1 सही है: वारफेरिन विटामिन K का विरोध करके कार्य करता है, इसलिए विटामिन K देने पर क्रियाशील स्कंदन कारकों का निर्माण फिर होने लगता है। कथन 2 सही है: हेपरिन एक बड़ा, आवेशित अणु है जो आंत से अवशोषित नहीं होता। कथन 3 गलत है: यद्यपि इन्हें आम बोलचाल में 'रक्त पतला करने वाली दवाएँ' कहा जाता है, प्रतिस्कंदक रक्त को पतला या कम श्यान नहीं बनाते; वे स्कंदन के रासायनिक चरणों को धीमा करते हैं।",
+   "en": "Only two statements are correct. Statement 1 is correct: warfarin acts by opposing vitamin K, so giving vitamin K restores the production of working clotting factors. Statement 2 is correct: heparin is a large, charged molecule that is not absorbed from the gut. Statement 3 is incorrect: although popularly called 'blood thinners', anticoagulants do not make blood thinner or less viscous; they slow down the chemical steps of clotting."
+  }
+ },
+ {
+  "id": "ST-64-036",
+  "q": {
+   "hi": "रक्त बैंकिंग के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. कूम्ब्स (एंटीग्लोब्युलिन) परीक्षण का उपयोग रक्त की एक इकाई में प्लेटलेट गिनने के लिए किया जाता है।\n2. एफेरेसिस (Apheresis) में प्लेटलेट जैसा कोई चुना हुआ घटक एकत्र कर लिया जाता है और शेष रक्त दाता को लौटा दिया जाता है।\n3. क्रायोप्रेसिपिटेट (Cryoprecipitate) फाइब्रिनोजन और कारक VIII से भरपूर होता है।\n4. भारत में दान किए गए रक्त की प्रत्येक इकाई को आधान के लिए जारी करने से पहले HIV, हेपेटाइटिस B, हेपेटाइटिस C, सिफलिस और मलेरिया के लिए जाँचा जाता है।\n5. रक्ताल्पता को ठीक करने के लिए संपूर्ण रक्त की अपेक्षा संकेंद्रित लाल कोशिकाओं को सामान्यतः वरीयता दी जाती है, क्योंकि वे द्रव के कम आयतन में हीमोग्लोबिन बढ़ा देती हैं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about blood banking:\n1. The Coombs (antiglobulin) test is used to count the platelets in a unit of blood.\n2. In apheresis, a chosen component such as platelets is collected and the rest of the blood is returned to the donor.\n3. Cryoprecipitate is rich in fibrinogen and factor VIII.\n4. In India, every unit of donated blood is tested for HIV, hepatitis B, hepatitis C, syphilis and malaria before it is issued for transfusion.\n5. To correct anaemia, packed red cells are generally preferred to whole blood because they raise haemoglobin with a smaller volume of fluid.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3, 4 और 5",
+    "en": "1, 3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 3, 4 और 5",
+    "en": "2, 3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 गलत है: कूम्ब्स परीक्षण लाल कोशिकाओं से जुड़े या सीरम में उपस्थित प्रतिरक्षियों का पता लगाता है और क्रॉस-मैचिंग तथा रक्त-अपघटनी रोगों के निदान में प्रयुक्त होता है; यह प्लेटलेट नहीं गिनता। कथन 2 सही है: कोशिका-पृथक्कारी मशीन आवश्यक घटक रख लेती है और शेष भाग लौटा देती है। कथन 3 सही है: क्रायोप्रेसिपिटेट प्लाज़्मा का ठंड में अघुलनशील भाग है, जिसमें फाइब्रिनोजन और कारक VIII सांद्रित रहते हैं। कथन 4 सही है: आधान से फैल सकने वाले ये पाँच संक्रमण ही वह मानक जाँच-समूह हैं जिसे भारत के रक्त बैंकों को राष्ट्रीय रक्त-सुरक्षा मानदंडों के अंतर्गत प्रत्येक इकाई पर करना होता है। कथन 5 सही है: संकेंद्रित कोशिकाओं से परिसंचरण पर अनावश्यक प्लाज़्मा का भार नहीं पड़ता।",
+   "en": "Statement 1 is incorrect: the Coombs test detects antibodies attached to red cells or present in serum, and is used in cross-matching and in diagnosing haemolytic disease; it does not count platelets. Statement 2 is correct: a cell-separator machine keeps the required component and returns the remainder. Statement 3 is correct: cryoprecipitate is the cold-insoluble part of plasma, concentrated in fibrinogen and factor VIII. Statement 4 is correct: these five transfusion-transmissible infections make up the standard screening panel that blood banks in India are required to carry out on every unit under the national blood-safety norms. Statement 5 is correct: packed cells avoid overloading the circulation with unnecessary plasma."
+  }
+ },
+ {
+  "id": "ST-64-037",
+  "q": {
+   "hi": "बॉम्बे रक्त समूह वाले व्यक्ति का सीरम सामान्य O समूह के दाता की लाल कोशिकाओं का समूहन कर देता है। ऐसा इसलिए होता है क्योंकि:",
+   "en": "The serum of a person with the Bombay blood group clumps the red cells of an ordinary group O donor. This happens because:"
+  },
+  "o": [
+   {
+    "hi": "O समूह की लाल कोशिकाओं पर A और B दोनों प्रतिजन होते हैं",
+    "en": "group O red cells carry both the A and the B antigens"
+   },
+   {
+    "hi": "ऐसे व्यक्ति के सीरम में कोई भी प्रतिरक्षी नहीं होता",
+    "en": "the serum of such a person contains no antibodies at all"
+   },
+   {
+    "hi": "उस सीरम में एंटी-H प्रतिरक्षी होते हैं और O समूह की लाल कोशिकाओं पर H प्रतिजन प्रचुर मात्रा में होता है",
+    "en": "the serum contains anti-H antibodies, and group O red cells carry abundant H antigen"
+   },
+   {
+    "hi": "O समूह की लाल कोशिकाओं पर Rh प्रतिजन सदैव अनुपस्थित होता है",
+    "en": "group O red cells always lack the Rh antigen"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "सामान्य O समूह में H प्रतिजन बिना परिवर्तित हुए बचा रहता है, इसलिए O लाल कोशिकाओं पर किसी भी अन्य समूह की कोशिकाओं से अधिक H प्रतिजन होता है। बॉम्बे फीनोटाइप वाला व्यक्ति H प्रतिजन नहीं बनाता और इसलिए प्रबल एंटी-H प्रतिरक्षी बनाता है, जो O कोशिकाओं के साथ-साथ A, B और AB कोशिकाओं से भी अभिक्रिया करता है। यही अभिक्रिया बॉम्बे फीनोटाइप को वास्तविक O समूह से अलग पहचानती है।",
+   "en": "In ordinary group O the H antigen is left unconverted, so O red cells carry more H antigen than cells of any other group. A person of the Bombay phenotype makes no H antigen and therefore forms a strong anti-H antibody, which reacts with O cells as well as with A, B and AB cells. This reaction is what distinguishes the Bombay phenotype from true group O."
+  }
+ },
+ {
+  "id": "ST-64-038",
+  "q": {
+   "hi": "लसीका के प्रवाह के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. लसीका को लसीका वाहिकाओं में हृदय जैसे एक पृथक पेशीय पंप अंग द्वारा आगे धकेला जाता है।\n2. वक्ष वाहिनी (Thoracic duct) शरीर की सबसे बड़ी लसीका वाहिका है।\n3. वक्ष वाहिनी अपनी लसीका को बाईं ओर गर्दन के आधार पर स्थित शिराओं में डालती है।\n4. लसीका वाहिकाओं में कपाट होते हैं जो लसीका के पश्च प्रवाह को रोकते हैं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about the flow of lymph:\n1. Lymph is driven through the lymphatic vessels by a separate muscular pumping organ similar to the heart.\n2. The thoracic duct is the largest lymphatic vessel of the body.\n3. The thoracic duct empties its lymph into the veins at the base of the neck on the left side.\n4. Lymphatic vessels have valves that prevent the backflow of lymph.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 गलत है: मनुष्य में कोई लसीका हृदय नहीं होता; लसीका आसपास की कंकाल पेशियों के दबाव, श्वसन गतियों और वाहिकाओं की भित्ति के संकुचन से आगे बढ़ती है। कथन 2 सही है: वक्ष वाहिनी शरीर के अधिकांश भाग की लसीका एकत्र करती है। कथन 3 सही है: यह बाईं आंतरिक जुगुलर शिरा और बाईं सबक्लेवियन शिरा के संगम पर खुलती है। कथन 4 सही है: अनेक कपाट प्रवाह को एक ही दिशा में, हृदय की ओर, बनाए रखते हैं।",
+   "en": "Statement 1 is incorrect: humans have no lymph heart; lymph is moved by the squeezing action of surrounding skeletal muscles, breathing movements and contraction of the vessel walls. Statement 2 is correct: the thoracic duct collects lymph from most of the body. Statement 3 is correct: it opens at the junction of the left internal jugular and left subclavian veins. Statement 4 is correct: numerous valves keep the flow in one direction, towards the heart."
+  }
+ },
+ {
+  "id": "ST-64-039",
+  "q": {
+   "hi": "लसीका ग्रंथियों और टॉन्सिलों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. लसीका ग्रंथियाँ लसीका को छानती हैं और उसके साथ आए सूक्ष्मजीवों को रोक लेती हैं।\n2. लसीका ग्रंथियाँ गर्दन, काँख और जाँघ के जोड़ (वंक्षण) जैसे क्षेत्रों में समूहों में पाई जाती हैं।\n3. संक्रमित भाग के पास की सूजी हुई, दुखने वाली लसीका ग्रंथियाँ प्रायः यह दर्शाती हैं कि वहाँ प्रतिरक्षा अनुक्रिया चल रही है।\n4. एडिनॉइड (Adenoids) छोटी आंत की भित्ति में स्थित लसीकाभ ऊतक का पिंड हैं।\n5. टॉन्सिल प्राथमिक लसीकाभ अंग हैं, जिनमें लसीकाणु सर्वप्रथम बनते हैं।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about lymph nodes and tonsils:\n1. Lymph nodes filter lymph and trap the microbes carried in it.\n2. Lymph nodes are clustered in regions such as the neck, the armpits and the groin.\n3. Swollen, tender lymph nodes near an infected part usually indicate that an immune response is in progress there.\n4. The adenoids are a mass of lymphoid tissue located in the wall of the small intestine.\n5. Tonsils are primary lymphoid organs, in which lymphocytes are first produced.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 4",
+    "en": "4 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 5",
+    "en": "1 and 5 only"
+   },
+   {
+    "hi": "केवल 4 और 5",
+    "en": "4 and 5 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1, 2 और 3 सही हैं: लसीका ग्रंथियाँ लसीका वाहिकाओं के मार्ग में स्थित होती हैं, गर्दन, काँख और वंक्षण क्षेत्र में समूहबद्ध रहती हैं, और जब वे जिस क्षेत्र की लसीका ग्रहण करती हैं वहाँ संक्रमण होने पर उनके भीतर लसीकाणु गुणन करते हैं तो वे बड़ी हो जाती हैं। कथन 4 गलत है: एडिनॉइड (ग्रसनी टॉन्सिल) नाक के पीछे गले के ऊपरी भाग में स्थित होते हैं। कथन 5 गलत है: टॉन्सिल द्वितीयक लसीकाभ अंग हैं जहाँ परिपक्व लसीकाणु प्रतिजनों के प्रति अनुक्रिया करते हैं; लसीकाणुओं का निर्माण अस्थि मज्जा में होता है।",
+   "en": "Statements 1, 2 and 3 are correct: lymph nodes lie along the lymphatic vessels, are grouped at the neck, armpits and groin, and enlarge when the lymphocytes inside them multiply in response to an infection in the area they drain. Statement 4 is incorrect: the adenoids (pharyngeal tonsils) lie in the upper part of the throat behind the nose. Statement 5 is incorrect: tonsils are secondary lymphoid organs where mature lymphocytes respond to antigens; lymphocytes are produced in the bone marrow."
+  }
+ },
+ {
+  "id": "ST-64-040",
+  "q": {
+   "hi": "आंत और गले से जुड़े लसीकाभ ऊतक के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. जिह्वा टॉन्सिल (Lingual tonsil) जीभ के आधार पर स्थित लसीकाभ ऊतक का पुंज है।\n2. कृमिरूप परिशेषिका (Appendix) में कोई लसीकाभ ऊतक नहीं होता।\n3. तालु टॉन्सिल (Palatine tonsils) मुख के पिछले भाग में, गले के प्रवेश-द्वार पर, दोनों ओर एक-एक स्थित होते हैं।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about lymphoid tissue associated with the gut and throat:\n1. The lingual tonsil is a mass of lymphoid tissue at the base of the tongue.\n2. The vermiform appendix contains no lymphoid tissue.\n3. The palatine tonsils lie one on each side at the back of the mouth, at the entrance to the throat.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: जिह्वा टॉन्सिल जीभ के पिछले भाग पर स्थित होता है और तालु टॉन्सिलों तथा एडेनॉइड के साथ मिलकर गले के चारों ओर लसीकाभ ऊतक का एक रक्षक घेरा बनाता है। कथन 2 गलत है: परिशेषिका की भित्ति, विशेषकर कम आयु में, लसीकाभ ऊतक से भरपूर होती है। कथन 3 सही है: तालु टॉन्सिल, जिन्हें सामान्यतः 'टॉन्सिल' कहा जाता है, गले के द्वार के दोनों ओर स्थित होते हैं और भोजन तथा वायु मार्ग के प्रवेश की रक्षा करते हैं।",
+   "en": "Statement 1 is correct: the lingual tonsil lies on the back part of the tongue and, with the palatine tonsils and the adenoids, forms a protective ring of lymphoid tissue around the throat. Statement 2 is incorrect: the wall of the appendix is rich in lymphoid tissue, especially in the young. Statement 3 is correct: the palatine tonsils, the ones commonly called 'the tonsils', lie on either side of the opening of the throat and guard the entry of the food and air passages."
+  }
+ },
+ {
+  "id": "ST-64-041",
+  "q": {
+   "hi": "श्वेत रक्त कोशिकाओं के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. बेसोफिल श्वेत रक्त कोशिकाओं में सबसे बड़े भी हैं और संख्या में सबसे अधिक भी।\n2. जीवाणु संक्रमण के स्थल पर सबसे पहले पहुँचने वाली श्वेत रक्त कोशिकाएँ प्रायः न्यूट्रोफिल होती हैं।\n3. मवाद (Pus) मुख्यतः मृत न्यूट्रोफिल से बना होता है, जिनके साथ ऊतकों का मलबा और सूक्ष्मजीव होते हैं।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about white blood cells:\n1. Basophils are both the largest and the most numerous of the white blood cells.\n2. Neutrophils are usually the first white blood cells to arrive at a site of bacterial infection.\n3. Pus consists largely of dead neutrophils together with tissue debris and microbes.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 गलत है: बेसोफिल संख्या में सबसे कम श्वेत कोशिकाएँ हैं, जो प्रायः कुल का 1% से भी कम होती हैं; सबसे बड़ी श्वेत कोशिकाएँ मोनोसाइट हैं। कथन 2 सही है: क्षतिग्रस्त ऊतक से निकले रासायनिक संकेत न्यूट्रोफिल को कुछ ही घंटों में रक्त से बाहर खींच लाते हैं। कथन 3 सही है: सूक्ष्मजीवों का भक्षण करने के बाद न्यूट्रोफिल मर जाते हैं, और उनके अवशेष मृत ऊतक तथा जीवाणुओं के साथ मिलकर मवाद बनाते हैं।",
+   "en": "Statement 1 is incorrect: basophils are the least numerous white cells, usually under 1% of the total; the largest white cells are the monocytes. Statement 2 is correct: neutrophils are drawn out of the blood within hours by chemical signals from the damaged tissue. Statement 3 is correct: neutrophils die after engulfing microbes, and their remains, mixed with dead tissue and bacteria, form pus."
+  }
+ },
+ {
+  "id": "ST-64-042",
+  "q": {
+   "hi": "प्रतिजनों की पहचान के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. द्रुमाकृतिक कोशिकाएँ (Dendritic cells) प्रतिजनों को पकड़कर T-लसीकाणुओं के समक्ष प्रस्तुत करती हैं।\n2. वर्ग I के MHC अणु शरीर की लगभग सभी केंद्रकयुक्त कोशिकाओं पर उपस्थित होते हैं।\n3. मनुष्य में MHC अणुओं को मानव ल्यूकोसाइट प्रतिजन (Human leucocyte antigens – HLA) कहा जाता है।\n4. सहायक T कोशिकाएँ स्वयं प्रतिरक्षी बनाकर स्रावित करती हैं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about the recognition of antigens:\n1. Dendritic cells capture antigens and present them to T-lymphocytes.\n2. Class I MHC molecules are present on almost all nucleated cells of the body.\n3. In humans, the MHC molecules are called human leucocyte antigens (HLA).\n4. Helper T cells themselves produce and secrete antibodies.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: T-कोशिका अनुक्रिया आरंभ करने के लिए द्रुमाकृतिक कोशिकाएँ सबसे प्रभावी प्रतिजन-प्रस्तुतकारी कोशिकाएँ हैं। कथन 2 सही है: केंद्रकयुक्त कोशिकाओं पर वर्ग I के अणु कोशिका के भीतर बने प्रोटीनों के खंड प्रदर्शित करते हैं, जिससे कोशिका-विषी T कोशिकाएँ संक्रमित कोशिकाओं को पहचान लेती हैं। कथन 3 सही है: मनुष्य का MHC ही HLA तंत्र है। कथन 4 गलत है: सहायक T कोशिकाएँ रासायनिक संकेतक (साइटोकाइन) मुक्त करती हैं जो B कोशिकाओं और अन्य कोशिकाओं को उद्दीपित करते हैं; प्रतिरक्षी केवल B कोशिकाओं से बनी प्लाज़्मा कोशिकाएँ स्रावित करती हैं।",
+   "en": "Statement 1 is correct: dendritic cells are the most effective antigen-presenting cells for starting a T-cell response. Statement 2 is correct: class I molecules on nucleated cells display fragments of proteins made inside the cell, allowing cytotoxic T cells to detect infected cells. Statement 3 is correct: the human MHC is the HLA system. Statement 4 is incorrect: helper T cells release chemical signals (cytokines) that stimulate B cells and other cells; antibodies are secreted only by plasma cells formed from B cells."
+  }
+ },
+ {
+  "id": "ST-64-043",
+  "q": {
+   "hi": "प्रतिरक्षियों की संरचना और वर्गों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. प्रतिरक्षियों के पाँच वर्गों में भेद उनमें उपस्थित भारी शृंखला (Heavy chain) के प्रकार के आधार पर किया जाता है।\n2. प्रतिजन Y-आकार के प्रतिरक्षी अणु की दोनों भुजाओं के सिरों पर बँधता है।\n3. IgM रक्त में पंचलक (Pentamer), अर्थात् पाँच इकाइयों के समूह के रूप में परिसंचरण करता है।\n4. ABO तंत्र के प्राकृतिक रूप से पाए जाने वाले एंटी-A और एंटी-B प्रतिरक्षी अधिकांशतः IgM वर्ग के होते हैं।\n5. IgD मुख्यतः B-लसीकाणुओं की सतह पर पाया जाता है, जहाँ यह प्रतिजन के ग्राही का कार्य करता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about the structure and classes of antibodies:\n1. The five classes of antibodies are distinguished by the type of heavy chain they contain.\n2. The antigen is bound at the tips of the two arms of the Y-shaped antibody molecule.\n3. IgM circulates in the blood as a pentamer, that is, a cluster of five units.\n4. The naturally occurring anti-A and anti-B antibodies of the ABO system are mostly of the IgM class.\n5. IgD occurs mainly on the surface of B-lymphocytes, where it serves as a receptor for antigen.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3, 4 और 5",
+    "en": "1, 3, 4 and 5 only"
+   },
+   {
+    "hi": "1, 2, 3, 4 और 5",
+    "en": "1, 2, 3, 4 and 5"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "पाँचों कथन सही हैं। कथन 1: गामा भारी शृंखला IgG को, अल्फा IgA को, म्यू IgM को, एप्सिलॉन IgE को और डेल्टा IgD को परिभाषित करती है। कथन 2: भुजाओं के सिरों के परिवर्ती क्षेत्र प्रतिजन-बंधन स्थल बनाते हैं। कथन 3: पाँच इकाइयों के जुड़ने से IgM सबसे भारी-भरकम प्रतिरक्षी बनता है। कथन 4: एंटी-A और एंटी-B अधिकांशतः IgM होते हैं, जो इतना बड़ा है कि अपरा को पार नहीं कर पाता; इसलिए माँ और भ्रूण के बीच ABO की भिन्नता से गंभीर हानि कम ही होती है। कथन 5: जिन B कोशिकाओं का अभी प्रतिजन से सामना नहीं हुआ है, उनकी झिल्ली पर IgD प्रतिजन ग्राही का कार्य करता है।",
+   "en": "All five statements are correct. Statement 1: a gamma heavy chain defines IgG, alpha defines IgA, mu defines IgM, epsilon defines IgE and delta defines IgD. Statement 2: the variable regions at the tips of the arms form the antigen-binding sites. Statement 3: five units joined together make IgM the bulkiest antibody. Statement 4: because anti-A and anti-B are mostly IgM, which is too large to cross the placenta, ABO differences between mother and foetus seldom cause serious harm. Statement 5: IgD on the membrane of B cells that have not yet met an antigen acts as an antigen receptor."
+  }
+ },
+ {
+  "id": "ST-64-044",
+  "q": {
+   "hi": "जब शरीर का सामना उसी प्रतिजन से दूसरी बार होता है (जैसे बूस्टर खुराक के बाद), तब सबसे अधिक मात्रा में बनने वाला प्रतिरक्षी किस वर्ग का होता है?",
+   "en": "When the body meets the same antigen a second time (as after a booster dose), the antibody produced in the largest amount belongs to which class?"
+  },
+  "o": [
+   {
+    "hi": "IgM",
+    "en": "IgM"
+   },
+   {
+    "hi": "IgD",
+    "en": "IgD"
+   },
+   {
+    "hi": "IgG",
+    "en": "IgG"
+   },
+   {
+    "hi": "IgE",
+    "en": "IgE"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "द्वितीयक प्रतिरक्षा अनुक्रिया में स्मृति B कोशिकाएँ शीघ्र सक्रिय हो जाती हैं और उनमें से अधिकांश पहले ही IgG बनाने की ओर मुड़ चुकी होती हैं। इसलिए इस अनुक्रिया में बड़ी मात्रा में IgG की प्रधानता रहती है, जो प्रतिजन से दृढ़ता से जुड़ता है और रक्त में लंबे समय तक बना रहता है। टीकों की बूस्टर खुराक देने का आधार यही है।",
+   "en": "In a secondary immune response, memory B cells are activated quickly and most of them have already switched to making IgG. The response is therefore dominated by large amounts of IgG, which binds the antigen strongly and persists in the blood for a long time. This is the basis of giving booster doses of vaccines."
+  }
+ },
+ {
+  "id": "ST-64-045",
+  "q": {
+   "hi": "पूरक तंत्र (Complement system) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. यह प्लाज़्मा प्रोटीनों का एक समूह है जो मुख्यतः यकृत द्वारा बनाया जाता है।\n2. यह सहज प्रतिरक्षा का भाग है, यद्यपि प्रतिजन से जुड़े प्रतिरक्षी भी इसे सक्रिय कर सकते हैं।\n3. इसके अंतिम घटक मिलकर झिल्ली आक्रमण संकुल (Membrane attack complex) बनाते हैं, जो लक्ष्य कोशिका की झिल्ली में छिद्र कर देता है।\n4. सूक्ष्मजीवों पर पूरक के खंडों का आवरण चढ़ना, जिससे भक्षक कोशिकाओं के लिए उनका भक्षण सरल हो जाता है, ऑप्सोनीकरण (Opsonisation) कहलाता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about the complement system:\n1. It is a group of plasma proteins made mainly by the liver.\n2. It is a part of innate immunity, though it can also be activated by antibodies bound to antigens.\n3. Its last components assemble into a membrane attack complex that makes pores in the membrane of the target cell.\n4. The coating of microbes with complement fragments, which makes them easier for phagocytes to engulf, is called opsonisation.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "चारों कथन सही हैं। कथन 1: पूरक प्रोटीन निष्क्रिय रूप में परिसंचरण करते हैं और मुख्यतः यकृत में बनते हैं। कथन 2: यह तंत्र सहज रक्षा का भाग है, परंतु इसके सक्रियण का एक मार्ग प्रतिजन–प्रतिरक्षी संकुलों से प्रेरित होता है; इस प्रकार यह प्रतिरक्षियों की क्रिया का 'पूरक' है। कथन 3: अंतिम प्रोटीन लक्ष्य की झिल्ली में धँसकर कोशिका को फाड़ देते हैं। कथन 4: सूक्ष्मजीव पर चिपके पूरक खंडों को भक्षक कोशिकाएँ पहचान लेती हैं और तब उसका भक्षण अधिक आसानी से करती हैं।",
+   "en": "All four statements are correct. Statement 1: complement proteins circulate in an inactive form and are produced chiefly in the liver. Statement 2: the system belongs to innate defence, but one of its activation routes is triggered by antigen–antibody complexes, so it 'complements' the action of antibodies. Statement 3: the final proteins insert into the target membrane and cause the cell to burst. Statement 4: complement fragments stuck on a microbe are recognised by phagocytes, which then engulf it more readily."
+  }
+ },
+ {
+  "id": "ST-64-046",
+  "q": {
+   "hi": "मधुमक्खी के डंक के कुछ ही मिनटों के भीतर एक व्यक्ति के गले में सूजन, साँस लेने में कठिनाई और रक्तचाप में अचानक गिरावट हो जाती है। इस दशा के लिए प्राथमिक आपातकालीन औषधि है:",
+   "en": "A person develops swelling of the throat, difficulty in breathing and a sudden fall in blood pressure within minutes of a bee sting. The first-line emergency drug for this condition is:"
+  },
+  "o": [
+   {
+    "hi": "प्रतिजैविक (Antibiotic) का इंजेक्शन",
+    "en": "an antibiotic injection"
+   },
+   {
+    "hi": "प्रति-हिस्टामीन (Antihistamine) की गोली",
+    "en": "an antihistamine tablet"
+   },
+   {
+    "hi": "एस्पिरिन",
+    "en": "aspirin"
+   },
+   {
+    "hi": "पेशी में दिया गया एड्रिनलीन (एपिनेफ्रीन) का इंजेक्शन",
+    "en": "adrenaline (epinephrine) injected into a muscle"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "वर्णित दशा तीव्रग्राहिता (Anaphylaxis) है, जो अचानक होने वाली और जीवन के लिए घातक एलर्जी अभिक्रिया है। तुरंत पेशी में दिया गया एड्रिनलीन इसका प्राथमिक उपचार है, क्योंकि यह फैली हुई रक्त वाहिकाओं को संकुचित करता है, रक्तचाप बढ़ाता है, सिकुड़े हुए श्वसन मार्गों को खोलता है और सूजन घटाता है। प्रति-हिस्टामीन औषधियाँ इतनी धीमी और दुर्बल होती हैं कि केवल उन पर निर्भर नहीं रहा जा सकता।",
+   "en": "The picture described is anaphylaxis, a sudden and life-threatening allergic reaction. Adrenaline given promptly into a muscle is the first-line treatment because it tightens the dilated blood vessels, raises the blood pressure, opens the narrowed airways and reduces swelling. Antihistamines act too slowly and too weakly to be relied upon alone."
+  }
+ },
+ {
+  "id": "ST-64-047",
+  "q": {
+   "hi": "प्रतिरक्षा-न्यूनता (Immunodeficiency) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. प्राथमिक प्रतिरक्षा-न्यूनताएँ जन्मजात आनुवंशिक दोषों से होती हैं, जबकि द्वितीयक प्रतिरक्षा-न्यूनताएँ जीवन में बाद में अर्जित होती हैं।\n2. गंभीर प्रतिरक्षा-न्यूनता वाले व्यक्तियों के लिए जीवित क्षीणीकृत (Live attenuated) टीके सबसे सुरक्षित प्रकार के टीके हैं।\n3. गंभीर संयुक्त प्रतिरक्षा-न्यूनता (SCID) वह विकार है जिसमें केवल लाल रक्त कोशिकाएँ दोषपूर्ण होती हैं।\n4. गंभीर कुपोषण और कॉर्टिकोस्टेरॉइड औषधियों का लंबे समय तक सेवन द्वितीयक प्रतिरक्षा-न्यूनता उत्पन्न कर सकते हैं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about immunodeficiency:\n1. Primary immunodeficiencies arise from inborn genetic defects, whereas secondary immunodeficiencies are acquired later in life.\n2. Live attenuated vaccines are the safest type of vaccine for persons with severe immunodeficiency.\n3. Severe combined immunodeficiency (SCID) is a disorder in which only the red blood cells are defective.\n4. Severe malnutrition and prolonged use of corticosteroid drugs can cause secondary immunodeficiency.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: प्राथमिक रूप जन्म से उपस्थित आनुवंशिक दोषों से होते हैं, जबकि द्वितीयक रूप संक्रमणों, औषधियों, कुपोषण या अन्य रोगों के बाद होते हैं। कथन 2 गलत है: गंभीर प्रतिरक्षा-न्यूनता वाले व्यक्तियों को जीवित टीके सामान्यतः नहीं दिए जाते, क्योंकि दुर्बल किया गया जीव भी अनियंत्रित रूप से गुणन करके रोग उत्पन्न कर सकता है। कथन 3 गलत है: SCID में T- और B-लसीकाणु दोनों का कार्य विफल हो जाता है, जिससे शिशु बार-बार गंभीर संक्रमणों का शिकार होता है। कथन 4 सही है: दोनों ही दशाएँ प्रतिरक्षा अनुक्रिया को दबा देती हैं।",
+   "en": "Statement 1 is correct: primary forms result from genetic defects present from birth, while secondary forms follow infections, drugs, malnutrition or other diseases. Statement 2 is incorrect: live vaccines are generally avoided in severely immunodeficient persons, because even the weakened organism may multiply unchecked and cause disease. Statement 3 is incorrect: in SCID the functions of both T- and B-lymphocytes fail, leaving the infant open to repeated severe infections. Statement 4 is correct: both conditions depress the immune response."
+  }
+ },
+ {
+  "id": "ST-64-048",
+  "q": {
+   "hi": "स्वप्रतिरक्षा (Autoimmunity) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. समग्र रूप से देखें तो स्वप्रतिरक्षी रोग पुरुषों की अपेक्षा स्त्रियों में अधिक पाए जाते हैं।\n2. आमवाती ज्वर (Rheumatic fever) में हृदय को क्षति उसमें जीवाणुओं के पनपने से नहीं, बल्कि स्ट्रेप्टोकोकस के विरुद्ध हुई उस प्रतिरक्षा अनुक्रिया से होती है जो हृदय के ऊतक से भी अभिक्रिया कर लेती है।\n3. गाउट (Gout) एक स्वप्रतिरक्षी रोग है जो संधियों की उपास्थि के विरुद्ध बने प्रतिरक्षियों के कारण होता है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about autoimmunity:\n1. Taken as a group, autoimmune diseases are more common in women than in men.\n2. In rheumatic fever the heart is damaged not by bacteria growing in it, but by an immune response against streptococci that also reacts with heart tissue.\n3. Gout is an autoimmune disease caused by antibodies formed against the cartilage of the joints.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 सही है: समग्र रूप से स्वप्रतिरक्षी रोगों से ग्रस्त लगभग हर चार व्यक्तियों में से तीन स्त्रियाँ होती हैं। कथन 2 सही है: आमवाती ज्वर में स्ट्रेप्टोकोकस के प्रोटीनों के विरुद्ध बने प्रतिरक्षी और प्रतिरक्षा कोशिकाएँ हृदय के मिलते-जुलते प्रोटीनों से भी अभिक्रिया कर लेती हैं (आण्विक अनुकरण – Molecular mimicry), और बार-बार के आक्रमण से हृदय के कपाटों पर क्षतचिह्न पड़ जाते हैं। कथन 3 गलत है: गाउट एक उपापचयी विकार है जिसमें यूरिक अम्ल के लवणों के क्रिस्टल संधियों में जमा होकर पीड़ादायक शोथ उत्पन्न करते हैं; यह स्वप्रतिरक्षी रोग नहीं है।",
+   "en": "Statement 1 is correct: taken together, roughly three out of four people with autoimmune diseases are women. Statement 2 is correct: in rheumatic fever, antibodies and immune cells raised against streptococcal proteins cross-react with similar-looking proteins of the heart (molecular mimicry), and repeated attacks scar the heart valves. Statement 3 is incorrect: gout is a metabolic disorder in which crystals of uric acid salts are deposited in the joints and cause painful inflammation; it is not an autoimmune disease."
+  }
+ },
+ {
+  "id": "ST-64-049",
+  "q": {
+   "hi": "अंग एवं ऊतक प्रत्यारोपण के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. अति-तीव्र अस्वीकृति (Hyperacute rejection) कुछ मिनटों से कुछ घंटों के भीतर होती है और प्राप्तकर्ता में पहले से उपस्थित प्रतिरक्षियों के कारण होती है।\n2. तीव्र अस्वीकृति (Acute rejection), जो सामान्यतः पहले कुछ सप्ताहों से महीनों में प्रकट होती है, मुख्यतः T-लसीकाणुओं द्वारा होती है।\n3. कॉर्निया के निरोप अन्य निरोपों की तुलना में अधिक बार अस्वीकृत होते हैं, क्योंकि कॉर्निया में रक्त वाहिकाएँ प्रचुर मात्रा में होती हैं।\n4. दाता और प्राप्तकर्ता के HLA प्रकारों का मिलान अस्वीकृति के जोखिम को कम करता है।\n5. निरोप-बनाम-पोषी रोग (Graft-versus-host disease) में, जो प्रायः अस्थि मज्जा प्रत्यारोपण के बाद देखा जाता है, निरोप की प्रतिरक्षा कोशिकाएँ प्राप्तकर्ता के ऊतकों पर आक्रमण करती हैं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about organ and tissue transplantation:\n1. Hyperacute rejection occurs within minutes to hours and is caused by antibodies already present in the recipient.\n2. Acute rejection, which typically appears in the first weeks to months, is brought about mainly by T-lymphocytes.\n3. Corneal grafts are rejected more often than other grafts because the cornea is richly supplied with blood vessels.\n4. Matching the HLA types of donor and recipient lowers the risk of rejection.\n5. In graft-versus-host disease, seen typically after bone marrow transplantation, immune cells of the graft attack the tissues of the recipient.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 3 और 5",
+    "en": "2, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 3, 4 और 5",
+    "en": "1, 3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2, 4 और 5",
+    "en": "1, 2, 4 and 5 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: पहले से बने प्रतिरक्षी, उदाहरणार्थ बेमेल रक्त समूह के विरुद्ध, निरोप की वाहिकाओं पर लगभग तुरंत आक्रमण करते हैं। कथन 2 सही है: तीव्र अस्वीकृति मुख्यतः प्राप्तकर्ता की T कोशिकाओं द्वारा बाह्य HLA अणुओं की पहचान से संचालित होती है। कथन 3 गलत है: सामान्य कॉर्निया में रक्त वाहिकाएँ नहीं होतीं और यह प्रतिरक्षा की दृष्टि से विशेषाधिकार-प्राप्त ऊतक है; इसलिए कॉर्निया के निरोप सबसे सफल निरोपों में गिने जाते हैं और प्रायः ऊतक मिलान की आवश्यकता नहीं होती। कथन 4 सही है: HLA का जितना निकट मिलान होगा, बाह्य प्रतिजन उतने ही कम होंगे। कथन 5 सही है: मज्जा निरोप के साथ आई दाता की T कोशिकाएँ प्राप्तकर्ता की त्वचा, आंत और यकृत पर आक्रमण करती हैं।",
+   "en": "Statement 1 is correct: pre-formed antibodies, for example against a mismatched blood group, attack the graft vessels almost at once. Statement 2 is correct: acute rejection is driven chiefly by the recipient's T cells recognising foreign HLA molecules. Statement 3 is incorrect: the normal cornea has no blood vessels and is an immunologically privileged tissue, so corneal grafts are among the most successful and usually need no tissue matching. Statement 4 is correct: closer HLA matching means fewer foreign antigens. Statement 5 is correct: donor T cells carried in the marrow graft attack the recipient's skin, gut and liver."
+  }
+ },
+ {
+  "id": "ST-64-050",
+  "q": {
+   "hi": "साइक्लोस्पोरिन (Cyclosporine), जिसने अंग प्रत्यारोपण की सफलता को बहुत बढ़ा दिया, मुख्यतः किस प्रकार कार्य करती है?",
+   "en": "Cyclosporine, a drug that greatly improved the success of organ transplantation, acts mainly by:"
+  },
+  "o": [
+   {
+    "hi": "T-लसीकाणुओं के सक्रियण को दबाकर",
+    "en": "suppressing the activation of T-lymphocytes"
+   },
+   {
+    "hi": "निरोप की वाहिकाओं में बने रक्त के थक्कों को घोलकर",
+    "en": "dissolving blood clots formed in the vessels of the graft"
+   },
+   {
+    "hi": "निरोपित अंग के साथ शरीर में आए जीवाणुओं को मारकर",
+    "en": "killing bacteria that enter the body with the grafted organ"
+   },
+   {
+    "hi": "अस्थि मज्जा में लाल रक्त कोशिकाओं का उत्पादन बढ़ाकर",
+    "en": "increasing the production of red blood cells in the bone marrow"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "साइक्लोस्पोरिन मृदा के एक कवक से प्राप्त पदार्थ है, जो उस संकेतन चरण को अवरुद्ध कर देता है जिसकी T-लसीकाणुओं को सक्रिय होने और गुणन करने के लिए आवश्यकता होती है। चूँकि निरोप की अस्वीकृति के मुख्य कारक T कोशिकाएँ ही हैं, उन्हें शांत कर देने से प्रत्यारोपित अंग जीवित बना रहता है। इसकी कीमत दुर्बल हुई रक्षा-क्षमता है, इसलिए ऐसी औषधियाँ लेने वाले रोगी संक्रमणों के प्रति अधिक संवेदनशील होते हैं।",
+   "en": "Cyclosporine, a substance obtained from a soil fungus, blocks a signalling step that T-lymphocytes need in order to become activated and multiply. Since T cells are the main agents of graft rejection, damping them down allows the transplanted organ to survive. The price is a weakened defence, so patients on such drugs are more prone to infections."
+  }
+ }
+]

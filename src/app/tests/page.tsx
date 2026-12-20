@@ -514,6 +514,14 @@ function SubjectList() {
         })}
       </div>
 
+      <Link href="/practice/human-body" className="mt-6 flex items-center gap-4 p-5 bg-white rounded-xl border-2 border-brand-200 hover:border-brand-400 hover:shadow-lg transition-all">
+        <div className="flex-1 min-w-0">
+          <h2 className="font-bold text-gray-900 text-lg">{t('मानव शरीर: प्रश्न बैंक', 'Human Body: Question Bank')}</h2>
+          <p className="text-sm text-gray-600 mt-1">{t('टॉपिक के अनुसार अभ्यास, हर उत्तर की व्याख्या के साथ', 'Topic-wise practice with an explanation for every answer')}</p>
+        </div>
+        <span className="text-brand-500 font-semibold text-sm flex items-center gap-1 shrink-0">{t('शुरू करें', 'Start')} <ArrowRight size={16} /></span>
+      </Link>
+
       <div className="mt-8 flex flex-wrap gap-3">
         {hasJsonQuestions && (
           <Link href={`/tests/${selectedDate}`} className="px-5 py-3 bg-white border border-gray-200 rounded-xl font-semibold text-brand-600 hover:border-brand-300">

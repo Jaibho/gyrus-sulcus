@@ -1,0 +1,1502 @@
+[
+ {
+  "id": "ST-13-001",
+  "q": {
+   "hi": "तंत्रिका कोशिका (Neuron) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. तंत्रिका कोशिका के कोशिका काय (Cyton) में केंद्रक स्थित होता है।\n2. तंत्रिका (Nerve) अनेक तंत्रिका तंतुओं (तंत्रिकाक्षों) का बंडल होती है, जो संयोजी ऊतक से बँधे रहते हैं।\n3. एक प्रारूपी तंत्रिका कोशिका में कई तंत्रिकाक्ष होते हैं, परंतु द्रुमिका केवल एक होती है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about a neuron:\n1. The cell body (cyton) of a neuron contains the nucleus.\n2. A nerve is a bundle of many nerve fibres (axons) bound together by connective tissue.\n3. A typical neuron has several axons but only one dendrite.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: कोशिका काय में केंद्रक और अधिकांश कोशिकाद्रव्य होता है, तथा द्रुमिकाएँ और तंत्रिकाक्ष इसी से निकलते हैं। कथन 2 सही है: कोई तंत्रिका, जैसे साइटिक तंत्रिका, बड़ी संख्या में तंत्रिका तंतुओं से बनी होती है जो संयोजी ऊतक के आवरणों में एक साथ लिपटे रहते हैं, ठीक वैसे ही जैसे किसी केबल में तार। कथन 3 गलत है: स्थिति इसके विपरीत है — एक प्रारूपी तंत्रिका कोशिका में केवल एक तंत्रिकाक्ष और अनेक छोटी, शाखित द्रुमिकाएँ होती हैं।",
+   "en": "Statement 1 is correct: the cell body holds the nucleus and most of the cytoplasm, and the dendrites and the axon arise from it. Statement 2 is correct: a nerve, such as the sciatic nerve, is made up of a large number of nerve fibres wrapped together in sheaths of connective tissue, much like the wires in a cable. Statement 3 is incorrect: it is the other way round — a typical neuron has a single axon and many short, branched dendrites."
+  }
+ },
+ {
+  "id": "ST-13-002",
+  "q": {
+   "hi": "अंतर्ग्रथन (Synapse) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. रासायनिक अंतर्ग्रथन पर दोनों तंत्रिका कोशिकाएँ वास्तव में एक-दूसरे को स्पर्श नहीं करतीं; उनके बीच एक अति सूक्ष्म रिक्त स्थान होता है, जिसे अंतर्ग्रथनी दरार (Synaptic cleft) कहते हैं।\n2. रासायनिक अंतर्ग्रथन पर आवेग का संचरण तंत्रिका-संचारी (Neurotransmitter) नामक रसायनों द्वारा होता है।\n3. एसिटिलकोलीन एक तंत्रिका-संचारी का उदाहरण है।\n4. रासायनिक अंतर्ग्रथन पर आवेग दोनों दिशाओं में चल सकता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about a synapse:\n1. At a chemical synapse, the two neurons do not actually touch; they are separated by a tiny gap called the synaptic cleft.\n2. At a chemical synapse, the impulse is transmitted by chemicals called neurotransmitters.\n3. Acetylcholine is an example of a neurotransmitter.\n4. At a chemical synapse, the impulse can travel in both directions.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1, 2 और 3 सही हैं: रासायनिक अंतर्ग्रथन पर दोनों तंत्रिका कोशिकाओं के बीच अंतर्ग्रथनी दरार नामक अति सूक्ष्म रिक्त स्थान होता है, और एसिटिलकोलीन जैसे तंत्रिका-संचारी संकेत को इसके पार ले जाते हैं। कथन 4 गलत है: रासायनिक अंतर्ग्रथन पर संचरण केवल एक दिशा में होता है, अर्थात एक तंत्रिका कोशिका के तंत्रिकाक्ष के सिरे से अगली तंत्रिका कोशिका की ओर, क्योंकि तंत्रिका-संचारी केवल तंत्रिकाक्ष के सिरे से ही मुक्त होता है।",
+   "en": "Statements 1, 2 and 3 are correct: at a chemical synapse the two neurons are separated by a minute gap, the synaptic cleft, and neurotransmitters such as acetylcholine carry the signal across it. Statement 4 is incorrect: transmission at a chemical synapse is one-way only, from the axon terminal of one neuron to the next neuron, because the neurotransmitter is released only from the axon terminal."
+  }
+ },
+ {
+  "id": "ST-13-003",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. प्रतिवर्ती क्रियाएँ (Reflex actions) किसी उद्दीपन के प्रति तीव्र और अनैच्छिक अनुक्रियाएँ हैं।\n2. गर्म वस्तु छूने पर हाथ का तुरंत हट जाना मेरुरज्जु द्वारा नियंत्रित प्रतिवर्ती क्रिया है।\n3. प्रतिवर्ती चाप (Reflex arc) में प्रेरक तंत्रिका कोशिका (Motor neuron) आवेग को ग्राही से मेरुरज्जु तक ले जाती है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements:\n1. Reflex actions are rapid, involuntary responses to a stimulus.\n2. Withdrawing the hand on touching a hot object is a reflex controlled by the spinal cord.\n3. In a reflex arc, the motor neuron carries the impulse from the receptor to the spinal cord.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: प्रतिवर्ती क्रियाएँ तीव्र और स्वतः होने वाली अनुक्रियाएँ हैं जिनमें सोच-विचार की आवश्यकता नहीं होती। कथन 2 सही है: हाथ का हट जाना मेरुरज्जु द्वारा नियंत्रित प्रतिवर्ती क्रिया है। कथन 3 गलत है: ग्राही से मेरुरज्जु तक आवेग संवेदी तंत्रिका कोशिका (Sensory neuron) ले जाती है, जबकि प्रेरक तंत्रिका कोशिका उसे मेरुरज्जु से कार्यकर पेशी तक ले जाती है।",
+   "en": "Statement 1 is correct: reflexes are quick, automatic responses that do not need conscious thought. Statement 2 is correct: the hand-withdrawal reflex is a spinal reflex. Statement 3 is incorrect: the sensory neuron carries the impulse from the receptor to the spinal cord, while the motor neuron carries it from the spinal cord to the effector muscle."
+  }
+ },
+ {
+  "id": "ST-13-004",
+  "q": {
+   "hi": "सिर की चोट के बाद एक व्यक्ति सीधी रेखा में नहीं चल पाता और शरीर की संस्थिति तथा संतुलन नहीं बनाए रख पाता। मस्तिष्क का कौन-सा भाग सबसे अधिक संभावित रूप से प्रभावित हुआ है?",
+   "en": "A person is unable to walk in a straight line and cannot maintain body posture and balance after a head injury. Which part of the brain is most likely to be affected?"
+  },
+  "o": [
+   {
+    "hi": "मेडुला ऑब्लांगेटा",
+    "en": "Medulla oblongata"
+   },
+   {
+    "hi": "पीयूष ग्रंथि",
+    "en": "Pituitary gland"
+   },
+   {
+    "hi": "हाइपोथैलेमस",
+    "en": "Hypothalamus"
+   },
+   {
+    "hi": "अनुमस्तिष्क (Cerebellum)",
+    "en": "Cerebellum"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "अनुमस्तिष्क पश्चमस्तिष्क का भाग है जो ऐच्छिक गतियों का समन्वय करता है तथा शरीर की संस्थिति और संतुलन बनाए रखता है। इसके क्षतिग्रस्त होने पर चाल लड़खड़ाती है और संतुलन बिगड़ जाता है। मेडुला श्वसन जैसी अनैच्छिक क्रियाओं का नियंत्रण करता है और हाइपोथैलेमस ताप, भूख तथा प्यास का नियमन करता है।",
+   "en": "The cerebellum, a part of the hindbrain, coordinates voluntary movements and maintains the posture and balance of the body. Damage to it produces an unsteady gait and loss of balance. The medulla controls involuntary actions such as breathing, and the hypothalamus regulates temperature, hunger and thirst."
+  }
+ },
+ {
+  "id": "ST-13-005",
+  "q": {
+   "hi": "मानव मस्तिष्क के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. प्रमस्तिष्क (Cerebrum) मस्तिष्क का सबसे बड़ा भाग है।\n2. अनुमस्तिष्क (Cerebellum) बुद्धि, स्मृति और तर्क का केंद्र है।\n3. यद्यपि मस्तिष्क शरीर भार का केवल लगभग 2% होता है, फिर भी वह विश्राम अवस्था में शरीर द्वारा उपभोग की गई ऑक्सीजन का लगभग 20% उपयोग करता है।\n4. हाइपोथैलेमस शरीर के ताप, भूख और प्यास का नियमन करता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about the human brain:\n1. The cerebrum is the largest part of the brain.\n2. The cerebellum is the seat of intelligence, memory and reasoning.\n3. Although the brain forms only about 2% of the body weight, it uses about 20% of the oxygen consumed by the body at rest.\n4. The hypothalamus regulates body temperature, hunger and thirst.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: प्रमस्तिष्क मानव मस्तिष्क का प्रमुख और सबसे बड़ा भाग है। कथन 2 गलत है: बुद्धि, स्मृति और तर्क प्रमस्तिष्क के कार्य हैं, जबकि अनुमस्तिष्क गति और संतुलन का समन्वय करता है। कथन 3 सही है: तंत्रिका कोशिकाएँ अत्यंत सक्रिय होती हैं और ऑक्सीजन तथा ग्लूकोज़ की निरंतर आपूर्ति पर निर्भर रहती हैं, इसीलिए रक्त की आपूर्ति रुकने पर मस्तिष्क कुछ ही मिनटों में क्षतिग्रस्त हो जाता है। कथन 4 सही है: हाइपोथैलेमस शरीर के ताप तथा खाने-पीने की इच्छा का नियंत्रण करता है।",
+   "en": "Statement 1 is correct: the cerebrum forms the major part of the human brain. Statement 2 is incorrect: intelligence, memory and reasoning are functions of the cerebrum, whereas the cerebellum coordinates movement and balance. Statement 3 is correct: nerve cells are very active and depend on a continuous supply of oxygen and glucose, which is why the brain is damaged within minutes if its blood supply stops. Statement 4 is correct: the hypothalamus controls body temperature and the urge to eat and drink."
+  }
+ },
+ {
+  "id": "ST-13-006",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. केंद्रीय तंत्रिका तंत्र मस्तिष्क और मेरुरज्जु से मिलकर बना होता है।\n2. मनुष्य में 12 जोड़ी कपाल तंत्रिकाएँ और 31 जोड़ी मेरु तंत्रिकाएँ होती हैं।\n3. स्वायत्त तंत्रिका तंत्र (Autonomic nervous system) आंतरिक अंगों की अनैच्छिक क्रियाओं का नियंत्रण करता है।\n4. अनुकंपी तंत्रिका तंत्र (Sympathetic) हृदय-स्पंदन को धीमा करता है, जबकि परानुकंपी तंत्र (Parasympathetic) उसे तेज़ करता है।\n5. मस्तिष्क और मेरुरज्जु तीन रक्षात्मक झिल्लियों से ढके रहते हैं जिन्हें मस्तिष्कावरण (Meninges) कहते हैं।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The central nervous system consists of the brain and the spinal cord.\n2. Humans have 12 pairs of cranial nerves and 31 pairs of spinal nerves.\n3. The autonomic nervous system controls the involuntary activities of internal organs.\n4. The sympathetic nervous system slows down the heartbeat, whereas the parasympathetic system speeds it up.\n5. The brain and spinal cord are covered by three protective membranes called meninges.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "केवल चार",
+    "en": "Only four"
+   },
+   {
+    "hi": "सभी पाँच",
+    "en": "All five"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1, 2, 3 और 5 सही हैं: मस्तिष्क और मेरुरज्जु केंद्रीय तंत्रिका तंत्र बनाते हैं, 12 जोड़ी कपाल और 31 जोड़ी मेरु तंत्रिकाएँ होती हैं, स्वायत्त तंत्र आंतरिक अंगों की अनैच्छिक क्रियाओं को नियंत्रित करता है और तीन मस्तिष्कावरण मस्तिष्क तथा मेरुरज्जु को ढकते हैं। कथन 4 गलत है क्योंकि भूमिकाएँ उलट दी गई हैं: अनुकंपी तंत्र हृदय-गति बढ़ाता है, जबकि परानुकंपी तंत्र उसे धीमा करता है। अतः चार कथन सही हैं।",
+   "en": "Statements 1, 2, 3 and 5 are correct: the brain and spinal cord form the central nervous system, there are 12 pairs of cranial and 31 pairs of spinal nerves, the autonomic system governs involuntary visceral activity, and three meninges cover the brain and spinal cord. Statement 4 is incorrect because the roles are swapped: the sympathetic system increases the heart rate, while the parasympathetic system slows it down. So four statements are correct."
+  }
+ },
+ {
+  "id": "ST-13-007",
+  "q": {
+   "hi": "कौन-सा द्रव मस्तिष्क और मेरुरज्जु को घेरे रहता है तथा उन्हें यांत्रिक आघातों से बचाता है?",
+   "en": "Which fluid surrounds the brain and spinal cord and protects them from mechanical shocks?"
+  },
+  "o": [
+   {
+    "hi": "प्रमस्तिष्क-मेरु द्रव (Cerebrospinal fluid)",
+    "en": "Cerebrospinal fluid"
+   },
+   {
+    "hi": "लसीका",
+    "en": "Lymph"
+   },
+   {
+    "hi": "नेत्रोद (Aqueous humour)",
+    "en": "Aqueous humour"
+   },
+   {
+    "hi": "साइनोवियल द्रव",
+    "en": "Synovial fluid"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "प्रमस्तिष्क-मेरु द्रव मस्तिष्कावरणों के बीच के स्थान तथा मस्तिष्क की गुहाओं में भरा रहता है और गद्दी की तरह आघातों को सोख लेता है। साइनोवियल द्रव चल संधियों को चिकना रखता है, नेत्रोद आँख के अग्र कक्ष में पाया जाता है और लसीका वह ऊतक द्रव है जो लसीका वाहिनियों में बहता है।",
+   "en": "Cerebrospinal fluid fills the space between the meninges and the cavities of the brain, acting as a cushion that absorbs shocks. Synovial fluid lubricates movable joints, aqueous humour is found in the front chamber of the eye, and lymph is the tissue fluid carried in lymph vessels."
+  }
+ },
+ {
+  "id": "ST-13-008",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. कॉर्पस कैलोसम दोनों प्रमस्तिष्क गोलार्धों को आपस में जोड़ता है।\n2. मेरुरज्जु अनुमस्तिष्क (Cerebellum) के विस्तार के रूप में आरंभ होती है।\n3. बायाँ प्रमस्तिष्क गोलार्ध शरीर के दाएँ भाग की पेशियों का नियंत्रण करता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The corpus callosum connects the two cerebral hemispheres.\n2. The spinal cord begins as a continuation of the cerebellum.\n3. The left cerebral hemisphere controls the muscles of the right side of the body.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: कॉर्पस कैलोसम तंत्रिका तंतुओं की वह पट्टी है जो बाएँ और दाएँ प्रमस्तिष्क गोलार्धों को जोड़ती है। कथन 2 गलत है: मेरुरज्जु मेडुला ऑब्लांगेटा का विस्तार है, अनुमस्तिष्क का नहीं। कथन 3 सही है: तंत्रिका पथ एक-दूसरे को पार करते हैं, इसलिए प्रत्येक गोलार्ध शरीर के विपरीत भाग का नियंत्रण करता है।",
+   "en": "Statement 1 is correct: the corpus callosum is the band of nerve fibres joining the left and right cerebral hemispheres. Statement 2 is incorrect: the spinal cord is a continuation of the medulla oblongata, not of the cerebellum. Statement 3 is correct: because the nerve tracts cross over, each hemisphere controls the opposite side of the body."
+  }
+ },
+ {
+  "id": "ST-13-009",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. अंतःस्रावी ग्रंथियाँ (Endocrine glands) नलिकाविहीन होती हैं और अपना स्राव सीधे रक्त में छोड़ती हैं।\n2. लार ग्रंथियाँ और स्वेद ग्रंथियाँ बहिःस्रावी ग्रंथियाँ (Exocrine glands) हैं।\n3. यकृत जब पित्त को पित्त वाहिनी द्वारा आँत में पहुँचाता है, तब वह बहिःस्रावी ग्रंथि के रूप में कार्य करता है।\n4. हार्मोन की आवश्यकता बड़ी मात्रा में होती है और वे शरीर के लिए ऊर्जा के स्रोत का कार्य करते हैं।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements:\n1. Endocrine glands are ductless and release their secretions directly into the blood.\n2. Salivary glands and sweat glands are exocrine glands.\n3. The liver acts as an exocrine gland when it pours bile into the intestine through the bile duct.\n4. Hormones are needed in large quantities and serve as a source of energy for the body.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   },
+   {
+    "hi": "केवल 4",
+    "en": "4 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 सही है: अंतःस्रावी ग्रंथियों में नलिका नहीं होती और वे हार्मोन सीधे रक्त में छोड़ती हैं। कथन 2 सही है: लार और स्वेद ग्रंथियाँ अपना स्राव नलिकाओं द्वारा बाहर निकालती हैं। कथन 3 सही है: पित्त यकृत से वाहिनी द्वारा बाहर निकलता है, और जो ग्रंथि अपना स्राव नलिका (वाहिनी) द्वारा बाहर भेजती है वह बहिःस्रावी कहलाती है। कथन 4 गलत है: हार्मोन बहुत सूक्ष्म मात्रा में रासायनिक संदेशवाहक के रूप में कार्य करते हैं और ऊर्जा के स्रोत नहीं हैं।",
+   "en": "Statement 1 is correct: endocrine glands have no ducts and pour hormones into the blood. Statement 2 is correct: salivary and sweat glands release their secretions through ducts. Statement 3 is correct: bile leaves the liver through a duct, and a gland that sends out its secretion through a duct is exocrine. Statement 4 is incorrect: hormones act in very small quantities as chemical messengers and are not a source of energy."
+  }
+ },
+ {
+  "id": "ST-13-010",
+  "q": {
+   "hi": "पीयूष ग्रंथि (Pituitary gland) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. यह मस्तिष्क के आधार पर स्थित होती है और हाइपोथैलेमस से जुड़ी रहती है।\n2. यह वृद्धि हार्मोन (Growth hormone) स्रावित करती है।\n3. बाल्यावस्था में वृद्धि हार्मोन के अल्प-स्राव से महाकायता (Gigantism) होती है।\n4. वयस्कों में वृद्धि हार्मोन के अति-स्राव से एक्रोमेगैली (Acromegaly) होती है।\n5. इसे मास्टर ग्रंथि कहा जाता है क्योंकि यह कई अन्य अंतःस्रावी ग्रंथियों का नियंत्रण करती है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about the pituitary gland:\n1. It lies at the base of the brain and is attached to the hypothalamus.\n2. It secretes growth hormone.\n3. Under-secretion of growth hormone in childhood causes gigantism.\n4. Over-secretion of growth hormone in adults causes acromegaly.\n5. It is called the master gland because it controls several other endocrine glands.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3, 4 और 5",
+    "en": "1, 3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 5",
+    "en": "2, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 2, 4 और 5",
+    "en": "1, 2, 4 and 5 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1, 2, 4 और 5 सही हैं: पीयूष ग्रंथि मस्तिष्क के आधार पर हाइपोथैलेमस के नीचे स्थित होती है, वृद्धि हार्मोन स्रावित करती है, वयस्कों में इसकी अधिकता से एक्रोमेगैली होती है और यह अवटु, अधिवृक्क प्रांतस्था तथा जनद जैसी ग्रंथियों का नियमन करती है। कथन 3 गलत है: बाल्यावस्था में वृद्धि हार्मोन के अल्प-स्राव से बौनापन (Dwarfism) होता है; महाकायता बाल्यावस्था में इसके अति-स्राव से होती है।",
+   "en": "Statements 1, 2, 4 and 5 are correct: the pituitary sits at the base of the brain below the hypothalamus, secretes growth hormone, its excess in adults produces acromegaly, and it regulates glands such as the thyroid, adrenal cortex and gonads. Statement 3 is incorrect: under-secretion of growth hormone in childhood causes dwarfism; gigantism results from its over-secretion in childhood."
+  }
+ },
+ {
+  "id": "ST-13-011",
+  "q": {
+   "hi": "साधारण घेंघा (Goitre), जिसमें अवटु ग्रंथि बढ़ जाती है और गर्दन फूली हुई दिखती है, आहार में किस तत्व की कमी से होता है?",
+   "en": "Simple goitre, in which the thyroid gland becomes enlarged and the neck appears swollen, is caused by a dietary deficiency of which element?"
+  },
+  "o": [
+   {
+    "hi": "लौह",
+    "en": "Iron"
+   },
+   {
+    "hi": "सोडियम",
+    "en": "Sodium"
+   },
+   {
+    "hi": "आयोडीन",
+    "en": "Iodine"
+   },
+   {
+    "hi": "कैल्सियम",
+    "en": "Calcium"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "अवटु ग्रंथि के हार्मोन थायरॉक्सिन के संश्लेषण के लिए आयोडीन आवश्यक है। आहार में आयोडीन की कमी होने पर अवटु ग्रंथि पर्याप्त हार्मोन बनाने के प्रयास में बढ़ जाती है, जिससे साधारण घेंघा हो जाता है। इसी कारण आयोडीन युक्त नमक के उपयोग की सलाह दी जाती है।",
+   "en": "Iodine is essential for the synthesis of the thyroid hormone thyroxine. When iodine is lacking in the diet, the thyroid gland enlarges in an attempt to produce enough hormone, giving rise to simple goitre. This is why the use of iodised salt is recommended."
+  }
+ },
+ {
+  "id": "ST-13-012",
+  "q": {
+   "hi": "अवटु ग्रंथि (Thyroid gland) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. यह गर्दन में श्वासनली के सामने स्थित होती है।\n2. इसका हार्मोन थायरॉक्सिन शरीर की आधारी उपापचयी दर का नियमन करता है।\n3. बाल्यावस्था में अवटु हार्मोन की कमी से क्रेटिनिज़्म (Cretinism) होता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about the thyroid gland:\n1. It is located in the neck, in front of the trachea.\n2. Its hormone thyroxine regulates the basal metabolic rate of the body.\n3. Deficiency of thyroid hormone during childhood causes cretinism.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: अवटु ग्रंथि गर्दन में स्थित होती है और इसकी दो पालियाँ श्वासनली के दोनों ओर रहती हैं। कथन 2 सही है: थायरॉक्सिन कार्बोहाइड्रेट, प्रोटीन और वसा के उपापचय की दर को नियंत्रित करता है। कथन 3 सही है: बाल्यावस्था में अवटु हार्मोन की कमी से क्रेटिनिज़्म होता है, जिसमें शारीरिक वृद्धि अवरुद्ध हो जाती है और मानसिक मंदता आ जाती है।",
+   "en": "Statement 1 is correct: the thyroid lies in the neck with its two lobes on either side of the trachea. Statement 2 is correct: thyroxine controls the rate of metabolism of carbohydrates, proteins and fats. Statement 3 is correct: lack of thyroid hormone in childhood leads to cretinism, marked by stunted growth and mental retardation."
+  }
+ },
+ {
+  "id": "ST-13-013",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. कैल्सिटोनिन का स्राव परावटु ग्रंथियों (Parathyroid glands) द्वारा होता है।\n2. परावटु हार्मोन रक्त में कैल्सियम का स्तर बढ़ाता है।\n3. मनुष्य में सामान्यतः चार परावटु ग्रंथियाँ होती हैं जो अवटु ग्रंथि के पिछले भाग पर स्थित होती हैं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Calcitonin is secreted by the parathyroid glands.\n2. Parathyroid hormone raises the level of calcium in the blood.\n3. Humans normally have four parathyroid glands, located on the back side of the thyroid gland.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 गलत है: कैल्सिटोनिन का स्राव अवटु ग्रंथि करती है और यह रक्त में कैल्सियम का स्तर घटाता है। कथन 2 सही है: परावटु हार्मोन मुख्यतः अस्थियों से कैल्सियम मुक्त कराकर रक्त में कैल्सियम बढ़ाता है। कथन 3 सही है: चार परावटु ग्रंथियाँ होती हैं, अवटु ग्रंथि की प्रत्येक पाली के पिछले भाग पर एक जोड़ी।",
+   "en": "Statement 1 is incorrect: calcitonin is secreted by the thyroid gland, and it lowers blood calcium. Statement 2 is correct: parathyroid hormone increases blood calcium, mainly by releasing calcium from bones. Statement 3 is correct: there are four parathyroid glands, one pair in each lobe on the back of the thyroid."
+  }
+ },
+ {
+  "id": "ST-13-014",
+  "q": {
+   "hi": "अधिवृक्क ग्रंथियों (Adrenal glands) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. प्रत्येक वृक्क के ऊपर एक अधिवृक्क ग्रंथि स्थित होती है।\n2. एड्रीनलिन का स्राव अधिवृक्क प्रांतस्था (Adrenal cortex) द्वारा होता है।\n3. कॉर्टिसोल का स्राव अधिवृक्क प्रांतस्था द्वारा होता है।\n4. एड्रीनलिन आपात स्थिति में हृदय-गति और रक्तचाप को बढ़ाता है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about the adrenal glands:\n1. One adrenal gland is located on top of each kidney.\n2. Adrenaline is secreted by the adrenal cortex.\n3. Cortisol is secreted by the adrenal cortex.\n4. Adrenaline increases the heart rate and blood pressure in an emergency.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 सही है: अधिवृक्क ग्रंथियाँ वृक्कों के ऊपर टोपी की तरह स्थित होती हैं। कथन 2 गलत है: एड्रीनलिन का स्राव ग्रंथि के भीतरी भाग अधिवृक्क मध्यांश (Adrenal medulla) द्वारा होता है। कथन 3 सही है: कॉर्टिसोल अधिवृक्क प्रांतस्था का हार्मोन है। कथन 4 सही है: एड्रीनलिन, जिसे आपातकालीन या लड़ो-या-भागो हार्मोन कहते हैं, हृदय-गति और रक्तचाप बढ़ाता है।",
+   "en": "Statement 1 is correct: the adrenal glands sit like caps on the kidneys. Statement 2 is incorrect: adrenaline is secreted by the adrenal medulla, the inner part of the gland. Statement 3 is correct: cortisol is a hormone of the adrenal cortex. Statement 4 is correct: adrenaline, the emergency or fight-or-flight hormone, raises the heart rate and blood pressure."
+  }
+ },
+ {
+  "id": "ST-13-015",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. लैंगरहैंस की द्वीपिकाएँ (Islets of Langerhans) अग्न्याशय का अंतःस्रावी भाग हैं।\n2. इंसुलिन का स्राव द्वीपिकाओं की बीटा कोशिकाओं द्वारा होता है।\n3. ग्लूकागॉन का स्राव द्वीपिकाओं की अल्फा कोशिकाओं द्वारा होता है।\n4. लैंगरहैंस की द्वीपिकाएँ अपने हार्मोन अग्न्याशयी वाहिनी में छोड़ती हैं, जो उन्हें ग्रहणी तक पहुँचाती है।\n5. ग्लूकागॉन यकृत में ग्लाइकोजन के ग्लूकोज़ में विघटन को प्रेरित करता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The islets of Langerhans form the endocrine part of the pancreas.\n2. Insulin is secreted by the beta cells of the islets.\n3. Glucagon is secreted by the alpha cells of the islets.\n4. The islets of Langerhans pour their hormones into the pancreatic duct, which carries them to the duodenum.\n5. Glucagon stimulates the breakdown of glycogen into glucose in the liver.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 3, 4 और 5",
+    "en": "1, 3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2, 3 और 5",
+    "en": "1, 2, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1, 2, 3 और 5 सही हैं: लैंगरहैंस की द्वीपिकाएँ अग्न्याशय का अंतःस्रावी ऊतक हैं, उनकी बीटा कोशिकाएँ इंसुलिन और अल्फा कोशिकाएँ ग्लूकागॉन स्रावित करती हैं, तथा ग्लूकागॉन यकृत में ग्लाइकोजन को तोड़कर ग्लूकोज़ मुक्त कराता है। कथन 4 गलत है: द्वीपिकाएँ नलिकाविहीन होती हैं, इसलिए इंसुलिन और ग्लूकागॉन सीधे रक्त में जाते हैं; अग्न्याशयी वाहिनी केवल पाचक अग्न्याशयी रस को ग्रहणी तक ले जाती है।",
+   "en": "Statements 1, 2, 3 and 5 are correct: the islets of Langerhans are the endocrine tissue of the pancreas, their beta cells secrete insulin and alpha cells secrete glucagon, and glucagon makes the liver break down glycogen to release glucose. Statement 4 is incorrect: the islets are ductless, so insulin and glucagon pass directly into the blood; the pancreatic duct carries only the digestive pancreatic juice to the duodenum."
+  }
+ },
+ {
+  "id": "ST-13-016",
+  "q": {
+   "hi": "एक रोगी बहुत अधिक मात्रा में तनु मूत्र त्याग करता है और उसे अत्यधिक प्यास लगती है, परंतु मूत्र में ग्लूकोज़ नहीं पाया जाता। यह स्थिति सबसे अधिक संभावित रूप से किस हार्मोन की कमी के कारण है?",
+   "en": "A patient passes very large volumes of dilute urine and feels excessive thirst, but no glucose is found in the urine. This condition is most likely due to the deficiency of which hormone?"
+  },
+  "o": [
+   {
+    "hi": "इंसुलिन",
+    "en": "Insulin"
+   },
+   {
+    "hi": "थायरॉक्सिन",
+    "en": "Thyroxine"
+   },
+   {
+    "hi": "ग्लूकागॉन",
+    "en": "Glucagon"
+   },
+   {
+    "hi": "प्रतिमूत्रल हार्मोन (वैसोप्रेसिन)",
+    "en": "Antidiuretic hormone (vasopressin)"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "प्रतिमूत्रल हार्मोन (ADH) वृक्क नलिकाओं में जल के पुनरवशोषण को बढ़ाता है। इसकी कमी होने पर जल का पुनरवशोषण नहीं हो पाता और बड़ी मात्रा में तनु मूत्र निकलता है; इस स्थिति को डायबिटीज़ इन्सिपिडस कहते हैं। इंसुलिन की कमी से होने वाले मधुमेह (Diabetes mellitus) में मूत्र में ग्लूकोज़ पाया जाता।",
+   "en": "Antidiuretic hormone makes the kidney tubules reabsorb water. When it is deficient, water is not reabsorbed and large amounts of dilute urine are passed; this condition is called diabetes insipidus. In diabetes mellitus, caused by lack of insulin, glucose would be present in the urine."
+  }
+ },
+ {
+  "id": "ST-13-017",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. इंसुलिन एक स्टेरॉइड हार्मोन है।\n2. मधुमेह (Diabetes mellitus) इंसुलिन की कमी या उसकी निष्प्रभावी क्रिया के कारण होता है।\n3. इंसुलिन यकृत में ग्लाइकोजन के ग्लूकोज़ में परिवर्तन को बढ़ावा देता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. Insulin is a steroid hormone.\n2. Diabetes mellitus results from a deficiency or ineffective action of insulin.\n3. Insulin promotes the conversion of glycogen into glucose in the liver.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 गलत है: इंसुलिन एक प्रोटीन (पेप्टाइड) हार्मोन है, स्टेरॉइड नहीं। कथन 2 सही है: मधुमेह में इंसुलिन की कमी या उसके ठीक से कार्य न करने के कारण रक्त में ग्लूकोज़ का स्तर ऊँचा बना रहता है। कथन 3 गलत है: इंसुलिन ग्लूकोज़ को संचय के लिए ग्लाइकोजन में बदलने को बढ़ावा देता है; इसका विपरीत परिवर्तन ग्लूकागॉन द्वारा प्रेरित होता है।",
+   "en": "Statement 1 is incorrect: insulin is a protein (peptide) hormone, not a steroid. Statement 2 is correct: in diabetes mellitus the blood glucose stays high because insulin is lacking or does not act properly. Statement 3 is incorrect: insulin promotes the conversion of glucose into glycogen for storage; the reverse change is promoted by glucagon."
+  }
+ },
+ {
+  "id": "ST-13-018",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. पीनियल ग्रंथि मस्तिष्क में स्थित होती है और मेलाटोनिन स्रावित करती है।\n2. मेलाटोनिन शरीर के सोने-जागने के चक्र के नियमन में सहायता करता है।\n3. थाइमस ग्रंथि उदर में, आमाशय के ठीक नीचे स्थित होती है।\n4. थाइमस ग्रंथि बच्चों में बड़ी होती है और आयु के साथ धीरे-धीरे छोटी होती जाती है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The pineal gland is located in the brain and secretes melatonin.\n2. Melatonin helps to regulate the sleep-wake cycle of the body.\n3. The thymus is located in the abdomen, just below the stomach.\n4. The thymus is large in children and gradually shrinks with age.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "सभी चार",
+    "en": "All four"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 और 2 सही हैं: पीनियल ग्रंथि मस्तिष्क में स्थित होती है और इसका हार्मोन मेलाटोनिन सोने-जागने की दैनिक लय का नियमन करता है। कथन 3 गलत है: थाइमस वक्ष में, उरोस्थि के पीछे और फुफ्फुसों के बीच स्थित होती है। कथन 4 सही है: थाइमस बाल्यावस्था में सुविकसित होती है और बाद की आयु में अपह्रासित हो जाती है। अतः तीन कथन सही हैं।",
+   "en": "Statements 1 and 2 are correct: the pineal gland lies in the brain and its hormone melatonin regulates the daily sleep-wake rhythm. Statement 3 is incorrect: the thymus is located in the chest, behind the breastbone and between the lungs. Statement 4 is correct: the thymus is prominent in childhood and degenerates in later life. So three statements are correct."
+  }
+ },
+ {
+  "id": "ST-13-019",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. टेस्टोस्टेरॉन का स्राव वृषण की लीडिग (अंतराली) कोशिकाओं द्वारा होता है।\n2. एस्ट्रोजन स्त्रियों में द्वितीयक लैंगिक लक्षणों का विकास करता है।\n3. प्रोजेस्टेरॉन का स्राव मुख्यतः पीत पिंड (Corpus luteum) द्वारा होता है और यह सगर्भता बनाए रखने में सहायक है।\n4. वृषण केवल अंतःस्रावी ग्रंथि के रूप में कार्य करते हैं और उनकी कोई अन्य भूमिका नहीं है।\n5. जनदों का नियमन करने वाले हार्मोन FSH और LH का स्राव अवटु ग्रंथि द्वारा होता है।\nउपर्युक्त में से कौन-से कथन सही नहीं हैं?",
+   "en": "Consider the following statements:\n1. Testosterone is secreted by the Leydig (interstitial) cells of the testes.\n2. Oestrogen brings about the development of female secondary sexual characters.\n3. Progesterone is secreted mainly by the corpus luteum and helps to maintain pregnancy.\n4. The testes function only as endocrine glands and have no other role.\n5. The hormones FSH and LH, which regulate the gonads, are secreted by the thyroid gland.\nWhich of the statements given above are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 4 और 5",
+    "en": "4 and 5 only"
+   },
+   {
+    "hi": "केवल 1 और 5",
+    "en": "1 and 5 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1, 2 और 3 सही हैं: लीडिग कोशिकाएँ टेस्टोस्टेरॉन स्रावित करती हैं, एस्ट्रोजन स्त्रियों में द्वितीयक लैंगिक लक्षण विकसित करता है और पीत पिंड से स्रावित प्रोजेस्टेरॉन सगर्भता को बनाए रखता है। कथन 4 गलत है: हार्मोन स्रावित करने के साथ-साथ वृषण शुक्राणुओं का निर्माण भी करते हैं। कथन 5 गलत है: FSH और LH का स्राव अग्र पीयूष ग्रंथि करती है, अवटु ग्रंथि नहीं।",
+   "en": "Statements 1, 2 and 3 are correct: Leydig cells secrete testosterone, oestrogen develops female secondary sexual characters, and progesterone from the corpus luteum supports pregnancy. Statement 4 is incorrect: besides secreting hormones, the testes produce sperms. Statement 5 is incorrect: FSH and LH are secreted by the anterior pituitary, not by the thyroid."
+  }
+ },
+ {
+  "id": "ST-13-020",
+  "q": {
+   "hi": "कौन-सा हार्मोन प्रसव के समय गर्भाशय के संकुचन तथा स्तन ग्रंथियों से दुग्ध के निष्कासन को प्रेरित करता है?",
+   "en": "Which hormone stimulates the contraction of the uterus during childbirth and the ejection of milk from the mammary glands?"
+  },
+  "o": [
+   {
+    "hi": "मेलाटोनिन",
+    "en": "Melatonin"
+   },
+   {
+    "hi": "प्रोजेस्टेरॉन",
+    "en": "Progesterone"
+   },
+   {
+    "hi": "थायरॉक्सिन",
+    "en": "Thyroxine"
+   },
+   {
+    "hi": "ऑक्सीटोसिन",
+    "en": "Oxytocin"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "पश्च पीयूष से मुक्त होने वाला ऑक्सीटोसिन प्रसव के समय गर्भाशय की चिकनी पेशियों में तीव्र संकुचन कराता है और दुग्ध के निष्कासन को भी प्रेरित करता है। इसके विपरीत प्रोजेस्टेरॉन गर्भाशय को शांत रखकर सगर्भता बनाए रखता है।",
+   "en": "Oxytocin, released from the posterior pituitary, causes vigorous contraction of the smooth muscles of the uterus at the time of childbirth and also brings about the ejection of milk. Progesterone, on the other hand, keeps the uterus quiet and maintains pregnancy."
+  }
+ },
+ {
+  "id": "ST-13-021",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. मिक्सीडीमा (Myxoedema) वयस्कों में थायरॉक्सिन के अति-स्राव से होता है।\n2. एडिसन रोग अधिवृक्क प्रांतस्था के हार्मोनों के अल्प-स्राव से होता है।\n3. नेत्रोत्सेधी घेंघा (Exophthalmic goitre या ग्रेव्स रोग) अवटु-अतिक्रियता (Hyperthyroidism) का एक रूप है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements:\n1. Myxoedema is caused by over-secretion of thyroxine in adults.\n2. Addison's disease is caused by under-secretion of hormones of the adrenal cortex.\n3. Exophthalmic goitre (Graves' disease) is a form of hyperthyroidism.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 गलत है: मिक्सीडीमा वयस्कों में थायरॉक्सिन के अल्प-स्राव (अवटु-अल्पक्रियता) से होता है। कथन 2 सही है: एडिसन रोग अधिवृक्क प्रांतस्था के हार्मोनों के अपर्याप्त स्राव से होता है। कथन 3 सही है: नेत्रोत्सेधी घेंघा, जिसमें नेत्र-गोलक बाहर उभर आते हैं, अवटु ग्रंथि की अतिक्रियता से होता है।",
+   "en": "Statement 1 is incorrect: myxoedema results from under-secretion of thyroxine (hypothyroidism) in adults. Statement 2 is correct: Addison's disease is due to deficient secretion of adrenal cortex hormones. Statement 3 is correct: exophthalmic goitre, with protruding eyeballs, is caused by an overactive thyroid."
+  }
+ },
+ {
+  "id": "ST-13-022",
+  "q": {
+   "hi": "तंत्रिकाक्ष पर माइलिन आच्छद के दो निकटवर्ती खंडों के बीच के रिक्त स्थानों को क्या कहते हैं?",
+   "en": "The gaps between two adjacent segments of the myelin sheath on an axon are called:"
+  },
+  "o": [
+   {
+    "hi": "रैनवियर की पर्वसंधियाँ (Nodes of Ranvier)",
+    "en": "Nodes of Ranvier"
+   },
+   {
+    "hi": "अंतर्ग्रथनी दरारें",
+    "en": "Synaptic clefts"
+   },
+   {
+    "hi": "निसल कणिकाएँ",
+    "en": "Nissl granules"
+   },
+   {
+    "hi": "लैंगरहैंस की द्वीपिकाएँ",
+    "en": "Islets of Langerhans"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "माइलिनयुक्त तंत्रिका तंतु में माइलिन आच्छद सतत नहीं होता; निकटवर्ती खंडों के बीच के अनावृत रिक्त स्थानों को रैनवियर की पर्वसंधियाँ कहते हैं। आवेग एक पर्वसंधि से दूसरी पर्वसंधि पर कूदता हुआ चलता है, जिससे संचरण तेज़ हो जाता है। निसल कणिकाएँ कोशिका काय में होती हैं और अंतर्ग्रथनी दरार दो तंत्रिका कोशिकाओं के बीच का रिक्त स्थान है।",
+   "en": "In a myelinated nerve fibre the myelin sheath is not continuous; the uncovered gaps between adjacent segments are called nodes of Ranvier. The impulse jumps from node to node, which makes conduction faster. Nissl granules lie in the cell body, and the synaptic cleft is the gap between two neurons."
+  }
+ },
+ {
+  "id": "ST-13-023",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. अवटु-प्रेरक हार्मोन (TSH) का स्राव अवटु ग्रंथि द्वारा होता है।\n2. हाइपोथैलेमस तंत्रिका तंत्र को अंतःस्रावी तंत्र से जोड़ता है।\n3. पश्च पीयूष से मुक्त होने वाले वैसोप्रेसिन का संश्लेषण वास्तव में हाइपोथैलेमस में होता है।\n4. प्रोलैक्टिन स्तन ग्रंथियों में दुग्ध के निर्माण को प्रेरित करता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Thyroid-stimulating hormone (TSH) is secreted by the thyroid gland.\n2. The hypothalamus links the nervous system with the endocrine system.\n3. Vasopressin released from the posterior pituitary is actually synthesised in the hypothalamus.\n4. Prolactin stimulates the production of milk in the mammary glands.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 गलत है: TSH का स्राव अग्र पीयूष ग्रंथि करती है और यह अवटु ग्रंथि पर कार्य करता है। कथन 2 सही है: हाइपोथैलेमस पीयूष ग्रंथि का नियंत्रण करता है और इस प्रकार तंत्रिकीय तथा हार्मोनी नियंत्रण को जोड़ता है। कथन 3 सही है: वैसोप्रेसिन हाइपोथैलेमस की तंत्रिका कोशिकाओं में बनता है और पश्च पीयूष में केवल संचित होकर वहाँ से मुक्त होता है। कथन 4 सही है: अग्र पीयूष का प्रोलैक्टिन दुग्ध-निर्माण को प्रेरित करता है।",
+   "en": "Statement 1 is incorrect: TSH is secreted by the anterior pituitary and acts on the thyroid gland. Statement 2 is correct: the hypothalamus controls the pituitary and so connects nervous and hormonal control. Statement 3 is correct: vasopressin is made by hypothalamic neurons and only stored and released by the posterior pituitary. Statement 4 is correct: prolactin from the anterior pituitary stimulates milk formation."
+  }
+ },
+ {
+  "id": "ST-13-024",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. मानव मस्तिष्क अस्थिल कपाल (Cranium) द्वारा सुरक्षित रहता है।\n2. प्रमस्तिष्क की सतह पर उभार होते हैं जिन्हें गाइरस (Gyri) और खाँचे होती हैं जिन्हें सल्कस (Sulci) कहते हैं।\n3. थैलेमस प्रमस्तिष्क को जाने वाले संवेदी आवेगों के लिए प्रसारण केंद्र (Relay centre) का कार्य करता है।\n4. मध्यमस्तिष्क, पोंस और मेडुला ऑब्लांगेटा मिलकर मस्तिष्क स्तंभ (Brain stem) बनाते हैं।\n5. प्रमस्तिष्क की पश्चकपाल पालि (Occipital lobe) दृष्टि से संबंधित है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The human brain is protected by the bony cranium.\n2. The surface of the cerebrum is thrown into folds called gyri and grooves called sulci.\n3. The thalamus acts as a relay centre for sensory impulses going to the cerebrum.\n4. The midbrain, pons and medulla oblongata together form the brain stem.\n5. The occipital lobe of the cerebrum is concerned with vision.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 3, 4 और 5",
+    "en": "1, 3, 4 and 5 only"
+   },
+   {
+    "hi": "1, 2, 3, 4 और 5",
+    "en": "1, 2, 3, 4 and 5"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "पाँचों कथन सही हैं। कथन 1: खोपड़ी का कपाल मस्तिष्क को घेरकर सुरक्षित रखता है। कथन 2: उभार (गाइरस) और खाँचे (सल्कस) प्रमस्तिष्क प्रांतस्था का पृष्ठीय क्षेत्रफल बढ़ाते हैं। कथन 3: थैलेमस संवेदी संकेतों को प्रमस्तिष्क तक पहुँचाता है। कथन 4: मस्तिष्क स्तंभ मध्यमस्तिष्क, पोंस और मेडुला से मिलकर बनता है। कथन 5: दृष्टि क्षेत्र पश्चकपाल पालि में स्थित होता है।",
+   "en": "All five statements are correct. Statement 1: the cranium (brain box) of the skull encloses the brain. Statement 2: the folds (gyri) and grooves (sulci) increase the surface area of the cerebral cortex. Statement 3: the thalamus relays sensory signals to the cerebrum. Statement 4: the brain stem is made of the midbrain, pons and medulla. Statement 5: the visual area lies in the occipital lobe."
+  }
+ },
+ {
+  "id": "ST-13-025",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. संवेदी (अभिवाही) तंत्रिका तंतु आवेगों को ज्ञानेंद्रियों से केंद्रीय तंत्रिका तंत्र तक ले जाते हैं।\n2. वेगस तंत्रिका (Vagus nerve) एक मेरु तंत्रिका है।\n3. प्रेरक (अपवाही) तंत्रिका तंतु आवेगों को केंद्रीय तंत्रिका तंत्र से पेशियों और ग्रंथियों तक ले जाते हैं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Sensory (afferent) nerve fibres carry impulses from the sense organs to the central nervous system.\n2. The vagus nerve is a spinal nerve.\n3. Motor (efferent) nerve fibres carry impulses from the central nervous system to muscles and glands.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: अभिवाही तंतु ग्राहियों से सूचना मस्तिष्क और मेरुरज्जु तक लाते हैं। कथन 2 गलत है: वेगस एक कपाल तंत्रिका (दसवीं) है जो मस्तिष्क से निकलती है और हृदय, फुफ्फुस तथा आमाशय जैसे अंगों तक जाती है। कथन 3 सही है: अपवाही तंतु केंद्रीय तंत्रिका तंत्र के आदेश कार्यकर अंगों तक ले जाते हैं।",
+   "en": "Statement 1 is correct: afferent fibres bring information from receptors to the brain and spinal cord. Statement 2 is incorrect: the vagus is a cranial nerve (the tenth), arising from the brain and supplying organs such as the heart, lungs and stomach. Statement 3 is correct: efferent fibres carry commands from the central nervous system to the effectors."
+  }
+ },
+ {
+  "id": "ST-13-026",
+  "q": {
+   "hi": "मानव कंकाल के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. वयस्क मनुष्य के कंकाल में 206 अस्थियाँ होती हैं।\n2. फीमर (ऊरु-अस्थि) शरीर की सबसे लंबी अस्थि है।\n3. नवजात शिशु में वयस्क की तुलना में कम अस्थियाँ होती हैं।\n4. मध्य कर्ण की स्टेपीज़ शरीर की सबसे छोटी अस्थि है।\n5. पटेला (Patella) कोहनी की अस्थि है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about the human skeleton:\n1. The skeleton of an adult human has 206 bones.\n2. The femur (thigh bone) is the longest bone of the body.\n3. A newborn baby has fewer bones than an adult.\n4. The stapes of the middle ear is the smallest bone of the body.\n5. The patella is a bone of the elbow.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 5",
+    "en": "2, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 3, 4 और 5",
+    "en": "1, 3, 4 and 5 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1, 2 और 4 सही हैं: वयस्क में 206 अस्थियाँ होती हैं, फीमर सबसे लंबी और स्टेपीज़ सबसे छोटी अस्थि है। कथन 3 गलत है: नवजात शिशु में वयस्क से अधिक अस्थियाँ होती हैं, क्योंकि वृद्धि के दौरान उनमें से कई आपस में जुड़ जाती हैं। कथन 5 गलत है: पटेला घुटने की टोपी (जानुफलक) है, यह घुटने की अस्थि है, कोहनी की नहीं।",
+   "en": "Statements 1, 2 and 4 are correct: an adult has 206 bones, the femur is the longest and the stapes is the smallest. Statement 3 is incorrect: a newborn has more bones than an adult, because many of them fuse together during growth. Statement 5 is incorrect: the patella is the knee cap, a bone of the knee and not of the elbow."
+  }
+ },
+ {
+  "id": "ST-13-027",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. अक्षीय कंकाल (Axial skeleton) में 80 अस्थियाँ और उपांगीय कंकाल (Appendicular skeleton) में 126 अस्थियाँ होती हैं।\n2. खोपड़ी, कशेरुक दंड, उरोस्थि और पसलियाँ अक्षीय कंकाल के भाग हैं।\n3. अंस मेखला (Pectoral girdle) और श्रोणि मेखला (Pelvic girdle) अक्षीय कंकाल के भाग हैं।\n4. मनुष्य में 12 जोड़ी पसलियाँ होती हैं।\n5. वयस्क के कशेरुक दंड में 26 अस्थियाँ होती हैं।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements:\n1. The axial skeleton has 80 bones and the appendicular skeleton has 126 bones.\n2. The skull, vertebral column, sternum and ribs belong to the axial skeleton.\n3. The pectoral and pelvic girdles are parts of the axial skeleton.\n4. Humans have 12 pairs of ribs.\n5. The vertebral column of an adult consists of 26 bones.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 3 और 5",
+    "en": "3 and 5 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1, 2, 4 और 5 सही हैं: 206 अस्थियों में से 80 अक्षीय (खोपड़ी, कशेरुक दंड, उरोस्थि और पसलियाँ) तथा 126 उपांगीय हैं; पसलियाँ 12 जोड़ी होती हैं; और वयस्क के कशेरुक दंड में 26 अस्थियाँ होती हैं क्योंकि त्रिक और अनुत्रिक कशेरुकाएँ आपस में जुड़ी होती हैं। कथन 3 गलत है: अंस और श्रोणि मेखलाएँ पादों की अस्थियों के साथ मिलकर उपांगीय कंकाल बनाती हैं।",
+   "en": "Statements 1, 2, 4 and 5 are correct: of the 206 bones, 80 are axial (skull, vertebral column, sternum and ribs) and 126 are appendicular; there are 12 pairs of ribs; and the adult vertebral column has 26 bones because the sacral and coccygeal vertebrae are fused. Statement 3 is incorrect: the pectoral and pelvic girdles, along with the bones of the limbs, form the appendicular skeleton."
+  }
+ },
+ {
+  "id": "ST-13-028",
+  "q": {
+   "hi": "कौन-सा संयोजी ऊतक कंकाल पेशी को अस्थि से जोड़ता है?",
+   "en": "Which connective tissue attaches a skeletal muscle to a bone?"
+  },
+  "o": [
+   {
+    "hi": "स्नायु (Ligament)",
+    "en": "Ligament"
+   },
+   {
+    "hi": "वसा ऊतक",
+    "en": "Adipose tissue"
+   },
+   {
+    "hi": "कंडरा (Tendon)",
+    "en": "Tendon"
+   },
+   {
+    "hi": "उपास्थि (Cartilage)",
+    "en": "Cartilage"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कंडराएँ रेशेदार ऊतक की मज़बूत और अप्रत्यास्थ डोरियाँ हैं जो पेशियों को अस्थियों से जोड़ती हैं। स्नायु प्रत्यास्थ पट्टियाँ हैं जो संधि पर एक अस्थि को दूसरी अस्थि से जोड़ती हैं। उपास्थि एक लचीला आलंबी ऊतक है और वसा ऊतक वसा का संचय करता है।",
+   "en": "Tendons are tough, inelastic cords of fibrous tissue that join muscles to bones. Ligaments are elastic bands that join one bone to another at a joint. Cartilage is a flexible supporting tissue, and adipose tissue stores fat."
+  }
+ },
+ {
+  "id": "ST-13-029",
+  "q": {
+   "hi": "संधियों (Joints) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. खोपड़ी की अस्थियों के बीच की सीवनें (Sutures) स्वतंत्र रूप से चल संधियाँ हैं।\n2. कंधे और कूल्हे की संधियाँ कंदुक-खल्लिका संधियाँ (Ball-and-socket joints) हैं।\n3. कोहनी और घुटने की संधियाँ कब्ज़ा संधियाँ (Hinge joints) हैं।\n4. एटलस और अक्ष (Axis) कशेरुकाओं के बीच की संधि धुराग्र संधि (Pivot joint) है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about joints:\n1. The sutures between the bones of the skull are freely movable joints.\n2. The shoulder and hip joints are ball-and-socket joints.\n3. The elbow and knee joints are hinge joints.\n4. The joint between the atlas and axis vertebrae is a pivot joint.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 गलत है: खोपड़ी की सीवनें रेशेदार और अचल संधियाँ हैं। कथन 2 सही है: कंधे और कूल्हे की संधियाँ कंदुक-खल्लिका संधियाँ हैं जो सभी दिशाओं में गति होने देती हैं। कथन 3 सही है: कोहनी और घुटने की संधियाँ कब्ज़ा संधियाँ हैं जो एक ही तल में गति करती हैं। कथन 4 सही है: एटलस कशेरुका अक्ष कशेरुका पर धुराग्र संधि द्वारा घूमती है, जिससे सिर घुमाया जा सकता है।",
+   "en": "Statement 1 is incorrect: the sutures of the skull are fibrous, immovable joints. Statement 2 is correct: the shoulder and hip are ball-and-socket joints allowing movement in all directions. Statement 3 is correct: the elbow and knee are hinge joints moving in one plane. Statement 4 is correct: the atlas rotates on the axis at a pivot joint, allowing the head to turn."
+  }
+ },
+ {
+  "id": "ST-13-030",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. भ्रूण में कंकाल का अधिकांश भाग पहले उपास्थि (Cartilage) का बना होता है, जो बाद में अस्थि द्वारा प्रतिस्थापित हो जाती है।\n2. साइनोवियल द्रव अचल संधियों में पाया जाता है।\n3. अस्थि मुख्यतः अपने आधात्री में जमा कैल्सियम फॉस्फेट के कारण कठोर होती है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. In the embryo most of the skeleton is first formed of cartilage, which is later replaced by bone.\n2. Synovial fluid is found in immovable joints.\n3. Bone is hard mainly because of the calcium phosphate deposited in its matrix.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: अधिकांश अस्थियाँ, जैसे हाथ-पैरों की अस्थियाँ, भ्रूण में पहले उपास्थि के ढाँचे के रूप में बनती हैं और धीरे-धीरे अस्थि में बदल जाती हैं। कथन 2 गलत है: साइनोवियल द्रव स्वतंत्र रूप से चल (साइनोवियल) संधियों में पाया जाता है, जहाँ यह संधि को चिकना रखकर घर्षण कम करता है। कथन 3 सही है: कैल्सियम और फॉस्फोरस के लवण अस्थि के आधात्री को कठोर और दृढ़ बनाते हैं।",
+   "en": "Statement 1 is correct: most bones, such as those of the limbs, first appear as cartilage models in the embryo and are gradually turned into bone. Statement 2 is incorrect: synovial fluid is present in freely movable (synovial) joints, where it lubricates the joint and reduces friction. Statement 3 is correct: salts of calcium and phosphorus make the bone matrix hard and rigid."
+  }
+ },
+ {
+  "id": "ST-13-031",
+  "q": {
+   "hi": "पेशियों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. कंकाल पेशियाँ रेखित और ऐच्छिक होती हैं।\n2. एक स्वस्थ वयस्क के शरीर भार में समस्त कंकाल पेशियों का भाग 5% से भी कम होता है।\n3. हृद पेशी (Cardiac muscle) केवल हृदय की भित्ति में पाई जाती है।\n4. हृद पेशी शीघ्र थक जाती है और उसे पूर्ण विश्राम की अवधियों की आवश्यकता होती है।\nउपर्युक्त में से कौन-से कथन सही नहीं हैं?",
+   "en": "Consider the following statements about muscles:\n1. Skeletal muscles are striated and voluntary.\n2. Skeletal muscles together make up less than 5% of the body weight of a healthy adult.\n3. Cardiac muscle is found only in the wall of the heart.\n4. Cardiac muscle gets fatigued quickly and needs periods of complete rest.\nWhich of the statements given above are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 4",
+    "en": "4 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: कंकाल पेशियों में धारियाँ दिखाई देती हैं और वे इच्छा के नियंत्रण में कार्य करती हैं। कथन 2 गलत है: कंकाल पेशी शरीर का सबसे अधिक मात्रा वाला ऊतक है और वयस्क के शरीर भार का लगभग 30–40% भाग बनाती है। कथन 3 सही है: हृद पेशी शरीर में हृदय के अतिरिक्त और कहीं नहीं पाई जाती। कथन 4 गलत है: हृद पेशी जीवन भर बिना थके लयबद्ध रूप से संकुचित होती रहती है।",
+   "en": "Statement 1 is correct: skeletal muscles show striations and work under the control of the will. Statement 2 is incorrect: skeletal muscle is the bulkiest tissue of the body and forms roughly 30–40% of the body weight of an adult. Statement 3 is correct: cardiac muscle occurs nowhere in the body except in the heart. Statement 4 is incorrect: cardiac muscle contracts rhythmically throughout life without getting fatigued."
+  }
+ },
+ {
+  "id": "ST-13-032",
+  "q": {
+   "hi": "निम्नलिखित में से कौन-सा पेशी तंतु के संकुचन के लिए ऊर्जा का तात्कालिक (सीधा) स्रोत है?",
+   "en": "Which one of the following is the immediate source of energy for the contraction of a muscle fibre?"
+  },
+  "o": [
+   {
+    "hi": "मायोग्लोबिन",
+    "en": "Myoglobin"
+   },
+   {
+    "hi": "ग्लाइकोजन",
+    "en": "Glycogen"
+   },
+   {
+    "hi": "ATP",
+    "en": "ATP"
+   },
+   {
+    "hi": "लैक्टिक अम्ल",
+    "en": "Lactic acid"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "पेशी तंतु तब संकुचित होता है जब उसके मायोसिन तंतु ऐक्टिन तंतुओं को खींचते हैं, और प्रत्येक खिंचाव की ऊर्जा सीधे ATP के विघटन से मिलती है। पेशी में संचित ग्लाइकोजन केवल आरक्षित ईंधन है: ATP को फिर से बनाने के लिए पहले उसे ग्लूकोज़ में तोड़कर उसका श्वसन करना पड़ता है। लैक्टिक अम्ल अवायवीय श्वसन का उत्पाद है और मायोग्लोबिन ऑक्सीजन का संचय करता है; इनमें से कोई भी सीधे ऊर्जा नहीं देता।",
+   "en": "A muscle fibre contracts when its myosin filaments pull on the actin filaments, and the energy for each pull comes directly from the splitting of ATP. Glycogen stored in the muscle is only a reserve fuel: it has first to be broken down to glucose and respired to regenerate ATP. Lactic acid is a product of anaerobic respiration and myoglobin stores oxygen; neither supplies energy directly."
+  }
+ },
+ {
+  "id": "ST-13-033",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. एक्टिन और मायोसिन पेशी के संकुचनशील प्रोटीन हैं।\n2. पेशी संकुचन के लिए कैल्सियम आयनों की आवश्यकता होती है।\n3. मायोग्लोबिन पेशियों में पाया जाने वाला लाल रंग का, ऑक्सीजन संचित करने वाला वर्णक है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Actin and myosin are the contractile proteins of muscle.\n2. Calcium ions are required for muscle contraction.\n3. Myoglobin is a red, oxygen-storing pigment found in muscles.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "तीनों कथन सही हैं। कथन 1: पेशी संकुचन एक्टिन तंतुओं के मायोसिन तंतुओं पर सरकने से होता है। कथन 2: पेशी तंतु के भीतर मुक्त होने वाले कैल्सियम आयन संकुचन आरंभ करने के लिए अनिवार्य हैं। कथन 3: मायोग्लोबिन पेशी में ऑक्सीजन संचित करता है और लाल पेशी तंतुओं को उनका रंग देता है।",
+   "en": "All three statements are correct. Statement 1: muscle contraction is brought about by the sliding of actin filaments over myosin filaments. Statement 2: calcium ions released inside the muscle fibre are essential to start the contraction. Statement 3: myoglobin stores oxygen in muscle and gives red muscle fibres their colour."
+  }
+ },
+ {
+  "id": "ST-13-034",
+  "q": {
+   "hi": "मानव नेत्र के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. कॉर्निया (स्वच्छ मंडल) नेत्र का पारदर्शी अग्र भाग है।\n2. नेत्र का लेंस उभयावतल (Biconcave) होता है।\n3. दृष्टिपटल (Retina) पर बनने वाला प्रतिबिंब वास्तविक और उल्टा होता है।\n4. शलाकाएँ (Rods) रंग-दृष्टि के लिए उत्तरदायी हैं, जबकि शंकु (Cones) मंद प्रकाश में कार्य करते हैं।\n5. अंध बिंदु (Blind spot) पर कोई प्रकाशग्राही कोशिका नहीं होती।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about the human eye:\n1. The cornea is the transparent front part of the eye.\n2. The lens of the eye is biconcave.\n3. The image formed on the retina is real and inverted.\n4. Rods are responsible for colour vision, while cones work in dim light.\n5. The blind spot has no photoreceptor cells.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3, 4 और 5",
+    "en": "1, 3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 5",
+    "en": "1, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1, 3 और 5 सही हैं: कॉर्निया नेत्र का पारदर्शी अग्र भाग है, दृष्टिपटल पर बना प्रतिबिंब वास्तविक और उल्टा होता है, तथा अंध बिंदु पर, जहाँ से दृक् तंत्रिका नेत्र से बाहर निकलती है, शलाकाएँ या शंकु नहीं होते। कथन 2 गलत है: नेत्र लेंस उभयोत्तल (अभिसारी) होता है। कथन 4 गलत है क्योंकि भूमिकाएँ उलट दी गई हैं: शंकु तेज़ प्रकाश में रंग-दृष्टि देते हैं, जबकि शलाकाएँ मंद प्रकाश में कार्य करती हैं।",
+   "en": "Statements 1, 3 and 5 are correct: the cornea is the transparent front window of the eye, the retinal image is real and inverted, and the blind spot, where the optic nerve leaves the eye, has no rods or cones. Statement 2 is incorrect: the eye lens is biconvex (converging). Statement 4 is incorrect because the roles are swapped: cones give colour vision in bright light, while rods work in dim light."
+  }
+ },
+ {
+  "id": "ST-13-035",
+  "q": {
+   "hi": "कौन-सी संरचना नेत्र लेंस की वक्रता को बदलती है, जिससे निकट और दूर दोनों की वस्तुओं को दृष्टिपटल पर फोकस किया जा सके?",
+   "en": "Which structure changes the curvature of the eye lens so that both near and distant objects can be focused on the retina?"
+  },
+  "o": [
+   {
+    "hi": "पक्ष्माभी पेशियाँ (Ciliary muscles)",
+    "en": "Ciliary muscles"
+   },
+   {
+    "hi": "कॉर्निया",
+    "en": "Cornea"
+   },
+   {
+    "hi": "दृक् तंत्रिका",
+    "en": "Optic nerve"
+   },
+   {
+    "hi": "परितारिका (Iris)",
+    "en": "Iris"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "पक्ष्माभी पेशियाँ निलंबन स्नायुओं (Suspensory ligaments) द्वारा लेंस से जुड़ी रहती हैं और संकुचित या शिथिल होकर उसकी वक्रता तथा फोकस दूरी को बदलती हैं। नेत्र की इस क्षमता को समंजन (Accommodation) कहते हैं। परितारिका केवल पुतली के आकार को और इस प्रकार नेत्र में प्रवेश करने वाले प्रकाश की मात्रा को नियंत्रित करती है।",
+   "en": "The ciliary muscles are connected to the lens through the suspensory ligaments and, by contracting or relaxing, change its curvature and hence its focal length. This ability of the eye is called accommodation. The iris only controls the size of the pupil and so the amount of light entering the eye."
+  }
+ },
+ {
+  "id": "ST-13-036",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. नेत्रोद (Aqueous humour) लेंस और दृष्टिपटल के बीच के स्थान में भरा रहता है।\n2. पीत बिंदु का गर्तिका (Fovea) भाग दृष्टिपटल पर सबसे स्पष्ट दृष्टि का क्षेत्र है।\n3. प्रत्येक नेत्रगोलक को उसकी बाहरी सतह से जुड़ी छह पेशियाँ घुमाती हैं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The aqueous humour fills the space between the lens and the retina.\n2. The fovea of the yellow spot is the region of sharpest vision on the retina.\n3. Each eyeball is moved by six muscles attached to its outer surface.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 गलत है: नेत्रोद कॉर्निया और लेंस के बीच के स्थान में भरा रहता है; लेंस और दृष्टिपटल के बीच का स्थान काचाभ द्रव (Vitreous humour) से भरा होता है। कथन 2 सही है: गर्तिका में शंकु सघन रूप से होते हैं और यह सबसे स्पष्ट दृष्टि देती है। कथन 3 सही है: चार ऋजु (रेक्टस) और दो तिर्यक (ऑब्लीक) पेशियाँ, जो अस्थिल नेत्र कोटर से नेत्रगोलक तक जाती हैं, आँख को विभिन्न दिशाओं में घुमाती हैं।",
+   "en": "Statement 1 is incorrect: the aqueous humour fills the space between the cornea and the lens; the space between the lens and the retina is filled with the vitreous humour. Statement 2 is correct: the fovea has densely packed cones and gives the sharpest vision. Statement 3 is correct: four rectus and two oblique muscles, running from the bony eye socket to the eyeball, turn the eye in different directions."
+  }
+ },
+ {
+  "id": "ST-13-037",
+  "q": {
+   "hi": "मानव कर्ण के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. मध्य कर्ण में तीन छोटी अस्थियाँ होती हैं: मैलियस, इंकस और स्टेपीज़।\n2. कर्णावर्त (Cochlea) श्रवण से संबंधित है।\n3. अर्धवृत्ताकार नलिकाएँ (Semicircular canals) शरीर का संतुलन बनाए रखने में सहायता करती हैं।\n4. यूस्टेकियन नलिका मध्य कर्ण को आंतरिक कर्ण से जोड़ती है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements about the human ear:\n1. The middle ear contains three small bones: malleus, incus and stapes.\n2. The cochlea is concerned with hearing.\n3. The semicircular canals help in maintaining the balance of the body.\n4. The Eustachian tube connects the middle ear with the inner ear.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "सभी चार",
+    "en": "All four"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1, 2 और 3 सही हैं: तीनों कर्ण अस्थिकाएँ मध्य कर्ण में होती हैं, आंतरिक कर्ण के कर्णावर्त में श्रवण के ग्राही होते हैं और आंतरिक कर्ण की अर्धवृत्ताकार नलिकाएँ संतुलन से संबंधित हैं। कथन 4 गलत है: यूस्टेकियन नलिका मध्य कर्ण को ग्रसनी (गले) से जोड़ती है और कर्णपटह के दोनों ओर वायुदाब को बराबर रखती है। अतः तीन कथन सही हैं।",
+   "en": "Statements 1, 2 and 3 are correct: the three ear ossicles lie in the middle ear, the cochlea of the inner ear contains the receptors for hearing, and the semicircular canals of the inner ear are concerned with balance. Statement 4 is incorrect: the Eustachian tube connects the middle ear with the pharynx (throat) and equalises air pressure on the two sides of the eardrum. So three statements are correct."
+  }
+ },
+ {
+  "id": "ST-13-038",
+  "q": {
+   "hi": "कर्णपटह झिल्ली (Tympanic membrane), जो ध्वनि तरंगों के टकराने पर कंपन करती है, किन दो भागों को अलग करती है?",
+   "en": "The tympanic membrane (eardrum), which vibrates when sound waves strike it, separates which two parts?"
+  },
+  "o": [
+   {
+    "hi": "आंतरिक कर्ण और मस्तिष्क",
+    "en": "Inner ear and brain"
+   },
+   {
+    "hi": "बाह्य कर्ण और मध्य कर्ण",
+    "en": "External ear and middle ear"
+   },
+   {
+    "hi": "मध्य कर्ण और आंतरिक कर्ण",
+    "en": "Middle ear and inner ear"
+   },
+   {
+    "hi": "कर्णावर्त और अर्धवृत्ताकार नलिकाएँ",
+    "en": "Cochlea and semicircular canals"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कर्णपटह बाह्य कर्ण नलिका के भीतरी सिरे पर स्थित होता है और बाह्य कर्ण तथा मध्य कर्ण के बीच की सीमा बनाता है। इसके कंपन मध्य कर्ण की तीन अस्थिकाओं को मिलते हैं, जो उन्हें आंतरिक कर्ण तक पहुँचाती हैं।",
+   "en": "The eardrum lies at the inner end of the external ear canal and forms the boundary between the external ear and the middle ear. Its vibrations are passed on to the three ossicles of the middle ear, which carry them to the inner ear."
+  }
+ },
+ {
+  "id": "ST-13-039",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. स्वाद कलिकाएँ (Taste buds) जिह्वा के अंकुरकों (Papillae) पर स्थित होती हैं।\n2. गंध के ग्राही नासा गुहा के ऊपरी भाग में स्थित होते हैं।\n3. जिह्वा चिकनी, अनैच्छिक पेशी से बनी होती है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements:\n1. Taste buds are located on the papillae of the tongue.\n2. The receptors for smell are located in the upper part of the nasal cavity.\n3. The tongue is made up of smooth, involuntary muscle.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: स्वाद कलिकाएँ, जिनमें स्वाद ग्राही होते हैं, जिह्वा के अंकुरकों पर पाई जाती हैं। कथन 2 सही है: घ्राण ग्राही नासा गुहा के ऊपरी भाग के आस्तर में होते हैं। कथन 3 गलत है: जिह्वा कंकाल (रेखित) पेशी से बनी होती है और ऐच्छिक नियंत्रण में रहती है।",
+   "en": "Statement 1 is correct: the taste buds, which contain the taste receptors, are borne on the papillae of the tongue. Statement 2 is correct: the olfactory receptors lie in the lining of the upper part of the nasal cavity. Statement 3 is incorrect: the tongue is made of skeletal (striated) muscle and is under voluntary control."
+  }
+ },
+ {
+  "id": "ST-13-040",
+  "q": {
+   "hi": "मानव त्वचा के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. त्वचा मानव शरीर का सबसे बड़ा अंग है।\n2. अधिचर्म (Epidermis) बाहरी परत है और चर्म (Dermis) उसके नीचे स्थित होती है।\n3. मेलानिन वर्णक त्वचा को रंग देता है और पराबैंगनी किरणों से उसकी रक्षा करता है।\n4. अधिचर्म में रक्त वाहिनियाँ प्रचुर मात्रा में होती हैं।\n5. स्वेद ग्रंथियाँ, रोम पुटक और तंत्रिका सिरे चर्म में उपस्थित होते हैं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements about human skin:\n1. The skin is the largest organ of the human body.\n2. The epidermis is the outer layer and the dermis lies beneath it.\n3. The pigment melanin gives colour to the skin and protects it from ultraviolet rays.\n4. Blood vessels are abundant in the epidermis.\n5. Sweat glands, hair follicles and nerve endings are present in the dermis.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 3, 4 और 5",
+    "en": "1, 3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2, 3 और 5",
+    "en": "1, 2, 3 and 5 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1, 2, 3 और 5 सही हैं: त्वचा सबसे बड़ा अंग है, इसमें बाहरी अधिचर्म और भीतरी चर्म होती है, मेलानिन त्वचा को रंग देता है और पराबैंगनी किरणों को रोकता है, तथा चर्म में स्वेद ग्रंथियाँ, रोम पुटक और तंत्रिका सिरे होते हैं। कथन 4 गलत है: अधिचर्म में रक्त वाहिनियाँ नहीं होतीं; वे चर्म में होती हैं, जहाँ से पोषक पदार्थ विसरण द्वारा अधिचर्म तक पहुँचते हैं।",
+   "en": "Statements 1, 2, 3 and 5 are correct: the skin is the largest organ, it has an outer epidermis and an inner dermis, melanin colours the skin and screens ultraviolet rays, and the dermis houses sweat glands, hair follicles and nerve endings. Statement 4 is incorrect: the epidermis has no blood vessels; they are present in the dermis, from where nutrients diffuse to the epidermis."
+  }
+ },
+ {
+  "id": "ST-13-041",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. त्वचा की तैल ग्रंथियाँ (Sebaceous glands) पसीना स्रावित करती हैं।\n2. त्वचा सूर्य के प्रकाश की उपस्थिति में विटामिन D का संश्लेषण करती है।\n3. त्वचा से पसीने का वाष्पन शरीर को ठंडा रखने में सहायता करता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Sebaceous glands of the skin secrete sweat.\n2. The skin synthesises vitamin D in the presence of sunlight.\n3. Evaporation of sweat from the skin helps to cool the body.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 गलत है: तैल ग्रंथियाँ सीबम नामक तैलीय पदार्थ स्रावित करती हैं जो त्वचा और बालों को मुलायम रखता है; पसीने का स्राव स्वेद ग्रंथियाँ करती हैं। कथन 2 सही है: सूर्य के प्रकाश की क्रिया से त्वचा में विटामिन D बनता है। कथन 3 सही है: पसीना वाष्पित होते समय शरीर से ऊष्मा ले लेता है, जिससे शरीर के ताप का नियमन होता है।",
+   "en": "Statement 1 is incorrect: sebaceous glands secrete an oily substance called sebum that keeps the skin and hair soft; sweat is secreted by the sweat glands. Statement 2 is correct: vitamin D is formed in the skin under the action of sunlight. Statement 3 is correct: sweat takes away heat from the body as it evaporates, which regulates body temperature."
+  }
+ },
+ {
+  "id": "ST-13-042",
+  "q": {
+   "hi": "मनुष्य के नर जनन तंत्र के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. वृषण उदर गुहा के बाहर वृषणकोष में स्थित होते हैं, जहाँ ताप शरीर के ताप से कम होता है।\n2. शुक्राणुओं का निर्माण वृषण की शुक्रजनक नलिकाओं (Seminiferous tubules) में होता है।\n3. शुक्राणु अधिवृषण (Epididymis) में संचित और परिपक्व होते हैं।\n4. शुक्रवाहिका (Vas deferens) मूत्र को वृक्क से मूत्राशय तक ले जाती है।\n5. पुरःस्थ (Prostate) नर जनन तंत्र की एक सहायक ग्रंथि है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements about the human male reproductive system:\n1. The testes lie in the scrotum outside the abdominal cavity, where the temperature is lower than the body temperature.\n2. Sperms are produced in the seminiferous tubules of the testes.\n3. Sperms are stored and mature in the epididymis.\n4. The vas deferens carries urine from the kidney to the urinary bladder.\n5. The prostate is an accessory gland of the male reproductive system.\nHow many of the above statements are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "केवल चार",
+    "en": "Only four"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "सभी पाँच",
+    "en": "All five"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1, 2, 3 और 5 सही हैं: वृषणकोष वृषणों का ताप शरीर के ताप से कम बनाए रखता है, जो शुक्राणु निर्माण के लिए आवश्यक है; शुक्राणु शुक्रजनक नलिकाओं में बनते हैं, अधिवृषण में परिपक्व होते हैं और पुरःस्थ एक सहायक ग्रंथि है। कथन 4 गलत है: शुक्रवाहिका शुक्राणुओं को अधिवृषण से मूत्रमार्ग की ओर ले जाती है; मूत्र को वृक्क से मूत्राशय तक मूत्रवाहिनी (Ureter) ले जाती है। अतः चार कथन सही हैं।",
+   "en": "Statements 1, 2, 3 and 5 are correct: the scrotum keeps the testes at a temperature lower than that of the body, which is needed for sperm formation; sperms are formed in the seminiferous tubules, mature in the epididymis, and the prostate is an accessory gland. Statement 4 is incorrect: the vas deferens carries sperms from the epididymis towards the urethra; urine is carried from the kidney to the bladder by the ureter. So four statements are correct."
+  }
+ },
+ {
+  "id": "ST-13-043",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. अंडाशय अंडाणुओं के साथ-साथ एस्ट्रोजन और प्रोजेस्टेरॉन हार्मोन भी उत्पन्न करते हैं।\n2. मनुष्य में निषेचन सामान्यतः गर्भाशय में होता है।\n3. भ्रूण गर्भाशय की भित्ति में रोपित होता है।\n4. अंडाशय से अंडाणु के मुक्त होने को रोपण (Implantation) कहते हैं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The ovaries produce ova as well as the hormones oestrogen and progesterone.\n2. In humans, fertilisation normally takes place in the uterus.\n3. The embryo gets implanted in the wall of the uterus.\n4. The release of an ovum from the ovary is called implantation.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 सही है: अंडाशय अंडाणु बनाते हैं तथा एस्ट्रोजन और प्रोजेस्टेरॉन स्रावित करते हैं। कथन 2 गलत है: निषेचन सामान्यतः अंडवाहिनी (फैलोपियन नलिका) में होता है, गर्भाशय में नहीं। कथन 3 सही है: विकसित होता भ्रूण गर्भाशय की भित्ति में धँस जाता है। कथन 4 गलत है: अंडाशय से अंडाणु के मुक्त होने को अंडोत्सर्ग (Ovulation) कहते हैं; रोपण भ्रूण का गर्भाशय में स्थापित होना है।",
+   "en": "Statement 1 is correct: the ovaries form ova and secrete oestrogen and progesterone. Statement 2 is incorrect: fertilisation normally occurs in the fallopian tube (oviduct), not in the uterus. Statement 3 is correct: the developing embryo embeds itself in the uterine wall. Statement 4 is incorrect: the release of an ovum from the ovary is called ovulation; implantation is the embedding of the embryo in the uterus."
+  }
+ },
+ {
+  "id": "ST-13-044",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. रजोदर्शन (Menarche) आर्तव का स्थायी रूप से बंद हो जाना है।\n2. स्त्रियों में आर्तव चक्र (Menstrual cycle) औसतन लगभग 28 दिन के अंतराल पर दोहराया जाता है।\n3. 28 दिन के चक्र में अंडोत्सर्ग सामान्यतः 14वें दिन के आसपास होता है।\n4. ल्यूटिनाइज़िंग हार्मोन (LH) की तीव्र वृद्धि अंडोत्सर्ग को प्रेरित करती है।\n5. सगर्भता के दौरान आर्तव चक्र बंद रहता है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements:\n1. Menarche is the permanent stoppage of menstruation.\n2. The menstrual cycle in human females is repeated at an average interval of about 28 days.\n3. In a 28-day cycle, ovulation usually occurs around the 14th day.\n4. A surge of luteinising hormone (LH) triggers ovulation.\n5. Menstrual cycles stop during pregnancy.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 5",
+    "en": "1 and 5 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 गलत है: रजोदर्शन यौवनारंभ पर होने वाला पहला आर्तव है; आर्तव के स्थायी रूप से बंद होने को रजोनिवृत्ति (Menopause) कहते हैं। कथन 2, 3, 4 और 5 सही हैं: चक्र औसतन लगभग 28 दिन का होता है, अंडोत्सर्ग इसके मध्य में (लगभग 14वें दिन) LH की तीव्र वृद्धि के प्रभाव से होता है और सगर्भता के दौरान आर्तव नहीं होता।",
+   "en": "Statement 1 is incorrect: menarche is the first menstruation at puberty; the permanent stoppage of menstruation is called menopause. Statements 2, 3, 4 and 5 are correct: the cycle averages about 28 days, ovulation occurs near its middle (about the 14th day) under the influence of an LH surge, and menstruation does not occur during pregnancy."
+  }
+ },
+ {
+  "id": "ST-13-045",
+  "q": {
+   "hi": "मनुष्य में संतान के लिंग का निर्धारण किससे होता है?",
+   "en": "In humans, the sex of a child is determined by:"
+  },
+  "o": [
+   {
+    "hi": "अंडाणु में उपस्थित लिंग गुणसूत्र से",
+    "en": "The sex chromosome carried by the ovum"
+   },
+   {
+    "hi": "निषेचन करने वाले शुक्राणु में उपस्थित लिंग गुणसूत्र (X या Y) से",
+    "en": "The sex chromosome (X or Y) carried by the fertilising sperm"
+   },
+   {
+    "hi": "सगर्भता के दौरान माता के आहार से",
+    "en": "The diet of the mother during pregnancy"
+   },
+   {
+    "hi": "माता-पिता की आयु से",
+    "en": "The age of the parents"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "प्रत्येक अंडाणु में X गुणसूत्र होता है, जबकि शुक्राणु में X या Y में से कोई एक गुणसूत्र होता है। यदि X गुणसूत्र वाला शुक्राणु अंडाणु को निषेचित करे तो संतान लड़की (XX) होती है और यदि Y गुणसूत्र वाला शुक्राणु निषेचित करे तो संतान लड़का (XY) होता है। अतः संतान का लिंग पिता से प्राप्त शुक्राणु पर निर्भर करता है।",
+   "en": "Every ovum carries an X chromosome, whereas a sperm carries either an X or a Y chromosome. If an X-bearing sperm fertilises the ovum the child is a girl (XX), and if a Y-bearing sperm does so the child is a boy (XY). Thus the sex of the child depends on the sperm contributed by the father."
+  }
+ },
+ {
+  "id": "ST-13-046",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. युग्मनज समसूत्री विभाजन (Mitosis) द्वारा बार-बार विभाजित होता है, इसलिए उससे बनी कायिक कोशिकाओं में गुणसूत्रों की संख्या युग्मनज के समान होती है।\n2. सभी जंतुओं में मनुष्य के गुणसूत्रों की संख्या सबसे अधिक होती है।\n3. स्त्रियों में दो X गुणसूत्र होते हैं, जबकि पुरुषों में एक X और एक Y गुणसूत्र होता है।\n4. शुक्राणु और अंडाणु के संलयन से बना युग्मनज (Zygote) द्विगुणित होता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The zygote divides repeatedly by mitosis, so the body cells formed from it carry the same number of chromosomes as the zygote.\n2. Humans have the highest number of chromosomes among all animals.\n3. Human females have two X chromosomes, while males have one X and one Y chromosome.\n4. The zygote formed by the fusion of a sperm and an ovum is diploid.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: समसूत्री विभाजन से बनी संतति कोशिकाओं में गुणसूत्रों की संख्या जनक कोशिका के समान होती है, इसलिए प्रत्येक कायिक कोशिका में युग्मनज की तरह 46 गुणसूत्र होते हैं। कथन 2 गलत है: गुणसूत्रों की संख्या किसी जंतु के विकसित होने का मापदंड नहीं है; चिंपैंज़ी में 48 और कुत्ते में 78 गुणसूत्र होते हैं, जबकि मनुष्य में 46। कथन 3 सही है: स्त्रियाँ XX और पुरुष XY होते हैं। कथन 4 सही है: दो अगुणित युग्मकों, जिनमें से प्रत्येक में 23 गुणसूत्र होते हैं, के संलयन से 46 गुणसूत्रों वाला द्विगुणित युग्मनज बनता है।",
+   "en": "Statement 1 is correct: mitosis gives daughter cells with the same chromosome number as the parent cell, so every body cell has 46 chromosomes like the zygote. Statement 2 is incorrect: chromosome number is not a measure of how advanced an animal is; the chimpanzee has 48 chromosomes and the dog 78, against 46 in humans. Statement 3 is correct: females are XX and males are XY. Statement 4 is correct: the fusion of two haploid gametes, each with 23 chromosomes, gives a diploid zygote with 46."
+  }
+ },
+ {
+  "id": "ST-13-047",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. अपरा (Placenta) माता और गर्भ के बीच पोषक पदार्थों, ऑक्सीजन और अपशिष्ट पदार्थों का आदान-प्रदान होने देती है।\n2. नाभि रज्जु (Umbilical cord) गर्भ को अपरा से जोड़ती है।\n3. अपरा में माता का रक्त और गर्भ का रक्त स्वतंत्र रूप से आपस में मिल जाते हैं।\n4. मनुष्य में सगर्भता की अवधि लगभग नौ माह होती है।\n5. अपरा ह्यूमन कोरियोनिक गोनैडोट्रॉपिन (hCG) जैसे हार्मोन भी स्रावित करती है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The placenta allows the exchange of nutrients, oxygen and waste materials between the mother and the foetus.\n2. The umbilical cord connects the foetus with the placenta.\n3. The blood of the mother and the blood of the foetus mix freely in the placenta.\n4. The duration of pregnancy in humans is about nine months.\n5. The placenta also secretes hormones such as human chorionic gonadotropin (hCG).\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2, 4 और 5",
+    "en": "1, 2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 3, 4 और 5",
+    "en": "3, 4 and 5 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1, 2, 4 और 5 सही हैं: अपरा माता और गर्भ के बीच आदान-प्रदान का अंग है, नाभि रज्जु गर्भ को उससे जोड़ती है, मनुष्य में सगर्भता लगभग नौ माह चलती है और अपरा अंतःस्रावी ऊतक के रूप में hCG तथा अन्य हार्मोन स्रावित करती है। कथन 3 गलत है: माता और गर्भ का रक्त आपस में नहीं मिलता; पदार्थ अपरा की झिल्लियों के आर-पार विसरण द्वारा एक से दूसरे में जाते हैं।",
+   "en": "Statements 1, 2, 4 and 5 are correct: the placenta is the organ of exchange between mother and foetus, the umbilical cord joins the foetus to it, human pregnancy lasts about nine months, and the placenta acts as an endocrine tissue secreting hCG and other hormones. Statement 3 is incorrect: maternal and foetal blood do not mix; substances pass between the two by diffusion across the placental membranes."
+  }
+ },
+ {
+  "id": "ST-13-048",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. समरूप (एकयुग्मजी) जुड़वाँ एक ही युग्मनज से विकसित होते हैं जो दो भागों में बँट जाता है।\n2. समरूप जुड़वाँ सदैव एक ही लिंग के होते हैं।\n3. भ्रात्रीय (द्वियुग्मजी) जुड़वाँ एक ही अंडाणु के दो शुक्राणुओं द्वारा निषेचित होने से विकसित होते हैं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. Identical (monozygotic) twins develop from a single zygote that splits into two.\n2. Identical twins are always of the same sex.\n3. Fraternal (dizygotic) twins develop from a single ovum fertilised by two sperms.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: समरूप जुड़वाँ तब बनते हैं जब एक युग्मनज दो अलग-अलग भ्रूणों में बँट जाता है। कथन 2 सही है: एक ही युग्मनज से बनने के कारण उनकी आनुवंशिक संरचना और इसलिए लिंग भी समान होता है। कथन 3 गलत है: भ्रात्रीय जुड़वाँ दो अलग-अलग अंडाणुओं से विकसित होते हैं, जिनमें से प्रत्येक एक अलग शुक्राणु द्वारा निषेचित होता है, इसलिए वे समान या भिन्न लिंग के हो सकते हैं।",
+   "en": "Statement 1 is correct: identical twins arise when one zygote divides into two separate embryos. Statement 2 is correct: since they come from the same zygote they have the same genetic make-up and hence the same sex. Statement 3 is incorrect: fraternal twins develop from two different ova, each fertilised by a separate sperm, so they may be of the same or of different sex."
+  }
+ },
+ {
+  "id": "ST-13-049",
+  "q": {
+   "hi": "मानव शरीर की पूर्णतः अंतःस्रावी (नलिकाविहीन) ग्रंथियों में सबसे बड़ी कौन-सी है?",
+   "en": "Which is the largest of the purely endocrine (ductless) glands of the human body?"
+  },
+  "o": [
+   {
+    "hi": "पीनियल ग्रंथि",
+    "en": "Pineal"
+   },
+   {
+    "hi": "अवटु ग्रंथि",
+    "en": "Thyroid"
+   },
+   {
+    "hi": "अधिवृक्क ग्रंथि",
+    "en": "Adrenal"
+   },
+   {
+    "hi": "पीयूष ग्रंथि",
+    "en": "Pituitary"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "अवटु (थायरॉइड) ग्रंथि, जो गर्दन के अग्र भाग में स्थित तितली के आकार की ग्रंथि है और वयस्क में लगभग 15 से 25 g की होती है, पूर्णतः अंतःस्रावी ग्रंथियों में सबसे बड़ी है। पीयूष ग्रंथि केवल मटर के दाने के बराबर होती है, प्रत्येक अधिवृक्क ग्रंथि का भार कुछ ही ग्राम होता है, और पीनियल ग्रंथि इनसे भी छोटी होती है।",
+   "en": "The thyroid, a butterfly-shaped gland in the front of the neck weighing about 15 to 25 g in an adult, is the largest gland that is purely endocrine. The pituitary is only about the size of a pea, each adrenal gland weighs only a few grams, and the pineal is smaller still."
+  }
+ },
+ {
+  "id": "ST-13-050",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. अंडाणु मानव शरीर की सबसे बड़ी कोशिका है।\n2. ग्लूटियस मैक्सिमस मानव शरीर की सबसे छोटी पेशी है।\n3. कंधे की संधि मानव शरीर की सबसे बड़ी संधि है।\n4. तंत्रिका कोशिका मानव शरीर की सबसे लंबी कोशिका है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+   "en": "Consider the following statements:\n1. The ovum is the largest cell of the human body.\n2. The gluteus maximus is the smallest muscle of the human body.\n3. The shoulder joint is the largest joint of the human body.\n4. The nerve cell is the longest cell of the human body.\nWhich of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: अंडाणु मनुष्य की सबसे बड़ी कोशिका है। कथन 2 गलत है: नितंब की ग्लूटियस मैक्सिमस शरीर की सबसे बड़ी पेशी है, सबसे छोटी नहीं। कथन 3 गलत है: मानव शरीर की सबसे बड़ी संधि घुटने की संधि है, कंधे की नहीं। कथन 4 सही है: लंबे तंत्रिकाक्ष वाली तंत्रिका कोशिकाएँ सबसे लंबी कोशिकाएँ हैं।",
+   "en": "Statement 1 is correct: the ovum is the largest human cell. Statement 2 is incorrect: the gluteus maximus of the buttock is the largest muscle of the body, not the smallest. Statement 3 is incorrect: the largest joint of the human body is the knee joint, not the shoulder joint. Statement 4 is correct: nerve cells, with their long axons, are the longest cells."
+  }
+ }
+]

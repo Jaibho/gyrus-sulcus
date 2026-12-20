@@ -1,0 +1,1502 @@
+[
+ {
+  "id": "ST-63-001",
+  "q": {
+   "hi": "एक स्वस्थ वयस्क के श्वसन आयतनों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. ज्वारीय आयतन (Tidal volume) वायु का वह आयतन है जो एक सामान्य, शांत श्वास में अंदर ली या बाहर निकाली जाती है, और यह लगभग 500 mL होता है।\n2. अंतःश्वसन सुरक्षित आयतन (Inspiratory reserve volume) वह अतिरिक्त वायु है जो सामान्य अंतःश्वसन के बाद बलपूर्वक प्रयास से और भीतर ली जा सकती है।\n3. निःश्वसन सुरक्षित आयतन (Expiratory reserve volume) सामान्यतः अंतःश्वसन सुरक्षित आयतन से अधिक होता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about the respiratory volumes of a healthy adult:\n1. Tidal volume is the volume of air breathed in or out during one normal, quiet breath, and it is about 500 mL.\n2. Inspiratory reserve volume is the additional air that can be drawn in by a forceful effort after a normal inspiration.\n3. The expiratory reserve volume is normally larger than the inspiratory reserve volume.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: स्वस्थ वयस्क का ज्वारीय आयतन प्रति शांत श्वास लगभग 500 mL होता है। कथन 2 सही है: अंतःश्वसन सुरक्षित आयतन वह अतिरिक्त वायु है जो सामान्य अंतःश्वसन के बाद बलपूर्वक भीतर ली जा सकती है। कथन 3 गलत है: अंतःश्वसन सुरक्षित आयतन (लगभग 2500-3000 mL) निःश्वसन सुरक्षित आयतन (लगभग 1000-1100 mL) से कहीं अधिक होता है।",
+   "en": "Statement 1 is correct: the tidal volume of a healthy adult is about 500 mL per quiet breath. Statement 2 is correct: the inspiratory reserve volume is the extra air that can be inhaled forcibly after a normal inspiration. Statement 3 is incorrect: the inspiratory reserve volume (about 2500-3000 mL) is much larger than the expiratory reserve volume (about 1000-1100 mL)."
+  }
+ },
+ {
+  "id": "ST-63-002",
+  "q": {
+   "hi": "फुफ्फुसीय आयतनों और फुफ्फुसीय क्षमताओं के बीच निम्नलिखित संबंधों पर विचार कीजिए:\n1. जैव क्षमता (Vital capacity) = ज्वारीय आयतन + अंतःश्वसन सुरक्षित आयतन + निःश्वसन सुरक्षित आयतन।\n2. क्रियाशील अवशिष्ट क्षमता (Functional residual capacity) = निःश्वसन सुरक्षित आयतन + अवशिष्ट आयतन।\n3. कुल फुफ्फुस क्षमता (Total lung capacity) = जैव क्षमता + अवशिष्ट आयतन।\n4. निःश्वसन क्षमता (Expiratory capacity) = अवशिष्ट आयतन + निःश्वसन सुरक्षित आयतन।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following relations between lung volumes and lung capacities:\n1. Vital capacity = tidal volume + inspiratory reserve volume + expiratory reserve volume.\n2. Functional residual capacity = expiratory reserve volume + residual volume.\n3. Total lung capacity = vital capacity + residual volume.\n4. Expiratory capacity = residual volume + expiratory reserve volume.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 4",
+    "en": "4 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 4 गलत है: निःश्वसन क्षमता वह कुल वायु है जो सामान्य अंतःश्वसन के बाद बाहर निकाली जा सकती है, अर्थात् ज्वारीय आयतन + निःश्वसन सुरक्षित आयतन; अवशिष्ट आयतन इसका भाग नहीं है। कथन 1, 2 और 3 सही हैं: जैव क्षमता ज्वारीय, अंतःश्वसन सुरक्षित तथा निःश्वसन सुरक्षित आयतनों का योग है; क्रियाशील अवशिष्ट क्षमता सामान्य निःश्वसन के बाद फुफ्फुसों में बची वायु (निःश्वसन सुरक्षित + अवशिष्ट आयतन) है; और कुल फुफ्फुस क्षमता जैव क्षमता तथा अवशिष्ट आयतन का योग है।",
+   "en": "Statement 4 is incorrect: expiratory capacity is the total air that can be breathed out after a normal inspiration, that is, tidal volume + expiratory reserve volume; residual volume is not part of it. Statements 1, 2 and 3 are correct: vital capacity is the sum of the tidal, inspiratory reserve and expiratory reserve volumes; functional residual capacity is the air left in the lungs after a normal expiration (expiratory reserve + residual volume); and total lung capacity is vital capacity plus residual volume."
+  }
+ },
+ {
+  "id": "ST-63-003",
+  "q": {
+   "hi": "फुफ्फुसों की कार्यक्षमता की जाँच के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. स्पाइरोमीटर (Spirometer) वायु के उन आयतनों को मापता है जिन्हें व्यक्ति श्वास के साथ अंदर लेता और बाहर निकालता है।\n2. अवशिष्ट आयतन (Residual volume) को साधारण स्पाइरोमीटर से सीधे नहीं मापा जा सकता।\n3. सीओपीडी (COPD) जैसे अवरोधी फुफ्फुस रोगों में बलपूर्वक निःश्वसन के पहले सेकंड में बाहर निकाली जा सकने वाली वायु का आयतन (FEV1) घट जाता है।\n4. पीक फ्लो मीटर (Peak flow meter) रक्त में ले जाई जा रही ऑक्सीजन की मात्रा मापता है।\n5. जैव क्षमता सभी स्वस्थ वयस्कों में समान होती है, चाहे उनका शारीरिक आकार, आयु या लिंग कुछ भी हो।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about the testing of lung function:\n1. A spirometer measures the volumes of air that a person breathes in and out.\n2. Residual volume cannot be measured directly with a simple spirometer.\n3. In obstructive lung diseases such as COPD, the volume of air that can be forced out in the first second of expiration (FEV1) is reduced.\n4. A peak flow meter measures the amount of oxygen carried in the blood.\n5. Vital capacity is the same in all healthy adults, whatever their body size, age or sex.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3, 4 और 5",
+    "en": "3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1, 2 और 3 सही हैं: स्पाइरोमीटर फुफ्फुसों में आने-जाने वाली वायु को दर्ज करता है; अवशिष्ट आयतन कभी फुफ्फुसों से बाहर नहीं निकलता, इसलिए साधारण स्पाइरोमीटर उसे दर्ज नहीं कर सकता; और अवरोधी रोगों में संकरे वायुमार्गों के कारण FEV1 घट जाता है। कथन 4 गलत है: पीक फ्लो मीटर वायु को बाहर फूँकने की अधिकतम दर मापता है, जबकि रक्त की ऑक्सीजन संतृप्ति पल्स ऑक्सीमीटर से मापी जाती है। कथन 5 गलत है: जैव क्षमता शारीरिक आकार, आयु, लिंग और शारीरिक क्षमता के अनुसार बदलती है।",
+   "en": "Statements 1, 2 and 3 are correct: a spirometer records the air moved in and out of the lungs; the residual volume never leaves the lungs, so a simple spirometer cannot record it; and in obstructive diseases the narrowed airways lower the FEV1. Statement 4 is incorrect: a peak flow meter measures the fastest rate at which air can be blown out, whereas blood oxygen saturation is measured by a pulse oximeter. Statement 5 is incorrect: vital capacity varies with body size, age, sex and physical fitness."
+  }
+ },
+ {
+  "id": "ST-63-004",
+  "q": {
+   "hi": "श्वसन तंत्र में 'मृत स्थान' (Dead space) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. प्रति मिनट ली गई वायु का कुल आयतन समान रहने पर, तेज़ और उथली श्वास धीमी और गहरी श्वास की तुलना में कूपिकाओं का बेहतर संवातन करती है।\n2. नासिका से लेकर अंतस्थ श्वसनिकाओं तक के संवाही मार्गों में भरी वायु गैसों के विनिमय में भाग नहीं लेती।\n3. स्वस्थ वयस्क में यह शरीर-रचनात्मक मृत स्थान (Anatomical dead space) लगभग 150 mL होता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about 'dead space' in the respiratory system:\n1. For the same total volume of air breathed per minute, rapid shallow breathing ventilates the alveoli better than slow deep breathing.\n2. The air that fills the conducting passages from the nose to the terminal bronchioles takes no part in gas exchange.\n3. In a healthy adult this anatomical dead space is about 150 mL.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 2 और 3 सही हैं: नासिका, ग्रसनी, श्वासनली, श्वसनियाँ और श्वसनिकाएँ केवल वायु का संवहन करती हैं, और इनमें रहने वाली लगभग 150 mL वायु रक्त के साथ गैसों का विनिमय नहीं करती। कथन 1 गलत है: प्रत्येक श्वास में मृत स्थान की वायु बिना उपयोग के आती-जाती है, इसलिए अनेक उथली श्वासों में वायु का अधिक भाग व्यर्थ जाता है; प्रति मिनट समान आयतन के लिए धीमी और गहरी श्वास कूपिकाओं तक अधिक ताज़ी वायु पहुँचाती है।",
+   "en": "Statements 2 and 3 are correct: the nose, pharynx, trachea, bronchi and bronchioles only conduct air, and the roughly 150 mL of air held in them does not exchange gases with the blood. Statement 1 is incorrect: in every breath the dead-space air is moved without being used, so many shallow breaths waste a larger share of the air; slow deep breathing delivers more fresh air to the alveoli for the same volume breathed per minute."
+  }
+ },
+ {
+  "id": "ST-63-005",
+  "q": {
+   "hi": "विश्राम की अवस्था में एक व्यक्ति 500 mL ज्वारीय आयतन के साथ प्रति मिनट 12 बार श्वास लेता है। यदि शरीर-रचनात्मक मृत स्थान (Anatomical dead space) 150 mL है, तो प्रति मिनट कितनी ताज़ी वायु कूपिकाओं तक पहुँचती है?",
+   "en": "A resting person breathes 12 times per minute with a tidal volume of 500 mL. If the anatomical dead space is 150 mL, how much fresh air reaches the alveoli each minute?"
+  },
+  "o": [
+   {
+    "hi": "4200 mL",
+    "en": "4200 mL"
+   },
+   {
+    "hi": "6000 mL",
+    "en": "6000 mL"
+   },
+   {
+    "hi": "1800 mL",
+    "en": "1800 mL"
+   },
+   {
+    "hi": "7800 mL",
+    "en": "7800 mL"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "500 mL की प्रत्येक श्वास में से 150 mL वायु संवाही वायुमार्गों में ही रह जाती है, अतः केवल 350 mL कूपिकाओं तक पहुँचती है। इस प्रकार कूपिकीय संवातन 350 mL × 12 = 4200 mL प्रति मिनट है। 6000 mL (500 mL × 12) प्रति मिनट ली गई कुल वायु का आयतन है, न कि कूपिकाओं तक पहुँचने वाली वायु का।",
+   "en": "Out of each 500 mL breath, 150 mL stays in the conducting airways, so only 350 mL reaches the alveoli. Alveolar ventilation is therefore 350 mL × 12 = 4200 mL per minute. The figure 6000 mL (500 mL × 12) is the total volume breathed per minute, not the volume reaching the alveoli."
+  }
+ },
+ {
+  "id": "ST-63-006",
+  "q": {
+   "hi": "श्वसन के तंत्रिकीय नियमन के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. श्वास-प्रभावी केंद्र (Pneumotaxic centre), जो श्वसन लय केंद्र के कार्य को नियंत्रित कर सकता है, पॉन्स में स्थित है।\n2. श्वास-प्रभावी केंद्र से आने वाले संकेत अंतःश्वसन की अवधि घटा सकते हैं और इस प्रकार श्वसन दर बदल सकते हैं।\n3. लय केंद्र के निकट स्थित रसायन-संवेदी क्षेत्र कार्बन डाइऑक्साइड और हाइड्रोजन आयनों के प्रति अत्यधिक संवेदनशील होता है।\n4. समुद्र तल पर स्वस्थ व्यक्ति में श्वसन को क्षण-प्रतिक्षण समायोजित करने वाला मुख्य उद्दीपन रक्त में कार्बन डाइऑक्साइड का बढ़ना नहीं, बल्कि ऑक्सीजन का घटना है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about the nervous regulation of breathing:\n1. The pneumotaxic centre, which can moderate the working of the respiratory rhythm centre, lies in the pons.\n2. Signals from the pneumotaxic centre can shorten the duration of inspiration and so change the breathing rate.\n3. A chemosensitive area close to the rhythm centre is highly sensitive to carbon dioxide and hydrogen ions.\n4. In a healthy person at sea level, a fall in blood oxygen, rather than a rise in carbon dioxide, is the main stimulus that adjusts breathing from moment to moment.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1, 2 और 3 सही हैं: पॉन्स का श्वास-प्रभावी केंद्र लय केंद्र को नियंत्रित करता है और अंतःश्वसन को छोटा कर सकता है, तथा मेडुला का रसायन-संवेदी क्षेत्र कार्बन डाइऑक्साइड और हाइड्रोजन आयनों के प्रति तीव्र प्रतिक्रिया करता है। कथन 4 गलत है: सामान्य परिस्थितियों में श्वसन को मुख्यतः कार्बन डाइऑक्साइड (और उससे बने हाइड्रोजन आयनों) की वृद्धि संचालित करती है; ऑक्सीजन की भूमिका तब तक गौण रहती है जब तक उसका स्तर काफ़ी न गिर जाए।",
+   "en": "Statements 1, 2 and 3 are correct: the pneumotaxic centre of the pons moderates the rhythm centre and can cut short inspiration, and the chemosensitive area of the medulla responds strongly to carbon dioxide and hydrogen ions. Statement 4 is incorrect: under normal conditions it is the rise in carbon dioxide (and the resulting hydrogen ions) that chiefly drives breathing; oxygen plays only a minor role unless its level falls considerably."
+  }
+ },
+ {
+  "id": "ST-63-007",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. धमनी रक्त की गैसों में परिवर्तन को पहचानने वाले परिधीय रसायनग्राही (Chemoreceptors) कैरोटिड पिंडों और महाधमनी पिंडों में स्थित होते हैं।\n2. डायाफ्राम को मध्यच्छद तंत्रिकाएँ (Phrenic nerves) आपूर्ति करती हैं।\n3. श्वसन पूर्णतः अनैच्छिक है और प्रमस्तिष्क प्रांतस्था (Cerebral cortex) इसकी दर या गहराई को नहीं बदल सकती।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements:\n1. Peripheral chemoreceptors that sense changes in the gases of arterial blood are located in the carotid bodies and the aortic bodies.\n2. The diaphragm is supplied by the phrenic nerves.\n3. Breathing is entirely involuntary, and the cerebral cortex cannot alter its rate or depth.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 3 गलत है: यद्यपि श्वसन की मूल लय स्वचालित होती है, फिर भी प्रमस्तिष्क प्रांतस्था कुछ समय के लिए उसे बदल सकती है, जैसे बोलते, गाते या श्वास रोकते समय। कथन 1 सही है: कैरोटिड और महाधमनी पिंड धमनी रक्त की ऑक्सीजन, कार्बन डाइऑक्साइड और अम्लता पर निगरानी रखते हैं। कथन 2 सही है: मध्यच्छद तंत्रिकाएँ वे आवेग ले जाती हैं जिनसे डायाफ्राम संकुचित होता है।",
+   "en": "Statement 3 is incorrect: although the basic rhythm is automatic, the cerebral cortex can override it for a while, as in speaking, singing or holding the breath. Statement 1 is correct: the carotid and aortic bodies monitor the oxygen, carbon dioxide and acidity of arterial blood. Statement 2 is correct: the phrenic nerves carry the impulses that make the diaphragm contract."
+  }
+ },
+ {
+  "id": "ST-63-008",
+  "q": {
+   "hi": "श्वसन संबंधी प्रतिवर्तों और समायोजनों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. हिचकी डायाफ्राम का अचानक होने वाला अनैच्छिक संकुचन है, जिसके तुरंत बाद स्वर-रज्जु एकाएक बंद हो जाते हैं।\n2. खाँसी एक रक्षात्मक प्रतिवर्त है जो श्वासनली और श्वसनियों से उत्तेजक पदार्थों को बाहर निकालता है।\n3. छींक नासा मार्ग के अस्तर में उत्तेजना होने से प्रेरित होती है।\n4. फुफ्फुसों में स्थित तनाव ग्राही (Stretch receptors) अंतःश्वसन को छोटा करके फुफ्फुसों को अत्यधिक फूलने से बचाने में सहायता करते हैं।\n5. मध्यम व्यायाम के दौरान संवातन केवल श्वास की गति बढ़ने से बढ़ता है, जबकि प्रत्येक श्वास की गहराई अपरिवर्तित रहती है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about respiratory reflexes and adjustments:\n1. A hiccup is a sudden involuntary contraction of the diaphragm followed by abrupt closure of the vocal cords.\n2. Coughing is a protective reflex that clears the trachea and bronchi of irritants.\n3. Sneezing is triggered by irritation of the lining of the nasal passages.\n4. Stretch receptors in the lungs help to prevent over-inflation by cutting short inspiration.\n5. During moderate exercise, ventilation rises only through faster breathing, while the depth of each breath stays unchanged.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "1, 2, 3, 4 और 5",
+    "en": "1, 2, 3, 4 and 5"
+   },
+   {
+    "hi": "केवल 2, 3 और 5",
+    "en": "2, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   },
+   {
+    "hi": "केवल 1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 से 4 सही हैं: हिचकी डायाफ्राम की ऐंठन है जो स्वर-रज्जुओं के झटके से बंद होने पर समाप्त होती है; खाँसी निचले वायुमार्गों को और छींक नासा मार्ग को साफ़ करती है; तथा फुफ्फुसों के तनाव ग्राही मस्तिष्क को संकेत देते हैं कि फुफ्फुसों के अत्यधिक फूलने से पहले अंतःश्वसन रोक दिया जाए। कथन 5 गलत है: व्यायाम के दौरान श्वसन की दर और गहराई दोनों बढ़ती हैं।",
+   "en": "Statements 1 to 4 are correct: a hiccup is a spasm of the diaphragm ended by the snapping shut of the vocal cords; coughing clears the lower airways and sneezing clears the nasal passages; and stretch receptors in the lungs signal the brain to stop inspiration before the lungs over-inflate. Statement 5 is incorrect: during exercise both the rate and the depth of breathing increase."
+  }
+ },
+ {
+  "id": "ST-63-009",
+  "q": {
+   "hi": "जान-बूझकर अधिक श्वास लेने (अतिसंवातन, Hyperventilation) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. इससे रक्त द्वारा ले जाई जाने वाली ऑक्सीजन बहुत बढ़ जाती है, क्योंकि धमनी रक्त का हीमोग्लोबिन सामान्यतः ऑक्सीजन से केवल लगभग आधा संतृप्त होता है।\n2. इससे रक्त में कार्बन डाइऑक्साइड का स्तर घट जाता है।\n3. पानी के भीतर श्वास रोककर तैरने से ठीक पहले ऐसा करना ख़तरनाक है, क्योंकि श्वास लेने की इच्छा देर से जागती है और तैराक ऑक्सीजन की कमी से अचेत हो सकता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about deliberate over-breathing (hyperventilation):\n1. It greatly increases the oxygen carried by the blood, because the haemoglobin of arterial blood is normally only about half saturated with oxygen.\n2. It lowers the level of carbon dioxide in the blood.\n3. Doing it just before an underwater breath-hold swim is dangerous, because the urge to breathe is delayed and the swimmer may lose consciousness from lack of oxygen.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 गलत है: सामान्य श्वसन में ही धमनी रक्त का हीमोग्लोबिन लगभग पूरी तरह (लगभग 97%) संतृप्त रहता है, इसलिए अधिक श्वास लेने से ऑक्सीजन में बहुत कम वृद्धि होती है। कथन 2 सही है: अधिक श्वास लेने से रक्त की कार्बन डाइऑक्साइड बाहर निकल जाती है। कथन 3 सही है: श्वास लेने की इच्छा मुख्यतः कार्बन डाइऑक्साइड पर निर्भर है, इसलिए ऑक्सीजन घटती रहने पर भी तैराक को कोई चेतावनी नहीं मिलती और वह पानी के भीतर अचेत हो सकता है।",
+   "en": "Statement 1 is incorrect: the haemoglobin of arterial blood is already almost fully (about 97%) saturated during normal breathing, so over-breathing adds very little oxygen. Statement 2 is correct: over-breathing washes carbon dioxide out of the blood. Statement 3 is correct: since the urge to breathe depends mainly on carbon dioxide, the swimmer feels no warning while oxygen keeps falling and may black out under water."
+  }
+ },
+ {
+  "id": "ST-63-010",
+  "q": {
+   "hi": "एक स्वस्थ व्यक्ति अपनी इच्छा से अनिश्चित काल तक श्वास नहीं रोक सकता। इसका मुख्य कारण यह है कि:",
+   "en": "A healthy person cannot hold the breath indefinitely by will. The main reason is that:"
+  },
+  "o": [
+   {
+    "hi": "डायाफ्राम थककर शिथिल हो जाता है",
+    "en": "the diaphragm becomes fatigued and gives way"
+   },
+   {
+    "hi": "ताज़ी वायु न आने पर फुफ्फुस सिकुड़कर बैठ जाते हैं",
+    "en": "the lungs collapse when no fresh air enters them"
+   },
+   {
+    "hi": "रक्त में एकत्र होती कार्बन डाइऑक्साइड श्वसन केंद्र को प्रबल रूप से उद्दीपित करती है",
+    "en": "the carbon dioxide accumulating in the blood strongly stimulates the respiratory centre"
+   },
+   {
+    "hi": "फुफ्फुसों की ऑक्सीजन कुछ ही सेकंड में पूरी तरह समाप्त हो जाती है",
+    "en": "the oxygen in the lungs is completely used up within a few seconds"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "श्वास रोकने पर रक्त में कार्बन डाइऑक्साइड एकत्र होती है और हाइड्रोजन आयनों की सांद्रता बढ़ जाती है। मेडुला का रसायन-संवेदी क्षेत्र इस पर प्रतिक्रिया करके ऐच्छिक नियंत्रण को निष्प्रभावी कर देता है और श्वास लेने के लिए बाध्य करता है। यह फुफ्फुसों की ऑक्सीजन समाप्त होने से बहुत पहले हो जाता है, और श्वास रोकने से फुफ्फुस सिकुड़कर नहीं बैठते।",
+   "en": "While the breath is held, carbon dioxide builds up in the blood and raises its hydrogen ion concentration. The chemosensitive area of the medulla responds to this and forces a breath, overriding voluntary control. This happens long before the oxygen in the lungs is exhausted, and the lungs do not collapse during breath-holding."
+  }
+ },
+ {
+  "id": "ST-63-011",
+  "q": {
+   "hi": "मानव फुफ्फुसों में गैसों के विनिमय के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. कूपिकीय वायु में ऑक्सीजन का आंशिक दाब (लगभग 104 mm Hg) फुफ्फुसों में पहुँचने वाले विऑक्सीजनित रक्त के आंशिक दाब (लगभग 40 mm Hg) से अधिक होता है।\n2. विऑक्सीजनित रक्त में कार्बन डाइऑक्साइड का आंशिक दाब (लगभग 45 mm Hg) कूपिकीय वायु के आंशिक दाब (लगभग 40 mm Hg) से अधिक होता है।\n3. प्रत्येक गैस उस क्षेत्र से, जहाँ उसका आंशिक दाब कम है, उस क्षेत्र की ओर विसरित होती है जहाँ वह अधिक है।\n4. विसरण झिल्ली कूपिका की पतली शल्की उपकला, केशिका की अंतःकला और इन दोनों के बीच के आधारी पदार्थ से मिलकर बनती है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about the exchange of gases in the human lungs:\n1. The partial pressure of oxygen in alveolar air (about 104 mm Hg) is higher than that in the deoxygenated blood reaching the lungs (about 40 mm Hg).\n2. The partial pressure of carbon dioxide in the deoxygenated blood (about 45 mm Hg) is higher than that in alveolar air (about 40 mm Hg).\n3. Each gas diffuses from the region where its partial pressure is lower to the region where it is higher.\n4. The diffusion membrane is formed by the thin squamous epithelium of the alveolus, the endothelium of the capillary and the basement substance between them.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 और 2 सही हैं: दाब के इन्हीं अंतरों के कारण ऑक्सीजन कूपिकाओं से रक्त में और कार्बन डाइऑक्साइड रक्त से कूपिकाओं में जाती है। कथन 3 गलत है: गैस सदैव अधिक आंशिक दाब से कम आंशिक दाब की ओर विसरित होती है। कथन 4 सही है: विसरण झिल्ली इन्हीं तीन अत्यंत पतली परतों से बनी होती है और इसकी कुल मोटाई एक मिलीमीटर से बहुत कम होती है।",
+   "en": "Statements 1 and 2 are correct: these pressure differences make oxygen move from the alveoli into the blood and carbon dioxide move from the blood into the alveoli. Statement 3 is incorrect: a gas always diffuses from higher partial pressure to lower partial pressure. Statement 4 is correct: the diffusion membrane has these three very thin layers, with a total thickness of much less than a millimetre."
+  }
+ },
+ {
+  "id": "ST-63-012",
+  "q": {
+   "hi": "हीमोग्लोबिन से ऑक्सीजन के बंधन के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. ऑक्सीजन के आंशिक दाब के सापेक्ष हीमोग्लोबिन की प्रतिशत संतृप्ति का आरेख S-आकार (सिग्मॉइड) का होता है।\n2. हीमोग्लोबिन का एक अणु अधिकतम चार ऑक्सीजन अणुओं को ले जा सकता है।\n3. कार्बन डाइऑक्साइड, हाइड्रोजन आयन सांद्रता और ताप में वृद्धि ऑक्सीहीमोग्लोबिन से ऑक्सीजन के मुक्त होने में सहायक होती है।\n4. सक्रिय रूप से कार्य कर रही पेशी अधिक गर्म और अधिक अम्लीय होने के कारण विश्राम कर रही पेशी की तुलना में रक्त की प्रत्येक इकाई से कम ऑक्सीजन प्राप्त करती है।\n5. भ्रूणीय हीमोग्लोबिन (Foetal haemoglobin) की ऑक्सीजन के प्रति बंधुता वयस्क हीमोग्लोबिन से कम होती है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about the binding of oxygen to haemoglobin:\n1. A graph of the percentage saturation of haemoglobin against the partial pressure of oxygen is S-shaped (sigmoid).\n2. One molecule of haemoglobin can carry a maximum of four molecules of oxygen.\n3. A rise in carbon dioxide, hydrogen ion concentration and temperature favours the release of oxygen from oxyhaemoglobin.\n4. An actively exercising muscle, being warmer and more acidic, receives less oxygen from each unit of blood than a resting muscle does.\n5. Foetal haemoglobin has a lower affinity for oxygen than adult haemoglobin.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3, 4 और 5",
+    "en": "3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 4 और 5",
+    "en": "4 and 5 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 4 और 5 गलत हैं: गर्मी, अम्लता और अधिक कार्बन डाइऑक्साइड के कारण हीमोग्लोबिन ऑक्सीजन को अधिक आसानी से छोड़ता है, इसलिए सक्रिय पेशी रक्त की प्रति इकाई से अधिक ऑक्सीजन पाती है; और भ्रूणीय हीमोग्लोबिन की ऑक्सीजन के प्रति बंधुता वयस्क हीमोग्लोबिन से अधिक होती है, जिससे भ्रूण माता के रक्त से ऑक्सीजन ले पाता है। कथन 1, 2 और 3 सही हैं: ऑक्सीजन वियोजन वक्र सिग्मॉइड होता है, हीमोग्लोबिन के प्रत्येक अणु में चार हीम समूह होते हैं जो एक-एक ऑक्सीजन अणु बाँधते हैं, तथा अधिक कार्बन डाइऑक्साइड, अम्लता और ताप ऊतकों में ऑक्सीजन के मुक्त होने में सहायक होते हैं।",
+   "en": "Statements 4 and 5 are incorrect: warmth, acidity and extra carbon dioxide make haemoglobin give up oxygen more readily, so an active muscle receives more oxygen per unit of blood; and foetal haemoglobin has a higher affinity for oxygen than adult haemoglobin, which lets the foetus draw oxygen from the mother's blood. Statements 1, 2 and 3 are correct: the oxygen dissociation curve is sigmoid, each haemoglobin molecule has four haem groups that bind one oxygen molecule each, and high carbon dioxide, acidity and temperature favour the unloading of oxygen in the tissues."
+  }
+ },
+ {
+  "id": "ST-63-013",
+  "q": {
+   "hi": "मानव रक्त में कार्बन डाइऑक्साइड के परिवहन के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. कार्बन डाइऑक्साइड का लगभग 20-25% भाग हीमोग्लोबिन द्वारा कार्बामिनोहीमोग्लोबिन के रूप में ले जाया जाता है।\n2. कार्बन डाइऑक्साइड हीमोग्लोबिन के उसी लौह-युक्त हीम स्थल से जुड़ती है जिससे ऑक्सीजन जुड़ती है।\n3. लाल रुधिर कणिकाओं में उच्च सांद्रता में उपस्थित एंजाइम कार्बोनिक एनहाइड्रेज़ कार्बन डाइऑक्साइड और जल की अभिक्रिया को तीव्र करता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about the transport of carbon dioxide in human blood:\n1. About 20-25% of the carbon dioxide is carried by haemoglobin as carbaminohaemoglobin.\n2. Carbon dioxide attaches to the same iron-containing haem site of haemoglobin to which oxygen attaches.\n3. The enzyme carbonic anhydrase, present in high concentration in red blood cells, speeds up the reaction of carbon dioxide with water.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: कार्बन डाइऑक्साइड का लगभग पाँचवाँ से चौथाई भाग हीमोग्लोबिन से जुड़कर कार्बामिनोहीमोग्लोबिन के रूप में चलता है; सबसे बड़ा भाग, लगभग 70%, बाइकार्बोनेट के रूप में और लगभग 7% प्लाज़्मा में घुलकर चलता है। कथन 2 गलत है: कार्बन डाइऑक्साइड हीमोग्लोबिन के ग्लोबिन (प्रोटीन) भाग के अमीनो समूहों से जुड़ती है, न कि हीम समूह के उस लौह से जहाँ ऑक्सीजन जुड़ती है। कथन 3 सही है: लाल रुधिर कणिकाओं का कार्बोनिक एनहाइड्रेज़ कार्बन डाइऑक्साइड और जल को तेज़ी से कार्बोनिक अम्ल में बदलता है, जिससे आगे बाइकार्बोनेट और हाइड्रोजन आयन बनते हैं।",
+   "en": "Statement 1 is correct: roughly a fifth to a quarter of the carbon dioxide travels bound to haemoglobin as carbaminohaemoglobin; the largest share, about 70%, travels as bicarbonate and about 7% is dissolved in the plasma. Statement 2 is incorrect: carbon dioxide binds to the amino groups of the globin (protein) part of haemoglobin, not to the iron of the haem group where oxygen binds. Statement 3 is correct: carbonic anhydrase in red blood cells rapidly converts carbon dioxide and water into carbonic acid, which then gives bicarbonate and hydrogen ions."
+  }
+ },
+ {
+  "id": "ST-63-014",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. हीमोग्लोबिन की सामान्य मात्रा होने पर प्रत्येक 100 mL धमनी रक्त लगभग 20 mL ऑक्सीजन वहन करता है।\n2. बहुत समय-पूर्व जन्मे शिशुओं को श्वसन कष्ट हो सकता है, क्योंकि उनके फुफ्फुस अभी पर्याप्त पृष्ठसक्रियक नहीं बना पाते।\n3. मानव शिराओं में बहने वाला विऑक्सीजनित रक्त नीले रंग का होता है।\n4. सामान्य विश्राम अवस्था में प्रत्येक 100 mL ऑक्सीजनित रक्त ऊतकों को लगभग 5 mL ऑक्सीजन प्रदान करता है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements:\n1. With a normal amount of haemoglobin, every 100 mL of arterial blood carries about 20 mL of oxygen.\n2. Babies born very prematurely may suffer respiratory distress because their lungs do not yet make enough surfactant.\n3. The deoxygenated blood flowing in human veins is blue in colour.\n4. Under normal resting conditions, every 100 mL of oxygenated blood delivers about 5 mL of oxygen to the tissues.\nHow many of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "चारों",
+    "en": "All four"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "तीन कथन सही हैं। कथन 1 सही है: 100 mL रक्त में लगभग 15 g हीमोग्लोबिन होता है, जो फुफ्फुसों में ऑक्सीजन से भर जाने पर लगभग 20 mL ऑक्सीजन धारण करता है। कथन 2 सही है: पृष्ठसक्रियक वह पदार्थ है जो कूपिकाओं को खुला रखता है, और बहुत समय-पूर्व जन्मे शिशुओं के फुफ्फुस इसे बहुत कम बना पाते हैं, जिससे श्वसन कष्ट होता है। कथन 3 गलत है: विऑक्सीजनित रक्त गहरा लाल होता है, नीला कभी नहीं; शिराएँ केवल त्वचा से होकर गुज़रने वाले प्रकाश के कारण नीली-सी प्रतीत होती हैं, और श्यावता (Cyanosis) की नीली आभा भी त्वचा के आर-पार दिखने वाले गहरे, ऑक्सीजन-न्यून रक्त का आभास है, न कि नीला रक्त। कथन 4 सही है: विश्राम अवस्था में इस ऑक्सीजन का केवल लगभग एक-चौथाई भाग, अर्थात प्रत्येक 100 mL ऑक्सीजनित रक्त से लगभग 5 mL, ऊतकों को दिया जाता है।",
+   "en": "Three statements are correct. Statement 1 is correct: 100 mL of blood contains about 15 g of haemoglobin, which, when loaded with oxygen in the lungs, holds about 20 mL of the gas. Statement 2 is correct: surfactant is the substance that keeps the alveoli open, and the lungs of very premature babies make too little of it, which causes respiratory distress. Statement 3 is incorrect: deoxygenated blood is dark red, never blue; veins only look bluish because of the way light passes through the skin, and the bluish tinge of cyanosis is likewise the appearance of dark, oxygen-poor blood seen through the skin, not blue blood. Statement 4 is correct: at rest only about a quarter of this oxygen, roughly 5 mL from every 100 mL of oxygenated blood, is given up to the tissues."
+  }
+ },
+ {
+  "id": "ST-63-015",
+  "q": {
+   "hi": "रक्त में विऑक्सीजनित हीमोग्लोबिन की अधिकता के कारण होंठों, त्वचा और नाख़ूनों के तल में दिखने वाली नीली आभा को क्या कहते हैं?",
+   "en": "A bluish tinge of the lips, skin and nail beds caused by an excess of deoxygenated haemoglobin in the blood is called:"
+  },
+  "o": [
+   {
+    "hi": "श्यावता (Cyanosis)",
+    "en": "Cyanosis"
+   },
+   {
+    "hi": "त्वचा की लालिमा (Erythema)",
+    "en": "Erythema"
+   },
+   {
+    "hi": "शोफ (Oedema)",
+    "en": "Oedema"
+   },
+   {
+    "hi": "पीलिया (Jaundice)",
+    "en": "Jaundice"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "श्यावता (Cyanosis) वह नीली आभा है जो तब दिखती है जब त्वचा की सूक्ष्म वाहिकाओं के रक्त में विऑक्सीजनित हीमोग्लोबिन बहुत अधिक हो, जैसे फुफ्फुसों या हृदय के गंभीर रोगों में; रक्त स्वयं तब भी गहरा लाल ही होता है, नीला नहीं, वह केवल त्वचा के आर-पार देखने पर नीला-सा प्रतीत होता है। पीलिया बिलीरुबिन के कारण होने वाला पीलापन है, शोफ ऊतकों में तरल भरने से होने वाली सूजन है, और एरिथीमा त्वचा की लालिमा है।",
+   "en": "Cyanosis is the bluish colour seen when the blood in the small vessels of the skin carries too much deoxygenated haemoglobin, as in severe lung or heart disease; the blood itself is still dark red, not blue, and only appears bluish when seen through the skin. Jaundice is a yellow colour caused by bilirubin, oedema is swelling caused by fluid in the tissues, and erythema is redness of the skin."
+  }
+ },
+ {
+  "id": "ST-63-016",
+  "q": {
+   "hi": "अधिक ऊँचाई पर मानव शरीर के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. अधिक ऊँचाई पर वायु में ऑक्सीजन का प्रतिशत 21% से काफ़ी नीचे गिर जाता है।\n2. शरीर की तात्कालिक प्रतिक्रिया अधिक तेज़ और अधिक गहरी श्वास लेना है।\n3. कुछ दिनों से सप्ताहों में वृक्क अधिक एरिथ्रोपोइटिन (Erythropoietin) स्रावित करते हैं, जिससे लाल रुधिर कणिकाओं की संख्या बढ़ती है।\n4. सिरदर्द, मतली, थकान और चक्कर आना तीव्र पर्वतीय रोग (Acute mountain sickness) के सामान्य लक्षण हैं।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about the human body at high altitude:\n1. At high altitude the percentage of oxygen in the air falls well below 21%.\n2. The immediate response of the body is to breathe faster and deeper.\n3. Over days to weeks the kidneys release more erythropoietin, which raises the number of red blood cells.\n4. Headache, nausea, fatigue and dizziness are common symptoms of acute mountain sickness.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 गलत है: इन सभी ऊँचाइयों पर वायु में ऑक्सीजन का अनुपात लगभग 21% ही रहता है; घटता है कुल वायुदाब और इस कारण ऑक्सीजन का आंशिक दाब। कथन 2, 3 और 4 सही हैं: श्वास तुरंत तेज़ और गहरी हो जाती है, बाद में वृक्क अधिक एरिथ्रोपोइटिन स्रावित करते हैं जिससे अधिक लाल रुधिर कणिकाएँ बनती हैं, तथा सिरदर्द, मतली, थकान और चक्कर तीव्र पर्वतीय रोग की विशिष्ट शिकायतें हैं।",
+   "en": "Statement 1 is incorrect: the proportion of oxygen in air stays at about 21% at all these heights; what falls is the total air pressure and therefore the partial pressure of oxygen. Statements 2, 3 and 4 are correct: breathing quickens and deepens at once, the kidneys later secrete more erythropoietin so that more red blood cells are produced, and headache, nausea, fatigue and dizziness are the typical complaints of acute mountain sickness."
+  }
+ },
+ {
+  "id": "ST-63-017",
+  "q": {
+   "hi": "ऊँचाई से होने वाली गंभीर रुग्णता के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. उच्च तुंगता फुफ्फुसीय शोफ (HAPE) में फुफ्फुसों में तरल एकत्र हो जाता है।\n2. ऊँचाई की गंभीर रुग्णता से पीड़ित व्यक्ति के लिए सबसे प्रभावी उपाय यह है कि वह धीरे-धीरे चढ़ाई जारी रखे ताकि शरीर अनुकूलित हो जाए।\n3. बीच-बीच में ठहराव के साथ धीरे-धीरे ऊपर चढ़ने से ऊँचाई की रुग्णता का जोखिम घटता है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about severe altitude illness:\n1. In high-altitude pulmonary oedema (HAPE), fluid collects in the lungs.\n2. The most effective measure for a person with severe altitude illness is to keep climbing slowly so that the body adapts.\n3. Ascending gradually, with halts on the way, lowers the risk of altitude illness.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 2 गलत है: ऊँचाई की गंभीर रुग्णता में सबसे प्रभावी उपाय तुरंत कम ऊँचाई पर उतरना है, और उपलब्ध हो तो साथ में ऑक्सीजन देना; आगे चढ़ना घातक हो सकता है। कथन 1 सही है: HAPE में फुफ्फुसों के वायु-स्थानों में तरल रिस आता है, जबकि मस्तिष्क की ऐसी ही सूजन को उच्च तुंगता प्रमस्तिष्क शोफ (HACE) कहते हैं। कथन 3 सही है: धीमी, चरणबद्ध चढ़ाई शरीर को अनुकूलन का समय देती है।",
+   "en": "Statement 2 is incorrect: for severe altitude illness the most effective measure is prompt descent to a lower height, supported by oxygen where available; climbing further can be fatal. Statement 1 is correct: in HAPE fluid leaks into the air spaces of the lungs, while a similar swelling of the brain is called high-altitude cerebral oedema (HACE). Statement 3 is correct: slow, staged ascent gives the body time to acclimatise."
+  }
+ },
+ {
+  "id": "ST-63-018",
+  "q": {
+   "hi": "संपीडित वायु से श्वास लेने वाले गोताखोर के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. समुद्री जल में लगभग प्रत्येक 10 m गहराई पर गोताखोर पर दाब लगभग 1 वायुमंडल बढ़ जाता है।\n2. बढ़े हुए दाब में रक्त और ऊतकों में अधिक नाइट्रोजन घुल जाती है।\n3. सतह की ओर ऊपर आते समय गोताखोर को श्वास रोककर नहीं रखनी चाहिए, क्योंकि बाहरी दाब घटने के साथ फुफ्फुसों की वायु फैलती है और फुफ्फुसों को फाड़ सकती है।\n4. नाइट्रोजन निश्चेतना (Nitrogen narcosis) नशे जैसी वह अवस्था है जो गोताखोर के सतह पर लौट आने के बाद ही प्रकट होती है।\n5. विसंपीडन रोग का उपचार अतिदाब कक्ष (Hyperbaric chamber) में पुनः संपीडन द्वारा किया जाता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about a diver breathing compressed air:\n1. The pressure on the diver rises by about 1 atmosphere for roughly every 10 m of depth in sea water.\n2. Under the raised pressure, more nitrogen dissolves in the blood and tissues.\n3. A diver must not hold the breath while rising to the surface, because the air in the lungs expands as the surrounding pressure falls and can rupture the lungs.\n4. Nitrogen narcosis is a drunkenness-like state that appears only after the diver has returned to the surface.\n5. Decompression sickness is treated by recompression in a hyperbaric chamber.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 2, 4 और 5",
+    "en": "2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2, 3 और 5",
+    "en": "1, 2, 3 and 5 only"
+   },
+   {
+    "hi": "1, 2, 3, 4 और 5",
+    "en": "1, 2, 3, 4 and 5"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1, 2, 3 और 5 सही हैं: जल का दाब प्रत्येक 10 m पर लगभग 1 वायुमंडल बढ़ता है; बढ़ा हुआ दाब अधिक नाइट्रोजन को घोल देता है; ऊपर आते समय दाब घटने से फुफ्फुसों की वायु फैलती है, इसलिए उसे सहज रूप से बाहर निकालते रहना चाहिए, अन्यथा फुफ्फुस फट सकते हैं; और विसंपीडन रोग, जिसमें तेज़ी से ऊपर आने पर घुली हुई नाइट्रोजन बुलबुलों के रूप में निकल आती है, के उपचार के लिए गोताखोर को अतिदाब कक्ष में फिर से दाब में रखकर दाब धीरे-धीरे घटाया जाता है। कथन 4 गलत है: नाइट्रोजन निश्चेतना गहराई में, अधिक दाब की स्थिति में होती है और गोताखोर के ऊपर आने पर समाप्त हो जाती है।",
+   "en": "Statements 1, 2, 3 and 5 are correct: water pressure adds about 1 atmosphere for every 10 m; the higher pressure forces more nitrogen into solution; as the diver rises the pressure falls and the air in the lungs expands, so it must be breathed out freely or it may tear the lungs; and decompression sickness, in which the dissolved nitrogen comes out of solution as bubbles during a rapid ascent, is treated by putting the diver back under pressure in a hyperbaric chamber and releasing the pressure slowly. Statement 4 is incorrect: nitrogen narcosis occurs at depth, while the diver is under high pressure, and it passes off as the diver ascends."
+  }
+ },
+ {
+  "id": "ST-63-019",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. सील और व्हेल जैसे गोताखोर स्तनधारियों की पेशियों में स्थलीय स्तनधारियों की तुलना में बहुत कम मायोग्लोबिन होता है।\n2. गोताखोर स्तनधारी गोते के दौरान अपनी हृदय गति को उल्लेखनीय रूप से धीमा कर लेते हैं।\n3. स्पर्म व्हेल जैसी कुछ व्हेल एक ही साँस में एक घंटे या उससे अधिक समय तक जल के भीतर रह सकती हैं।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. The muscles of diving mammals such as seals and whales contain much less myoglobin than those of land mammals.\n2. Diving mammals slow their heart rate markedly during a dive.\n3. Some whales, such as the sperm whale, can stay under water for an hour or more on a single breath.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1 गलत है: गोताखोर स्तनधारियों की पेशियों में स्थलीय स्तनधारियों से कहीं अधिक मायोग्लोबिन होता है, जिससे उन्हें लंबे गोतों के लिए ऑक्सीजन का बड़ा भंडार मिलता है। कथन 2 सही है: गोते के दौरान उनकी हृदय गति तेज़ी से घट जाती है, जिससे मस्तिष्क और हृदय के लिए ऑक्सीजन बचती है। कथन 3 सही है: रक्त और पेशियों में ऑक्सीजन के बड़े भंडार तथा धीमी हृदय गति के कारण स्पर्म व्हेल जैसी गहरे गोते लगाने वाली व्हेल एक घंटे या उससे अधिक समय तक जल के भीतर रह सकती हैं।",
+   "en": "Statement 1 is incorrect: diving mammals have far more myoglobin in their muscles than land mammals, which gives them a large oxygen store for long dives. Statement 2 is correct: during a dive their heart rate drops sharply, which saves oxygen for the brain and the heart. Statement 3 is correct: with large stores of oxygen in the blood and muscles and a slowed heart, deep-diving whales such as the sperm whale can remain submerged for an hour or longer."
+  }
+ },
+ {
+  "id": "ST-63-020",
+  "q": {
+   "hi": "'स्कूबा' (Scuba) शब्द, जो उस उपकरण के लिए प्रयुक्त होता है जिससे गोताखोर सतह तक जाने वाली वायु-नली के बिना जल के भीतर साँस ले सकता है, किसका संक्षिप्त रूप है?",
+   "en": "The word 'scuba', used for the equipment that lets a diver breathe under water without an air hose to the surface, is an acronym for:"
+  },
+  "o": [
+   {
+    "hi": "सरफ़ेस-कनेक्टेड अंडरवॉटर ब्रीदिंग अरेंजमेंट (Surface-connected underwater breathing arrangement)",
+    "en": "surface-connected underwater breathing arrangement"
+   },
+   {
+    "hi": "सील्ड कंप्रेस्ड-एयर अंडरसी बैलास्ट ऐपरेटस (Sealed compressed-air undersea ballast apparatus)",
+    "en": "sealed compressed-air undersea ballast apparatus"
+   },
+   {
+    "hi": "सबमरीन क्रू अंडरवॉटर ब्रीदिंग एड (Submarine crew underwater breathing aid)",
+    "en": "submarine crew underwater breathing aid"
+   },
+   {
+    "hi": "सेल्फ़-कंटेन्ड अंडरवॉटर ब्रीदिंग ऐपरेटस (Self-contained underwater breathing apparatus)",
+    "en": "self-contained underwater breathing apparatus"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "स्कूबा का पूर्ण रूप 'सेल्फ़-कंटेन्ड अंडरवॉटर ब्रीदिंग ऐपरेटस' अर्थात स्वयं-पूर्ण जलांतर्गत श्वसन उपकरण है: गोताखोर संपीडित श्वसन-गैस का सिलिंडर अपनी पीठ पर ले जाता है और उसे एक रेगुलेटर के माध्यम से साँस में लेता है, जो गैस को आसपास के जल के दाब पर देता है। सतह से वायु-नली द्वारा न बँधे होने के कारण गोताखोर स्वतंत्र रूप से घूम-फिर सकता है। अन्य विस्तार मनगढ़ंत हैं।",
+   "en": "Scuba stands for self-contained underwater breathing apparatus: the diver carries the supply of compressed breathing gas in a cylinder on the back and breathes it through a regulator, which delivers the gas at the pressure of the surrounding water. Because the diver is not tied to the surface by an air hose, he or she can move about freely. The other expansions are invented."
+  }
+ },
+ {
+  "id": "ST-63-021",
+  "q": {
+   "hi": "फुफ्फुसों के दीर्घकालिक रोगों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. वातस्फीति (Emphysema) में कूपिकाओं की भित्तियाँ क्षतिग्रस्त हो जाती हैं, जिससे गैस विनिमय के लिए उपलब्ध सतह घट जाती है।\n2. दीर्घकालिक अवरोधी फुफ्फुस रोग (COPD) में वायु प्रवाह की रुकावट उपचार से पूरी तरह ठीक हो जाती है।\n3. दीर्घकालिक श्वसनीशोथ (Chronic bronchitis) और वातस्फीति वे दो मुख्य दशाएँ हैं जिन्हें COPD के अंतर्गत रखा जाता है।\n4. सिगरेट पीना वातस्फीति का एक प्रमुख कारण है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about chronic lung diseases:\n1. In emphysema the walls of the alveoli are damaged, so the surface available for gas exchange is reduced.\n2. The airflow limitation of chronic obstructive pulmonary disease (COPD) is fully reversible with treatment.\n3. Chronic bronchitis and emphysema are the two main conditions grouped under COPD.\n4. Cigarette smoking is a major cause of emphysema.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1, 3 और 4 सही हैं: वातस्फीति में कूपिकाओं की भित्तियाँ नष्ट होती हैं और श्वसन सतह घटती है, COPD दीर्घकालिक श्वसनीशोथ और वातस्फीति का सामूहिक नाम है, और सिगरेट पीना इसका एक प्रमुख कारण है। कथन 2 गलत है: COPD में वायु प्रवाह की रुकावट स्थायी होती है और पूरी तरह ठीक नहीं होती; उपचार से लक्षणों में राहत मिलती है और रोग का बढ़ना धीमा होता है, पर नष्ट हुआ फुफ्फुस ऊतक वापस नहीं बनता।",
+   "en": "Statements 1, 3 and 4 are correct: emphysema destroys alveolar walls and reduces the respiratory surface, COPD is the collective name for chronic bronchitis and emphysema, and cigarette smoking is a leading cause. Statement 2 is incorrect: the airflow limitation of COPD is persistent and not fully reversible; treatment relieves symptoms and slows the worsening, but the lost lung tissue is not restored."
+  }
+ },
+ {
+  "id": "ST-63-022",
+  "q": {
+   "hi": "व्यावसायिक फुफ्फुस रोगों और उन्हें उत्पन्न करने वाली धूल के निम्नलिखित युग्मों पर विचार कीजिए:\n1. सिलिकोसिस - पत्थर की कटाई, खदान कार्य और सैंडब्लास्टिंग में श्वास के साथ जाने वाली सिलिका धूल\n2. बिसिनोसिस - कपड़ा मिल श्रमिकों द्वारा श्वास के साथ ली गई कपास की धूल\n3. बैगासोसिस - आटा मिलों में श्वास के साथ ली गई अनाज की धूल\n4. एस्बेस्टोसिस - कोयला खनिकों द्वारा श्वास के साथ ली गई कोयले की धूल\n5. सिडेरोसिस - श्वास के साथ ली गई लौह धूल या धूम, उदाहरणार्थ वेल्डरों द्वारा\nउपर्युक्त में से कौन-सा/से युग्म सही सुमेलित नहीं है/हैं?",
+   "en": "Consider the following pairs of occupational lung diseases and the dust that causes them:\n1. Silicosis - silica dust inhaled in stone cutting, quarrying and sandblasting\n2. Byssinosis - cotton dust inhaled by textile mill workers\n3. Bagassosis - grain dust inhaled in flour mills\n4. Asbestosis - coal dust inhaled by coal miners\n5. Siderosis - iron dust or fumes inhaled, for example by welders\nWhich of the pairs given above is/are NOT correctly matched?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3, 4 और 5",
+    "en": "3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 2 और 5",
+    "en": "2 and 5 only"
+   },
+   {
+    "hi": "केवल 3 और 4",
+    "en": "3 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "युग्म 3 और 4 सही सुमेलित नहीं हैं: बैगासोसिस गन्ने के रेशेदार अवशेष, फफूँद लगी खोई (Bagasse), की धूल से होता है और एस्बेस्टोसिस एस्बेस्टस के रेशों से होता है; कोयले की धूल से होने वाला रोग कोयला श्रमिक न्यूमोकोनियोसिस (Coal workers' pneumoconiosis) है, जिसे सामान्यतः 'ब्लैक लंग' (Black lung) रोग कहते हैं (फुफ्फुसों में कार्बन कणों के साधारण जमाव को एंथ्रेकोसिस कहते हैं)। युग्म 1, 2 और 5 सही सुमेलित हैं: सिलिकोसिस सिलिका धूल से, बिसिनोसिस कपास की धूल से और सिडेरोसिस लौह धूल या धूम से होता है।",
+   "en": "Pairs 3 and 4 are incorrectly matched: bagassosis is caused by the dust of mouldy bagasse, the fibrous residue of sugarcane, and asbestosis is caused by asbestos fibres; the disease caused by coal dust is coal workers' pneumoconiosis, commonly called black lung disease (the simple deposit of carbon particles in the lungs is called anthracosis). Pairs 1, 2 and 5 are correctly matched: silicosis is caused by silica dust, byssinosis by cotton dust and siderosis by iron dust or fumes."
+  }
+ },
+ {
+  "id": "ST-63-023",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. निमोनिया में कूपिकाओं में शोथ हो जाता है और वे तरल या मवाद से भर जाती हैं।\n2. निमोनिया केवल जीवाणुओं से होता है।\n3. सिलिकोसिस से पीड़ित व्यक्ति में फुफ्फुसों का क्षय रोग होने का जोखिम उल्लेखनीय रूप से अधिक होता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. In pneumonia the alveoli become inflamed and fill with fluid or pus.\n2. Pneumonia is caused only by bacteria.\n3. A person with silicosis has a markedly higher risk of developing pulmonary tuberculosis.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: निमोनिया वह संक्रमण है जिसमें कूपिकाओं में शोथ हो जाता है और वे तरल या मवाद से भर जाती हैं, जिससे गैस विनिमय बाधित होता है। कथन 2 गलत है: स्ट्रेप्टोकोकस न्यूमोनी जैसे जीवाणुओं के अतिरिक्त निमोनिया विषाणुओं और कवकों से भी हो सकता है। कथन 3 सही है: सिलिका धूल फुफ्फुसों की रक्षक कोशिकाओं को क्षति पहुँचाती है, इसलिए सिलिकोसिस के रोगी क्षय रोग के प्रति कहीं अधिक संवेदनशील होते हैं।",
+   "en": "Statement 1 is correct: pneumonia is an infection in which the alveoli are inflamed and filled with fluid or pus, which hampers gas exchange. Statement 2 is incorrect: besides bacteria such as Streptococcus pneumoniae, pneumonia can also be caused by viruses and fungi. Statement 3 is correct: silica dust damages the defence cells of the lungs, so persons with silicosis are much more prone to tuberculosis."
+  }
+ },
+ {
+  "id": "ST-63-024",
+  "q": {
+   "hi": "अस्थमा के दौरे के समय प्रयुक्त 'रिलीवर' इनहेलर (उदाहरणार्थ सालब्यूटामोल युक्त) मुख्यतः किस प्रकार शीघ्र राहत देता है?",
+   "en": "The 'reliever' inhaler (for example, one containing salbutamol) used during an attack of asthma gives quick relief mainly by:"
+  },
+  "o": [
+   {
+    "hi": "मस्तिष्क के श्वसन केंद्र को उद्दीपित करके श्वसन दर बढ़ाकर",
+    "en": "stimulating the breathing centre of the brain to raise the breathing rate"
+   },
+   {
+    "hi": "वायुमार्गों की चिकनी पेशियों को शिथिल करके, जिससे वे चौड़े हो जाते हैं",
+    "en": "relaxing the smooth muscle of the airways so that they widen"
+   },
+   {
+    "hi": "वायुमार्गों में उपस्थित जीवाणुओं को मारकर",
+    "en": "killing the bacteria present in the airways"
+   },
+   {
+    "hi": "लाल रुधिर कणिकाओं की संख्या बढ़ाकर",
+    "en": "increasing the number of red blood cells"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "सालब्यूटामोल एक श्वसनी-विस्फारक (Bronchodilator) है: यह श्वसनियों और श्वसनिकाओं के चारों ओर की कसी हुई चिकनी पेशियों को शिथिल करता है, जिससे वायुमार्ग खुल जाते हैं और वायु फिर से सुगमता से प्रवाहित होती है। यह प्रतिजैविक नहीं है और न ही लाल रुधिर कणिकाओं या मस्तिष्क के श्वसन केंद्र पर कार्य करता है। मूल शोथ को अलग से कॉर्टिकोस्टेरॉइड युक्त 'प्रिवेंटर' इनहेलरों द्वारा नियंत्रित किया जाता है।",
+   "en": "Salbutamol is a bronchodilator: it relaxes the tightened smooth muscle around the bronchi and bronchioles, so the airways open up and air can flow freely again. It is not an antibiotic, and it does not act on red blood cells or on the breathing centre of the brain. The underlying inflammation is controlled separately by 'preventer' inhalers containing corticosteroids."
+  }
+ },
+ {
+  "id": "ST-63-025",
+  "q": {
+   "hi": "जब फुफ्फुसावरणी गुहा (Pleural cavity) में वायु प्रवेश कर जाती है, उदाहरण के लिए छाती के घाव से, तो उस ओर का फुफ्फुस पिचक जाता है। इस अवस्था को कहते हैं:",
+   "en": "When air enters the pleural cavity, for example through a chest wound, the lung on that side collapses. This condition is called:"
+  },
+  "o": [
+   {
+    "hi": "वातस्फीति (Emphysema)",
+    "en": "Emphysema"
+   },
+   {
+    "hi": "न्यूमोनिया",
+    "en": "Pneumonia"
+   },
+   {
+    "hi": "न्यूमोथोरैक्स (Pneumothorax)",
+    "en": "Pneumothorax"
+   },
+   {
+    "hi": "श्वसनीशोथ (Bronchitis)",
+    "en": "Bronchitis"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "फुफ्फुस वक्ष-भित्ति से सटकर इसलिए फैले रहते हैं कि उनके चारों ओर की पतली, द्रव-भरी फुफ्फुसावरणी गुहा में दाब उनके भीतर की वायु के दाब से कम होता है। यदि इस गुहा में वायु रिस आए, तो दाब का यह अंतर समाप्त हो जाता है और प्रत्यास्थ फुफ्फुस पिचक जाता है; यही न्यूमोथोरैक्स है। न्यूमोनिया वह संक्रमण है जिसमें कूपिकाएँ द्रव से भर जाती हैं, वातस्फीति में कूपिकाओं की भित्तियाँ नष्ट हो जाती हैं, और श्वसनीशोथ श्वसनियों का शोथ है।",
+   "en": "The lungs are held open against the chest wall because the pressure in the thin, fluid-filled pleural cavity around them is lower than the pressure of the air inside them. If air leaks into this cavity, the pressure difference is lost and the elastic lung collapses; this is pneumothorax. Pneumonia is an infection in which the alveoli fill with fluid, emphysema is the breakdown of the alveolar walls, and bronchitis is inflammation of the bronchi."
+  }
+ },
+ {
+  "id": "ST-63-026",
+  "q": {
+   "hi": "एक ऐसे स्वस्थ वयस्क के हृद चक्र (Cardiac cycle) के संबंध में निम्नलिखित कथनों पर विचार कीजिए जिसका हृदय प्रति मिनट 72 बार धड़कता है:\n1. एक पूर्ण हृद चक्र लगभग 0.8 सेकंड का होता है।\n2. एक चक्र में निलय प्रकुंचन (Systole) में अनुशिथिलन (Diastole) की अपेक्षा अधिक समय बिताते हैं।\n3. निलयों का अधिकांश भराव अलिंदों के संकुचन से पहले ही हो जाता है; अलिंदों का संकुचन केवल लगभग अंतिम 20-30% जोड़ता है।\n4. निलयों के संकुचन के समय अलिंद-निलय कपाट बंद रहते हैं।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about the cardiac cycle of a healthy adult whose heart beats 72 times per minute:\n1. One complete cardiac cycle lasts about 0.8 second.\n2. Within one cycle, the ventricles spend more time in systole than in diastole.\n3. Most of the filling of the ventricles takes place before the atria contract; atrial contraction adds only about the last 20-30%.\n4. The atrio-ventricular valves remain closed while the ventricles are contracting.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: 60 सेकंड को 72 स्पंदनों से भाग देने पर प्रति चक्र लगभग 0.8 सेकंड आता है। कथन 2 गलत है: निलय प्रकुंचन लगभग 0.3 सेकंड चलता है, जबकि प्रत्येक चक्र में निलय लगभग 0.5 सेकंड शिथिल रहते हैं। कथन 3 सही है: रक्त अलिंदों से शिथिल निलयों में निष्क्रिय रूप से बहता रहता है और अलिंद प्रकुंचन भराव का केवल लगभग अंतिम 20-30% भाग जोड़ता है। कथन 4 सही है: बंद अलिंद-निलय कपाट निलय प्रकुंचन के समय रक्त को अलिंदों में लौटने से रोकते हैं।",
+   "en": "Statement 1 is correct: 60 seconds divided by 72 beats gives about 0.8 second per cycle. Statement 2 is incorrect: of the 0.8 second, ventricular systole lasts about 0.3 second, while the ventricles stay relaxed for about 0.5 second. Statement 3 is correct: blood flows passively from the atria into the relaxed ventricles, and atrial systole contributes only about the last 20-30% of the filling. Statement 4 is correct: the closed atrio-ventricular valves stop blood from returning to the atria during ventricular systole."
+  }
+ },
+ {
+  "id": "ST-63-027",
+  "q": {
+   "hi": "हृदय ध्वनियों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. द्वितीय हृदय ध्वनि 'डब' अर्धचंद्राकार कपाटों के बंद होने से उत्पन्न होती है।\n2. 'डब' ध्वनि निलय प्रकुंचन के आरंभ को सूचित करती है।\n3. मर्मर (Murmur) कहलाने वाली असामान्य सरसराहट जैसी ध्वनियाँ किसी दोषपूर्ण हृदय कपाट का संकेत हो सकती हैं।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about heart sounds:\n1. The second heart sound, 'dub', is produced by the closure of the semilunar valves.\n2. The sound 'dub' marks the beginning of ventricular systole.\n3. Abnormal swishing sounds, called murmurs, may indicate a defective heart valve.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 2 गलत है: 'डब' निलय प्रकुंचन के अंत में सुनाई देती है, जब निलय शिथिल होने लगते हैं; निलय प्रकुंचन के आरंभ को प्रथम ध्वनि 'लब' सूचित करती है। कथन 1 सही है: 'डब' महाधमनी और फुफ्फुस धमनी के अर्धचंद्राकार कपाटों के बंद होने से उत्पन्न होती है। कथन 3 सही है: रिसने वाला या संकरा कपाट रक्त के प्रवाह को विक्षुब्ध कर देता है, जो मर्मर के रूप में सुनाई देता है।",
+   "en": "Statement 2 is incorrect: 'dub' is heard at the end of ventricular systole, when the ventricles begin to relax; the beginning of ventricular systole is marked by the first sound, 'lub'. Statement 1 is correct: 'dub' is caused by the closing of the semilunar valves of the aorta and the pulmonary artery. Statement 3 is correct: a leaking or narrowed valve makes the blood flow turbulent, which is heard as a murmur."
+  }
+ },
+ {
+  "id": "ST-63-028",
+  "q": {
+   "hi": "हृदय स्पंदन की उत्पत्ति और संचरण के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. मानव हृदय पेशीजनित (Myogenic) है, अर्थात् स्पंदन स्वयं हृदय पेशी में उत्पन्न होता है।\n2. अलिंद-निलय पर्व (AV node) से निकलने के बाद आवेग हिस के बंडल (Bundle of His) से और फिर पुरकिंजे तंतुओं से होकर गुज़रता है।\n3. AV पर्व आवेग को बिना किसी विलंब के आगे बढ़ा देता है, जिससे अलिंद और निलय एक ही क्षण में संकुचित होते हैं।\n4. प्रत्यारोपित हृदय प्राप्तकर्ता के शरीर में स्पंदन करता रहता है, यद्यपि उसे जाने वाली तंत्रिकाएँ कट चुकी होती हैं।\n5. स्वायत्त तंत्रिकाएँ हृदय स्पंदन की दर बदल सकती हैं, परंतु उसे आरंभ नहीं करतीं।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about the origin and conduction of the heartbeat:\n1. The human heart is myogenic, that is, the beat originates in the heart muscle itself.\n2. After leaving the atrio-ventricular (AV) node, the impulse passes through the bundle of His and then the Purkinje fibres.\n3. The AV node passes the impulse on without any delay, so that the atria and the ventricles contract at the same instant.\n4. A transplanted heart goes on beating in the body of the recipient even though the nerves that supplied it have been cut.\n5. Autonomic nerves can change the rate of the heartbeat, but they do not initiate it.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2, 4 और 5",
+    "en": "1, 2, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 3, 4 और 5",
+    "en": "3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "1, 2, 3, 4 और 5",
+    "en": "1, 2, 3, 4 and 5"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1, 2, 4 और 5 सही हैं: स्पंदन विशिष्ट हृद पेशी में उत्पन्न होता है, AV पर्व से हिस के बंडल और उसकी शाखाओं से होता हुआ पुरकिंजे तंतुओं तक पहुँचता है, प्रत्यारोपित हृदय तंत्रिकाओं के बिना भी स्पंदन करता रहता है क्योंकि उसका अपना गति-प्रेरक ऊतक लय उत्पन्न करता है, और स्वायत्त तंत्रिकाएँ हृदय द्वारा स्वयं उत्पन्न स्पंदन को केवल तेज़ या धीमा करती हैं। कथन 3 गलत है: AV पर्व आवेग को थोड़ी देर रोकता है, जिससे निलयों के संकुचन आरंभ होने से पहले अलिंद अपना संकुचन पूरा करके ख़ाली हो जाते हैं।",
+   "en": "Statements 1, 2, 4 and 5 are correct: the beat arises in specialised cardiac muscle, travels from the AV node through the bundle of His and its branches to the Purkinje fibres, a transplanted heart keeps beating without its nerves because its own pacemaker tissue generates the rhythm, and the autonomic nerves only speed up or slow down a beat that the heart itself generates. Statement 3 is incorrect: the AV node delays the impulse briefly, so the atria finish contracting and emptying before the ventricles begin to contract."
+  }
+ },
+ {
+  "id": "ST-63-029",
+  "q": {
+   "hi": "हृद निर्गम (Cardiac output) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. हृद निर्गम प्रघात आयतन (Stroke volume) और हृदय दर का गुणनफल है।\n2. विश्राम की अवस्था में स्वस्थ वयस्क में यह लगभग 5 लीटर प्रति मिनट होता है।\n3. सहनशक्ति वाले खेलों के प्रशिक्षित खिलाड़ी की विश्राम अवस्था की हृदय दर सामान्यतः अप्रशिक्षित व्यक्ति से अधिक होती है।\n4. प्रघात आयतन रक्त का वह आयतन है जो एक निलय एक मिनट में बाहर पंप करता है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements about cardiac output:\n1. Cardiac output is the product of stroke volume and heart rate.\n2. In a healthy adult at rest it is about 5 litres per minute.\n3. A trained endurance athlete typically has a higher resting heart rate than an untrained person.\n4. Stroke volume is the volume of blood pumped out by a ventricle in one minute.\nHow many of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "चारों",
+    "en": "All four"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "दो कथन सही हैं। कथन 1 और 2 सही हैं: हृद निर्गम प्रघात आयतन और हृदय दर के गुणनफल के बराबर है, जो विश्राम में लगभग 5 लीटर प्रति मिनट (लगभग 70 mL × 72 स्पंदन) होता है। कथन 3 गलत है: प्रशिक्षण से प्रघात आयतन बढ़ जाता है, इसलिए खिलाड़ी का हृदय कम स्पंदनों में ही विश्राम की आवश्यकता पूरी कर लेता है और विश्राम की हृदय दर कम रहती है। कथन 4 गलत है: प्रघात आयतन वह रक्त है जो एक निलय एक स्पंदन में पंप करता है, न कि एक मिनट में।",
+   "en": "Two statements are correct. Statements 1 and 2 are correct: cardiac output equals stroke volume multiplied by heart rate, which comes to about 5 litres per minute at rest (about 70 mL × 72 beats). Statement 3 is incorrect: training enlarges the stroke volume, so an athlete's heart meets the resting demand with fewer beats and the resting heart rate is lower. Statement 4 is incorrect: stroke volume is the blood pumped by a ventricle in one beat, not in one minute."
+  }
+ },
+ {
+  "id": "ST-63-030",
+  "q": {
+   "hi": "व्यायाम के दौरान एक व्यक्ति की हृदय दर 150 स्पंदन प्रति मिनट है और प्रत्येक निलय प्रति स्पंदन 100 mL रक्त पंप करता है। हृद निर्गम कितना है?",
+   "en": "During exercise a person's heart rate is 150 beats per minute and each ventricle pumps 100 mL of blood per beat. The cardiac output is:"
+  },
+  "o": [
+   {
+    "hi": "30 लीटर प्रति मिनट",
+    "en": "30 litres per minute"
+   },
+   {
+    "hi": "15 लीटर प्रति मिनट",
+    "en": "15 litres per minute"
+   },
+   {
+    "hi": "7.5 लीटर प्रति मिनट",
+    "en": "7.5 litres per minute"
+   },
+   {
+    "hi": "1.5 लीटर प्रति मिनट",
+    "en": "1.5 litres per minute"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "हृद निर्गम = प्रघात आयतन × हृदय दर = 100 mL × 150 प्रति मिनट = 15,000 mL, अर्थात् 15 लीटर प्रति मिनट। यह प्रत्येक निलय का निर्गम है, इसलिए दोनों निलयों के निर्गम को जोड़ा नहीं जाता। यह विश्राम अवस्था के लगभग 5 लीटर प्रति मिनट के मान का लगभग तीन गुना है।",
+   "en": "Cardiac output = stroke volume × heart rate = 100 mL × 150 per minute = 15,000 mL, that is, 15 litres per minute. It is the output of each ventricle, so the outputs of the two ventricles are not added together. This is about three times the resting value of roughly 5 litres per minute."
+  }
+ },
+ {
+  "id": "ST-63-031",
+  "q": {
+   "hi": "रुधिर वाहिकाओं की संरचना के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. धमनियों और शिराओं दोनों की भित्ति में तीन स्तर होते हैं: ट्यूनिका इंटिमा, ट्यूनिका मीडिया और ट्यूनिका एक्सटर्ना।\n2. चिकनी पेशी और प्रत्यास्थ तंतुओं से बनी ट्यूनिका मीडिया शिराओं की अपेक्षा धमनियों में अधिक मोटी होती है।\n3. समान आकार की वाहिकाओं में शिरा की अवकाशिका (Lumen) धमनी की अवकाशिका से संकरी होती है।\n4. किसी भी क्षण शरीर के रक्त का धमनियों की अपेक्षा अधिक भाग शिराओं में होता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about the structure of blood vessels:\n1. The walls of both arteries and veins have three layers: tunica intima, tunica media and tunica externa.\n2. The tunica media, made of smooth muscle and elastic fibres, is comparatively thicker in arteries than in veins.\n3. For vessels of comparable size, a vein has a narrower lumen than an artery.\n4. At any given moment, the veins hold a larger share of the body's blood than the arteries.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1, 2 और 4 सही हैं: धमनियों और शिराओं की रचना समान रूप से तीन स्तरों वाली होती है, परंतु पेशीय एवं प्रत्यास्थ मध्य स्तर धमनियों में कहीं अधिक मोटा होता है, और पतली भित्ति वाली, आसानी से फैलने वाली शिराएँ भंडार का कार्य करती हैं जिनमें आधे से कहीं अधिक रक्त रहता है। कथन 3 गलत है: समान आकार की धमनी की तुलना में शिरा की भित्ति पतली और अवकाशिका अधिक चौड़ी होती है।",
+   "en": "Statements 1, 2 and 4 are correct: arteries and veins share the same three-layered plan, but the muscular and elastic middle layer is much thicker in arteries, and the thin-walled, easily stretched veins act as a reservoir holding well over half of the blood. Statement 3 is incorrect: a vein has a thinner wall and a wider lumen than an artery of comparable size."
+  }
+ },
+ {
+  "id": "ST-63-032",
+  "q": {
+   "hi": "वाहिकाओं में रक्त के प्रवाह के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. धमनिकाएँ (Arterioles) रक्त प्रवाह को सबसे कम प्रतिरोध देती हैं और इसलिए रक्तचाप के नियमन में कोई भूमिका नहीं निभातीं।\n2. रक्त केशिकाओं में सबसे धीमी गति से बहता है, जिससे पदार्थों के विनिमय के लिए समय मिलता है।\n3. टाँगों की कंकाल पेशियों के संकुचन से शिराएँ दबती हैं और रक्त को हृदय की ओर धकेलने में सहायता मिलती है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about the flow of blood in vessels:\n1. The arterioles offer the least resistance to blood flow and therefore play no part in regulating blood pressure.\n2. Blood flows most slowly in the capillaries, which gives time for the exchange of materials.\n3. Contraction of the skeletal muscles of the legs squeezes the veins and helps to push blood towards the heart.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 गलत है: परिसंचरण में प्रतिरोध का मुख्य स्थल धमनिकाएँ ही हैं, और उनकी पेशीय भित्ति का सिकुड़ना या फैलना रक्तचाप तथा रक्त के वितरण के नियमन का प्रमुख साधन है। कथन 2 सही है: केशिकाओं का कुल अनुप्रस्थ काट क्षेत्रफल बहुत अधिक होने के कारण उनमें रक्त बहुत धीरे बहता है। कथन 3 सही है: टाँगों का 'पेशी पंप' शिराओं के कपाटों की सहायता से रक्त को गुरुत्व के विरुद्ध हृदय तक लौटाता है।",
+   "en": "Statement 1 is incorrect: the arterioles are the main site of resistance in the circulation, and the narrowing or widening of their muscular walls is a chief means of regulating blood pressure and the distribution of blood. Statement 2 is correct: because the total cross-sectional area of the capillaries is enormous, blood moves through them very slowly. Statement 3 is correct: the 'muscle pump' of the legs, aided by the valves in the veins, returns blood to the heart against gravity."
+  }
+ },
+ {
+  "id": "ST-63-033",
+  "q": {
+   "hi": "रक्तचाप और नाड़ी के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. रक्तचाप सामान्यतः ऊपरी बाँह की प्रगंड धमनी (Brachial artery) पर मापा जाता है।\n2. कफ़ की हवा निकालते समय स्टेथोस्कोप से सुनाई देने वाली थपथपाहट की ध्वनियाँ कोरोटकॉफ़ ध्वनियाँ (Korotkoff sounds) कहलाती हैं।\n3. नाड़ी दाब (Pulse pressure) प्रकुंचन दाब और अनुशिथिलन दाब का अंतर है।\n4. कलाई पर सामान्यतः अनुभव की जाने वाली नाड़ी एक शिरा में अनुभव की जाती है।\n5. रक्तचाप में परिवर्तन को पहचानने वाले दाबग्राही (Baroreceptors) कैरोटिड कोटर और महाधमनी चाप में स्थित होते हैं।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about blood pressure and pulse:\n1. Blood pressure is usually measured over the brachial artery of the upper arm.\n2. The tapping sounds heard through the stethoscope as the cuff is deflated are called Korotkoff sounds.\n3. Pulse pressure is the difference between the systolic and the diastolic pressure.\n4. The pulse commonly felt at the wrist is felt in a vein.\n5. Baroreceptors that sense changes in blood pressure are located in the carotid sinus and the aortic arch.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3, 4 और 5",
+    "en": "3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2, 3 और 5",
+    "en": "1, 2, 3 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "1, 2, 3, 4 और 5",
+    "en": "1, 2, 3, 4 and 5"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1, 2, 3 और 5 सही हैं: कफ़ ऊपरी बाँह पर प्रगंड धमनी के ऊपर लपेटा जाता है, कोरोटकॉफ़ ध्वनियाँ प्रकुंचन और अनुशिथिलन पाठ्यांकों को चिह्नित करती हैं, नाड़ी दाब प्रकुंचन दाब में से अनुशिथिलन दाब घटाने पर मिलता है (जैसे 120 − 80 = 40 mm Hg), और कैरोटिड कोटर तथा महाधमनी चाप के दाबग्राही दाब के परिवर्तनों की सूचना मस्तिष्क को देते हैं। कथन 4 गलत है: कलाई की नाड़ी बहिःप्रकोष्ठिका धमनी (Radial artery) में अनुभव की जाती है; शिराओं में ऐसी नाड़ी तरंग नहीं होती।",
+   "en": "Statements 1, 2, 3 and 5 are correct: the cuff is wrapped around the upper arm over the brachial artery, the Korotkoff sounds mark the systolic and diastolic readings, pulse pressure is systolic minus diastolic pressure (for example 120 − 80 = 40 mm Hg), and the baroreceptors of the carotid sinus and aortic arch report pressure changes to the brain. Statement 4 is incorrect: the wrist pulse is felt in the radial artery; veins do not show such a pulse wave."
+  }
+ },
+ {
+  "id": "ST-63-034",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. स्वस्थ व्यक्ति में नाड़ी दर हृदय दर के बराबर होती है।\n2. क्षिप्रहृदयता (Tachycardia) का अर्थ है विश्राम अवस्था में असामान्य रूप से तेज़ हृदय दर, जिसे वयस्क में परंपरागत रूप से 100 स्पंदन प्रति मिनट से अधिक माना जाता है।\n3. मंदहृदयता (Bradycardia) का अर्थ है असामान्य रूप से उच्च रक्तचाप।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. In a healthy person the pulse rate is equal to the heart rate.\n2. Tachycardia means an abnormally fast resting heart rate, conventionally taken as above 100 beats per minute in an adult.\n3. Bradycardia means abnormally high blood pressure.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: हृदय का प्रत्येक स्पंदन धमनियों में एक दाब तरंग भेजता है, इसलिए नाड़ी दर हृदय दर के बराबर होती है। कथन 2 सही है: प्रचलित चिकित्सीय परिपाटी के अनुसार वयस्क में विश्राम अवस्था की 100 स्पंदन प्रति मिनट से अधिक हृदय दर क्षिप्रहृदयता कहलाती है। कथन 3 गलत है: मंदहृदयता का अर्थ असामान्य रूप से धीमी हृदय दर है, जिसे वयस्क में परंपरागत रूप से 60 स्पंदन प्रति मिनट से कम माना जाता है (यद्यपि प्रशिक्षित खिलाड़ियों में और नींद के समय 60 से कम दर सामान्य हो सकती है); असामान्य रूप से उच्च रक्तचाप को अतिरक्तदाब (Hypertension) कहते हैं।",
+   "en": "Statement 1 is correct: each beat of the heart sends one pressure wave along the arteries, so the pulse rate equals the heart rate. Statement 2 is correct: by the usual clinical convention, a resting heart rate above 100 beats per minute in an adult is called tachycardia. Statement 3 is incorrect: bradycardia means an abnormally slow heart rate, conventionally below 60 beats per minute in an adult (though a resting rate under 60 can be normal in trained athletes and during sleep); abnormally high blood pressure is called hypertension."
+  }
+ },
+ {
+  "id": "ST-63-035",
+  "q": {
+   "hi": "कुछ लोगों को देर तक लेटे रहने के बाद अचानक खड़े होने पर कुछ सेकंड के लिए चक्कर आता है। ऐसा मस्तिष्क को रक्त पहुँचाने वाले रक्तचाप में क्षणिक गिरावट के कारण होता है। इस दशा को क्या कहते हैं?",
+   "en": "Some people feel giddy for a few seconds when they stand up suddenly after lying down for long. This happens because of a brief fall in the blood pressure supplying the brain, a condition called:"
+  },
+  "o": [
+   {
+    "hi": "प्राथमिक अतिरक्तदाब (Essential hypertension)",
+    "en": "Essential hypertension"
+   },
+   {
+    "hi": "स्थिति-जन्य निम्न रक्तचाप (Postural/Orthostatic hypotension)",
+    "en": "Postural (orthostatic) hypotension"
+   },
+   {
+    "hi": "श्यावता (Cyanosis)",
+    "en": "Cyanosis"
+   },
+   {
+    "hi": "हृदशूल (Angina pectoris)",
+    "en": "Angina pectoris"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "अचानक खड़े होने पर गुरुत्व रक्त को टाँगों की ओर खींचता है और क्षण भर के लिए हृदय में कम रक्त लौटता है, जिससे मस्तिष्क को रक्त पहुँचाने वाला दाब गिर जाता है; यही स्थिति-जन्य या ऑर्थोस्टैटिक निम्न रक्तचाप (Orthostatic hypotension) है। सामान्यतः दाबग्राही प्रतिवर्त हृदय दर बढ़ाकर और वाहिकाओं को संकुचित करके कुछ ही सेकंड में इसे ठीक कर देता है। अतिरक्तदाब लगातार बना रहने वाला उच्च रक्तचाप है, हृदशूल हृदय से उत्पन्न सीने का दर्द है, और श्यावता त्वचा की नीली आभा है।",
+   "en": "On standing up suddenly, gravity pulls blood towards the legs and for a moment less blood returns to the heart, so the pressure supplying the brain dips; this is postural or orthostatic hypotension. Normally the baroreceptor reflex corrects it within seconds by raising the heart rate and narrowing the blood vessels. Hypertension is persistently high blood pressure, angina is chest pain of cardiac origin, and cyanosis is a bluish colour of the skin."
+  }
+ },
+ {
+  "id": "ST-63-036",
+  "q": {
+   "hi": "स्वयं हृदय की रक्त आपूर्ति के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. कोरोनरी धमनियाँ महाधमनी से, महाधमनी कपाट के ठीक ऊपर से निकलती हैं।\n2. हृदय पेशी अपनी आवश्यकता की सारी ऑक्सीजन अपने कक्षों के भीतर के रक्त से ले लेती है, इसलिए उसे अलग रक्त आपूर्ति की आवश्यकता नहीं होती।\n3. हृदय भित्ति का अधिकांश शिरीय रक्त कोरोनरी कोटर (Coronary sinus) में एकत्र होता है, जो बाएँ अलिंद में खुलता है।\n4. बाएँ निलय की पेशी को कोरोनरी रक्त प्रवाह का अधिकांश भाग तब मिलता है जब निलय शिथिल हो रहा होता है (अनुशिथिलन)।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about the blood supply of the heart itself:\n1. The coronary arteries arise from the aorta just above the aortic valve.\n2. The heart muscle draws all the oxygen it needs from the blood inside its chambers and so needs no separate blood supply.\n3. Most of the venous blood from the heart wall is collected by the coronary sinus, which opens into the left atrium.\n4. The muscle of the left ventricle receives most of its coronary blood flow while the ventricle is relaxing (diastole).\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1 और 4",
+    "en": "1 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1, 3 और 4",
+    "en": "1, 3 and 4 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1 सही है: दाईं और बाईं कोरोनरी धमनियाँ महाधमनी की पहली शाखाएँ हैं, जो महाधमनी कपाट के ठीक ऊपर से निकलती हैं। कथन 2 गलत है: हृदय की मोटी भित्ति का पोषण उसके कक्षों के रक्त से नहीं हो सकता और वह कोरोनरी धमनियों पर निर्भर है। कथन 3 गलत है: कोरोनरी कोटर बाएँ नहीं, दाएँ अलिंद में खुलता है। कथन 4 सही है: संकुचित होता बायाँ निलय अपनी ही वाहिकाओं को दबा देता है, इसलिए उसे अधिकांश रक्त प्रवाह अनुशिथिलन के दौरान मिलता है।",
+   "en": "Statement 1 is correct: the right and left coronary arteries are the first branches of the aorta, arising just above the aortic valve. Statement 2 is incorrect: the thick heart wall cannot be nourished by the blood in its chambers and depends on the coronary arteries. Statement 3 is incorrect: the coronary sinus opens into the right atrium, not the left. Statement 4 is correct: the contracting left ventricle squeezes its own vessels, so most of its blood flow comes during diastole."
+  }
+ },
+ {
+  "id": "ST-63-037",
+  "q": {
+   "hi": "निवाहिका तंत्रों (Portal systems) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. निवाहिका शिरा एक केशिका जाल से आरंभ होती है और रक्त के हृदय में लौटने से पहले दूसरे केशिका जाल में समाप्त होती है।\n2. पीयूष निवाहिका तंत्र (Hypophyseal portal system) हाइपोथैलेमस से अग्र पीयूष तक हॉर्मोन ले जाता है।\n3. वयस्क मनुष्यों में वृक्क निवाहिका तंत्र (Renal portal system) सुविकसित होता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about portal systems:\n1. A portal vein begins in one capillary network and ends in another capillary network before the blood returns to the heart.\n2. The hypophyseal portal system carries hormones from the hypothalamus to the anterior pituitary.\n3. A renal portal system is well developed in adult humans.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   }
+  ],
+  "a": 1,
+  "e": {
+   "hi": "कथन 1 सही है: निवाहिका शिरा इसलिए विशिष्ट है कि वह सीधे हृदय की ओर जाने के स्थान पर दो केशिका जालों के बीच स्थित होती है। कथन 2 सही है: पीयूष निवाहिका वाहिकाएँ हाइपोथैलेमस के मोचक और निरोधी हॉर्मोनों को अग्र पीयूष तक पहुँचाती हैं। कथन 3 गलत है: वृक्क निवाहिका तंत्र मछलियों और उभयचरों में सुविकसित होता है, सरीसृपों में और (ह्रासित रूप में) पक्षियों में बना रहता है, तथा मनुष्य सहित स्तनधारियों में अनुपस्थित होता है।",
+   "en": "Statement 1 is correct: a portal vein is special because it lies between two capillary beds instead of leading directly towards the heart. Statement 2 is correct: the hypophyseal portal vessels carry the releasing and inhibiting hormones of the hypothalamus to the anterior pituitary. Statement 3 is incorrect: a renal portal system is well developed in fishes and amphibians, persists in reptiles and (in a reduced form) in birds, and is absent in mammals, including humans."
+  }
+ },
+ {
+  "id": "ST-63-038",
+  "q": {
+   "hi": "मानव गर्भस्थ शिशु (भ्रूण) में रक्त परिसंचरण के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. नाभि शिरा (Umbilical vein) अपरा से ऑक्सीजन-समृद्ध रक्त को भ्रूण तक ले जाती है।\n2. फोरामेन ओवेल (Foramen ovale) भ्रूण के हृदय के दाएँ और बाएँ अलिंदों के बीच का एक छिद्र है।\n3. डक्टस आर्टीरियोसस (Ductus arteriosus) फुफ्फुस धमनी को महाधमनी से जोड़ती है, जिससे अधिकांश रक्त फुफ्फुसों में गए बिना आगे निकल जाता है।\n4. भ्रूण में ऑक्सीजन और कार्बन डाइऑक्साइड का विनिमय उसके वायु से भरे फुफ्फुसों में होता है।\n5. डक्टस वीनोसस (Ductus venosus) वह वाहिका है जो नाभि शिरा से आने वाले रक्त को भ्रूण के फुफ्फुसों में गए बिना आगे निकल जाने देती है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about the circulation of blood in a human foetus:\n1. The umbilical vein carries oxygen-rich blood from the placenta to the foetus.\n2. The foramen ovale is an opening between the right and left atria of the foetal heart.\n3. The ductus arteriosus connects the pulmonary artery to the aorta, so that most of the blood bypasses the lungs.\n4. In the foetus, the exchange of oxygen and carbon dioxide takes place in its air-filled lungs.\n5. The ductus venosus is a channel that lets blood coming from the umbilical vein bypass the lungs of the foetus.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 4",
+    "en": "4 only"
+   },
+   {
+    "hi": "केवल 1 और 5",
+    "en": "1 and 5 only"
+   },
+   {
+    "hi": "केवल 2, 3 और 4",
+    "en": "2, 3 and 4 only"
+   },
+   {
+    "hi": "केवल 4 और 5",
+    "en": "4 and 5 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 4 और 5 गलत हैं: भ्रूण के फुफ्फुस तरल से भरे होते हैं और गैसों का विनिमय नहीं करते, यह कार्य अपरा करती है; तथा डक्टस वीनोसस नाभि शिरा के रक्त के बड़े भाग को फुफ्फुसों से नहीं, बल्कि यकृत से बचाकर सीधे निम्न महाशिरा में पहुँचाती है। कथन 1, 2 और 3 सही हैं: नाभि शिरा अपरा से ऑक्सीजनित रक्त लाती है, जबकि फोरामेन ओवेल और डक्टस आर्टीरियोसस वे दो पार्श्वपथ हैं जो रक्त को अक्रियाशील फुफ्फुसों से हटाकर आगे भेज देते हैं।",
+   "en": "Statements 4 and 5 are incorrect: the lungs of a foetus are filled with fluid and do not exchange gases, this work being done by the placenta; and the ductus venosus carries much of the blood of the umbilical vein past the liver, not the lungs, straight into the inferior vena cava. Statements 1, 2 and 3 are correct: the umbilical vein brings oxygenated blood from the placenta, while the foramen ovale and the ductus arteriosus are two shunts that divert blood away from the non-functional lungs."
+  }
+ },
+ {
+  "id": "ST-63-039",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. जन्म के बाद हृदय का फोरामेन ओवेल सामान्यतः बंद हो जाता है।\n2. जो डक्टस आर्टीरियोसस जन्म के बाद बंद नहीं होती, उसे पेटेंट डक्टस आर्टीरियोसस कहते हैं।\n3. 'हृदय में छेद' से आशय सामान्यतः उस पट (Septum) में दोष से है जो हृदय के कक्षों को अलग करता है।\n4. सामान्य नाभि रज्जु में दो नाभि शिराएँ और एक नाभि धमनी होती है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "en": "Consider the following statements:\n1. After birth, the foramen ovale of the heart normally closes.\n2. A ductus arteriosus that fails to close after birth is called a patent ductus arteriosus.\n3. A 'hole in the heart' usually refers to a defect in the septum that separates the chambers of the heart.\n4. A normal umbilical cord contains two umbilical veins and one umbilical artery.\nHow many of the statements given above are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल एक",
+    "en": "Only one"
+   },
+   {
+    "hi": "केवल दो",
+    "en": "Only two"
+   },
+   {
+    "hi": "केवल तीन",
+    "en": "Only three"
+   },
+   {
+    "hi": "चारों",
+    "en": "All four"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "तीन कथन सही हैं। कथन 1 और 2 सही हैं: शिशु के श्वास लेना आरंभ करने पर फोरामेन ओवेल और डक्टस आर्टीरियोसस सामान्यतः बंद हो जाते हैं, और जो डक्टस खुली रह जाती है उसे पेटेंट डक्टस आर्टीरियोसस कहते हैं। कथन 3 सही है: 'हृदय में छेद' अलिंद पट या निलय पट का दोष होता है। कथन 4 गलत है: सामान्य नाभि रज्जु में दो नाभि धमनियाँ और एक नाभि शिरा होती है।",
+   "en": "Three statements are correct. Statements 1 and 2 are correct: once the baby starts breathing, the foramen ovale and the ductus arteriosus normally close, and a ductus that stays open is called a patent ductus arteriosus. Statement 3 is correct: a 'hole in the heart' is an atrial or ventricular septal defect. Statement 4 is incorrect: the normal umbilical cord has two umbilical arteries and one umbilical vein."
+  }
+ },
+ {
+  "id": "ST-63-040",
+  "q": {
+   "hi": "भ्रूण के हृदय का फोरामेन ओवेल (Foramen ovale) जन्म के बाद बंद हो जाता है। वयस्क हृदय के दोनों अलिंदों के बीच की भित्ति में इसके स्थान पर जो उथला गर्त रह जाता है, उसे क्या कहते हैं?",
+   "en": "The foramen ovale of the foetal heart closes after birth. The shallow depression that it leaves in the wall between the two atria of the adult heart is called the:"
+  },
+  "o": [
+   {
+    "hi": "फोसा ओवेलिस (Fossa ovalis)",
+    "en": "fossa ovalis"
+   },
+   {
+    "hi": "शिरा-अलिंद पर्व (Sinoatrial node)",
+    "en": "sinoatrial node"
+   },
+   {
+    "hi": "लिगामेंटम आर्टीरियोसम (Ligamentum arteriosum)",
+    "en": "ligamentum arteriosum"
+   },
+   {
+    "hi": "कोरोनरी साइनस (Coronary sinus)",
+    "en": "coronary sinus"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "जब शिशु श्वास लेना आरंभ करता है, तो बाएँ अलिंद में दाब बढ़ जाता है और फोरामेन ओवेल का कपाट दबकर बंद हो जाता है; बाद में यह अलिंदों के बीच की भित्ति से जुड़ जाता है और वहाँ फोसा ओवेलिस नामक अंडाकार गर्त रह जाता है। लिगामेंटम आर्टीरियोसम वह रेशेदार डोरी है जो डक्टस आर्टीरियोसस के बंद होने पर शेष रहती है, कोरोनरी साइनस हृदय की भित्ति का रक्त एकत्र करने वाली शिरा है, और शिरा-अलिंद पर्व हृदय का गति-प्रेरक (पेसमेकर) है।",
+   "en": "When the baby starts to breathe, the pressure in the left atrium rises and presses the flap of the foramen ovale shut; it later fuses with the wall between the atria, leaving an oval depression called the fossa ovalis. The ligamentum arteriosum is the fibrous cord that remains after the ductus arteriosus closes, the coronary sinus is the vein that collects blood from the heart wall, and the sinoatrial node is the pacemaker of the heart."
+  }
+ },
+ {
+  "id": "ST-63-041",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. अपने स्थायी रूप में हृदशूल (Angina) सीने का वह दर्द है जो परिश्रम करने पर, हृदय पेशी को बहुत कम ऑक्सीजन मिलने से होता है और विश्राम से शांत हो जाता है।\n2. हृदय गति रुकने (Cardiac arrest) में हृदय अचानक रक्त को प्रभावी ढंग से पंप करना बंद कर देता है, जो प्रायः विद्युतीय गड़बड़ी के कारण होता है।\n3. हृदपात अर्थात् हृदय विफलता (Heart failure) का अर्थ है कि हृदय ने धड़कना पूरी तरह बंद कर दिया है।\n4. हृदयाघात (Heart attack) हृदय गति रुकने का कारण बन सकता है, परंतु ये दोनों एक ही दशा नहीं हैं।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. In its stable form, angina is chest pain that comes on with exertion, when the heart muscle gets too little oxygen, and is relieved by rest.\n2. In cardiac arrest the heart suddenly stops pumping blood effectively, usually because of an electrical disturbance.\n3. Heart failure means that the heart has stopped beating altogether.\n4. A heart attack can trigger a cardiac arrest, but the two are not the same condition.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 1 और 3",
+    "en": "1 and 3 only"
+   },
+   {
+    "hi": "केवल 1, 2 और 4",
+    "en": "1, 2 and 4 only"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 1, 2 और 4 सही हैं: स्थायी हृदशूल परिश्रम से होने वाला सीने का दर्द है जो हृदय पेशी को ऑक्सीजन की कम आपूर्ति से होता है; हृदय गति रुकना (Cardiac arrest) प्रभावी पंपिंग का अचानक बंद हो जाना है, जो सामान्यतः विद्युतीय लय के दोष से होता है; और हृदयाघात, जो हृदय पेशी की रक्त आपूर्ति में रुकावट है, हृदय गति रुकने का कारण बन सकता है पर एक भिन्न दशा है। कथन 3 गलत है: हृदपात (Heart failure) में हृदय धड़कता रहता है, परंतु शरीर की आवश्यकता के अनुसार पर्याप्त प्रभावी ढंग से रक्त पंप नहीं कर पाता।",
+   "en": "Statements 1, 2 and 4 are correct: stable angina is exertional chest pain caused by a reduced oxygen supply to the heart muscle; cardiac arrest is the sudden loss of effective pumping, generally due to a fault in the electrical rhythm; and a heart attack, which is a blockage of blood supply to the heart muscle, may lead to cardiac arrest but is a different condition. Statement 3 is incorrect: in heart failure the heart continues to beat but does not pump blood effectively enough to meet the needs of the body."
+  }
+ },
+ {
+  "id": "ST-63-042",
+  "q": {
+   "hi": "मस्तिष्काघात (Stroke) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. अरक्तताजन्य मस्तिष्काघात (Ischaemic stroke), जिसमें मस्तिष्क को रक्त पहुँचाने वाली धमनी अवरुद्ध हो जाती है, रक्तस्रावी मस्तिष्काघात (Haemorrhagic stroke) से अधिक सामान्य है।\n2. क्षणिक अरक्तता दौरे (Transient ischaemic attack) में मस्तिष्काघात जैसे लक्षण थोड़े समय में समाप्त हो जाते हैं, परंतु यह संभावित मस्तिष्काघात की चेतावनी है।\n3. थक्का घोलने वाली औषधियाँ रक्तस्रावी मस्तिष्काघात का मानक उपचार हैं।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about stroke:\n1. An ischaemic stroke, in which an artery supplying the brain is blocked, is more common than a haemorrhagic stroke.\n2. In a transient ischaemic attack the stroke-like symptoms pass off within a short time, but it is a warning of a possible stroke.\n3. Clot-dissolving drugs are the standard treatment for a haemorrhagic stroke.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 2",
+    "en": "2 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 3 गलत है: थक्का घोलने वाली औषधियाँ थक्के से होने वाले अरक्तताजन्य मस्तिष्काघात के लिए होती हैं; रक्तस्रावी मस्तिष्काघात में, जहाँ वाहिका फट चुकी होती है, वे रक्तस्राव को और बढ़ा देंगी। कथन 1 सही है: अधिकांश मस्तिष्काघात, लगभग 85%, अरक्तताजन्य होते हैं। कथन 2 सही है: क्षणिक अरक्तता दौरा या 'लघु मस्तिष्काघात' कोई स्थायी क्षति नहीं छोड़ता, पर पूर्ण मस्तिष्काघात के अधिक जोखिम का संकेत देता है।",
+   "en": "Statement 3 is incorrect: clot-dissolving drugs are meant for an ischaemic stroke caused by a clot; in a haemorrhagic stroke, where a vessel has burst, they would make the bleeding worse. Statement 1 is correct: the large majority of strokes, roughly 85%, are ischaemic. Statement 2 is correct: a transient ischaemic attack, or 'mini-stroke', leaves no lasting damage but signals a high risk of a full stroke."
+  }
+ },
+ {
+  "id": "ST-63-043",
+  "q": {
+   "hi": "रुधिर वाहिकाओं और हृदय के विकारों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. अपस्फीत शिराओं (Varicose veins) में टाँगों की सतही शिराओं के कपाट दुर्बल हो जाते हैं, जिससे रक्त जमा होता है और शिराएँ फूल जाती हैं।\n2. धमनीविस्फार (Aneurysm) धमनी की दुर्बल भित्ति में गुब्बारे जैसा उभार है।\n3. अंतःशल्य (Embolus) वह थक्का या अन्य पदार्थ है जो रुधिर धारा में बहकर किसी अन्य स्थान की वाहिका में अटक जाता है।\n4. टाँग की गहरी शिरा से टूटकर निकला थक्का प्रायः मस्तिष्क की धमनियों में जाकर अटकता है।\n5. आमवाती हृदय रोग (Rheumatic heart disease), जो स्ट्रेप्टोकोकस जनित गले के संक्रमण के बाद होता है, हृदय के कपाटों को क्षति पहुँचाता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about disorders of blood vessels and the heart:\n1. In varicose veins the valves of the superficial veins of the legs become weak, so that blood pools and the veins swell.\n2. An aneurysm is a balloon-like bulge in the weakened wall of an artery.\n3. An embolus is a clot or other material that travels in the bloodstream and lodges in a vessel elsewhere.\n4. A clot that breaks loose from a deep vein of the leg typically lodges in the arteries of the brain.\n5. Rheumatic heart disease, which follows a streptococcal throat infection, damages the valves of the heart.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "1, 2, 3, 4 और 5",
+    "en": "1, 2, 3, 4 and 5"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "केवल 3, 4 और 5",
+    "en": "3, 4 and 5 only"
+   },
+   {
+    "hi": "केवल 1, 2, 3 और 5",
+    "en": "1, 2, 3 and 5 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1, 2, 3 और 5 सही हैं: शिराओं के दुर्बल कपाटों से अपस्फीत शिराएँ बनती हैं, धमनीविस्फार धमनी की दुर्बल भित्ति का उभार है, अंतःशल्य बहकर आया वह पदार्थ है जो दूर की वाहिका को अवरुद्ध करता है, और स्ट्रेप्टोकोकस जनित गले के संक्रमण के बाद होने वाला आमवाती ज्वर हृदय कपाटों पर स्थायी क्षत छोड़ सकता है। कथन 4 गलत है: टाँग की गहरी शिरा का थक्का हृदय के दाएँ भाग से होकर प्रायः फुफ्फुसों की धमनियों में अटकता है, जिससे फुफ्फुसीय अंतःशल्यता (Pulmonary embolism) होती है।",
+   "en": "Statements 1, 2, 3 and 5 are correct: weak venous valves cause varicose veins, an aneurysm is a bulge in a weakened arterial wall, an embolus is travelling material that blocks a distant vessel, and rheumatic fever following a streptococcal sore throat can scar the heart valves. Statement 4 is incorrect: a clot from a deep leg vein passes through the right side of the heart and typically lodges in the arteries of the lungs, causing pulmonary embolism."
+  }
+ },
+ {
+  "id": "ST-63-044",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. रक्त में निम्न घनत्व लिपोप्रोटीन (LDL) कोलेस्ट्रॉल का उच्च स्तर धमनियों में प्लाक के जमाव को बढ़ावा देता है।\n2. उच्च घनत्व लिपोप्रोटीन (HDL) कोलेस्ट्रॉल को ऊतकों से यकृत तक ले जाता है।\n3. अलिंद विकंपन (Atrial fibrillation) मस्तिष्काघात का जोखिम बढ़ाता है, क्योंकि ठीक से ख़ाली न होने वाले अलिंदों में थक्के बन सकते हैं।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. A high level of low-density lipoprotein (LDL) cholesterol in the blood promotes the build-up of plaque in arteries.\n2. High-density lipoprotein (HDL) carries cholesterol away from the tissues to the liver.\n3. Atrial fibrillation raises the risk of stroke, because clots can form in atria that do not empty properly.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "तीनों कथन सही हैं। कथन 1: LDL धमनी की भित्ति में कोलेस्ट्रॉल जमा करता है, इसी कारण इसे 'बुरा' कोलेस्ट्रॉल कहते हैं। कथन 2: HDL अतिरिक्त कोलेस्ट्रॉल को निपटान के लिए यकृत में वापस ले जाता है और 'अच्छा' कोलेस्ट्रॉल कहलाता है। कथन 3: अलिंद विकंपन में अलिंद संकुचित होने के स्थान पर केवल काँपते हैं, उनमें रक्त रुका रहता है और थक्के बन सकते हैं, जो मस्तिष्क तक पहुँचकर मस्तिष्काघात कर सकते हैं।",
+   "en": "All three statements are correct. Statement 1: LDL deposits cholesterol in the arterial wall, which is why it is called 'bad' cholesterol. Statement 2: HDL carries surplus cholesterol back to the liver for disposal and is called 'good' cholesterol. Statement 3: in atrial fibrillation the atria quiver instead of contracting, blood stagnates in them and clots may form, which can travel to the brain and cause a stroke."
+  }
+ },
+ {
+  "id": "ST-63-045",
+  "q": {
+   "hi": "सीने के दर्द वाले व्यक्ति में क्षतिग्रस्त हृदय पेशी से निकलने वाले किस प्रोटीन का रक्त में बढ़ा हुआ स्तर हृदयाघात की पुष्टि के लिए प्रयुक्त होता है?",
+   "en": "In a person with chest pain, a raised blood level of which protein, released from damaged heart muscle, is used to confirm a heart attack?"
+  },
+  "o": [
+   {
+    "hi": "ट्रोपोनिन (Troponin)",
+    "en": "Troponin"
+   },
+   {
+    "hi": "ऐल्ब्यूमिन (Albumin)",
+    "en": "Albumin"
+   },
+   {
+    "hi": "बिलीरुबिन (Bilirubin)",
+    "en": "Bilirubin"
+   },
+   {
+    "hi": "इंसुलिन (Insulin)",
+    "en": "Insulin"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "हृद ट्रोपोनिन हृदय पेशी तंतुओं का प्रोटीन है; हृदयाघात में जब हृदय पेशी की कोशिकाएँ मरती हैं तो यह रक्त में रिस आता है, इसलिए इसका बढ़ा हुआ स्तर हृदय पेशी की क्षति का संवेदनशील संकेत है। ऐल्ब्यूमिन यकृत में बनने वाला प्रमुख प्लाज़्मा प्रोटीन है, इंसुलिन रक्त शर्करा घटाने वाला हॉर्मोन है, और बिलीरुबिन एक पित्त वर्णक है जो प्रोटीन नहीं है और पीलिया में बढ़ता है।",
+   "en": "Cardiac troponin is a protein of heart muscle fibres; when heart muscle cells die during a heart attack it leaks into the blood, so a raised level is a sensitive sign of heart muscle damage. Albumin is the main plasma protein made by the liver, insulin is the hormone that lowers blood glucose, and bilirubin is a bile pigment that is not a protein and rises in jaundice."
+  }
+ },
+ {
+  "id": "ST-63-046",
+  "q": {
+   "hi": "अवरुद्ध कोरोनरी धमनियों के उपचार के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. एंजियोप्लास्टी में कैथेटर के सिरे पर लगे गुब्बारे को फुलाकर संकरी हो चुकी धमनी को चौड़ा किया जाता है।\n2. स्टेंट जाली की बनी एक छोटी नली है जिसे धमनी को खुला रखने के लिए उसमें छोड़ दिया जाता है।\n3. औषधि-स्रावी स्टेंट (Drug-eluting stent) धीरे-धीरे ऐसी औषधि छोड़ता है जो धमनी के फिर से संकरी होने की संभावना घटाती है।\n4. कोरोनरी धमनी बाईपास ग्राफ्टिंग में धमनी के अवरुद्ध खंड को काटकर हृदय से निकाल दिया जाता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements about the treatment of blocked coronary arteries:\n1. In angioplasty, a balloon at the tip of a catheter is inflated to widen the narrowed artery.\n2. A stent is a small mesh tube left in the artery to keep it open.\n3. A drug-eluting stent slowly releases a medicine that reduces the chance of the artery narrowing again.\n4. In coronary artery bypass grafting, the blocked segment of the artery is cut out and removed from the heart.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 1, 2 और 3",
+    "en": "1, 2 and 3 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   },
+   {
+    "hi": "1, 2, 3 और 4",
+    "en": "1, 2, 3 and 4"
+   },
+   {
+    "hi": "केवल 2 और 4",
+    "en": "2 and 4 only"
+   }
+  ],
+  "a": 0,
+  "e": {
+   "hi": "कथन 1, 2 और 3 सही हैं: फुलाया गया गुब्बारा प्लाक को भित्ति की ओर दबा देता है, उसके बाद स्टेंट धमनी को खुला रखता है, और औषधि-स्रावी स्टेंट ऐसी औषधि छोड़ता है जो उसके भीतर ऊतक की पुनर्वृद्धि को सीमित करती है। कथन 4 गलत है: बाईपास शल्यक्रिया में रुकावट को वहीं रहने दिया जाता है और शरीर के किसी अन्य भाग से ली गई रुधिर वाहिका इस प्रकार जोड़ी जाती है कि रक्त अवरुद्ध खंड से बचकर बह सके।",
+   "en": "Statements 1, 2 and 3 are correct: the inflated balloon presses the plaque against the wall, the stent holds the artery open afterwards, and a drug-eluting stent releases medicine that limits regrowth of tissue inside it. Statement 4 is incorrect: in bypass surgery the blockage is left in place, and a blood vessel taken from elsewhere in the body is attached so that blood flows around the blocked segment."
+  }
+ },
+ {
+  "id": "ST-63-047",
+  "q": {
+   "hi": "हृदय की लय को ठीक करने वाले उपकरणों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. कृत्रिम पेसमेकर तब हृदय को विद्युत स्पंद भेजता है जब प्राकृतिक हृदय स्पंदन बहुत धीमा या अनियमित हो।\n2. पेसमेकर सामान्यतः हँसली के पास छाती की त्वचा के नीचे लगाया जाता है और उसके तार हृदय तक जाते हैं।\n3. डीफिब्रिलेटर ऐसा विद्युत झटका देता है जो निलय विकंपन (Ventricular fibrillation) जैसी अव्यवस्थित लय को रोक देता है, ताकि सामान्य लय फिर से आरंभ हो सके।\n4. स्वचालित बाह्य डीफिब्रिलेटर (AED) बोलकर निर्देश देता है, जिससे अप्रशिक्षित राहगीर भी उसका उपयोग कर सके।\n5. रोपणीय कार्डियोवर्टर-डीफिब्रिलेटर (ICD) शरीर के बाहर पहना जाता है और उसे किसी पास खड़े व्यक्ति द्वारा चलाना पड़ता है।\nउपर्युक्त में से कौन-सा/से कथन सही नहीं है/हैं?",
+   "en": "Consider the following statements about devices that correct the rhythm of the heart:\n1. An artificial pacemaker sends electrical pulses to the heart when the natural heartbeat is too slow or irregular.\n2. A pacemaker is usually implanted under the skin of the chest near the collarbone, with leads running to the heart.\n3. A defibrillator delivers an electric shock that stops a chaotic rhythm such as ventricular fibrillation, so that the normal rhythm can resume.\n4. An automated external defibrillator (AED) gives voice prompts so that even an untrained bystander can use it.\n5. An implantable cardioverter-defibrillator (ICD) is worn outside the body and has to be operated by a bystander.\nWhich of the statements given above is/are NOT correct?"
+  },
+  "o": [
+   {
+    "hi": "केवल 3",
+    "en": "3 only"
+   },
+   {
+    "hi": "केवल 4 और 5",
+    "en": "4 and 5 only"
+   },
+   {
+    "hi": "केवल 5",
+    "en": "5 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "कथन 5 गलत है: ICD शरीर के भीतर रोपित किया जाता है, हृदय की लय पर लगातार निगरानी रखता है और ख़तरनाक लय पहचानते ही स्वतः झटका देता है। कथन 1 और 2 सही हैं: हँसली के पास त्वचा के नीचे लगा पेसमेकर बहुत धीमे या अनियमित धड़कने वाले हृदय को गति देता है। कथन 3 सही है: डीफिब्रिलेटर का झटका अव्यवस्थित विद्युतीय क्रिया को रोक देता है, ताकि हृदय का अपना गति-प्रेरक फिर से नियंत्रण ले सके। कथन 4 सही है: AED स्वयं लय का विश्लेषण करता है और बोलकर दिए गए निर्देशों से उपयोगकर्ता का मार्गदर्शन करता है।",
+   "en": "Statement 5 is incorrect: an ICD is implanted inside the body, monitors the heart rhythm continuously and delivers a shock automatically when it detects a dangerous rhythm. Statements 1 and 2 are correct: a pacemaker placed under the skin near the collarbone paces a heart that beats too slowly or irregularly. Statement 3 is correct: a defibrillating shock halts the chaotic electrical activity so that the heart's own pacemaker can take over. Statement 4 is correct: an AED analyses the rhythm itself and guides the user with spoken instructions."
+  }
+ },
+ {
+  "id": "ST-63-048",
+  "q": {
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. खुले हृदय की शल्यक्रिया (Open-heart surgery) के दौरान हृदय-फुफ्फुस मशीन रक्त को पंप करने और उसमें ऑक्सीजन मिलाने का कार्य सँभाल लेती है।\n2. कोरोनरी एंजियोग्राफी में कोरोनरी धमनियों में कंट्रास्ट डाई डाली जाती है और एक्स-किरण चित्र दिखाते हैं कि वे कहाँ संकरी हैं।\n3. होल्टर मॉनिटर (Holter monitor) वह युक्ति है जो धमनी के भीतर रक्त का दाब लगातार मापती है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+   "en": "Consider the following statements:\n1. During open-heart surgery, a heart-lung machine takes over the work of pumping the blood and adding oxygen to it.\n2. In coronary angiography, a contrast dye is injected into the coronary arteries and X-ray images show where they are narrowed.\n3. A Holter monitor is a device that continuously measures the pressure of blood inside an artery.\nWhich of the statements given above is/are correct?"
+  },
+  "o": [
+   {
+    "hi": "1, 2 और 3",
+    "en": "1, 2 and 3"
+   },
+   {
+    "hi": "केवल 2 और 3",
+    "en": "2 and 3 only"
+   },
+   {
+    "hi": "केवल 1",
+    "en": "1 only"
+   },
+   {
+    "hi": "केवल 1 और 2",
+    "en": "1 and 2 only"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "कथन 1 सही है: हृदय-फुफ्फुस मशीन हृद्-फुफ्फुसीय बाईपास उपलब्ध कराती है, जिससे शल्य चिकित्सक स्थिर हृदय पर शल्यक्रिया कर सके। कथन 2 सही है: एंजियोग्राफी में एक्स-किरणों के लिए अपारदर्शी डाई कोरोनरी धमनियों की रूपरेखा उभारती है और संकरे स्थानों को प्रकट करती है। कथन 3 गलत है: होल्टर मॉनिटर विद्युत हृद्-लेख (ECG) दर्ज करने वाली छोटी, साथ रखी जा सकने वाली युक्ति है, जिसे हृदय लय की गड़बड़ियाँ पकड़ने के लिए 24 घंटे या अधिक समय तक पहना जाता है; यह रक्तचाप नहीं मापता।",
+   "en": "Statement 1 is correct: the heart-lung machine provides cardiopulmonary bypass, so that the surgeon can operate on a still heart. Statement 2 is correct: in angiography a dye that is opaque to X-rays outlines the coronary arteries and reveals narrowings. Statement 3 is incorrect: a Holter monitor is a small portable recorder of the electrocardiogram, worn for 24 hours or longer to detect disturbances of heart rhythm; it does not measure blood pressure."
+  }
+ },
+ {
+  "id": "ST-63-049",
+  "q": {
+   "hi": "कोरोनरी धमनी बाईपास शल्यक्रिया में रोगी के अपने शरीर की कौन-सी रुधिर वाहिका बहुत सामान्यतः टाँग से लेकर ग्राफ्ट के रूप में प्रयुक्त की जाती है?",
+   "en": "In coronary artery bypass surgery, which blood vessel of the patient's own body is very commonly taken from the leg and used as the graft?"
+  },
+  "o": [
+   {
+    "hi": "फुफ्फुस शिरा (Pulmonary vein)",
+    "en": "Pulmonary vein"
+   },
+   {
+    "hi": "जुगुलर शिरा (Jugular vein)",
+    "en": "Jugular vein"
+   },
+   {
+    "hi": "यकृत निवाहिका शिरा (Hepatic portal vein)",
+    "en": "Hepatic portal vein"
+   },
+   {
+    "hi": "महा सैफेनस शिरा (Great saphenous vein)",
+    "en": "Great saphenous vein"
+   }
+  ],
+  "a": 3,
+  "e": {
+   "hi": "महा सैफेनस शिरा टाँग की एक लंबी सतही शिरा है; इसका एक भाग बिना हानि के निकाला जा सकता है क्योंकि गहरी शिराएँ टाँग का रक्त ले जाती रहती हैं, और इसे महाधमनी तथा रुकावट के आगे की कोरोनरी धमनी के बीच सिल दिया जाता है। जुगुलर शिरा गर्दन में होती है, यकृत निवाहिका शिरा यकृत तक रक्त ले जाती है और फुफ्फुस शिराएँ फुफ्फुसों से हृदय में रक्त लाती हैं; इनमें से कोई भी टाँग में नहीं होती और न ही बाईपास ग्राफ्ट के रूप में प्रयुक्त होती है।",
+   "en": "The great saphenous vein is a long superficial vein of the leg; a length of it can be removed without harm because the deep veins continue to drain the leg, and it is stitched between the aorta and the coronary artery beyond the blockage. The jugular vein lies in the neck, the hepatic portal vein carries blood to the liver and the pulmonary veins bring blood from the lungs to the heart; none of these is in the leg or is used as a bypass graft."
+  }
+ },
+ {
+  "id": "ST-63-050",
+  "q": {
+   "hi": "जब कोई व्यक्ति हृदय गति रुकने (Cardiac arrest) से गिर पड़ता है, तब हृद्-फुफ्फुसीय पुनर्जीवन (CPR) में छाती पर दिए जाने वाले दबाव मुख्यतः किस उद्देश्य से दिए जाते हैं?",
+   "en": "When a person collapses with cardiac arrest, the chest compressions given in cardiopulmonary resuscitation (CPR) serve mainly to:"
+  },
+  "o": [
+   {
+    "hi": "हृदय पेशी को विद्युत झटका देने के लिए",
+    "en": "give an electric shock to the heart muscle"
+   },
+   {
+    "hi": "कोरोनरी धमनी के थक्के को घोलने के लिए",
+    "en": "dissolve the clot in the coronary artery"
+   },
+   {
+    "hi": "सामान्य हृदय स्पंदन लौटने तक मस्तिष्क और हृदय में कुछ रक्त प्रवाह बनाए रखने के लिए",
+    "en": "keep some blood flowing to the brain and heart until the normal heartbeat is restored"
+   },
+   {
+    "hi": "शरीर का ताप बढ़ाने के लिए",
+    "en": "raise the temperature of the body"
+   }
+  ],
+  "a": 2,
+  "e": {
+   "hi": "छाती पर दबाव देने से हृदय उरोस्थि और मेरुदंड के बीच दबता है और रक्त हाथ के बल से बाहर धकेला जाता है, जिससे मस्तिष्क और हृदय पेशी तक ऑक्सीजनित रक्त का थोड़ा, किंतु जीवनरक्षक प्रवाह बना रहता है। CPR से तब तक का समय मिल जाता है जब तक डीफिब्रिलेटर या चिकित्सा सहायता सामान्य लय लौटा न दे; यह न तो थक्का घोलता है और न ही विद्युत झटका देता है।",
+   "en": "Chest compressions squeeze the heart between the breastbone and the backbone and so push blood out manually, maintaining a small but life-saving flow of oxygenated blood to the brain and the heart muscle. CPR buys time until a defibrillator or medical help restores the normal rhythm; it neither dissolves a clot nor delivers an electric shock."
+  }
+ }
+]
