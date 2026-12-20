@@ -493,6 +493,17 @@ function SubjectList() {
         })}
       </div>
 
+      <div className="mt-8 flex flex-wrap gap-3">
+        {hasJsonQuestions && (
+          <Link href={`/tests/${selectedDate}`} className="px-5 py-3 bg-white border border-gray-200 rounded-xl font-semibold text-brand-600 hover:border-brand-300">
+            {t('इस दिन के सभी उत्तर और व्याख्या', 'All answers and explanations for this day')}
+          </Link>
+        )}
+        <Link href="/tests/archive" className="px-5 py-3 bg-white border border-gray-200 rounded-xl font-semibold text-brand-600 hover:border-brand-300">
+          {t('पुराने सभी टेस्ट', 'All past tests')}
+        </Link>
+      </div>
+
       {/* Ad — tests landing page, below the subject list */}
       <AdSlot slot={AD_SLOTS.testsLanding} />
     </div>

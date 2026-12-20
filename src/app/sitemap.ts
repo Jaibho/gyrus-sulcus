@@ -1,5 +1,6 @@
 import type { MetadataRoute } from 'next'
 import { getAllArticles, ARTICLES_PAGE_SIZE as PAGE_SIZE } from '@/lib/content'
+import { getQuizDays } from '@/lib/mcqs'
 
 // Canonical production domain (Cloudflare → Vercel). Keep in sync with robots.txt.
 const BASE = 'https://gyrussulcus.com'
@@ -10,7 +11,7 @@ export const revalidate = 600
 // Content-rich, indexable pages only. We deliberately exclude /admin, /login,
 // /store and 'ras-english' (a "Coming Soon" placeholder).
 const STATIC_PATHS = [
-  '', 'tests', 'articles', 'current-affairs', 'courses', 'resources',
+  '', 'tests', 'tests/archive', 'articles', 'current-affairs', 'courses', 'resources',
   'about', 'contact', 'privacy', 'disclaimer', 'terms',
 ]
 
@@ -39,5 +40,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.7,
   }))
 
-  return [...staticEntries, ...listPages, ...articleEntries]
+  const testEntries: MetadataRoute.Sitemap = (await getQuizDays()).map((d) => ({
+    url: `${BASE}/tests/${d}`,
+    lastModified: new Date(`${d}T00:00:00+05:30`),
+    changeFrequency: 'monthly' as const,
+    priority: 0.6,
+  }))
+
+  return [...staticEntries, ...testEntries, ...listPages, ...articleEntries]
 }

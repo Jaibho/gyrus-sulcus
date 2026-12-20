@@ -25,6 +25,7 @@ export default function Footer() {
             <div className="flex flex-col gap-2">
               <Link href="/" className="hover:text-white transition-colors">{t('होम', 'Home')}</Link>
               <Link href="/tests" className="hover:text-white transition-colors">{t('टेस्ट', 'Tests')}</Link>
+              <Link href="/tests/archive" className="hover:text-white transition-colors">{t('हल किए हुए टेस्ट', 'Solved Tests')}</Link>
               <Link href="/articles" className="hover:text-white transition-colors">{t('लेख', 'Articles')}</Link>
             </div>
             <div className="flex flex-col gap-2">

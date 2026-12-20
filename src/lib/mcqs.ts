@@ -26,6 +26,7 @@ const SUPABASE_URL = process.env.NEXT_PUBLIC_SUPABASE_URL || 'https://nwzoruewma
 const SUPABASE_KEY = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY || 'sb_publishable_3S0lDSwvcuWokDd7ARYGAw_W_sCE0jY'
 // Same cut-off as the daily-review pipeline in content.ts.
 const PIPELINE_START = '2026-10-26T00:00:00Z'
+const PAGE = 300 // keeps each response under Next's 2 MB data-cache limit
 const TTL_MS = 10 * 60 * 1000
 
 function istDate(iso: string): string {
@@ -35,7 +36,7 @@ function istDate(iso: string): string {
 async function sb<T>(query: string): Promise<T[]> {
   const res = await fetch(`${SUPABASE_URL}/rest/v1/${query}`, {
     headers: { apikey: SUPABASE_KEY, Authorization: `Bearer ${SUPABASE_KEY}` },
-    cache: 'no-store', // response is above Next's 2 MB data-cache limit; memoised below
+    next: { revalidate: 600 }, // 'no-store' would make the static test pages dynamic
   })
   if (!res.ok) throw new Error(`Supabase ${res.status}`)
   return (await res.json()) as T[]
@@ -45,11 +46,11 @@ async function loadDb(seen: Set<string>): Promise<McqRow[]> {
   const since = encodeURIComponent(PIPELINE_START)
   const readMcqs = async () => {
     const rows: DbMcq[] = []
-    for (let from = 0; from < 50000; from += 1000) {
+    for (let from = 0; from < 50000; from += PAGE) {
       const page = await sb<DbMcq>(
-        `mcqs?select=*&review_status=eq.approved&publish_at=gte.${since}&order=publish_at.asc,id.asc&limit=1000&offset=${from}`)
+        `mcqs?select=*&review_status=eq.approved&publish_at=gte.${since}&order=publish_at.asc,id.asc&limit=${PAGE}&offset=${from}`)
       rows.push(...page)
-      if (page.length < 1000) break
+      if (page.length < PAGE) break
     }
     return rows
   }
@@ -84,6 +85,8 @@ async function loadDb(seen: Set<string>): Promise<McqRow[]> {
 
 let cache: { at: number; rows: McqRow[] } | null = null
 let pending: Promise<McqRow[]> | null = null
+/** True while Supabase questions are missing from what getAllMcqs() returns. */
+let dbMissing = false
 
 async function load(): Promise<McqRow[]> {
   const raw = await fs.readFile(path.join(process.cwd(), 'public', 'data', 'mcqs.json'), 'utf-8')
@@ -92,9 +95,11 @@ async function load(): Promise<McqRow[]> {
     const db = await loadDb(new Set(json.map((r) => (r.question_en || '').slice(0, 80))))
     const rows = [...json, ...db]
     cache = { at: Date.now(), rows }
+    dbMissing = false
     return rows
   } catch {
     // Supabase is down: keep serving the last good copy, or the file alone.
+    dbMissing = !cache
     return cache?.rows || json
   }
 }
@@ -103,4 +108,14 @@ export async function getAllMcqs(): Promise<McqRow[]> {
   if (cache && Date.now() - cache.at < TTL_MS) return cache.rows
   if (!pending) pending = load().finally(() => { pending = null })
   return pending
+}
+
+/** Quiz days up to today (IST), newest first. Scheduled future days are left out. */
+export async function getQuizDays(): Promise<string[]> {
+  const today = istDate(new Date().toISOString())
+  const rows = await getAllMcqs()
+  // Fail the render instead of caching pages without the Supabase days; Next then
+  // keeps serving the last good version.
+  if (dbMissing) throw new Error('Supabase MCQs unavailable')
+  return [...new Set(rows.map((r) => r.date))].filter((d) => d <= today).sort().reverse()
 }
