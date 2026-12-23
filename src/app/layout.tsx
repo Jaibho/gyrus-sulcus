@@ -105,8 +105,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             इंटरैक्टिव क्विज़ के लिए JavaScript आवश्यक है। Interactive quizzes need JavaScript; all articles can be read without it.
           </p>
         </noscript>
-        <Script id="adsterra-social-bar" strategy="afterInteractive" data-cfasync="false" src="https://bauval.org/14/8013f72f33508194dfd7482edaa4560c" />
-        <Script id="adsterra-popunder" strategy="beforeInteractive" data-cfasync="false" src="https://abscloud.org/1/7ec662847f3c31d47873159374f53f5c" />
       </body>
     </html>
   )
